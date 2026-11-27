@@ -65,6 +65,13 @@ describe('TeamGrid', () => {
     expect(html).toMatch(/<ul[^>]*class="[^"]*flex-wrap[^"]*justify-center|<ul[^>]*class="[^"]*justify-center[^"]*flex-wrap/);
   });
 
+  it('cargo como antetítulo antes del nombre, sin enlace "Conoce más"', async () => {
+    const html = await render(TeamGrid, 'es');
+    // El h3 va primero en el DOM (lectores de pantalla); el cargo sube visualmente con order-first.
+    expect(html).toMatch(/<\/h3>\s*<p[^>]*order-first[^>]*>Tax Preparer<\/p>/);
+    expect(html).not.toMatch(/<a[\s>]/);
+  });
+
   it('retratos con alt no vacío y carga diferida', async () => {
     const html = await render(TeamGrid, 'es');
     const imgs = html.match(/<img[^>]*>/g) ?? [];
