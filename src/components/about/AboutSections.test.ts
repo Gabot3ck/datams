@@ -60,9 +60,14 @@ describe('TeamGrid', () => {
     expect(await render(TeamGrid, 'en')).toContain('Advisor 5');
   });
 
-  it('la lista se centra y envuelve (cuadra con 5 o 6 tarjetas)', async () => {
+  it('grilla 1 → 2 → 3 columnas (patrón staff médico)', async () => {
     const html = await render(TeamGrid, 'es');
-    expect(html).toMatch(/<ul[^>]*class="[^"]*flex-wrap[^"]*justify-center|<ul[^>]*class="[^"]*justify-center[^"]*flex-wrap/);
+    const ul = html.match(/<ul[^>]*class="([^"]*)"/)?.[1] ?? '';
+    expect(ul).toContain('grid');
+    expect(ul).toContain('grid-cols-1');
+    expect(ul).toContain('sm:grid-cols-2');
+    expect(ul).toContain('lg:grid-cols-[repeat(3,');
+    expect(ul).toContain('lg:justify-between');
   });
 
   it('cargo como antetítulo antes del nombre, sin enlace "Conoce más"', async () => {
@@ -112,12 +117,10 @@ describe('cumplimiento legal (Nevada / IRS)', () => {
 });
 
 describe('TeamGrid con 6 personas', () => {
-  it('desde xl reparte en 3+3 en vez de 5+1', async () => {
+  it('renderiza las 6 tarjetas (3+3 con la grilla de 3 columnas)', async () => {
     const { TEAM } = await import('../../config/team');
     const six = [...TEAM, { ...TEAM[0], id: 'asesor-6', name: { es: 'Asesor 6', en: 'Advisor 6' } }];
     const html = await (await AstroContainer.create()).renderToString(TeamGrid, { props: { lang: 'es', members: six } });
     expect((html.match(/<h3[\s>]/g) ?? []).length).toBe(6);
-    expect(html).not.toContain('xl:basis-[calc((100%-4*');
-    expect(html).toContain('xl:basis-[calc((100%-2*');
   });
 });
