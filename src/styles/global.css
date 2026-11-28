@@ -75,6 +75,7 @@
   --spacing-fluid-md: clamp(1rem, 0.8rem + 1vw, 2rem);               /* 16 → 32 */
   --spacing-fluid-lg: clamp(1.5rem, 1.2rem + 1.5vw, 3rem);           /* 24 → 48 */
   --spacing-fluid-xl: clamp(2rem, 1.6rem + 2vw, 4rem);               /* 32 → 64 */
+  --spacing-fluid-2xl: clamp(3.6rem, 3.24rem + 1.8vw, 5.4rem);       /* 57.6 → 86.4 — íconos ilustrados (size-fluid-2xl) */
   --spacing-section:  clamp(3rem, 2.2rem + 4vw, 7rem);               /* 48 → 112, padding vertical de secciones */
 }
 

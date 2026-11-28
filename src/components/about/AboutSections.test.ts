@@ -81,15 +81,34 @@ describe('ValuesSection', () => {
     const es = await render(ValuesSection, 'es');
     expect(es).toMatch(/<h2[^>]*id="values-heading"/);
     expect(count(es, /<h3[\s>]/g)).toBe(4);
-    expect(es).toContain('Transparencia');
-    expect(es).toContain('te entregamos');
-    expect(await render(ValuesSection, 'en')).toContain('Transparency');
+    expect(es).toContain('aquí en Las Vegas');
+    expect(es).toContain('te entregamos copia');
+    expect(await render(ValuesSection, 'en')).toContain('right here in Las Vegas');
   });
 
-  it('íconos decorativos ocultos al lector de pantalla', async () => {
-    const svgs = (await render(ValuesSection, 'es')).match(/<svg[^>]*>/g) ?? [];
-    expect(svgs.length).toBe(4);
+  it('H2 bicolor: el acento va en text-brand (contraste AA)', async () => {
+    const es = await render(ValuesSection, 'es');
+    expect(es).toMatch(/<em[^>]*class="[^"]*text-brand[\s"][^>]*>aquí en Las Vegas<\/em>/);
+  });
+
+  it('íconos decorativos (ilustraciones 48×48 y chevrons) ocultos al lector de pantalla', async () => {
+    const es = await render(ValuesSection, 'es');
+    const svgs = es.match(/<svg[^>]*>/g) ?? [];
+    expect(svgs.filter((s) => s.includes('viewBox="0 0 48 48"')).length).toBe(4);
     for (const s of svgs) expect(s).toContain('aria-hidden="true"');
+  });
+
+  it('enlaces: taxes interno; "Cómo llegar" externo con aviso de pestaña nueva', async () => {
+    const es = await render(ValuesSection, 'es');
+    expect(es).toContain('href="/taxes/"');
+    expect(es).toMatch(/href="https:\/\/www\.google\.com\/maps[^"]*"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
+    expect(es).toContain('(se abre en una pestaña nueva)');
+  });
+
+  it('EN no enlaza a /en/taxes/ mientras no esté construida', async () => {
+    const { ROUTES } = await import('../../config/routes');
+    const built = ROUTES.some((r) => r.es === '/taxes/' && r.enBuilt);
+    expect((await render(ValuesSection, 'en')).includes('href="/en/taxes/"')).toBe(built);
   });
 });
 

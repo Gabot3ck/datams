@@ -1,67 +1,150 @@
 ---
-// Valores del equipo: 4 ítems con ícono de línea (stroke) en color de marca.
+// Por qué elegirnos, al estilo de la sección de beneficios de Auna (staff médico):
+// H2 bicolor centrado y 4 columnas con ícono de línea grande, título de 2–3 líneas,
+// texto corto y enlace opcional con chevron.
+import { BUSINESS } from '../../config/site';
+import { ROUTES } from '../../config/routes';
+
 interface Props {
   lang: 'es' | 'en';
 }
 const { lang } = Astro.props;
 
-// Trazos de 24×24 (stroke, sin relleno).
+// /en/taxes/ aún no existe: en EN el enlace aparece solo cuando la página esté construida.
+const enTaxesBuilt = ROUTES.some((r) => r.es === '/taxes/' && r.enBuilt);
+
+// Ilustraciones de línea propias, 48×48 (stroke, sin relleno). Las formas que tapan a otras
+// llevan `data-fill` y se pintan con el color de fondo de la sección.
 const icons = {
-  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
-  chat: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/>',
-  doc: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/>',
-  home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8Z"/>',
+  // Documento con check: sabes qué firmas.
+  doc: `<path d="M12 5h17l9 9v28a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M29 5v9h9"/>
+    <path d="M15 18h10M15 24h16M15 30h8"/>
+    <circle data-fill cx="35" cy="37" r="8"/><path d="m31.5 37 2.5 2.5 5-5"/>`,
+  // Dos globos de diálogo: español e inglés.
+  chat: `<path d="M34 18h4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-1v6l-7-6h-8a4 4 0 0 1-4-4v-4"/><path d="M27 32h9"/>
+    <path d="M10 6h20a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H18l-7 6v-6h-1a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4Z"/>
+    <path d="M12 13h16M12 19h10"/>`,
+  // Lista de verificación con lupa: revisamos dos veces.
+  checklist: `<rect x="9" y="8" width="24" height="34" rx="3"/><path d="M16 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/>
+    <path d="m13.5 17 2 2 3.5-3.5M22 17.5h7M13.5 25l2 2 3.5-3.5M22 25.5h5M13.5 33l2 2 3.5-3.5"/>
+    <circle data-fill cx="34" cy="32" r="6.5"/><path d="m38.8 36.8 5.2 5.2"/>`,
+  // Pin con casita: un solo lugar en Las Vegas.
+  pin: `<path d="M24 43s-13-12-13-22.5a13 13 0 0 1 26 0C37 31 24 43 24 43Z"/>
+    <path d="m17.5 21.5 6.5-5.5 6.5 5.5"/><path d="M19.5 20v8h9v-8"/><path d="M22.5 28v-3.5h3V28"/>`,
 };
 
-const t = {
+type Link = { label: string; href: string; external?: boolean };
+type Item = { icon: string; title: string; text: string; link?: Link };
+
+const t: { heading: { pre: string; accent: string }; newTab: string; items: Item[] } = {
   es: {
-    heading: 'Nuestros valores',
-    values: [
-      { icon: icons.eye, title: 'Transparencia', text: 'Te decimos el precio antes de empezar y te explicamos cada documento que firmas.' },
-      { icon: icons.chat, title: 'En tu idioma', text: 'Te atendemos en español, con palabras claras y sin letra pequeña.' },
-      { icon: icons.doc, title: 'Responsabilidad', text: 'Revisamos dos veces y te entregamos un comprobante de que todo quedó bien hecho.' },
-      { icon: icons.home, title: 'Cercanía', text: 'Somos parte de la comunidad hispana de Las Vegas; aquí te conocemos por tu nombre.' },
+    heading: { pre: 'Un equipo que te atiende como en casa,', accent: 'aquí en Las Vegas' },
+    newTab: '(se abre en una pestaña nueva)',
+    items: [
+      {
+        icon: icons.doc,
+        title: 'Sabes qué firmas y qué sigue, antes de empezar',
+        text: 'Te explicamos cada documento y cada paso con calma, sin sorpresas ni letra pequeña.',
+      },
+      {
+        icon: icons.chat,
+        title: 'Hablamos tu idioma, en español y en inglés',
+        text: 'Pregunta lo que quieras: te respondemos con palabras claras, sin tecnicismos.',
+      },
+      {
+        icon: icons.checklist,
+        title: 'Revisamos todo dos veces antes de entregarte',
+        text: 'Preparadores con PTIN revisan tu declaración y te entregamos copia de lo presentado.',
+        link: { label: 'Ver servicios de taxes', href: '/taxes/' },
+      },
+      {
+        icon: icons.pin,
+        title: 'Muchos trámites en un solo lugar, sin cita',
+        text: 'Taxes, ITIN/EIN, Notary Public, DMV y más. Llega y te atendemos por orden de llegada.',
+        link: { label: 'Cómo llegar', href: BUSINESS.directionsUrl, external: true },
+      },
     ],
   },
   en: {
-    heading: 'Our values',
-    values: [
-      { icon: icons.eye, title: 'Transparency', text: 'We tell you the price before we start and explain every document you sign.' },
-      { icon: icons.chat, title: 'In your language', text: 'We serve you in Spanish, in plain words, with no fine print.' },
-      { icon: icons.doc, title: 'Responsibility', text: 'We double-check and give you proof that everything was done right.' },
-      { icon: icons.home, title: 'Community', text: 'We are part of the Las Vegas Hispanic community; here we know you by name.' },
+    heading: { pre: 'A team that treats you like family,', accent: 'right here in Las Vegas' },
+    newTab: '(opens in a new tab)',
+    items: [
+      {
+        icon: icons.doc,
+        title: 'You know what you sign and what comes next',
+        text: 'We walk you through every document and step, with no surprises and no fine print.',
+      },
+      {
+        icon: icons.chat,
+        title: 'We speak your language, Spanish or English',
+        text: 'Ask anything. We answer in plain words, without the jargon.',
+      },
+      {
+        icon: icons.checklist,
+        title: 'We double-check everything before handing it over',
+        text: 'Preparers with a PTIN review your return, and you get a copy of what was filed.',
+        ...(enTaxesBuilt ? { link: { label: 'See tax services', href: '/en/taxes/' } } : {}),
+      },
+      {
+        icon: icons.pin,
+        title: 'Many services in one place, no appointment',
+        text: 'Taxes, ITIN/EIN, Notary Public, DMV and more. Walk in and we serve you in order of arrival.',
+        link: { label: 'Get directions', href: BUSINESS.directionsUrl, external: true },
+      },
     ],
   },
 }[lang];
 ---
 
-<section aria-labelledby="values-heading" class="bg-cream py-section">
+<section aria-labelledby="values-heading" class="bg-background-light py-section">
   <div class="container-custom">
     <h2
       id="values-heading"
-      class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-grey leading-[1.1] text-center mb-fluid-lg"
+      class="font-display text-fluid-xl md:text-fluid-2xl lg:text-fluid-3xl font-bold text-neutral-dark leading-[1.15] text-center text-balance mb-fluid-lg"
     >
-      {t.heading}
+      {t.heading.pre}{' '}<em class="not-italic text-brand">{t.heading.accent}</em>
     </h2>
-    <ul class="grid gap-fluid-md sm:grid-cols-2 lg:grid-cols-4" role="list">
-      {t.values.map((v) => (
+    <ul class="grid gap-x-fluid-lg gap-y-fluid-lg sm:grid-cols-2 lg:grid-cols-4 mt-20" role="list">
+      {t.items.map((item) => (
         <li class="min-w-0 text-center flex flex-col items-center">
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
+            viewBox="0 0 48 48"
             fill="none"
             stroke="currentColor"
-            stroke-width="1.5"
+            stroke-width="1.25"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="size-12 text-brand mb-fluid-sm"
+            class="values-icon size-fluid-2xl text-brand mb-fluid-md"
             aria-hidden="true"
-            set:html={v.icon}
+            set:html={item.icon}
           />
-          <h3 class="font-display text-fluid-lg font-bold text-neutral-dark mb-1">{v.title}</h3>
-          <p class="text-fluid-card text-neutral-grey leading-relaxed max-w-[280px]">{v.text}</p>
+          <h3 class="font-display text-fluid-base font-bold text-neutral-dark leading-snug text-balance max-w-[18rem] mb-fluid-xs">
+            {item.title}
+          </h3>
+          <p class="text-fluid-card text-neutral-grey leading-relaxed max-w-[17rem]">{item.text}</p>
+          {item.link && (
+            <a
+              href={item.link.href}
+              {...(item.link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              class="inline-flex items-center gap-1 min-h-11 text-fluid-card font-semibold text-brand hover:underline underline-offset-4"
+            >
+              {item.link.label}
+              {item.link.external && <span class="sr-only">{t.newTab}</span>}
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 shrink-0" aria-hidden="true">
+                <path fill-rule="evenodd" d="M7.2 14.8a.75.75 0 0 1 0-1.06L10.94 10 7.2 6.26a.75.75 0 1 1 1.06-1.06l4.27 4.27a.75.75 0 0 1 0 1.06L8.26 14.8a.75.75 0 0 1-1.06 0Z" clip-rule="evenodd" />
+              </svg>
+            </a>
+          )}
         </li>
       ))}
     </ul>
   </div>
 </section>
+
+<style>
+  /* Círculos que tapan trazos de fondo (check sobre el documento, lupa sobre la lista). */
+  .values-icon :global([data-fill]) {
+    fill: var(--color-background-light);
+  }
+</style>
