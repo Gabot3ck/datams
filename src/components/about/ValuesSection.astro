@@ -131,7 +131,7 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
             <a
               href={item.link.href}
               {...(item.link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              class="inline-flex items-center gap-1 min-h-11 text-fluid-card font-semibold text-brand hover:underline underline-offset-4"
+              class="text-link"
             >
               {item.link.label}
               {item.link.external && <span class="sr-only">{t.newTab}</span>}

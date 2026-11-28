@@ -180,6 +180,14 @@ body {
   .card {
     @apply bg-white rounded-2xl border border-background-muted transition-shadow duration-300 hover:shadow-md;
   }
+  /* Enlace de texto con flecha ("Conocer más", "Cómo llegar"): 13 → 15px, vino, subrayado al pasar.
+     Área táctil de 44px. La flecha/chevron va como <svg> hijo. */
+  .text-link {
+    @apply inline-flex min-h-11 items-center gap-1.5 text-fluid-card font-semibold text-brand
+           underline-offset-4 hover:underline
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-dark;
+  }
+
   /* Título dentro de una card o ítem (h3): 16 → ~19px. */
   .card-title {
     font-family: 'Merriweather Sans', 'Segoe UI', system-ui, sans-serif; /* = .font-display */
