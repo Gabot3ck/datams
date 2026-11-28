@@ -17,7 +17,7 @@ const alt =
     : `${name} at Data's & Multiservices, ${member.role} in Las Vegas`;
 ---
 
-<article class="h-full bg-white rounded-2xl border border-accent-extralight overflow-hidden transition-shadow duration-300 hover:shadow-md">
+<article class="card h-full overflow-hidden">
   <div class="bg-background-light">
     <Image
       src={member.photo}
@@ -29,7 +29,7 @@ const alt =
     />
   </div>
   <div class="flex flex-col p-fluid-sm sm:p-fluid-md">
-    <h3 class="font-display text-fluid-base sm:text-fluid-lg font-bold text-neutral-dark leading-tight">{name}</h3>
+    <h3 class="card-title">{name}</h3>
     <p class="order-first mb-fluid-xs text-xs font-semibold uppercase tracking-wider text-brand">{member.role}</p>
   </div>
 </article>

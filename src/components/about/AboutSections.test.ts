@@ -86,9 +86,10 @@ describe('ValuesSection', () => {
     expect(await render(ValuesSection, 'en')).toContain('right here in Las Vegas');
   });
 
-  it('H2 bicolor: el acento va en text-brand (contraste AA)', async () => {
+  it('H2 bicolor con el estándar .section-title (acento <em> en vino)', async () => {
     const es = await render(ValuesSection, 'es');
-    expect(es).toMatch(/<em[^>]*class="[^"]*text-brand[\s"][^>]*>aquí en Las Vegas<\/em>/);
+    expect(es).toMatch(/<h2[^>]*class="[^"]*section-title/);
+    expect(es).toMatch(/<em[^>]*>aquí en Las Vegas<\/em>/);
   });
 
   it('íconos decorativos (ilustraciones 48×48 y chevrons) ocultos al lector de pantalla', async () => {

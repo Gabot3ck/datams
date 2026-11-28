@@ -147,7 +147,7 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
       </p>
       <h2
         id="services-heading"
-        class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-dark mt-fluid-xs mb-fluid-xs lg:mt-fluid-sm lg:mb-fluid-sm leading-tight"
+        class="section-title mt-fluid-xs mb-fluid-xs lg:mt-fluid-sm lg:mb-fluid-sm"
       >
         {t.heading}
       </h2>
@@ -160,8 +160,7 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
     <ul class="grid grid-cols-2 md:grid-cols-3 gap-fluid-sm md:gap-fluid-md" role="list">
       {t.items.map((service, i) => (
         <li
-          class="group/card flex flex-col bg-white border border-background-muted rounded-2xl p-fluid-sm md:p-fluid-md lg:p-fluid-lg
-                 transition-all duration-500"
+          class="card group/card flex flex-col p-fluid-sm md:p-fluid-md lg:p-fluid-lg"
           data-reveal
           data-reveal-delay={String(i + 1)}
         >
@@ -184,8 +183,7 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
           <!-- Card content -->
           <article class="flex flex-col flex-1">
             <h3
-              class="font-display text-fluid-sm md:text-fluid-lg lg:text-fluid-xl font-bold text-neutral-dark
-                    transition-colors duration-300 mb-1.5 md:mb-3 leading-snug"
+              class="card-title mb-fluid-xs"
             >
               {service.label}
             </h3>

@@ -165,6 +165,26 @@ body {
   .eyebrow {
     @apply text-fluid-xs font-bold uppercase tracking-widest text-brand;
   }
+
+  /* Título de sección (H2): 20 → 30px, casi negro; la parte destacada va en <em> y sale en vino.
+     Sobre fondos oscuros o de color se pisa solo el color (text-white). */
+  .section-title {
+    font-family: 'Merriweather Sans', 'Segoe UI', system-ui, sans-serif; /* = .font-display */
+    @apply text-fluid-2xl lg:text-fluid-3xl font-bold leading-tight text-neutral-dark text-balance;
+  }
+  .section-title em {
+    @apply not-italic text-brand;
+  }
+
+  /* Card: fondo blanco, borde suave, sin sombra en reposo y sombra al pasar el mouse. */
+  .card {
+    @apply bg-white rounded-2xl border border-background-muted transition-shadow duration-300 hover:shadow-md;
+  }
+  /* Título dentro de una card o ítem (h3): 16 → ~19px. */
+  .card-title {
+    font-family: 'Merriweather Sans', 'Segoe UI', system-ui, sans-serif; /* = .font-display */
+    @apply text-fluid-base sm:text-fluid-md font-bold leading-snug text-neutral-dark;
+  }
 }
 
 /* CONTENEDOR */
