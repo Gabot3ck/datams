@@ -261,6 +261,7 @@ Utilidades globales:
 - `.container-custom` — max-w-7xl + padding; >1520px → 80dvw
 - `.title` — heading responsivo 1.6rem → 4rem
 - `.subtitle` — texto secundario con max-width centrado
+- `.eyebrow` — antetítulo sobre H1/H2 (y labels de `/contacto`): `text-fluid-xs` 13→15px, bold, mayúsculas, `tracking-widest`, `text-brand`, **sin línea decorativa**. Usar siempre esta clase en diseños nuevos; en fondos oscuros/de color solo se pisa el color (`text-white/60`, `text-brand-light/80`)
 - `.btn` + `.btn-primary` (vino) / `.btn-light` (blanco, sobre fondo de color) / `.btn-outline` (borde translúcido, fondos oscuros; sin uso aún) — todos los botones salvo el "Llámanos" del navbar superior. Esquinas 8px, semibold, tamaño único `text-fluid-btn` (12 → 15px, 360→1280), padding e ícono en `em`, alto 44→49px. No poner tamaño/padding/`size-*` del ícono en el componente: solo márgenes y ancho
 
 ## Variables pendientes para producción
