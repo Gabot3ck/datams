@@ -5,12 +5,12 @@ const { items, heading = 'Preguntas frecuentes' } = Astro.props;
 <section class="py-section bg-background-light" aria-labelledby="faq-heading">
   <div class="container-custom">
     <div class="max-w-2xl mx-auto">
-      <h2 id="faq-heading" class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-dark text-center mb-fluid-xl leading-tight">
+      <h2 id="faq-heading" class="section-title text-center mb-fluid-xl">
         {heading}
       </h2>
       <dl class="flex flex-col gap-fluid-xs">
         {items.map((faq) => (
-          <div class="bg-white rounded-2xl shadow-sm overflow-hidden">
+          <div class="card overflow-hidden">
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-fluid-md py-5 text-fluid-base font-semibold text-neutral-dark hover:text-brand-light transition-colors">
                 <dt>{faq.q}</dt>

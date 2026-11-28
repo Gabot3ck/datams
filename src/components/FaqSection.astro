@@ -80,7 +80,7 @@ const faqSchema =
       <!-- Acordeón -->
       <div class="w-full min-w-0 sm:flex-1">
         {kicker && (
-          <span class="text-xs font-bold tracking-widest text-brand-light uppercase" data-reveal>
+          <span class="eyebrow" data-reveal>
             {kicker}
           </span>
         )}
@@ -88,7 +88,7 @@ const faqSchema =
           id={`${id}-heading`}
           data-reveal
           class:list={[
-            'font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-dark leading-tight',
+            'section-title',
             kicker ? 'mt-fluid-sm mb-fluid-lg' : 'mb-fluid-lg',
           ]}
         >

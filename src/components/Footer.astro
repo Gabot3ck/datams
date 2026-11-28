@@ -33,13 +33,14 @@ const t = {
         { label: 'Inmigración', href: '/inmigracion' },
         { label: 'Real Estate', href: '/bienes-raices' },
         { label: 'Negocio', href: '/negocio' },
-        { label: 'DMV', href: '/dmv' },
+        { label: 'Servicios DMV', href: '/dmv' },
         { label: 'Formularios Corte', href: '/corte' },
         { label: 'Otros Servicios', href: '/otros' },
       ],
     },
     hours: { heading: 'Horario', directions: 'Cómo llegar' },
     // NRS 240A.150: aviso obligatorio en la publicidad (mismo texto aprobado en el FAQ del Home)
+    noAffiliation: 'Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV). Tampoco estamos afiliados a ninguna otra agencia del gobierno.',
     disclaimer:
       'No somos abogados en el estado de Nevada. No estamos autorizados para brindar asesoramiento legal ni representación legal, y no podemos aceptar honorarios por brindar asesoramiento legal o representación legal.',
     rights: `© ${year} Data's & Multiservices. Todos los derechos reservados.`,
@@ -62,12 +63,13 @@ const t = {
         { label: 'Immigration', href: '/en/immigration' },
         { label: 'Real Estate', href: '/en/real-estate' },
         { label: 'Business', href: '/en/business' },
-        { label: 'DMV', href: '/en/dmv' },
+        { label: 'DMV Services', href: '/en/dmv' },
         { label: 'Court Forms', href: '/en/court' },
         { label: 'Other Services', href: '/en/other' },
       ],
     },
     hours: { heading: 'Hours', directions: 'Get directions' },
+    noAffiliation: 'This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles. We are also not affiliated with any other government agency.',
     disclaimer:
       'We are not attorneys licensed to practice law in the State of Nevada. We are not authorized to give legal advice or provide legal representation, and we may not accept fees for legal advice or legal representation.',
     rights: `© ${year} Data's & Multiservices. All rights reserved.`,
@@ -179,7 +181,7 @@ const social = 'grid size-11 place-items-center rounded-full bg-brand-light/15 t
         <a href={t.logoHref} aria-label={t.logoAria}>
           <img src="/assets/logo/datams-logo.svg" alt="" width="98" height="112" loading="lazy" class="h-24 w-auto opacity-85 brightness-0 invert" />
         </a>
-        <p class="mt-5 max-w-[42rem] text-[11px] xl:text-xs 2xl:text-[13px] leading-relaxed text-white/70">{t.disclaimer}</p>
+        <p class="mt-5 max-w-[42rem] text-[11px] xl:text-xs 2xl:text-[13px] leading-relaxed text-white/70">{t.disclaimer} {t.noAffiliation}</p>
         <p class="mt-4 text-[11px] xl:text-xs 2xl:text-[13px] text-white/55">{t.rights}</p>
         <a href={DEV_URL} target="_blank" rel="noopener noreferrer" class="mt-2 text-[11px] xl:text-xs 2xl:text-[13px] text-white/55 transition-colors hover:text-white hover:underline">
           {t.devBy}

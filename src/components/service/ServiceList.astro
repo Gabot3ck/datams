@@ -20,14 +20,14 @@ const moreText = lang === 'es' ? 'Ver más' : 'Learn more';
     <div class="text-center mb-fluid-xl">
       {
         eyebrow && (
-          <span class="text-xs font-bold tracking-widest text-brand-light uppercase">
+          <span class="eyebrow">
             {eyebrow}
           </span>
         )
       }
       <h2
         id="services-heading"
-        class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-dark mt-fluid-xs leading-tight"
+        class="section-title mt-fluid-xs"
       >
         {heading}
       </h2>
@@ -49,19 +49,19 @@ const moreText = lang === 'es' ? 'Ver más' : 'Learn more';
           <li>
             <a
               href={svc.href}
-              class="group flex flex-col h-full bg-white rounded-2xl p-fluid-md shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden"
+              class="card group flex flex-col h-full p-fluid-md relative overflow-hidden"
             >
               <span
                 class="absolute left-0 inset-y-0 w-[3px] bg-brand-light scale-y-0 group-hover:scale-y-100 transition-transform duration-300 origin-bottom rounded-r-full"
                 aria-hidden="true"
               />
-              <h3 class="font-display text-fluid-lg font-bold text-neutral-dark group-hover:text-brand-light transition-colors leading-snug mb-fluid-xs">
+              <h3 class="card-title group-hover:text-brand-light transition-colors mb-fluid-xs">
                 {svc.label}
               </h3>
               <p class="text-fluid-card text-neutral-grey leading-relaxed flex-1">
                 {svc.description}
               </p>
-              <span class="inline-flex items-center gap-1 mt-fluid-md text-sm font-semibold text-brand-light group-hover:gap-2 transition-all">
+              <span class="text-link mt-fluid-md group-hover:underline">
                 {moreText}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

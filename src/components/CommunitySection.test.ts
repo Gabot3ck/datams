@@ -10,7 +10,9 @@ describe('CommunitySection', () => {
     const html = await render('es');
     expect(html).toMatch(/<h2[^>]*id="community-heading"/);
     expect(html).toContain('comunidad hispana');
-    expect(html).toMatch(/<em class="not-italic[^"]*"[^>]*>\s*comunidad hispana\s*<\/em>/);
+    // Estándar de títulos: .section-title y el acento en <em> (vino vía global.css).
+    expect(html).toMatch(/<h2[^>]*class="[^"]*section-title/);
+    expect(html).toMatch(/<em[^>]*>\s*comunidad hispana\s*<\/em>/);
   });
 
   it('renderiza exactamente 4 celdas de stats en un <dl>', async () => {

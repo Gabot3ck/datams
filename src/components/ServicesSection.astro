@@ -4,9 +4,28 @@ interface ServiceItem {
   description: string;
   href: string;
   cta: string;
-  icon: string;
+  /** Imagen en /public/assets/icons/ … */
+  icon?: string;
   width?: number;
+  /** … o el contenido de un ícono propio en SVG (línea, viewBox 64×48). */
+  svg?: string;
 }
+
+// Ícono propio para "Servicios DMV": licencia de conducir + auto de frente, en línea fina y
+// esquinas rectas como taxes.svg (viewBox 64×48). NRS 482.160 prohíbe usar el logo del DMV en
+// publicidad (public/assets/icons/dmv.png se conserva, sin uso). Dibujo original, sin texto.
+// La silueta blanca del auto tapa la esquina de la licencia. DECISIONES-NEGOCIO.md §1.8.
+const licenseCarIcon = `
+  <rect x="2" y="4" width="42" height="28"/>
+  <path d="M7 9.5h28"/>
+  <rect x="7" y="14" width="11" height="14"/>
+  <circle cx="12.5" cy="19" r="2.5"/><path d="M9 28v-1.8a3.5 3.5 0 0 1 7 0V28"/>
+  <path d="M22 16h16M22 20.5h12M22 25h8"/>
+  <path fill="#fff" stroke="none" d="M34 31l3.5-8.5h18L59 31v12H34Z"/>
+  <path d="M38 30l2.5-6.5h12l2.5 6.5"/><path d="M40.6 30l1.8-4.6h8.2l1.8 4.6"/>
+  <rect x="35" y="30" width="23" height="9"/>
+  <path d="M37 39v4h4v-4M52 39v4h4v-4"/>
+  <rect x="37.5" y="33" width="3" height="2"/><rect x="52.5" y="33" width="3" height="2"/><path d="M44 34h5"/>`;
 
 interface Props {
   lang: 'es' | 'en';
@@ -18,12 +37,15 @@ const t: {
   sectionLabel: string;
   heading: string;
   subheading: string;
+  /** Aviso de no afiliación: la grilla muestra sellos/logos de agencias (DECISIONES-NEGOCIO.md §1.8). */
+  notice: string;
   items: ServiceItem[];
 } = {
   es: {
     sectionLabel: "Nuestros servicios",
     heading: "Todo lo que necesitas, en un solo lugar",
     subheading: "Soluciones integrales para tu situación fiscal, notary public y empresarial",
+    notice: "Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV). Tampoco estamos afiliados al IRS, a USCIS ni a ninguna otra agencia del gobierno.",
     items: [
       {
         label: "Taxes",
@@ -65,12 +87,11 @@ const t: {
         width: 200,
       },
       {
-        label: "DMV",
-        description: "Citas DMV en español, registro de vehículo, permiso de conducir, placas, duplicado de título y traducciones certificadas.",
+        label: "Servicios DMV",
+        description: "Servicios DMV en español: ayuda con tu cita, registro de vehículo, permiso de conducir, placas, duplicado de título y traducciones certificadas.",
         href: "/dmv/",
         cta: "Conocer más",
-        icon: "dmv.png",
-        width: 90,
+        svg: licenseCarIcon,
       },
     ],
   },
@@ -78,6 +99,7 @@ const t: {
     sectionLabel: "Our services",
     heading: "Everything you need, all in one place",
     subheading: "Comprehensive solutions for your tax, notary public, and business needs",
+    notice: "This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles. We are also not affiliated with the IRS, USCIS, or any other government agency.",
   items: [
     {
       label: "Taxes",
@@ -119,12 +141,11 @@ const t: {
       width: 90,
     },
     {
-      label: "DMV",
-      description: "DMV appointments, vehicle registration, driver's license, license plates, duplicate title, and certified translations in Las Vegas.",
+      label: "DMV Services",
+      description: "DMV services in Las Vegas: appointment help, vehicle registration, driver's license, license plates, duplicate title, and certified translations.",
       href: "/en/dmv",
       cta: "Learn more",
-      icon: "dmv.png",
-      width: 100,
+      svg: licenseCarIcon,
     },
   ]
   },
@@ -142,16 +163,16 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
 
     <!-- Section header -->
     <header class="text-center mb-fluid-xl" data-reveal>
-      <p class="text-brand text-fluid-sm lg:text-fluid-lg max-w-xl mx-auto font-bold leading-relaxed">
+      <p class="eyebrow max-w-xl mx-auto">
         {t.sectionLabel}
       </p>
       <h2
         id="services-heading"
-        class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-dark mt-fluid-xs mb-fluid-xs lg:mt-fluid-sm lg:mb-fluid-sm leading-tight"
+        class="section-title mt-fluid-xs mb-fluid-xs lg:mt-fluid-sm lg:mb-fluid-sm"
       >
         {t.heading}
       </h2>
-      <p class="text-dark text-fluid-body max-w-xl mx-auto leading-relaxed">
+      <p class="text-neutral-grey text-fluid-body max-w-xl mx-auto leading-relaxed">
         {t.subheading}
       </p>
     </header>
@@ -160,8 +181,7 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
     <ul class="grid grid-cols-2 md:grid-cols-3 gap-fluid-sm md:gap-fluid-md" role="list">
       {t.items.map((service, i) => (
         <li
-          class="group/card flex flex-col bg-white border border-background-muted rounded-2xl p-fluid-sm md:p-fluid-md lg:p-fluid-lg
-                 transition-all duration-500"
+          class="card group/card flex flex-col p-fluid-sm md:p-fluid-md lg:p-fluid-lg"
           data-reveal
           data-reveal-delay={String(i + 1)}
         >
@@ -171,21 +191,33 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
             class="mb-fluid-sm flex items-center justify-start transition-all duration-300 shrink-0"
             aria-hidden="true"
           >
-            <img
-              src={`/assets/icons/${service.icon}`}
-              alt=""
-              width={ service.width ?? 48 }
-              height="48"
-              loading="lazy"
-              class="h-8 w-auto md:h-10 lg:h-12 text-brand"
-            />
+            {service.svg ? (
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 64 48"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="square"
+                class="h-8 w-auto md:h-10 lg:h-12 text-brand"
+                set:html={service.svg}
+              />
+            ) : (
+              <img
+                src={`/assets/icons/${service.icon}`}
+                alt=""
+                width={ service.width ?? 48 }
+                height="48"
+                loading="lazy"
+                class="h-8 w-auto md:h-10 lg:h-12 text-brand"
+              />
+            )}
           </div>
 
           <!-- Card content -->
           <article class="flex flex-col flex-1">
             <h3
-              class="font-display text-fluid-sm md:text-fluid-lg lg:text-fluid-xl font-bold text-neutral-dark
-                    transition-colors duration-300 mb-1.5 md:mb-3 leading-snug"
+              class="card-title mb-fluid-xs"
             >
               {service.label}
             </h3>
@@ -199,8 +231,7 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
             <!-- CTA pill button -->
             <a
               href={service.href}
-              class="inline-flex min-h-11 items-center gap-1 md:gap-3 whitespace-nowrap text-brand text-xs md:text-sm lg:text-base font-semibold
-                    hover:underline transition-all duration-300"
+              class="text-link whitespace-nowrap"
               aria-label={`${service.cta} — ${service.label}`}
             >
               {service.cta}
@@ -224,6 +255,8 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
         </li>
       ))}
     </ul>
+
+    <p class="mt-fluid-lg max-w-[46rem] mx-auto text-center italic text-fluid-card text-neutral-grey">{t.notice}</p>
 
   </div>
 </section>

@@ -7,13 +7,13 @@ const { heading, items } = Astro.props;
 ---
 <section class="py-fluid-xl bg-white border-t border-background-muted" aria-labelledby="related-heading">
   <div class="container-custom">
-    <h2 id="related-heading" class="text-xs font-bold tracking-widest text-brand-light uppercase mb-fluid-sm">
+    <h2 id="related-heading" class="eyebrow mb-fluid-sm">
       {heading}
     </h2>
     <ul class="flex flex-wrap gap-x-6 gap-y-2" role="list">
       {items.map((it) => (
         <li>
-          <a href={it.href} class="text-sm font-semibold text-neutral-dark hover:text-brand-light hover:underline transition-colors">
+          <a href={it.href} class="text-fluid-card font-semibold text-neutral-dark hover:text-brand-light hover:underline transition-colors">
             {it.label} <span aria-hidden="true">→</span>
           </a>
         </li>

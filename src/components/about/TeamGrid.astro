@@ -1,6 +1,6 @@
 ---
-// Grilla de asesores. flex-wrap + justify-center: la última fila incompleta queda centrada.
-// Desde xl: 5 en una fila; con 6 pasa a 3+3 (con 5 columnas quedaría 5+1).
+// Grilla de asesores al estilo "staff médico": 2 columnas desde mobile, 3 desde 990px.
+// Con 5 queda 3+2 (alineada a la izquierda); con 6, 3+3.
 import TeamCard from './TeamCard.astro';
 import { TEAM, type TeamMember } from '../../config/team';
 
@@ -9,12 +9,6 @@ interface Props {
   members?: TeamMember[];
 }
 const { lang, members = TEAM } = Astro.props;
-
-// Clases literales para que Tailwind las detecte.
-const xlBasis =
-  members.length === 6
-    ? 'xl:basis-[calc((100%-2*var(--spacing-fluid-sm))/3)]'
-    : 'xl:basis-[calc((100%-4*var(--spacing-fluid-sm))/5)]';
 
 const t = {
   es: {
@@ -28,19 +22,20 @@ const t = {
 }[lang];
 ---
 
-<section aria-labelledby="team-heading" class="py-section">
+<section aria-labelledby="team-heading" class="bg-background-light py-section">
   <div class="container-custom">
     <h2
       id="team-heading"
-      class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-grey leading-[1.1] text-center"
+      class="section-title text-center"
     >
       {t.heading}
     </h2>
     <p class="text-fluid-body text-neutral-grey leading-relaxed text-center mt-fluid-sm mb-fluid-lg">{t.sub}</p>
 
-    <ul class="flex flex-wrap justify-center gap-fluid-sm" role="list">
+    <!-- Desde lg: columnas de ancho fijo repartidas con justify-between (las cards no crecen, crece el espacio). -->
+    <ul class="grid grid-cols-2 lg:grid-cols-[repeat(3,16.5rem)] lg:justify-between gap-x-fluid-sm gap-y-fluid-md sm:gap-fluid-lg max-w-[60rem] mx-auto" role="list">
       {members.map((member) => (
-        <li class:list={['min-w-0 basis-[calc((100%-var(--spacing-fluid-sm))/2)] md:basis-[calc((100%-2*var(--spacing-fluid-sm))/3)]', xlBasis]}>
+        <li class="min-w-0">
           <TeamCard member={member} lang={lang} />
         </li>
       ))}

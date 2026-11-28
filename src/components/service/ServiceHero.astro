@@ -26,19 +26,14 @@ const ctaText = ctaLabel ?? (lang === 'es' ? `Llámanos: ${BUSINESS.phoneDisplay
   <div class="container-custom">
     <div class="max-w-3xl">
       <!-- Label -->
-      <div class="flex items-center gap-3 mb-fluid-md">
-        <span class="h-px w-10 bg-brand-light shrink-0" aria-hidden="true"></span>
-        <span class="text-xs font-bold tracking-widest text-brand-light uppercase">
-          {eyebrow}
-        </span>
-      </div>
+      <p class="eyebrow mb-fluid-md">{eyebrow}</p>
 
       <h1
         id="service-h1"
         class="font-display text-fluid-5xl font-bold text-neutral-dark leading-[1.1] mb-fluid-md"
       >
         {heading}{headingAccent && (
-          <>{' '}<em class="not-italic text-brand-light">{headingAccent}</em></>
+          <>{' '}<em class="not-italic text-brand">{headingAccent}</em></>
         )}
       </h1>
 

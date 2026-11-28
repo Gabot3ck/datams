@@ -46,20 +46,15 @@ const t = {
         data-reveal
       >
         <!-- Label -->
-        <div class="flex items-center gap-3 mb-fluid-md">
-          <span class="h-px w-10 bg-brand-light shrink-0" aria-hidden="true"></span>
-          <span class="text-xs font-bold tracking-widest text-brand-light uppercase">
-            {t.label}
-          </span>
-        </div>
+        <p class="eyebrow mb-fluid-md">{t.label}</p>
 
         <!-- Heading -->
         <h2
           id="community-heading"
-          class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-grey leading-[1.1] mb-fluid-md"
+          class="section-title mb-fluid-md"
         >
           {t.heading.pre}{' '}
-          <em class="not-italic text-brand-light">{t.heading.accent}</em>
+          <em>{t.heading.accent}</em>
           {t.heading.post && <>{' '}{t.heading.post}</>}
         </h2>
 
@@ -99,7 +94,7 @@ const t = {
         <dl class="grid grid-cols-2 gap-fluid-sm w-full">
           {t.stats.map((stat, i) => (
             <div
-              class="group flex flex-col items-start justify-between bg-white rounded-2xl border border-background-muted p-fluid-md shadow-sm hover:shadow-md transition-shadow duration-300 cursor-default"
+              class="group flex flex-col items-start justify-between card p-fluid-md cursor-default"
               data-reveal
               data-reveal-delay={String(i)}
             >

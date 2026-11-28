@@ -1,4 +1,7 @@
 ---
+// Tarjeta de asesor al estilo "staff médico": foto vertical 3:4 (formato nativo, sin recorte),
+// cargo en mayúsculas como antetítulo y nombre debajo, alineado a la izquierda.
+// Sin enlace "Conoce más" (no hay páginas de perfil).
 import { Image } from 'astro:assets';
 import type { TeamMember } from '../../config/team';
 
@@ -14,17 +17,19 @@ const alt =
     : `${name} at Data's & Multiservices, ${member.role} in Las Vegas`;
 ---
 
-<article class="h-full bg-white rounded-2xl border border-background-muted shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden">
-  <Image
-    src={member.photo}
-    alt={alt}
-    widths={[240, 360, 480]}
-    sizes="(min-width: 1280px) 20vw, (min-width: 768px) 33vw, 50vw"
-    loading="lazy"
-    class="w-full aspect-[3/4] object-cover object-top"
-  />
-  <div class="p-fluid-sm text-center">
-    <h3 class="font-display text-fluid-lg font-bold text-neutral-dark leading-tight">{name}</h3>
-    <p class="text-fluid-card text-neutral-grey mt-1">{member.role}</p>
+<article class="card h-full overflow-hidden">
+  <div class="bg-background-light">
+    <Image
+      src={member.photo}
+      alt={alt}
+      widths={[240, 360, 480, 720]}
+      sizes="(min-width: 990px) 264px, 50vw"
+      loading="lazy"
+      class="w-full aspect-[3/4] object-cover object-top"
+    />
+  </div>
+  <div class="flex flex-col p-fluid-sm sm:p-fluid-md">
+    <h3 class="card-title">{name}</h3>
+    <p class="order-first mb-fluid-xs text-xs font-semibold uppercase tracking-wider text-brand">{member.role}</p>
   </div>
 </article>
