@@ -27,6 +27,11 @@ describe('Footer', () => {
     expect(await render('/en')).toContain('We are not attorneys licensed to practice law in the State of Nevada');
   });
 
+  it('aclara que no están afiliados al DMV ni a agencias del gobierno (§1.8), en ambos idiomas', async () => {
+    expect(await render('/')).toContain('No estamos afiliados al DMV ni a ninguna agencia del gobierno.');
+    expect(await render('/en')).toContain('We are not affiliated with the DMV or any government agency.');
+  });
+
   it('muestra el horario por temporada desde BUSINESS.seasons', async () => {
     const es = await render('/');
     expect(es).toContain('Temporada de taxes');
