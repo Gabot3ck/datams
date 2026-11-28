@@ -2,7 +2,6 @@
 // Orquestador de Nosotros (/nosotros ↔ /en/about): solo compone las secciones.
 import Breadcrumb from '../Breadcrumb.astro';
 import AboutHero from './AboutHero.astro';
-import AboutStats from './AboutStats.astro';
 import TeamGrid from './TeamGrid.astro';
 import ValuesSection from './ValuesSection.astro';
 import CtaSection from '../CtaSection.astro';
@@ -13,12 +12,11 @@ interface Props {
 const { lang } = Astro.props;
 ---
 
-<main>
+<main class="bg-background-light">
   <div class="container-custom pt-6">
     <Breadcrumb lang={lang} currentLabel={lang === 'es' ? 'Nosotros' : 'About us'} />
   </div>
   <AboutHero lang={lang} />
-  <AboutStats lang={lang} />
   <TeamGrid lang={lang} />
   <ValuesSection lang={lang} />
   <CtaSection lang={lang} />

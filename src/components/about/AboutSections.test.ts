@@ -1,7 +1,6 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { describe, expect, it } from 'vitest';
 import AboutHero from './AboutHero.astro';
-import AboutStats from './AboutStats.astro';
 import TeamGrid from './TeamGrid.astro';
 import ValuesSection from './ValuesSection.astro';
 
@@ -35,37 +34,26 @@ describe('AboutHero', () => {
   });
 });
 
-describe('AboutStats', () => {
-  it('muestra años y familias con etiqueta por idioma', async () => {
-    const es = await render(AboutStats, 'es');
-    expect(es).toContain('10+');
-    expect(es).toContain('5,000+');
-    expect(es).toContain('Años de servicio');
-    expect(await render(AboutStats, 'en')).toContain('Years of service');
-  });
-
-  it('no fuerza anchos que desborden a 320px', async () => {
-    const html = await render(AboutStats, 'es');
-    expect(html).toContain('min-w-0');
-    expect(html).not.toMatch(/\bw-\[\d{3,}px\]|\bmin-w-\[/);
-  });
-});
-
 describe('TeamGrid', () => {
   it('un h2 de sección y un h3 por asesor (5)', async () => {
     const es = await render(TeamGrid, 'es');
     expect(es).toMatch(/<h2[^>]*id="team-heading"/);
     expect(count(es, /<h3[\s>]/g)).toBe(5);
-    for (let i = 1; i <= 5; i++) expect(es).toContain(`Asesor ${i}`);
-    expect(await render(TeamGrid, 'en')).toContain('Advisor 5');
+    // Orden confirmado: David Takamura, Karol Bello y luego los provisorios numerados por posición.
+    const order = ['David Takamura', 'Karol Bello', 'Asesor 3', 'Asesor 4', 'Asesor 5'].map((n) => es.indexOf(n));
+    expect(order.every((i) => i > -1)).toBe(true);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
+    const en = await render(TeamGrid, 'en');
+    expect(en).toContain('Karol Bello');
+    expect(en).toContain('Advisor 5');
   });
 
-  it('grilla 1 → 2 → 3 columnas (patrón staff médico)', async () => {
+  it('grilla 2 → 3 columnas (patrón staff médico)', async () => {
     const html = await render(TeamGrid, 'es');
     const ul = html.match(/<ul[^>]*class="([^"]*)"/)?.[1] ?? '';
     expect(ul).toContain('grid');
-    expect(ul).toContain('grid-cols-1');
-    expect(ul).toContain('sm:grid-cols-2');
+    expect(ul).toMatch(/(^|\s)grid-cols-2(\s|$)/);
+    expect(ul).not.toContain('grid-cols-1');
     expect(ul).toContain('lg:grid-cols-[repeat(3,');
     expect(ul).toContain('lg:justify-between');
   });
@@ -107,7 +95,7 @@ describe('ValuesSection', () => {
 
 describe('cumplimiento legal (Nevada / IRS)', () => {
   it('ninguna sección usa términos prohibidos', async () => {
-    for (const C of [AboutHero, AboutStats, TeamGrid, ValuesSection]) {
+    for (const C of [AboutHero, TeamGrid, ValuesSection]) {
       for (const lang of ['es', 'en'] as const) {
         const text = (await render(C, lang)).replace(/<[^>]+>/g, ' ');
         expect(text).not.toMatch(/certific|realtor|notari[oa]|licenciad/i);

@@ -1,5 +1,5 @@
 ---
-// Grilla de asesores al estilo "staff médico": 1 columna en mobile, 2 desde 640px, 3 desde 990px.
+// Grilla de asesores al estilo "staff médico": 2 columnas desde mobile, 3 desde 990px.
 // Con 5 queda 3+2 (alineada a la izquierda); con 6, 3+3.
 import TeamCard from './TeamCard.astro';
 import { TEAM, type TeamMember } from '../../config/team';
@@ -22,7 +22,7 @@ const t = {
 }[lang];
 ---
 
-<section aria-labelledby="team-heading" class="py-section">
+<section aria-labelledby="team-heading" class="bg-background-light py-section">
   <div class="container-custom">
     <h2
       id="team-heading"
@@ -33,7 +33,7 @@ const t = {
     <p class="text-fluid-body text-neutral-grey leading-relaxed text-center mt-fluid-sm mb-fluid-lg">{t.sub}</p>
 
     <!-- Desde lg: columnas de ancho fijo repartidas con justify-between (las cards no crecen, crece el espacio). -->
-    <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[repeat(3,16.5rem)] lg:justify-between gap-x-fluid-lg gap-y-fluid-lg max-w-[60rem] mx-auto" role="list">
+    <ul class="grid grid-cols-2 lg:grid-cols-[repeat(3,16.5rem)] lg:justify-between gap-x-fluid-sm gap-y-fluid-md sm:gap-fluid-lg max-w-[60rem] mx-auto" role="list">
       {members.map((member) => (
         <li class="min-w-0">
           <TeamCard member={member} lang={lang} />

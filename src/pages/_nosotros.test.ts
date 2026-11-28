@@ -45,7 +45,8 @@ describe('/en/about', () => {
     const html = await render(About, '/en/about');
     expect(html).toMatch(/<html[^>]*lang="en(-US)?"/);
     expect(count(html, /<h1[\s>]/g)).toBe(1);
-    expect(html).toContain('Advisor 1');
+    expect(html).toContain('David Takamura');
+    expect(html).toContain('Advisor 3');
   });
 
   it('hreflang ES apunta a /nosotros', async () => {

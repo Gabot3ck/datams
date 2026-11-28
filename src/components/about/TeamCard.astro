@@ -22,14 +22,14 @@ const alt =
     <Image
       src={member.photo}
       alt={alt}
-      widths={[360, 480, 720]}
-      sizes="(min-width: 990px) 33vw, (min-width: 640px) 50vw, 100vw"
+      widths={[240, 360, 480, 720]}
+      sizes="(min-width: 990px) 264px, 50vw"
       loading="lazy"
       class="w-full aspect-[3/4] object-cover object-top"
     />
   </div>
-  <div class="flex flex-col p-fluid-md">
-    <h3 class="font-display text-fluid-lg font-bold text-neutral-dark leading-tight">{name}</h3>
-    <p class="order-first mb-1.5 text-xs font-semibold uppercase tracking-wider text-brand">{member.role}</p>
+  <div class="flex flex-col p-fluid-sm sm:p-fluid-md">
+    <h3 class="font-display text-fluid-base sm:text-fluid-lg font-bold text-neutral-dark leading-tight">{name}</h3>
+    <p class="order-first mb-fluid-xs text-xs font-semibold uppercase tracking-wider text-brand">{member.role}</p>
   </div>
 </article>

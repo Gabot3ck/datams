@@ -86,7 +86,7 @@ src/
 │   ├── OfficeSection.astro     # Home: video 16:9 + 3 fotos (<990: video arriba + fila de 3; ≥990: video 3/4 + columna de 3, sin alto fijo) + CTA maps
 │   ├── FaqSection.astro        # Acordeón de FAQ del home — NO es service/FaqSection (HomePage importa este)
 │   ├── CtaSection.astro        # Home: CTA final (bg-brand) — NO es service/CtaBanner
-│   ├── about/                # Nosotros: AboutPage (orquestador + script data-reveal), AboutHero (foto grupal ≤1024px), AboutStats, TeamGrid + TeamCard, ValuesSection
+│   ├── about/                # Nosotros: AboutPage (orquestador + script data-reveal), AboutHero (foto grupal ≤1024px), TeamGrid + TeamCard (2 cols desde mobile → 3 desde 990px), ValuesSection
 │   ├── Navbar.astro          # Header sticky: idioma + megamenú + mobile
 │   ├── MegaMenu.tsx          # React — portal a document.body, tabs por clic
 │   ├── MegaMenuPanel.tsx     # Panel del megamenú: grid 2 cols de items + imagen + footer link
@@ -98,7 +98,7 @@ src/
 │                              # DocsChecklist, InfoBlock, WhyUs, FaqSection, CtaBanner
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
-│   ├── team.ts               # Equipo de Nosotros: TEAM ("Asesor 1…5" provisorios, cargo Tax Preparer), foto grupal, 10+ / 5,000+. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
+│   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
 │   └── routes.ts             # registro ES↔EN + getAlternates() para hreflang/sitemap/switch de idioma
 ├── layouts/
 │   ├── BaseLayout.astro
