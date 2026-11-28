@@ -18,12 +18,15 @@ const t: {
   sectionLabel: string;
   heading: string;
   subheading: string;
+  /** Aviso de no afiliación: la grilla muestra sellos/logos de agencias (DECISIONES-NEGOCIO.md §1.8). */
+  notice: string;
   items: ServiceItem[];
 } = {
   es: {
     sectionLabel: "Nuestros servicios",
     heading: "Todo lo que necesitas, en un solo lugar",
     subheading: "Soluciones integrales para tu situación fiscal, notary public y empresarial",
+    notice: "No estamos afiliados al IRS, USCIS, DMV ni a ninguna agencia del gobierno.",
     items: [
       {
         label: "Taxes",
@@ -78,6 +81,7 @@ const t: {
     sectionLabel: "Our services",
     heading: "Everything you need, all in one place",
     subheading: "Comprehensive solutions for your tax, notary public, and business needs",
+    notice: "We are not affiliated with the IRS, USCIS, the DMV, or any government agency.",
   items: [
     {
       label: "Taxes",
@@ -221,6 +225,8 @@ const sectionId = lang === 'es' ? 'servicios' : 'services';
         </li>
       ))}
     </ul>
+
+    <p class="mt-fluid-lg text-center italic text-fluid-card text-neutral-grey">{t.notice}</p>
 
   </div>
 </section>
