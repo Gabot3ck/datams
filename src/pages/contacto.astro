@@ -21,15 +21,15 @@ const mapsQuery = encodeURIComponent(
 
     <dl class="mt-fluid-lg grid gap-fluid-md text-fluid-base sm:grid-cols-2 max-w-2xl">
       <div>
-        <dt class="text-xs font-bold tracking-widest text-brand-light uppercase mb-1">Teléfono</dt>
+        <dt class="text-xs font-bold tracking-widest text-brand uppercase mb-1">Teléfono</dt>
         <dd><a href={`tel:${BUSINESS.phone.replace('+', '')}`} class="text-neutral-dark hover:text-brand-light">{BUSINESS.phoneDisplay}</a></dd>
       </div>
       <div>
-        <dt class="text-xs font-bold tracking-widest text-brand-light uppercase mb-1">WhatsApp</dt>
+        <dt class="text-xs font-bold tracking-widest text-brand uppercase mb-1">WhatsApp</dt>
         <dd><a href={BUSINESS.whatsapp} class="text-neutral-dark hover:text-brand-light">Escribir por WhatsApp</a></dd>
       </div>
       <div>
-        <dt class="text-xs font-bold tracking-widest text-brand-light uppercase mb-1">Oficina</dt>
+        <dt class="text-xs font-bold tracking-widest text-brand uppercase mb-1">Oficina</dt>
         <dd>
           <address class="not-italic text-neutral-dark">
             {BUSINESS.address.street}<br />
@@ -39,7 +39,7 @@ const mapsQuery = encodeURIComponent(
         </dd>
       </div>
       <div>
-        <dt class="text-xs font-bold tracking-widest text-brand-light uppercase mb-1">Horario</dt>
+        <dt class="text-xs font-bold tracking-widest text-brand uppercase mb-1">Horario</dt>
         <dd class="text-neutral-dark">
           {BUSINESS.hoursDisplay.es.map((line, i) => (
             <>{i > 0 && <br />}{line}</>
