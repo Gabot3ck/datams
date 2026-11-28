@@ -262,6 +262,11 @@ Utilidades globales:
 - `.title` — heading responsivo 1.6rem → 4rem
 - `.subtitle` — texto secundario con max-width centrado
 - `.eyebrow` — antetítulo sobre H1/H2 (y labels de `/contacto`): `text-fluid-xs` 13→15px, bold, mayúsculas, `tracking-widest`, `text-brand`, **sin línea decorativa**. Usar siempre esta clase en diseños nuevos; en fondos oscuros/de color solo se pisa el color (`text-white/60`, `text-brand-light/80`)
+- `.section-title` — todo H2 de sección: Merriweather Sans bold, `text-fluid-2xl lg:text-fluid-3xl` (20 → 30px), `text-neutral-dark`; la parte destacada va en `<em>` y sale en vino (`text-brand`). En fondos oscuros/de color: `section-title text-white`
+- `.card` — fondo blanco, `rounded-2xl`, borde `border-background-muted`, sin sombra en reposo y `hover:shadow-md`. El padding lo pone el componente (tokens fluidos)
+- `.card-title` — h3 de card o ítem: bold, `text-fluid-base sm:text-fluid-md` (16 → ~19px), `text-neutral-dark`
+- `.text-link` — enlace de texto con flecha ("Conocer más", "Cómo llegar"): `text-fluid-card`, vino, subrayado al pasar, área táctil 44px
+- Párrafo de sección: `text-fluid-body text-neutral-grey`; texto de card: `text-fluid-card text-neutral-grey`. No usar `text-dark` (no existe: sale negro)
 - `.btn` + `.btn-primary` (vino) / `.btn-light` (blanco, sobre fondo de color) / `.btn-outline` (borde translúcido, fondos oscuros; sin uso aún) — todos los botones salvo el "Llámanos" del navbar superior. Esquinas 8px, semibold, tamaño único `text-fluid-btn` (12 → 15px, 360→1280), padding e ícono en `em`, alto 44→49px. No poner tamaño/padding/`size-*` del ícono en el componente: solo márgenes y ancho
 
 ## Variables pendientes para producción
