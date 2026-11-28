@@ -6,7 +6,7 @@ const bgClass = bg === 'light' ? 'bg-background-light' : 'bg-white';
 <section class:list={['py-section', bgClass]} aria-label={heading}>
   <div class="container-custom">
     <div class="max-w-2xl mx-auto">
-      {eyebrow && <span class="text-xs font-bold tracking-widest text-brand uppercase">{eyebrow}</span>}
+      {eyebrow && <span class="eyebrow">{eyebrow}</span>}
       <h2 class="font-display text-fluid-2xl md:text-fluid-3xl lg:text-fluid-4xl font-bold text-neutral-dark mt-fluid-xs mb-fluid-md leading-tight">
         {heading}
       </h2>

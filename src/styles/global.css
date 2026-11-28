@@ -60,6 +60,7 @@
   --text-fluid-card: clamp(0.8125rem, 0.7636rem + 0.2174vw, 0.9375rem); /* 13 · 14 · 15 */
   --text-fluid-btn:  clamp(0.75rem, 0.6766rem + 0.3261vw, 0.9375rem);  /* 12 · 13.3 · 15 — todos los .btn */
   --text-fluid-btn--line-height: 1.25;
+  --text-fluid-xs:   clamp(0.8125rem, 0.7875rem + 0.125vw, 0.9375rem); /* 13 → 15 — antetítulos (.eyebrow) */
   --text-fluid-sm:   clamp(0.875rem, 0.85rem + 0.125vw, 1rem);       /* 14 → 16 */
   --text-fluid-base: clamp(1rem, 0.975rem + 0.125vw, 1.125rem);      /* 16 → 18 */
   --text-fluid-md:   clamp(1.125rem, 1.1rem + 0.125vw, 1.25rem);     /* 18 → 20 (fluid-base + 2px) */
@@ -155,6 +156,13 @@ body {
   }
   .btn-outline {
     @apply border border-white/30 bg-white/5 text-white hover:border-white/50 hover:bg-white/10;
+  }
+
+  /* Antetítulo (eyebrow) sobre un H1/H2: mayúsculas, bold, vino, SIN línea decorativa.
+     Tamaño fluido 13 → 15px. Usar siempre esta clase; sobre fondos oscuros o de color
+     se pisa solo el color con una utilidad (ej. text-white/60). */
+  .eyebrow {
+    @apply text-fluid-xs font-bold uppercase tracking-widest text-brand;
   }
 }
 
