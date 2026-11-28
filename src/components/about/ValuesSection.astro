@@ -11,7 +11,9 @@ interface Props {
 const { lang } = Astro.props;
 
 // /en/taxes/ aún no existe: en EN el enlace aparece solo cuando la página esté construida.
-const enTaxesBuilt = ROUTES.some((r) => r.es === '/taxes/' && r.enBuilt);
+const enBuilt = (es: string) => ROUTES.some((r) => r.es === es && r.enBuilt);
+const enTaxesBuilt = enBuilt('/taxes/');
+const enContactBuilt = enBuilt('/contacto');
 
 // Ilustraciones de línea propias, 48×48 (stroke, sin relleno). Las formas que tapan a otras
 // llevan `data-fill` y se pintan con el color de fondo de la sección.
@@ -43,24 +45,25 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
     items: [
       {
         icon: icons.doc,
-        title: 'Sabes qué firmas y qué sigue, antes de empezar',
-        text: 'Te explicamos cada documento y cada paso con calma, sin sorpresas ni letra pequeña.',
+        title: 'Sabes qué traer y qué sigue, antes de empezar',
+        text: 'Te decimos qué documentos traer y cómo sigue el trámite. No somos abogados: si tu caso necesita uno, te avisamos.',
       },
       {
         icon: icons.chat,
         title: 'Hablamos tu idioma, en español y en inglés',
-        text: 'Pregunta lo que quieras: te respondemos con palabras claras, sin tecnicismos.',
+        text: 'Pregunta con confianza: te respondemos claro y sin tecnicismos.',
+        link: { label: 'Contáctanos', href: '/contacto' },
       },
       {
         icon: icons.checklist,
-        title: 'Revisamos todo dos veces antes de entregarte',
-        text: 'Preparadores con PTIN revisan tu declaración y te entregamos copia de lo presentado.',
+        title: 'Revisamos tu declaración antes de presentarla',
+        text: 'La revisan preparadores que completaron el Annual Filing Season Program del IRS.',
         link: { label: 'Ver servicios de taxes', href: '/taxes/' },
       },
       {
         icon: icons.pin,
         title: 'Muchos trámites en un solo lugar, sin cita',
-        text: 'Taxes, ITIN/EIN, Notary Public, DMV y más. Llega y te atendemos por orden de llegada.',
+        text: 'Taxes, ITIN/EIN, Notary Public, trámites de vehículos y más. Te atendemos por orden de llegada.',
         link: { label: 'Cómo llegar', href: BUSINESS.directionsUrl, external: true },
       },
     ],
@@ -71,24 +74,25 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
     items: [
       {
         icon: icons.doc,
-        title: 'You know what you sign and what comes next',
-        text: 'We walk you through every document and step, with no surprises and no fine print.',
+        title: 'Know what to bring and what comes next, before we start',
+        text: "We tell you which documents to bring and how the process works. We are not attorneys: if your case needs one, we'll let you know.",
       },
       {
         icon: icons.chat,
         title: 'We speak your language, Spanish or English',
-        text: 'Ask anything. We answer in plain words, without the jargon.',
+        text: 'Ask with confidence. We answer clearly, without jargon.',
+        ...(enContactBuilt ? { link: { label: 'Contact us', href: '/en/contact' } } : {}),
       },
       {
         icon: icons.checklist,
-        title: 'We double-check everything before handing it over',
-        text: 'Preparers with a PTIN review your return, and you get a copy of what was filed.',
+        title: 'We review your return before filing it',
+        text: 'Reviewed by preparers who completed the IRS Annual Filing Season Program.',
         ...(enTaxesBuilt ? { link: { label: 'See tax services', href: '/en/taxes/' } } : {}),
       },
       {
         icon: icons.pin,
         title: 'Many services in one place, no appointment',
-        text: 'Taxes, ITIN/EIN, Notary Public, DMV and more. Walk in and we serve you in order of arrival.',
+        text: 'Taxes, ITIN/EIN, Notary Public, vehicle paperwork and more. We serve you in order of arrival.',
         link: { label: 'Get directions', href: BUSINESS.directionsUrl, external: true },
       },
     ],

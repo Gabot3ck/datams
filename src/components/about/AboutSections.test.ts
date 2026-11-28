@@ -82,7 +82,7 @@ describe('ValuesSection', () => {
     expect(es).toMatch(/<h2[^>]*id="values-heading"/);
     expect(count(es, /<h3[\s>]/g)).toBe(4);
     expect(es).toContain('aquí en Las Vegas');
-    expect(es).toContain('te entregamos copia');
+    expect(es).toContain('La revisan preparadores');
     expect(await render(ValuesSection, 'en')).toContain('right here in Las Vegas');
   });
 
@@ -98,17 +98,28 @@ describe('ValuesSection', () => {
     for (const s of svgs) expect(s).toContain('aria-hidden="true"');
   });
 
-  it('enlaces: taxes interno; "Cómo llegar" externo con aviso de pestaña nueva', async () => {
+  it('enlaces: contacto y taxes internos; "Cómo llegar" externo con aviso de pestaña nueva', async () => {
     const es = await render(ValuesSection, 'es');
+    expect(es).toContain('href="/contacto"');
     expect(es).toContain('href="/taxes/"');
     expect(es).toMatch(/href="https:\/\/www\.google\.com\/maps[^"]*"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
     expect(es).toContain('(se abre en una pestaña nueva)');
   });
 
-  it('EN no enlaza a /en/taxes/ mientras no esté construida', async () => {
+  it('EN no enlaza a /en/taxes/ ni /en/contact mientras no estén construidas', async () => {
     const { ROUTES } = await import('../../config/routes');
-    const built = ROUTES.some((r) => r.es === '/taxes/' && r.enBuilt);
-    expect((await render(ValuesSection, 'en')).includes('href="/en/taxes/"')).toBe(built);
+    const en = await render(ValuesSection, 'en');
+    for (const [es, href] of [['/taxes/', '/en/taxes/'], ['/contacto', '/en/contact']]) {
+      const built = ROUTES.some((r) => r.es === es && r.enBuilt);
+      expect(en.includes(`href="${href}"`)).toBe(built);
+    }
+  });
+
+  it('credencial AFSP sin "certificado" y aviso de no abogados (NRS 240A.150)', async () => {
+    const es = await render(ValuesSection, 'es');
+    expect(es).toContain('Annual Filing Season Program del IRS');
+    expect(es).toContain('No somos abogados');
+    expect(await render(ValuesSection, 'en')).toContain('We are not attorneys');
   });
 });
 
