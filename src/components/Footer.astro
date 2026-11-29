@@ -105,6 +105,16 @@ const social = 'grid size-11 place-items-center rounded-full bg-brand-light/15 t
         <div data-fx-col>
           <h2 class={heading}>{t.about.heading}</h2>
           <p class="text-xs xl:text-[13px] 2xl:text-sm leading-relaxed">{t.about.body}</p>
+          <!-- Textos legales bajo "Nosotros": blancos como los títulos, subrayados; rosa (brand-light) al pasar el mouse -->
+          <ul class="mt-4 space-y-2" role="list">
+            {t.legal.map((l) => (
+              <li>
+                <a href={l.href} class="text-xs xl:text-[13px] 2xl:text-sm text-white underline underline-offset-4 transition-colors hover:text-brand-light">
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <!-- Contacto -->
@@ -191,11 +201,6 @@ const social = 'grid size-11 place-items-center rounded-full bg-brand-light/15 t
         </a>
         <p class="mt-5 max-w-[42rem] text-[11px] xl:text-xs 2xl:text-[13px] leading-relaxed text-white/70">{t.disclaimer} {t.noAffiliation}</p>
         <p class="mt-4 text-[11px] xl:text-xs 2xl:text-[13px] text-white/55">{t.rights}</p>
-        <p class="mt-2 flex flex-wrap justify-center gap-x-3 text-[11px] xl:text-xs 2xl:text-[13px] text-white/55">
-          {t.legal.map((l) => (
-            <a href={l.href} class="underline underline-offset-2 transition-colors hover:text-white">{l.label}</a>
-          ))}
-        </p>
         <a href={DEV_URL} target="_blank" rel="noopener noreferrer" class="mt-2 text-[11px] xl:text-xs 2xl:text-[13px] text-white/55 transition-colors hover:text-white hover:underline">
           {t.devBy}
         </a>

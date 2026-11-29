@@ -27,13 +27,21 @@ describe('Footer', () => {
     expect(await render('/en')).toContain('We are not attorneys licensed to practice law in the State of Nevada');
   });
 
-  it('enlaza la Política de Privacidad (NRS 603A) y el Aviso Legal en ambos idiomas', async () => {
-    const es = await render('/');
-    expect(es).toMatch(/href="\/politica-de-privacidad"[^>]*>\s*Política de Privacidad/);
-    expect(es).toMatch(/href="\/aviso-legal"[^>]*>\s*Aviso Legal/);
-    const en = await render('/en');
-    expect(en).toMatch(/href="\/politica-de-privacidad"[^>]*>\s*Privacy Policy/);
-    expect(en).toMatch(/href="\/aviso-legal"[^>]*>\s*Legal Notice/);
+  it('Política de Privacidad y Aviso Legal van bajo "Nosotros", en ambos idiomas', async () => {
+    const link = (href: string, label: string) =>
+      new RegExp(`href="${href}"[^>]*>(?:(?!</a>)[\\s\\S])*${label}[^<]*</a>`);
+    for (const [path, labels] of [
+      ['/', ['Política de Privacidad', 'Aviso Legal']],
+      ['/en', ['Privacy Policy', 'Legal Notice']],
+    ] as const) {
+      const html = await render(path);
+      // Columna Nosotros: desde su <h2> hasta el bloque de Contacto (<address>)
+      const about = html.slice(html.indexOf('<h2'), html.indexOf('<address'));
+      expect(about).toMatch(link('/politica-de-privacidad', labels[0]));
+      expect(about).toMatch(link('/aviso-legal', labels[1]));
+      // Una sola vez cada uno (ya no van también abajo, junto al copyright)
+      expect(html.match(/href="\/aviso-legal"/g)?.length).toBe(1);
+    }
   });
 
   it('aviso de NRS 482.160 (no afiliación al DMV) y "Servicios DMV", en ambos idiomas (§1.8)', async () => {
