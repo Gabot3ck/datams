@@ -27,6 +27,15 @@ describe('Footer', () => {
     expect(await render('/en')).toContain('We are not attorneys licensed to practice law in the State of Nevada');
   });
 
+  it('enlaza la Política de Privacidad (NRS 603A) y el Aviso Legal en ambos idiomas', async () => {
+    const es = await render('/');
+    expect(es).toMatch(/href="\/politica-de-privacidad"[^>]*>\s*Política de Privacidad/);
+    expect(es).toMatch(/href="\/aviso-legal"[^>]*>\s*Aviso Legal/);
+    const en = await render('/en');
+    expect(en).toMatch(/href="\/politica-de-privacidad"[^>]*>\s*Privacy Policy/);
+    expect(en).toMatch(/href="\/aviso-legal"[^>]*>\s*Legal Notice/);
+  });
+
   it('aviso de NRS 482.160 (no afiliación al DMV) y "Servicios DMV", en ambos idiomas (§1.8)', async () => {
     const es = await render('/');
     expect(es).toContain('Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV).');

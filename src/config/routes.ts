@@ -10,6 +10,8 @@ export const ROUTES: RoutePair[] = [
   { es: '/',                            en: '/en',                            enBuilt: true  },
   { es: '/contacto',                    en: '/en/contact',                    enBuilt: false },
   { es: '/nosotros',                    en: '/en/about',                      enBuilt: true  },
+  { es: '/politica-de-privacidad',      en: '/en/privacy-policy',             enBuilt: false },
+  { es: '/aviso-legal',                 en: '/en/legal-notice',               enBuilt: false },
   // ── Taxes ──────────────────────────────────────────────────────────
   { es: '/taxes/',                      en: '/en/taxes/',                     enBuilt: false },
   { es: '/taxes/declaracion-personal',  en: '/en/taxes/personal-tax-return',  enBuilt: false },

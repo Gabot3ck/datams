@@ -1,0 +1,54 @@
+---
+// Página de texto legal (Política de Privacidad, Aviso Legal): breadcrumb, H1, fecha de vigencia
+// y secciones numeradas. El contenido viene de src/config/legal.ts. **texto** → <strong>.
+import Breadcrumb from './Breadcrumb.astro';
+import { EFFECTIVE_DATE, type LegalDoc } from '../config/legal';
+
+interface Props {
+  lang: 'es' | 'en';
+  doc: LegalDoc;
+}
+const { lang, doc } = Astro.props;
+
+const escape = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const inline = (s: string) =>
+  escape(s).replace(/\*\*(.+?)\*\*/g, '<strong class="font-semibold text-neutral-dark">$1</strong>');
+const effective = lang === 'es' ? 'Vigente desde:' : 'Effective date:';
+---
+
+<main class="bg-background-light">
+  <div class="container-custom pt-6">
+    <Breadcrumb lang={lang} currentLabel={doc.h1} />
+  </div>
+
+  <article class="container-custom pt-fluid-lg pb-section">
+    <!-- Encabezado centrado (como /contacto); el texto ocupa todo el ancho del contenedor. -->
+    <header class="max-w-[48rem] mx-auto text-center">
+      <h1 class="section-title lg:text-fluid-4xl text-brand uppercase tracking-wide">{doc.h1}</h1>
+      <p class="mt-fluid-sm text-fluid-body text-neutral-grey leading-relaxed">{doc.intro}</p>
+      <p class="mt-fluid-xs text-fluid-card text-neutral-grey">
+        <strong class="font-semibold text-neutral-dark">{effective}</strong> {EFFECTIVE_DATE}
+      </p>
+    </header>
+
+    <div class="mt-fluid-md">
+      {doc.sections.map((s) => (
+        <section class="mt-fluid-lg">
+          <h2 class="card-title mb-fluid-xs">{s.heading}</h2>
+          <div class="flex flex-col gap-fluid-xs text-fluid-body text-neutral-grey leading-relaxed">
+            {s.body.map((b) =>
+              typeof b === 'string' ? (
+                <p set:html={inline(b)} />
+              ) : (
+                <ul class="list-disc pl-5 space-y-1" role="list">
+                  {b.list.map((li) => <li set:html={inline(li)} />)}
+                </ul>
+              ),
+            )}
+          </div>
+        </section>
+      ))}
+    </div>
+  </article>
+</main>

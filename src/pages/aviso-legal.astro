@@ -1,0 +1,14 @@
+---
+// Aviso Legal y Términos de Uso: NRS 240A.150, NRS 482.160, regla AFSP, Notary Public e inmigración.
+// Texto en src/config/legal.ts (ES y EN).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalPage from '../components/LegalPage.astro';
+import { LEGAL_NOTICE } from '@config/legal';
+
+const doc = LEGAL_NOTICE.es;
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: doc.title, description: doc.description, inLanguage: 'es' };
+---
+
+<BaseLayout title={doc.title} description={doc.description} lang="es" {jsonLd}>
+  <LegalPage lang="es" doc={doc} />
+</BaseLayout>
