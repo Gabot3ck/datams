@@ -1,0 +1,120 @@
+---
+// Datos de la oficina + mapa de Google (versión de una sola sede del BranchInformation de Scanavini).
+// Todo sale de BUSINESS (src/config/site.ts): dirección, teléfono, email y horario por temporada.
+import { BUSINESS, buildHoursTable } from '../../config/site';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+const { lang } = Astro.props;
+
+const t = {
+  es: {
+    heading: 'Nuestra oficina en Las Vegas',
+    mapTitle: "Mapa de la oficina de Data's & Multiservices en Las Vegas",
+    address: 'Dirección',
+    directions: 'Cómo llegar',
+    phone: 'Teléfono',
+    email: 'Correo electrónico',
+    hours: 'Horario de atención',
+    walkIn: 'Sin cita: te atendemos por orden de llegada.',
+    newTab: '(se abre en una pestaña nueva)',
+  },
+  en: {
+    heading: 'Our office in Las Vegas',
+    mapTitle: "Map of the Data's & Multiservices office in Las Vegas",
+    address: 'Address',
+    directions: 'Get directions',
+    phone: 'Phone',
+    email: 'Email',
+    hours: 'Office hours',
+    walkIn: 'No appointment needed: we serve you in order of arrival.',
+    newTab: '(opens in a new tab)',
+  },
+}[lang];
+
+const { street, city, region, postalCode } = BUSINESS.address;
+const fullAddress = `${street}, ${city}, ${region} ${postalCode}`;
+// Embed sin API key: la búsqueda por dirección muestra el pin de la oficina.
+const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(fullAddress)}&hl=${lang}&z=16&output=embed`;
+// El email aún es un placeholder: no se muestra hasta tener el real.
+const email = BUSINESS.email.startsWith('[PLACEHOLDER') ? null : BUSINESS.email;
+const hours = buildHoursTable(lang);
+
+const iconCls = 'mt-0.5 size-6 shrink-0 text-brand';
+const termCls = 'text-fluid-card font-semibold text-neutral-dark';
+const descCls = 'text-fluid-card text-neutral-grey leading-relaxed';
+---
+
+<section aria-labelledby="office-info-heading" class="flex flex-col gap-fluid-md">
+  <h2 id="office-info-heading" class="card-title">{t.heading}</h2>
+
+  <div class="card overflow-hidden p-2">
+    <iframe
+      src={mapSrc}
+      title={t.mapTitle}
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      class="block w-full aspect-[4/3] sm:aspect-[16/9] rounded-xl border-0"
+    ></iframe>
+  </div>
+
+  <dl class="grid gap-fluid-sm sm:grid-cols-2">
+    <div class="flex gap-3">
+      <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+      <div>
+        <dt class={termCls}>{t.address}</dt>
+        <dd class={descCls}>
+          <address class="not-italic">{street}<br />{city}, {region} {postalCode}</address>
+          <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" class="text-link">
+            {t.directions}<span class="sr-only"> {t.newTab}</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 shrink-0" aria-hidden="true"><path fill-rule="evenodd" d="M7.2 14.8a.75.75 0 0 1 0-1.06L10.94 10 7.2 6.26a.75.75 0 1 1 1.06-1.06l4.27 4.27a.75.75 0 0 1 0 1.06L8.26 14.8a.75.75 0 0 1-1.06 0Z" clip-rule="evenodd" /></svg>
+          </a>
+        </dd>
+      </div>
+    </div>
+
+    <div class="flex gap-3">
+      <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
+      <div>
+        <dt class={termCls}>{t.phone}</dt>
+        <dd class={descCls}>
+          <a href={`tel:${BUSINESS.phone}`} class="inline-flex min-h-11 items-center hover:text-brand hover:underline underline-offset-4">{BUSINESS.phoneDisplay}</a>
+        </dd>
+        {email && (
+          <>
+            <dt class={`${termCls} mt-2`}>{t.email}</dt>
+            <dd class={descCls}><a href={`mailto:${email}`} class="hover:text-brand hover:underline underline-offset-4">{email}</a></dd>
+          </>
+        )}
+      </div>
+    </div>
+
+    <div class="flex gap-3 sm:col-span-2">
+      <svg class={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v6l4-2"/><circle cx="12" cy="12" r="10"/></svg>
+      <div class="flex-1">
+        <dt class={termCls}>{t.hours}</dt>
+        <dd class={descCls}>
+          <div class="mt-1 grid gap-fluid-sm sm:grid-cols-2">
+            {hours.seasons.map((season) => (
+              <div>
+                <p class="font-semibold text-neutral-dark">{season.label}</p>
+                <p class="text-xs">{season.dates}</p>
+                <div class="mt-1 grid grid-cols-[auto_1fr] gap-x-4">
+                  {season.rows.map((row) => (
+                    <>
+                      <span>{row.days}</span>
+                      <span class="tabular-nums">{row.time}</span>
+                    </>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+          {hours.closed.map((line) => <p class="mt-2 text-xs">{line}</p>)}
+          <p class="mt-1 text-xs">{t.walkIn}</p>
+        </dd>
+      </div>
+    </div>
+  </dl>
+</section>

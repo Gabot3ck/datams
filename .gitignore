@@ -42,3 +42,6 @@ reference-data/
 .agents/skills/copywriting/
 skills-lock.json
 .playwright-mcp/
+# Cloudflare (secretos locales de wrangler)
+.dev.vars
+.wrangler/

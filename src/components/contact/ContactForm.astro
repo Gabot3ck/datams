@@ -1,0 +1,295 @@
+---
+// Formulario de contacto (basado en el de Scanavini, con los colores y tokens de esta web).
+// Envía a la Cloudflare Pages Function /api/contact (functions/api/contact.ts) con Turnstile.
+// Validación: la misma de src/config/contact.ts en el navegador y en el servidor.
+import { CONTACT_SUBJECTS, PHONE_COUNTRIES, MESSAGE_MAX, NAME_MAX, EMAIL_MAX } from '../../config/contact';
+
+interface Props {
+  lang: 'es' | 'en';
+  /** URL de la política de privacidad en el idioma de la página. */
+  privacyHref: string;
+}
+const { lang, privacyHref } = Astro.props;
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+
+const t = {
+  es: {
+    title: 'Formulario de contacto',
+    required: 'obligatorio',
+    name: 'Nombre y apellido',
+    namePh: 'Ej.: María Pérez',
+    email: 'Correo electrónico',
+    emailPh: 'tucorreo@ejemplo.com',
+    phone: 'Teléfono',
+    country: 'Código de país',
+    subject: 'Asunto',
+    subjectPh: 'Elige un motivo',
+    message: 'Mensaje',
+    messagePh: 'Cuéntanos en qué te podemos ayudar…',
+    noSensitive: 'No incluyas números de Seguro Social ni de cuentas bancarias.',
+    policyPre: 'Leí y acepto la',
+    policyLink: 'Política de Privacidad',
+    send: 'Enviar mensaje',
+    sending: 'Enviando…',
+    ok: '¡Listo! Recibimos tu mensaje y te responderemos pronto.',
+    fail: 'No pudimos enviar tu mensaje. Inténtalo de nuevo o llámanos.',
+    fix: 'Revisa los campos marcados.',
+  },
+  en: {
+    title: 'Contact form',
+    required: 'required',
+    name: 'First and last name',
+    namePh: 'E.g., Maria Perez',
+    email: 'Email',
+    emailPh: 'you@example.com',
+    phone: 'Phone',
+    country: 'Country code',
+    subject: 'Subject',
+    subjectPh: 'Choose a reason',
+    message: 'Message',
+    messagePh: 'Tell us how we can help…',
+    noSensitive: 'Do not include Social Security or bank account numbers.',
+    policyPre: 'I have read and accept the',
+    policyLink: 'Privacy Policy',
+    send: 'Send message',
+    sending: 'Sending…',
+    ok: "Done! We received your message and will reply soon.",
+    fail: "We couldn't send your message. Please try again or call us.",
+    fix: 'Please check the highlighted fields.',
+  },
+}[lang];
+
+const label = 'block mb-1.5 text-fluid-card font-semibold text-neutral-dark';
+const control =
+  'w-full min-h-11 rounded-lg border border-background-muted bg-white text-fluid-body text-neutral-dark ' +
+  'placeholder:text-accent-light transition-colors focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/20';
+const icon = 'pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-accent-light';
+const error = 'form-error mt-1 min-h-5 text-xs text-red-700';
+---
+
+<form
+  id="contact-form"
+  class="contact-form grid gap-fluid-sm"
+  action="/api/contact"
+  method="post"
+  novalidate
+  aria-labelledby="contact-form-title"
+  data-lang={lang}
+  data-msg-sending={t.sending}
+  data-msg-send={t.send}
+  data-msg-ok={t.ok}
+  data-msg-fail={t.fail}
+  data-msg-fix={t.fix}
+>
+  <h2 id="contact-form-title" class="sr-only">{t.title}</h2>
+  <input type="hidden" name="lang" value={lang} />
+
+  <!-- Honeypot: oculto para personas; si llega lleno, el servidor lo descarta. -->
+  <div class="absolute -left-[9999px]" aria-hidden="true">
+    <label for="company">Company</label>
+    <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <!-- Nombre -->
+  <div data-field="name">
+    <label for="cf-name" class={label}>{t.name}<span class="text-brand" aria-hidden="true"> *</span><span class="sr-only"> ({t.required})</span></label>
+    <div class="relative">
+      <svg class={icon} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength={NAME_MAX}
+        placeholder={t.namePh} aria-describedby="cf-name-error" class={`${control} pl-10 pr-3 py-2.5`} />
+    </div>
+    <p id="cf-name-error" class={error} aria-live="polite"></p>
+  </div>
+
+  <!-- Email -->
+  <div data-field="email">
+    <label for="cf-email" class={label}>{t.email}<span class="text-brand" aria-hidden="true"> *</span><span class="sr-only"> ({t.required})</span></label>
+    <div class="relative">
+      <svg class={icon} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+      <input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength={EMAIL_MAX}
+        placeholder={t.emailPh} aria-describedby="cf-email-error" class={`${control} pl-10 pr-3 py-2.5`} />
+    </div>
+    <p id="cf-email-error" class={error} aria-live="polite"></p>
+  </div>
+
+  <!-- Teléfono con código de país (+1 / +52) -->
+  <div data-field="phone">
+    <label for="cf-phone" class={label}>{t.phone}<span class="text-brand" aria-hidden="true"> *</span><span class="sr-only"> ({t.required})</span></label>
+    <div class="flex gap-2">
+      <div class="relative shrink-0">
+        <select id="cf-country" name="country" aria-label={t.country}
+          class={`${control} w-auto pl-3 pr-8 py-2.5 appearance-none`}>
+          {PHONE_COUNTRIES.map((c) => (
+            <option value={c.code}>{c.label[lang]} {c.dial}</option>
+          ))}
+        </select>
+        <svg class="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-accent-light" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+      <div class="relative flex-1 min-w-0">
+        <svg class={icon} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
+        <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required
+          placeholder={PHONE_COUNTRIES[0].placeholder} aria-describedby="cf-phone-error" class={`${control} pl-10 pr-3 py-2.5`} />
+      </div>
+    </div>
+    <p id="cf-phone-error" class={error} aria-live="polite"></p>
+  </div>
+
+  <!-- Asunto -->
+  <div data-field="subject">
+    <label for="cf-subject" class={label}>{t.subject}<span class="text-brand" aria-hidden="true"> *</span><span class="sr-only"> ({t.required})</span></label>
+    <div class="relative">
+      <svg class={icon} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5H3"/><path d="M16 12H3"/><path d="M11 19H3"/><path d="m15 18 2 2 4-4"/></svg>
+      <select id="cf-subject" name="subject" required aria-describedby="cf-subject-error"
+        class={`${control} pl-10 pr-9 py-2.5 appearance-none`}>
+        <option value="" disabled selected>{t.subjectPh}</option>
+        {CONTACT_SUBJECTS.map((s) => <option value={s.id}>{s.label[lang]}</option>)}
+      </select>
+      <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-accent-light" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+    <p id="cf-subject-error" class={error} aria-live="polite"></p>
+  </div>
+
+  <!-- Mensaje -->
+  <div data-field="message">
+    <label for="cf-message" class={label}>{t.message}<span class="text-brand" aria-hidden="true"> *</span><span class="sr-only"> ({t.required})</span></label>
+    <div class="relative">
+      <svg class="pointer-events-none absolute left-3 top-3 text-accent-light" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+      <textarea id="cf-message" name="message" rows="5" required maxlength={MESSAGE_MAX}
+        placeholder={t.messagePh} aria-describedby="cf-message-hint cf-message-error" class={`${control} pl-10 pr-3 py-2.5 resize-y`}></textarea>
+    </div>
+    <p id="cf-message-hint" class="mt-1 text-xs text-neutral-grey">{t.noSensitive}</p>
+    <p id="cf-message-error" class={error} aria-live="polite"></p>
+  </div>
+
+  <!-- Política de privacidad -->
+  <div>
+    <div class="flex items-start gap-2.5">
+      <input id="cf-policy" name="policy" type="checkbox"
+        class="mt-0.5 size-5 shrink-0 accent-brand cursor-pointer" />
+      <label for="cf-policy" class="text-fluid-card text-neutral-grey cursor-pointer">
+        {t.policyPre} <a href={privacyHref} class="font-semibold text-brand underline underline-offset-2 hover:text-brand-dark">{t.policyLink}</a>.
+      </label>
+    </div>
+  </div>
+
+  <!-- Cloudflare Turnstile (antispam, sin rompecabezas de imágenes) -->
+  {siteKey && <div class="cf-turnstile" data-sitekey={siteKey} data-language={lang} data-theme="light" data-size="flexible"></div>}
+
+  <button type="submit" id="cf-submit" class="btn btn-primary w-full">{t.send}</button>
+
+  <div id="cf-status" class="hidden" role="status" aria-live="polite" tabindex="-1"></div>
+</form>
+
+{siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+
+<script>
+  import { CONTACT_FIELDS, fieldError, formatPhone, PHONE_COUNTRIES, type ContactField, type Lang } from '../../config/contact';
+
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  if (form) {
+    const lang = (form.dataset.lang === 'en' ? 'en' : 'es') as Lang;
+    const submit = form.querySelector<HTMLButtonElement>('#cf-submit')!;
+    const status = form.querySelector<HTMLDivElement>('#cf-status')!;
+    const country = form.querySelector<HTMLSelectElement>('#cf-country')!;
+    const phone = form.querySelector<HTMLInputElement>('#cf-phone')!;
+
+    const control = (f: ContactField) =>
+      form.querySelector<HTMLInputElement>(`[data-field="${f}"] [name="${f}"]`)!;
+
+    const values = () => {
+      const fd = new FormData(form);
+      return {
+        name: String(fd.get('name') ?? ''),
+        email: String(fd.get('email') ?? ''),
+        country: String(fd.get('country') ?? ''),
+        phone: String(fd.get('phone') ?? ''),
+        subject: String(fd.get('subject') ?? ''),
+        message: String(fd.get('message') ?? ''),
+        policy: fd.get('policy') ? 'on' : '',
+      };
+    };
+
+    const show = (f: ContactField, msg: string) => {
+      const el = control(f);
+      const err = form.querySelector<HTMLElement>(`#cf-${f}-error`)!;
+      err.textContent = msg;
+      el.setAttribute('aria-invalid', String(!!msg));
+      el.classList.toggle('!border-red-700', !!msg);
+    };
+
+    const check = (f: ContactField) => {
+      const msg = fieldError(f, values(), lang);
+      show(f, msg);
+      return !msg;
+    };
+
+    // Valida al salir del campo y, si ya mostró error, mientras se corrige.
+    for (const f of CONTACT_FIELDS) {
+      const el = control(f);
+      el.addEventListener('blur', () => check(f));
+      el.addEventListener(f === 'subject' ? 'change' : 'input', () => {
+        if (el.getAttribute('aria-invalid') === 'true') check(f);
+      });
+    }
+
+    // Teléfono: formato según el país mientras se escribe.
+    phone.addEventListener('input', () => { phone.value = formatPhone(country.value, phone.value); });
+    country.addEventListener('change', () => {
+      const c = PHONE_COUNTRIES.find((p) => p.code === country.value);
+      if (c) phone.placeholder = c.placeholder;
+      phone.value = formatPhone(country.value, phone.value);
+      if (phone.value) check('phone');
+    });
+
+    const setStatus = (ok: boolean, msg: string) => {
+      status.className = ok
+        ? 'rounded-lg border border-green-700/30 bg-green-50 p-3 text-fluid-card text-green-800'
+        : 'rounded-lg border border-red-700/30 bg-red-50 p-3 text-fluid-card text-red-800';
+      status.setAttribute('role', ok ? 'status' : 'alert');
+      status.textContent = msg;
+      status.focus();
+    };
+
+    const setLoading = (on: boolean) => {
+      submit.disabled = on;
+      submit.textContent = on ? form.dataset.msgSending! : form.dataset.msgSend!;
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (submit.disabled) return;
+      const invalid = CONTACT_FIELDS.filter((f) => !check(f));
+      if (invalid.length) {
+        control(invalid[0]).focus();
+        return;
+      }
+
+      setLoading(true);
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>),
+        });
+        const data = (await res.json().catch(() => null)) as
+          | { ok: boolean; error?: string; errors?: Partial<Record<ContactField, string>> }
+          | null;
+
+        if (res.ok && data?.ok) {
+          form.reset();
+          setStatus(true, form.dataset.msgOk!);
+        } else if (data?.errors) {
+          for (const [f, msg] of Object.entries(data.errors)) show(f as ContactField, msg ?? '');
+          setStatus(false, form.dataset.msgFix!);
+        } else {
+          setStatus(false, data?.error ?? form.dataset.msgFail!);
+        }
+      } catch {
+        setStatus(false, form.dataset.msgFail!);
+      } finally {
+        setLoading(false);
+        (window as unknown as { turnstile?: { reset: () => void } }).turnstile?.reset();
+      }
+    });
+  }
+</script>
