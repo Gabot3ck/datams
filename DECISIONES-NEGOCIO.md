@@ -161,6 +161,24 @@ Cada decisión indica:
 - **Decisión:** se publica el video tal como está, porque el folleto solo aparece un momento y el sitio ya tiene la sección Inmigración. Queda pendiente la pregunta 16. ⏳
 - **Si el cliente o su abogado lo piden:** se corta el video justo antes del folleto (queda en unos 8 s) sin repetir el upscale.
 
+### 1.11 Formulario de contacto y Política de Privacidad (NRS 603A)
+- **Situación:** la página `/contacto` ahora tiene un formulario (nombre, correo, teléfono, asunto y mensaje). En Nevada, un sitio que recoge datos personales de residentes del estado debe publicar un aviso de privacidad (NRS 603A.340) y permitir pedir que no se vendan los datos (NRS 603A.345).
+- **Decisión:** se crea `/politica-de-privacidad`, enlazada desde el checkbox del formulario y desde el pie de página. Explica qué datos se recogen, para qué, con qué proveedores se comparten (Cloudflare, Resend, Google), cómo pedir revisarlos o borrarlos, que no se venden y cómo se avisan los cambios. ✅
+- **Envío de los mensajes:** función de Cloudflare (el mismo servicio donde se aloja el sitio) que verifica Cloudflare Turnstile (antispam sin imágenes ni cookies de Google) y manda el correo con Resend. Los datos no se guardan en ninguna base de datos: solo llegan al correo del negocio.
+- **Asuntos del formulario:** taxes personales, taxes de negocio, carta o trámite del IRS, ITIN / EIN, Notary Public, formularios de inmigración, Servicios DMV, trámites de negocio y otra consulta. No hay "consulta legal", porque no son abogados (1.8).
+- **Teléfono:** código +1 por defecto y +52 para clientes que todavía usan su número de México.
+- **Casilla "Leí y acepto la Política de Privacidad": opcional** (pedido del cliente, 2026-11-29). Se puede enviar sin marcarla. La política lo dice.
+- **Sin WhatsApp** en Contacto por ahora (2026-11-29).
+- **Aviso Legal y Términos de Uso (`/aviso-legal`)**, enlazado en el pie de página junto a la política. Reúne en un solo lugar: el aviso de NRS 240A.150 (no somos abogados), el de NRS 482.160 (no afiliados al DMV ni a otras agencias), los límites de la credencial AFSP (1.7), qué hace y qué no un Notary Public en Nevada, el alcance en inmigración (solo llenar formularios), que el contenido es informativo y sin garantías, propiedad intelectual, enlaces a terceros, limitación de responsabilidad y ley de Nevada.
+  - **Referencias usadas como guía de estructura (sin copiar texto):** la política de privacidad de theprofessionalmultiservices.com y los términos y aviso legal de guzmantaxaccounting.com. Se descartó lo que no aplica: GDPR, newsletter, pagos, cuentas, cookies propias, analítica, cláusula de indemnización y lo propio de un CPA.
+  - **No dice "no somos Enrolled Agents":** todavía no está confirmado (1.7).
+- **Aviso en el formulario:** "No incluyas números de Seguro Social ni de cuentas bancarias", para no recibir datos sensibles por correo.
+- **Pendiente antes de publicar:** ⏳
+  - El **correo del negocio** que recibe los mensajes y que aparece en la política (hoy es un [PLACEHOLDER]).
+  - La **fecha de vigencia** de la política.
+  - Crear las cuentas de **Turnstile** y **Resend**.
+  - Que el cliente o un abogado **revise la política y el aviso legal**, sobre todo el plazo de conservación de los mensajes ([PLACEHOLDER]), el plazo para responder la solicitud de no venta y la limitación de responsabilidad.
+
 ---
 
 ## 2. Menú Taxes y "Ayuda con el IRS"
@@ -606,6 +624,9 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 27 | ¿Les parecen bien "Compra de casa" y "Compra de terreno" en Real Estate, o quieren sumar "Venta de casas y terrenos"? Ver 3.15 | Si ofrecen la venta: nuevo ítem "Venta de casas y terrenos" en la pestaña Bienes Raíces |
 | 28 | Para la página Nosotros: ¿cuál es el nombre y el cargo de cada asesor? ¿Nos pueden enviar el retrato individual de la asesora que sale sentada a la derecha en la foto grupal, la foto grupal original ("como documento", no por WhatsApp) y sus valores, si tienen unos propios? | Hoy la página muestra "Asesor 1…5" y valores redactados por nosotros. Con la foto original, el hero puede pasar a ancho completo. Sin nombres reales no se publican datos estructurados de cada persona |
 | 29 | **(Prioritaria)** ¿Están registrados como Document Preparation Service en la Secretaría de Estado de Nevada, con fianza vigente? ¿Cuál es el número de registro? Ver 1.8 | Si lo están: el sitio puede usar "Servicios DMV" con el aviso de no afiliación (NRS 482.160) y conviene mostrar el número de registro como señal de confianza. Si no: hay que quitar "DMV" de la publicidad y hablar con un abogado antes de publicar |
+| 30 | **(Urgente)** ¿Cuál es el correo del negocio para recibir los mensajes del formulario de contacto? También aparece en la Política de Privacidad y el Aviso Legal. Ver 1.11 | Sin el correo, el formulario no puede enviar y las páginas legales muestran un [PLACEHOLDER] |
+| 31 | **(Urgente)** ¿Cuánto tiempo guardan los mensajes que llegan por el formulario antes de borrarlos? ¿Desde qué fecha publicamos la Política de Privacidad y el Aviso Legal? Ver 1.11 | Se completan los dos [PLACEHOLDER] de los textos legales |
+| 32 | **(Urgente)** ¿Pueden revisar (ustedes o su abogado) la Política de Privacidad y el Aviso Legal antes de publicar? Ver 1.11 | Ajustamos lo que pidan; sin revisión, publicar es un riesgo legal |
 
 ---
 
@@ -652,3 +673,4 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 2026-11-22 | Nueva página Nosotros (`/nosotros`, `/en/about`): foto grupal, 5 retratos con nombres provisorios ("Asesor 1…5", cargo Tax Preparer como en sus placas), 10+ años de servicio y 4 valores. En el retrato de la asesora de pelo claro se tapó la placa de "Professional Multiservices · David Takamura" (pregunta 19). La asesora sin retrato individual sale solo en la foto grupal (pregunta 28) |
 | 2026-11-28 | Nosotros: el cliente confirma 2 nombres. El retrato 1 es **David Takamura** y el retrato 3 es **Karol Bello**, que pasa al 2º lugar. Los otros 3 siguen como "Asesor 3…5" (pregunta 28 sigue abierta para ellos). Todavía no se publican datos estructurados de personas hasta tener el equipo completo |
 | 2026-11-28 | DMV en publicidad: la regla es NRS 482.160 (no 240A). Aviso con la fórmula de la ley en el footer y bajo la grilla de servicios del Home (sumando IRS y USCIS); "DMV" solo → "Servicios DMV"; logo del DMV reemplazado por un ícono propio. Popup descartado. Pregunta 29 al cliente (registro como Document Preparation Service) (1.8) |
+| 2026-11-28 | Nueva página `/contacto` con formulario (diseño de Scanavini, colores de esta web): 9 asuntos, teléfono +1/+52, mapa de Google y horario. Envío por función de Cloudflare + Turnstile + Resend. Nueva `/politica-de-privacidad` (NRS 603A) enlazada desde el formulario y el pie de página (1.11) |

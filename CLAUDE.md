@@ -86,6 +86,7 @@ src/
 │   ├── OfficeSection.astro     # Home: video 16:9 + 3 fotos (<990: video arriba + fila de 3; ≥990: video 3/4 + columna de 3, sin alto fijo) + CTA maps
 │   ├── FaqSection.astro        # Acordeón de FAQ del home — NO es service/FaqSection (HomePage importa este)
 │   ├── CtaSection.astro        # Home: CTA final (bg-brand) — NO es service/CtaBanner
+│   ├── contact/              # Contacto: ContactPage (orquestador), ContactForm (formulario + script de validación y envío a /api/contact con Turnstile), ContactInfo (mapa de Google embed + dirección, teléfono, WhatsApp, horario por temporada)
 │   ├── about/                # Nosotros: AboutPage (orquestador + script data-reveal), AboutHero (foto grupal ≤1024px), TeamGrid + TeamCard (2 cols desde mobile → 3 desde 990px), ValuesSection
 │   ├── Navbar.astro          # Header sticky: idioma + megamenú + mobile
 │   ├── MegaMenu.tsx          # React — portal a document.body, tabs por clic
@@ -99,7 +100,11 @@ src/
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
 │   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
+│   ├── contact.ts            # Formulario: 9 asuntos (sin "consulta legal"; "Servicios DMV"), teléfono +1/+52 con formato y validación, validateContact() — lo comparten el navegador y la función de Cloudflare
+│   ├── legal.ts              # Textos ES/EN de /politica-de-privacidad (NRS 603A) y /aviso-legal (NRS 240A.150, 482.160, AFSP). Los renderiza components/LegalPage.astro
 │   └── routes.ts             # registro ES↔EN + getAlternates() para hreflang/sitemap/switch de idioma
+├── lib/
+│   └── contact-handler.ts    # Lógica de POST /api/contact: honeypot → validación → Turnstile → correo con Resend (testeada con fetch falso)
 ├── layouts/
 │   ├── BaseLayout.astro
 │   └── ServiceLayout.astro   # BaseLayout + Breadcrumb + JSON-LD Service/FAQPage/ItemList + slot
@@ -278,19 +283,30 @@ Todo centralizado en `src/config/site.ts`:
 | `SITE_URL`         | Dominio real (propaga a canonical, og, sitemap, robots, hreflang) |
 | `OG_IMAGE`         | Crear `/public/assets/og-image.webp` 1200×675    |
 | `GSC_VERIFICATION` | Código de Google Search Console                |
-| `BUSINESS.email`   | Email de contacto real                         |
+| `BUSINESS.email`   | Email de contacto real (también lo usa `/politica-de-privacidad`) |
+| Formulario `/contacto` | Cloudflare Pages → Environment variables: `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (ver `.env.example`). Crear el widget de Turnstile y la cuenta de Resend con el dominio verificado |
 | Placeholders de contenido | Buscar `[PLACEHOLDER:` en `src/` — precios, PTIN/EFIN, política de citas, brokerage de Real Estate (NAC 645.610) |
 
 También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto con `SITE_URL`.
 
 ## Pendientes
 
+> **⚠️ URGENTE antes de publicar (formulario de contacto y textos legales, 2026-11-29):**
+> - [ ] Email real del negocio → `BUSINESS.email` (lo usan `/politica-de-privacidad`, `/aviso-legal` y `CONTACT_TO`)
+> - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
+> - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
+> - [ ] Claves de Cloudflare Turnstile y Resend (5 variables de `.env.example` en Cloudflare Pages)
+> - [ ] Revisión de la política y el aviso legal por el cliente o un abogado
+> Sin esto el formulario no envía y las páginas legales muestran `[PLACEHOLDER]`. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
+
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
 - [x] `@astrojs/sitemap` y `public/robots.txt`
 - [ ] Resto de páginas del clúster Taxes/IRS/ITIN ES (Plan 2: `docs/superpowers/plans/`)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
-- [ ] Integrar componente de formulario real en `/contacto`
+- [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
+- [ ] Claves de Turnstile y Resend + email real del negocio para activar el envío
+- [ ] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (textos EN listos en `src/config/legal.ts`; componentes bilingües); hoy los enlaces EN a privacidad y aviso legal apuntan a la versión ES
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)
