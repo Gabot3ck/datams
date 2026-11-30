@@ -120,6 +120,7 @@ public/
     └── hero-slider.js        # Lógica real del slider (prev/next/dots/autoplay/keyboard/swipe)
 scripts/
 ├── build-team-photos.mjs     # Fotos de Nosotros (sharp): recorte 3:4 y parche sobre la placa ajena del asesor 3
+├── build-megamenu-images.mjs # Imágenes del megamenú (sharp): <clave>.png → src/assets/images/megamenu/datamultiservices-<clave>.webp 960×1200
 └── check-links.mjs           # verificador de enlaces internos post-build (+ check-links.test.ts)
 vitest.config.ts              # tests con Vitest + Container API de Astro
 ```
@@ -207,7 +208,7 @@ interface NavItem {
 ### MegaMenuPanel.tsx
 - Tabs: `onMouseEnter` cambia tab activo
 - Columna izquierda: `flex flex-col min-h-[400px]` — grid de items arriba + footer con `mt-auto`
-- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris
+- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris. En `Navbar.astro` cada subcategoría lleva `imageKey` (14 claves, iguales en ES/EN); `withMegaImages()` la convierte en URL optimizada (640px WebP) buscando `src/assets/images/megamenu/datamultiservices-<clave>.webp` con `import.meta.glob` — si el archivo no existe, no rompe el build
 - **Footer del panel** (siempre pegado al fondo, independiente del número de items):
   - Categorías con pilar (`pillarUrl`): text-link `"Ver todos los servicios de X →"` / `"See all services in X →"`
   - "Más Servicios": 4 mini-links separados por `·` (Negocio · DMV · Formularios Corte · Otros)
@@ -313,7 +314,8 @@ También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto c
 - [x] Imágenes hero responsive reales del slide 3 (Notary Public; la persona que atiende es generada con IA: no usarla en Nosotros ni junto a reseñas)
 - [x] Imágenes hero responsive reales del slide 4 (ITIN/EIN: dueño de un negocio de reparaciones junto a su camioneta; persona generada con IA)
 - [ ] `CommunitySection`: "5,000+" desborda a 320px (scroll horizontal)
-- [ ] Imágenes reales en subcategorías del mega menú (actualmente sin imagen → fondo gris)
+- [x] Imágenes reales en subcategorías del mega menú: las 14 (`imageKey` en Navbar + `src/lib/megamenu-images.ts`; si falta una → fondo gris). Generadas con IA, sin caras; las 3 de Notary Public usan la oficina real como referencia. Prompts y claves en `docs/megamenu-images/PROMPTS.md`
+- [ ] Megamenú en mobile no funciona bien: revisar el responsive del menú
 - [x] URLs reales en tarjetas de Services del Home (`/taxes`, `/notary-public`, `/negocio`)
 - [x] CTAs sin "Agendar cita" (solo orden de llegada): llamada `tel:` en Navbar, `ServiceHero` y `CtaSection`; "Cómo llegar" (`BUSINESS.directionsUrl`) en `CommunitySection`, menú mobile y `CtaBanner`. Ver `DECISIONES-NEGOCIO.md` §6.2
 - [ ] Copy por decidir: "Notary Public Certificada" (Community) y "Garantizamos tener el mejor reembolso" (WhyUs)
