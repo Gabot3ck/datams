@@ -663,72 +663,72 @@ const desktopMenus = await Promise.all(
       </div>
     </div>
 
-    <!-- Menú mobile -->
+    <!-- Menú mobile (patrón auna.org/pe): panel fijo bajo el header con scroll propio.
+         top = borde inferior del header (--mobile-menu-top, lo fija el script al abrir). -->
     <div
       id="mobile-menu"
-      class="hidden border-t border-gray-100 bg-white lg:hidden"
+      class="hidden fixed inset-x-0 bottom-0 top-(--mobile-menu-top) z-40 overflow-y-auto overscroll-contain bg-white border-t border-gray-100 lg:hidden"
       aria-label={lang === "es" ? "Menú móvil" : "Mobile menu"}
     >
-      <ul class="divide-y divide-gray-100 px-4 py-2" role="list">
+      <ul class="container-custom" role="list">
         {
           items.map((item) => (
-            <li>
+            <li class="border-b border-gray-200">
               {item.megaMenu ? (
-                <details class="group/mega">
-                  <summary class="flex cursor-pointer list-none items-center justify-between py-3.5 text-xs font-semibold text-neutral-dark">
+                <details name="mobile-cat" class="group/mega">
+                  <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-fluid-sm text-fluid-sm font-semibold text-neutral-dark group-open/mega:text-brand [&::-webkit-details-marker]:hidden">
                     {item.label}
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      class="size-4 transition-transform duration-200 group-open/mega:rotate-180"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      class="size-5 shrink-0 text-neutral-grey transition-transform duration-200 group-open/mega:rotate-180 group-open/mega:text-brand"
                       aria-hidden="true"
                     >
-                      <path
-                        fill-rule="evenodd"
-                        d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
-                        clip-rule="evenodd"
-                      />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
                     </svg>
                   </summary>
-                  <div class="bg-background-light rounded-lg mb-2">
+                  <div class="mb-fluid-sm rounded-2xl bg-background-light px-fluid-sm">
                     {item.megaMenu.map((sub) => (
-                      <details class="group/sub border-b border-gray-200 last:border-0">
-                        <summary class="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-xs text-neutral-grey">
+                      <details name={`mobile-sub-${item.label}`} class="group/sub border-b border-gray-200 last-of-type:border-0">
+                        <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-fluid-xs text-fluid-card font-medium text-neutral-grey group-open/sub:text-neutral-dark [&::-webkit-details-marker]:hidden">
                           {sub.label}
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 24 24"
                             fill="none"
                             stroke="currentColor"
-                            stroke-width="2"
-                            class="size-4 transition-transform duration-200 group-open/sub:rotate-45"
+                            stroke-width="1.75"
+                            class="size-4 shrink-0"
                             aria-hidden="true"
                           >
-                            <path
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              d="M12 4.5v15m7.5-7.5h-15"
-                            />
+                            <path stroke-linecap="round" d="M4.5 12h15" />
+                            <path stroke-linecap="round" d="M12 4.5v15" class="group-open/sub:hidden" />
                           </svg>
                         </summary>
-                        <ul class="pb-2 px-4" role="list">
+                        <ul class="pb-fluid-xs" role="list">
                           {sub.items.map((subItem) => (
                             <li>
                               <a
                                 href={subItem.href}
-                                class="block py-2 text-xs text-neutral-grey hover:text-brand-light transition-colors pl-2 border-l-2 border-gray-200 hover:border-brand-light"
+                                class="group/link flex min-h-11 flex-col justify-center gap-0.5 py-fluid-xs"
                               >
-                                {subItem.label}
+                                <span class="text-fluid-card font-semibold text-neutral-dark transition-colors group-hover/link:text-brand">
+                                  {subItem.label}
+                                </span>
+                                {subItem.description && (
+                                  <span class="text-fluid-caption leading-snug text-neutral-grey">
+                                    {subItem.description}
+                                  </span>
+                                )}
                               </a>
                             </li>
                           ))}
                           {sub.allLink && (
                             <li>
-                              <a
-                                href={sub.allLink.href}
-                                class="flex items-center gap-1.5 py-3 pl-2 text-xs font-semibold text-brand-light underline"
-                              >
+                              <a href={sub.allLink.href} class="text-link">
                                 {sub.allLink.label}
                                 <span aria-hidden="true">→</span>
                               </a>
@@ -737,26 +737,22 @@ const desktopMenus = await Promise.all(
                         </ul>
                       </details>
                     ))}
-                    {/* Pillar link — categorías con página propia */}
+                    {/* Pilar de la categoría */}
                     {item.href !== '#' && (
-                      <a
-                        href={item.href}
-                        class="flex items-center gap-1.5 px-4 py-3 text-xs text-brand-light border-t border-gray-200 underline"
-                      >
+                      <a href={item.href} class="text-link border-t border-gray-200 w-full">
                         {lang === 'es'
                           ? `Ver todos los servicios de ${item.label}`
-                          : `See all services in ${item.label}`
-                        }
+                          : `See all services in ${item.label}`}
                         <span aria-hidden="true">→</span>
                       </a>
                     )}
                     {/* Mini-links de "Más Servicios" / "More Services" */}
                     {item.miniLinks && item.miniLinks.length > 0 && (
-                      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3 text-xs font-semibold border-t border-gray-200">
+                      <div class="flex flex-wrap items-center gap-x-3 border-t border-gray-200">
                         {item.miniLinks.map((link, i) => (
                           <>
                             {i > 0 && <span class="text-neutral-grey" aria-hidden="true">·</span>}
-                            <a href={link.href} class="text-brand-light hover:underline">{link.label}</a>
+                            <a href={link.href} class="text-link">{link.label}</a>
                           </>
                         ))}
                       </div>
@@ -766,7 +762,7 @@ const desktopMenus = await Promise.all(
               ) : (
                 <a
                   href={item.href}
-                  class="block py-3 text-xs font-medium text-neutral-grey hover:text-brand-light transition-colors"
+                  class="flex min-h-11 items-center py-fluid-sm text-fluid-sm font-semibold text-neutral-dark transition-colors hover:text-brand"
                 >
                   {item.label}
                 </a>
@@ -777,7 +773,7 @@ const desktopMenus = await Promise.all(
       </ul>
 
       <!-- CTA mobile -->
-      <div class="px-4 pb-4 pt-2">
+      <div class="container-custom py-fluid-lg">
         <a
           href={BUSINESS.directionsUrl}
           target="_blank"
@@ -803,12 +799,38 @@ const desktopMenus = await Promise.all(
   const mobileMenu = document.getElementById("mobile-menu");
   const iconOpen = document.getElementById("icon-open");
   const iconClose = document.getElementById("icon-close");
+  const desktopMq = window.matchMedia("(min-width: 990px)");
 
-  mobileBtn?.addEventListener("click", () => {
-    const isOpen = mobileMenu?.classList.toggle("hidden") === false;
-    mobileBtn.setAttribute("aria-expanded", String(isOpen));
-    iconOpen?.classList.toggle("hidden", isOpen);
-    iconClose?.classList.toggle("hidden", !isOpen);
+  function setMobileMenu(open: boolean) {
+    if (!mobileMenu || !mobileBtn) return;
+    if (open) {
+      // El panel arranca justo bajo el header (su alto cambia con el logo y la barra superior)
+      const bottom = document.querySelector("header")?.getBoundingClientRect().bottom ?? 0;
+      mobileMenu.style.setProperty("--mobile-menu-top", `${Math.max(0, bottom)}px`);
+    }
+    mobileMenu.classList.toggle("hidden", !open);
+    // Bloquea el scroll de la página detrás del panel
+    document.documentElement.classList.toggle("overflow-hidden", open);
+    mobileBtn.setAttribute("aria-expanded", String(open));
+    iconOpen?.classList.toggle("hidden", open);
+    iconClose?.classList.toggle("hidden", !open);
+  }
+  const isMobileOpen = () => mobileBtn?.getAttribute("aria-expanded") === "true";
+
+  mobileBtn?.addEventListener("click", () => setMobileMenu(!isMobileOpen()));
+  // Tocar un enlace cierra el menú (también anclas de la misma página)
+  mobileMenu?.addEventListener("click", (e) => {
+    if ((e.target as Element).closest("a")) setMobileMenu(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && isMobileOpen()) {
+      setMobileMenu(false);
+      mobileBtn?.focus();
+    }
+  });
+  // Rotar o agrandar la ventana a desktop: el panel no debe quedar abierto ni la página bloqueada
+  desktopMq.addEventListener("change", (e) => {
+    if (e.matches) setMobileMenu(false);
   });
 
   const langBtn = document.getElementById("lang-btn");

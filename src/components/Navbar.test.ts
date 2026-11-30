@@ -274,3 +274,33 @@ describe('Navbar — Taxes Personales: "Extensión de taxes" (decisión 2026-10-
     expect(src).not.toContain('"Para evitar multa"');
   });
 });
+
+describe('Navbar — menú mobile estilo Auna (2026-11-30)', () => {
+  const mobile = src.slice(src.indexOf('<!-- Menú mobile'), src.indexOf('</nav>'));
+  const script = src.slice(src.lastIndexOf('<script>'));
+
+  it('el panel es fijo bajo el header y tiene scroll propio', () => {
+    expect(src).toMatch(/id="mobile-menu"[^>]*class="[^"]*fixed[^"]*overflow-y-auto/);
+    expect(mobile).toContain('top-(--mobile-menu-top)');
+  });
+  it('acordeón exclusivo por nivel con <details name>', () => {
+    expect(mobile).toContain('name="mobile-cat"');
+    expect(mobile).toMatch(/name=\{`mobile-sub-\$\{/);
+  });
+  it('cada servicio muestra título y descripción', () => {
+    expect(mobile).toContain('{subItem.description}');
+  });
+  it('filas táctiles ≥44px y textos con tokens fluidos (pedido 2026-11-30: más compacto)', () => {
+    expect(mobile).not.toMatch(/<summary[^>]*min-h-(?!11)/);
+    expect(mobile).toMatch(/<summary[^>]*min-h-11[^>]*py-fluid-sm[^>]*text-fluid-sm/);
+    expect(mobile).toMatch(/<summary[^>]*min-h-11[^>]*py-fluid-xs[^>]*text-fluid-card/);
+    expect(mobile).toContain('text-fluid-caption');
+    expect(mobile).not.toMatch(/text-(xs|sm|base|lg)\b|text-\[/);
+  });
+  it('bloquea el scroll de la página y se cierra con Esc, enlace o al pasar a desktop', () => {
+    expect(script).toContain('document.documentElement.classList.toggle("overflow-hidden"');
+    expect(script).toContain('"Escape"');
+    expect(script).toContain('matchMedia("(min-width: 990px)")');
+    expect(script).toContain('--mobile-menu-top');
+  });
+});
