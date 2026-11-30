@@ -107,8 +107,8 @@ describe('Navbar — Notary Public: 3 pestañas y título de trailer en Poderes 
     expect(src).not.toContain('groups:');
   });
   it('"Trámites de título de trailer" va en Poderes y Autorizaciones, conservando la URL', () => {
-    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*items: \[[^\]]*label: "Trámites de título de trailer", href: "\/notary-public\/titulos-casas-moviles"/);
-    expect(src).toMatch(/label: "Powers & Authorizations",\s*items: \[[^\]]*label: "Trailer title services", href: "\/en\/notary-public\/mobile-home-titles"/);
+    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trámites de título de trailer", href: "\/notary-public\/titulos-casas-moviles"/);
+    expect(src).toMatch(/label: "Powers & Authorizations",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trailer title services", href: "\/en\/notary-public\/mobile-home-titles"/);
   });
 });
 
@@ -227,8 +227,8 @@ describe('Navbar — categoría Real Estate entre Inmigración y Más Servicios 
 
 describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026-10-17)', () => {
   // \r?\n: el archivo puede quedar con CRLF en Windows (core.autocrlf=true)
-  const tabEs = src.slice(src.search(/label: "Otros Servicios",\r?\n\s+items: \[/), src.indexOf('{ label: "Nosotros"'));
-  const tabEn = src.slice(src.search(/label: "Other Services",\r?\n\s+items: \[/), src.indexOf('{ label: "About Us"'));
+  const tabEs = src.slice(src.search(/label: "Otros Servicios",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "Nosotros"'));
+  const tabEn = src.slice(src.search(/label: "Other Services",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "About Us"'));
 
   it('la pestaña queda con 6 ítems en ES y EN', () => {
     expect(tabEs.match(/\{ label: /g)).toHaveLength(6);

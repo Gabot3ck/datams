@@ -45,3 +45,8 @@ skills-lock.json
 # Cloudflare (secretos locales de wrangler)
 .dev.vars
 .wrangler/
+
+# Originales de Higgsfield (~29 MB c/u): solo se commitean los WebP del script
+docs/megamenu-images/*.png
+# Referencias de terceros (Pinterest/stock): solo inspiración, nunca al repo
+docs/megamenu-images/*-refe.*
