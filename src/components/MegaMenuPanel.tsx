@@ -13,6 +13,7 @@ interface Props {
   pillarUrl?: string;
   categoryLabel?: string;
   miniLinks?: MegaMiniLink[];
+  onClose: () => void;
 }
 
 const Icon = () => (
@@ -32,6 +33,7 @@ export default function MegaMenuPanel({
   pillarUrl,
   categoryLabel,
   miniLinks,
+  onClose,
 }: Props) {
   const activeSub = subcategories[activeTab];
 
@@ -58,13 +60,14 @@ export default function MegaMenuPanel({
         className={`fixed left-0 right-0 z-50 bg-white shadow-xl border-t border-gray-100 ${isClosing ? 'animate-mega-close' : 'animate-mega-open'}`}
       >
         <div className="container-custom py-6">
-          {/* Tab bar — navegación por hover */}
-          <div className="flex gap-4 border-b border-gray-100 pb-0 mb-6 overflow-x-auto no-scrollbar">
+          {/* Tab bar — navegación por hover — + botón cerrar a la derecha */}
+          <div className="flex items-start gap-4 border-b border-gray-100 mb-6">
+          <div className="flex flex-1 gap-4 -mb-px overflow-x-auto no-scrollbar">
             {subcategories.map((sub, i) => (
               <button
                 key={i}
                 onMouseEnter={() => onTabChange(i)}
-                className={`flex flex-col items-center gap-3 px-6 py-3 text-xs font-medium transition-colors whitespace-nowrap border-b-3 -mb-px hover:cursor-pointer ${
+                className={`flex flex-col items-center gap-3 px-6 py-3 text-xs font-medium transition-colors whitespace-nowrap border-b-3 hover:cursor-pointer ${
                   activeTab === i
                     ? 'text-brand-light border-brand-light'
                     : 'text-neutral-grey border-transparent hover:text-brand-light'
@@ -74,6 +77,17 @@ export default function MegaMenuPanel({
                 {sub.label}
               </button>
             ))}
+          </div>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label={lang === 'es' ? 'Cerrar menú' : 'Close menu'}
+            className="shrink-0 grid place-items-center size-11 rounded-full text-neutral-grey transition-colors hover:bg-gray-100 hover:text-brand hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-brand-light"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.75} stroke="currentColor" className="size-6" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </button>
           </div>
 
           {/* Items + imagen de la subcategoría */}

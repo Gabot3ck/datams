@@ -95,6 +95,10 @@ export default function MegaMenu({ label, subcategories, lang, pillarUrl, catego
       pillarUrl={pillarUrl}
       categoryLabel={categoryLabel}
       miniLinks={miniLinks}
+      onClose={() => {
+        closePanel();
+        btnRef.current?.focus(); // el foco vuelve a la categoría (teclado / lector de pantalla)
+      }}
     />
   ) : null;
 
