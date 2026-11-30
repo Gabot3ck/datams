@@ -192,6 +192,8 @@ interface NavItem {
 }
 ```
 
+**Menú mobile (<990px, patrón auna.org/pe)**: `#mobile-menu` es un panel `fixed` bajo el header (`top` = `--mobile-menu-top`, lo fija el script al abrir) con scroll propio; mientras está abierto `<html>` lleva `overflow-hidden`. 3 niveles con `<details name>` (acordeón exclusivo sin JS): categoría (`text-fluid-sm` 14→16, chevron, vino al abrir) → subcategorías sobre `bg-background-light` con +/− (`text-fluid-card` 13→15) → servicios con título (`text-fluid-card`) + `description` (`text-fluid-caption` 12→14, token creado para esto). Filas `min-h-11` con padding `fluid-*`. Se cierra con la X, Esc (foco a la hamburguesa), al tocar un enlace y al pasar a ≥990px.
+
 **Interlinking en mobile**: dentro de cada `<details>` de categoría, después del listado de sub-tabs:
 - Si `item.href !== '#'` → link "→ Ver todos los servicios de X" con `border-t`
 - Si `item.miniLinks` → los 4 mini-links separados por `·` con `border-t`
@@ -315,7 +317,7 @@ También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto c
 - [x] Imágenes hero responsive reales del slide 4 (ITIN/EIN: dueño de un negocio de reparaciones junto a su camioneta; persona generada con IA)
 - [ ] `CommunitySection`: "5,000+" desborda a 320px (scroll horizontal)
 - [x] Imágenes reales en subcategorías del mega menú: las 14 (`imageKey` en Navbar + `src/lib/megamenu-images.ts`; si falta una → fondo gris). Generadas con IA, sin caras; las 3 de Notary Public usan la oficina real como referencia. Prompts y claves en `docs/megamenu-images/PROMPTS.md`
-- [ ] Megamenú en mobile no funciona bien: revisar el responsive del menú
+- [x] Menú mobile estilo auna.org/pe (2026-11-30): panel fijo con scroll propio, 3 niveles. Diseño y plan en `docs/superpowers/`
 - [x] URLs reales en tarjetas de Services del Home (`/taxes`, `/notary-public`, `/negocio`)
 - [x] CTAs sin "Agendar cita" (solo orden de llegada): llamada `tel:` en Navbar, `ServiceHero` y `CtaSection`; "Cómo llegar" (`BUSINESS.directionsUrl`) en `CommunitySection`, menú mobile y `CtaBanner`. Ver `DECISIONES-NEGOCIO.md` §6.2
 - [ ] Copy por decidir: "Notary Public Certificada" (Community) y "Garantizamos tener el mejor reembolso" (WhyUs)
