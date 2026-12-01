@@ -1,0 +1,51 @@
+---
+import { Picture } from 'astro:assets';
+import { ICONS, type IconName } from './icons';
+
+interface Props {
+  eyebrow?: string;
+  heading: string;
+  headingAccent?: string;
+  intro?: string;
+  image: { src: ImageMetadata; alt: string };
+  items: { icon: IconName; title: string; body: string }[];
+}
+const { eyebrow, heading, headingAccent, intro, image, items } = Astro.props;
+---
+
+<section class="py-section bg-background-light" aria-labelledby="features-heading">
+  <div class="container-custom flex flex-col sm:flex-row gap-fluid-xl lg:gap-section items-center">
+    <div class="w-full sm:w-[38%] sm:shrink-0" data-reveal>
+      <Picture
+        src={image.src}
+        alt={image.alt}
+        formats={['webp']}
+        fallbackFormat="webp"
+        widths={[480, 720, 1080]}
+        sizes="(min-width: 640px) 38vw, 100vw"
+        loading="lazy"
+        class="w-full h-[200px] sm:h-auto sm:aspect-[4/5] object-cover object-[50%_25%] rounded-2xl shadow-xl"
+      />
+    </div>
+    <div class="flex-1 min-w-0">
+      {eyebrow && <span class="eyebrow" data-reveal>{eyebrow}</span>}
+      <h2 id="features-heading" class="section-title mt-fluid-sm mb-fluid-sm" data-reveal>
+        {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+      </h2>
+      {intro && <p class="text-fluid-body text-neutral-grey leading-relaxed mb-fluid-lg" data-reveal>{intro}</p>}
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-fluid-lg gap-y-fluid-md" role="list">
+        {items.map((f, i) => (
+          <li class="flex gap-fluid-sm items-start" data-reveal data-reveal-delay={String((i % 2) + 1)}>
+            <span class="shrink-0 size-11 rounded-xl bg-brand-extralight/60 text-brand flex items-center justify-center" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d={ICONS[f.icon]} /></svg>
+            </span>
+            <div>
+              <h3 class="text-fluid-sm sm:text-fluid-base font-bold text-neutral-dark leading-snug mb-1">{f.title}</h3>
+              <p class="text-fluid-card text-neutral-grey leading-relaxed">{f.body}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
