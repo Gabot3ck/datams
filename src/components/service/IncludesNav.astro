@@ -1,0 +1,142 @@
+---
+import { CHECK_PATH, X_PATH } from './icons';
+
+export type IncludesGroup = {
+  id: string;
+  nav: string;
+  title: string;
+  intro?: string;
+  tone?: 'include' | 'exclude';
+  items: { text: string; href?: string; description?: string }[];
+};
+
+interface Props {
+  id?: string;
+  eyebrow?: string;
+  heading: string;
+  headingAccent?: string;
+  groups: IncludesGroup[];
+}
+const { id = 'incluye', eyebrow, heading, headingAccent, groups } = Astro.props;
+const gid = (g: IncludesGroup) => `${id}-${g.id}`;
+---
+
+<section class="py-section bg-background-light" aria-labelledby={`${id}-heading`} data-includes>
+  <div class="container-custom">
+    <div class="text-center mb-fluid-xl" data-reveal>
+      {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+      <h2 id={`${id}-heading`} class="section-title mt-fluid-sm">
+        {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+      </h2>
+    </div>
+
+    <div class="lg:grid lg:grid-cols-[16rem_1fr] lg:gap-section">
+      <nav aria-labelledby={`${id}-heading`} class="mb-fluid-lg lg:mb-0">
+        <ul class="relative flex lg:flex-col gap-x-fluid-md lg:gap-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden overflow-x-auto lg:overflow-visible -mx-4 px-4 lg:mx-0 lg:px-0 pb-1 lg:sticky lg:top-32" role="list" data-includes-nav>
+          {groups.map((g, i) => (
+            <li class="shrink-0">
+              <a
+                href={`#${gid(g)}`}
+                aria-current={i === 0 ? 'true' : undefined}
+                class="flex items-center min-h-11 whitespace-nowrap lg:border-l-[3px] border-background-muted px-1 lg:px-fluid-sm text-fluid-card font-semibold text-neutral-grey underline-offset-4 decoration-2 transition-colors hover:text-brand aria-[current=true]:text-brand aria-[current=true]:underline lg:aria-[current=true]:no-underline lg:aria-[current=true]:border-brand"
+              >{g.nav}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <!-- <990px: carrusel horizontal (scroll-snap), alto = grupo visible. ≥990px: grupos apilados -->
+      <div
+        class="relative flex items-start gap-x-8 overflow-x-auto overflow-y-hidden snap-x snap-mandatory overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden transition-[height] duration-300 lg:flex-col lg:gap-fluid-xl lg:overflow-visible lg:snap-none"
+        data-includes-track
+      >
+        {groups.map((g) => (
+          <div id={gid(g)} class="w-full shrink-0 snap-start scroll-mt-32" data-includes-group>
+            <h3 class="card-title">{g.title}</h3>
+            {g.intro && <p class="text-fluid-card text-neutral-grey mt-1">{g.intro}</p>}
+            <ul class:list={['mt-fluid-sm flex flex-col', g.items[0]?.href ? 'gap-fluid-sm' : 'gap-2.5']} role="list">
+              {g.items.map((it) => (
+                <li class="flex items-start gap-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class:list={['size-5 shrink-0 mt-0.5', g.tone === 'exclude' ? 'text-accent-light' : 'text-brand']} aria-hidden="true"><path fill-rule="evenodd" d={g.tone === 'exclude' ? X_PATH : CHECK_PATH} clip-rule="evenodd" /></svg>
+                  {it.href ? (
+                    <div>
+                      <a href={it.href} class="text-fluid-sm font-semibold text-neutral-dark hover:text-brand hover:underline">{it.text}</a>
+                      {it.description && <p class="text-fluid-card text-neutral-grey leading-relaxed mt-0.5">{it.description}</p>}
+                    </div>
+                  ) : (
+                    <span class="text-fluid-card text-neutral-dark leading-relaxed">{it.text}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Cada instancia (data-includes) se maneja por separado y solo toca elementos de su raíz
+  document.querySelectorAll<HTMLElement>('[data-includes]').forEach((root) => {
+    const links = [...root.querySelectorAll<HTMLAnchorElement>('[data-includes-nav] a')];
+    const track = root.querySelector<HTMLElement>('[data-includes-track]');
+    if (!track) return;
+    const panels = [...track.querySelectorAll<HTMLElement>('[data-includes-group]')];
+    const desktop = window.matchMedia('(min-width: 990px)');
+
+    // Marca el enlace activo; en mobile desliza la fila para dejarlo visible (sin mover la página)
+    const setActive = (panelId: string) =>
+      links.forEach((a) => {
+        if (a.getAttribute('href') !== `#${panelId}`) return a.removeAttribute('aria-current');
+        a.setAttribute('aria-current', 'true');
+        const row = a.closest('ul');
+        if (row && row.scrollWidth > row.clientWidth) row.scrollTo({ left: a.parentElement!.offsetLeft - 16, behavior: 'smooth' });
+      });
+
+    // Con un solo grupo no hay carrusel ni índice que calcular
+    if (panels.length < 2) {
+      if (panels[0]) setActive(panels[0].id);
+      return;
+    }
+
+    // ≥990px: el grupo que cruza la franja central de la pantalla es el activo
+    const navObs = new IntersectionObserver(
+      (entries) => {
+        if (!desktop.matches) return;
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setActive(visible[0].target.id);
+      },
+      { rootMargin: '-30% 0px -60% 0px' },
+    );
+    panels.forEach((el) => navObs.observe(el));
+
+    // <990px: carrusel. Índice por posición horizontal; el alto sigue al panel visible
+    const currentIndex = () => {
+      const step = panels[1].offsetLeft - panels[0].offsetLeft;
+      return Math.max(0, Math.min(panels.length - 1, Math.round(track.scrollLeft / step)));
+    };
+    const fitHeight = () => {
+      if (desktop.matches) return track.style.removeProperty('height');
+      track.style.height = `${panels[currentIndex()].offsetHeight}px`;
+    };
+    let raf = 0;
+    track.addEventListener('scroll', () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        if (desktop.matches) return;
+        setActive(panels[currentIndex()].id);
+        fitHeight();
+      });
+    }, { passive: true });
+    links.forEach((a) => a.addEventListener('click', (ev) => {
+      if (desktop.matches) return; // en escritorio el ancla hace scroll normal
+      ev.preventDefault();
+      const panel = panels.find((p) => p.id === a.hash.slice(1));
+      if (panel) track.scrollTo({ left: panel.offsetLeft, behavior: 'smooth' });
+    }));
+    desktop.addEventListener('change', fitHeight);
+    window.addEventListener('resize', fitHeight);
+    fitHeight();
+  });
+</script>
