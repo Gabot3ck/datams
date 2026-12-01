@@ -30,7 +30,7 @@ const { eyebrow, heading, headingAccent, intro, image, items } = Astro.props;
     <div class="flex-1 min-w-0">
       {eyebrow && <span class="eyebrow" data-reveal>{eyebrow}</span>}
       <h2 id="features-heading" class="section-title mt-fluid-sm mb-fluid-sm" data-reveal>
-        {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+        {heading}{headingAccent && <>{' '}<em>{headingAccent}</em></>}
       </h2>
       {intro && <p class="text-fluid-body text-neutral-grey leading-relaxed mb-fluid-lg" data-reveal>{intro}</p>}
       <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-fluid-lg gap-y-fluid-md" role="list">

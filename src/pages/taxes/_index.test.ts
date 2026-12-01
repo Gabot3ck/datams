@@ -25,6 +25,7 @@ describe('/taxes/', () => {
     const html = await render();
     const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
     expect(main).not.toMatch(/—/);
+    expect(main).not.toMatch(/sin sorpresas/i);
   });
   it('tiene el bloque "Lo que no hacemos", la tarjeta de visita y los pasos', async () => {
     const html = await render();

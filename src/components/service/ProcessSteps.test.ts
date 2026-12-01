@@ -10,6 +10,11 @@ describe('ProcessSteps', () => {
     { title: 'Agenda tu cita', body: 'Por WhatsApp o teléfono.' },
     { title: 'Trae tus documentos', body: 'Lista abajo.' },
   ];
+  it('deja un espacio entre el título y el acento', async () => {
+    const html = await render({ heading: '¿Cómo', headingAccent: 'funciona?', steps, layout: 'row' });
+    const h2 = html.match(/<h2[^>]*>([\s\S]*?)<\/h2>/)![1];
+    expect(h2.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()).toBe('¿Cómo funciona?');
+  });
   it('usa una lista ordenada', async () => {
     const html = await render({ heading: 'Cómo funciona', steps });
     expect(html).toMatch(/<ol/);

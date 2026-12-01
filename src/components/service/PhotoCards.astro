@@ -18,7 +18,7 @@ const t = { es: { more: 'Ver más' }, en: { more: 'Learn more' } }[lang];
     <div class="text-center mb-fluid-xl" data-reveal>
       {eyebrow && <span class="eyebrow">{eyebrow}</span>}
       <h2 id="cards-heading" class="section-title mt-fluid-sm">
-        {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+        {heading}{headingAccent && <>{' '}<em>{headingAccent}</em></>}
       </h2>
     </div>
     <ul class="grid grid-cols-1 md:grid-cols-3 gap-fluid-md" role="list">
