@@ -1,26 +1,77 @@
 ---
-interface Props { heading: string; steps: { title: string; body: string }[]; }
-const { heading, steps } = Astro.props;
+import { PHONE_PATH } from './icons';
+
+interface Props {
+  heading: string;
+  steps: { title: string; body: string }[];
+  layout?: 'list' | 'row';
+  eyebrow?: string;
+  headingAccent?: string;
+  cta?: { label: string; href: string };
+}
+const { heading, steps, layout = 'list', eyebrow, headingAccent, cta } = Astro.props;
+const isRow = layout === 'row';
+// Clases completas (Tailwind no detecta nombres interpolados). 3 pasos: conector desde md; 4 o más: desde lg.
+const threeCols = steps.length <= 3;
+const gridClass = threeCols
+  ? 'grid grid-cols-1 md:grid-cols-3 gap-fluid-lg max-w-5xl mx-auto'
+  : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-fluid-lg max-w-6xl mx-auto';
+const connectorClass = threeCols
+  ? 'hidden md:block absolute top-7 left-[calc(50%+2.5rem)] right-[calc(-50%+2.5rem)] border-t-2 border-dashed border-brand-extralight'
+  : 'hidden lg:block absolute top-7 left-[calc(50%+2.5rem)] right-[calc(-50%+2.5rem)] border-t-2 border-dashed border-brand-extralight';
 ---
-<section class="py-section bg-white" aria-labelledby="process-heading">
-  <div class="container-custom">
-    <div class="max-w-3xl mx-auto">
-      <h2 id="process-heading" class="section-title mb-fluid-lg">
-        {heading}
-      </h2>
-      <ol role="list" class="flex flex-col gap-fluid-sm">
-        {steps.map((step, i) => (
-          <li class="flex gap-fluid-md items-start bg-background-light rounded-2xl p-fluid-md">
-            <span class="shrink-0 size-10 rounded-xl bg-brand-light flex items-center justify-center text-white font-bold text-sm" aria-hidden="true">
-              {i + 1}
-            </span>
-            <div>
-              <h3 class="card-title mb-1">{step.title}</h3>
-              <p class="text-fluid-card text-neutral-grey leading-relaxed">{step.body}</p>
-            </div>
+{isRow ? (
+  <section class="py-section bg-background-light" aria-labelledby="process-heading">
+    <div class="container-custom">
+      <div class="text-center mb-fluid-xl" data-reveal>
+        {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+        <h2 id="process-heading" class="section-title mt-fluid-sm">
+          {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+        </h2>
+      </div>
+      <ol class={gridClass} role="list">
+        {steps.map((s, i) => (
+          <li class="relative flex flex-col items-center text-center" data-reveal data-reveal-delay={String(i + 1)}>
+            {i < steps.length - 1 && <span class={connectorClass} aria-hidden="true"></span>}
+            <span class="size-14 rounded-full bg-brand-extralight/60 text-brand font-display text-fluid-xl font-bold flex items-center justify-center mb-fluid-sm" aria-hidden="true">{i + 1}</span>
+            <h3 class="card-title mb-1">{s.title}</h3>
+            <p class="text-fluid-card text-neutral-grey leading-relaxed max-w-[18rem]">{s.body}</p>
           </li>
         ))}
       </ol>
+      {cta && (
+        <div class="text-center mt-fluid-xl">
+          <a href={cta.href} class="btn btn-primary">
+            {cta.label}
+            {cta.href.startsWith('tel:') && (
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="shrink-0" aria-hidden="true"><path fill-rule="evenodd" d={PHONE_PATH} clip-rule="evenodd" /></svg>
+            )}
+          </a>
+        </div>
+      )}
     </div>
-  </div>
-</section>
+  </section>
+) : (
+  <section class="py-section bg-background-light" aria-labelledby="process-heading">
+    <div class="container-custom">
+      <div class="max-w-3xl mx-auto">
+        <h2 id="process-heading" class="section-title mb-fluid-lg">
+          {heading}
+        </h2>
+        <ol role="list" class="flex flex-col gap-fluid-sm">
+          {steps.map((step, i) => (
+            <li class="flex gap-fluid-md items-start bg-white rounded-2xl p-fluid-md">
+              <span class="shrink-0 size-10 rounded-xl bg-brand-light flex items-center justify-center text-white font-bold text-sm" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div>
+                <h3 class="card-title mb-1">{step.title}</h3>
+                <p class="text-fluid-card text-neutral-grey leading-relaxed">{step.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+)}
