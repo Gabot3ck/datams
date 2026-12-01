@@ -1,10 +1,11 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { describe, expect, it } from 'vitest';
 import Footer from './Footer.astro';
+import { SITE_URL } from '@config/site';
 
 const render = async (path: string) =>
   (await AstroContainer.create()).renderToString(Footer, {
-    request: new Request(`https://tudominio.com${path}`),
+    request: new Request(`${SITE_URL}${path}`),
   });
 
 describe('Footer', () => {

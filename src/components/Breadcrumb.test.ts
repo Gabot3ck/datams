@@ -1,12 +1,13 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { describe, expect, it } from 'vitest';
 import Breadcrumb from './Breadcrumb.astro';
+import { SITE_URL } from '@config/site';
 
 async function renderAt(pathname: string, props: Record<string, unknown>) {
   const container = await AstroContainer.create();
   return container.renderToString(Breadcrumb, {
     props,
-    request: new Request(`https://tudominio.com${pathname}`),
+    request: new Request(`${SITE_URL}${pathname}`),
   });
 }
 
@@ -30,6 +31,6 @@ describe('Breadcrumb', () => {
   it('JSON-LD BreadcrumbList con URLs absolutas', async () => {
     const html = await renderAt('/itin-ein/renovar-itin', { lang: 'es', currentLabel: 'Renovar ITIN' });
     expect(html).toContain('"@type":"BreadcrumbList"');
-    expect(html).toContain('https://tudominio.com/itin-ein/');
+    expect(html).toContain(`${SITE_URL}/itin-ein/`);
   });
 });
