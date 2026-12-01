@@ -19,9 +19,17 @@ cp .env.example .env   # configurar variables de entorno
 
 ## Variables de entorno
 
-| Variable          | Descripción                                          |
-| :---------------- | :--------------------------------------------------- |
-| `PUBLIC_API_BASE` | URL del API backend (envío del formulario de contacto) |
+Ver `.env.example`. Todas son del formulario de `/contacto`:
+
+| Variable                    | Descripción                                                  |
+| :-------------------------- | :----------------------------------------------------------- |
+| `PUBLIC_TURNSTILE_SITE_KEY` | Clave pública de Cloudflare Turnstile (se usa en el build)   |
+| `TURNSTILE_SECRET_KEY`      | Clave secreta de Turnstile (función `/api/contact`)          |
+| `RESEND_API_KEY`            | API key de Resend para enviar el correo                      |
+| `CONTACT_TO`                | Destinatario de los mensajes (`help@datasmultiservices.com`) |
+| `CONTACT_FROM`              | Remitente, del dominio verificado en Resend                  |
+
+En producción viven en Cloudflare Pages, no en `.env`. Detalle en [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Comandos
 
@@ -177,9 +185,8 @@ Reglas generales:
 
 ---
 
-## Pendiente antes de producción
+## Despliegue
 
-Reemplazar los placeholders en los siguientes archivos:
+Producción en **https://datasmultiservices.com** con Cloudflare Pages: cada push a `main` publica y las demás ramas generan vistas previas. El formulario usa Cloudflare Turnstile + Resend, y `help@datasmultiservices.com` se recibe con Cloudflare Email Routing.
 
-- `src/layouts/BaseLayout.astro` — `siteName` y `ogImage` (dominio real)
-- `src/utils/hreflang.ts` — `SITE_URL` (dominio real)
+Paso a paso completo (Pages, dominio, redirección www, Email Routing, Resend, Turnstile, variables, pruebas y rotación de claves): **[docs/DEPLOY.md](docs/DEPLOY.md)**.
