@@ -57,10 +57,18 @@ Se adapta el *layout*, no la marca: paleta vino del sitio, tokens fluidos
 
 ## Referencia visual
 
-`src/pages/prueba-taxes.astro` (local, sin commitear; `noindex`) es la versión
-aprobada del pilar. Se porta a componentes y se borra al terminar.
+`src/pages/prueba-taxes.astro` (pilar) y `src/pages/prueba-declaracion-personal.astro`
+(hija), locales, sin commitear y `noindex`, son las versiones aprobadas
+(2026-12-01). Se portan a componentes y se borran al terminar. La hija tiene
+el copy final (texto actual sin rayas + borrador revisado para los grupos nuevos).
 
 ## Reglas generales (decididas por el usuario en la prueba)
+
+- **Imágenes intercambiables:** ningún componente trae una imagen fija; cada
+  página pasa las suyas por props (hero, FeatureGrid, PhotoCards, FAQ). El
+  usuario cambiará fotos por sección o por página más adelante: reemplazar el
+  archivo en `src/assets/images/` (cambia en todas) o el import en la página
+  (cambia solo ahí).
 
 - **Fondo:** todas las secciones en `bg-background-light`, como el Home, con
   tarjetas en blanco. El breadcrumb también va sobre ese gris (hoy
@@ -87,9 +95,8 @@ en componente existente.
   *en Las Vegas*" (sin "Sin Sorpresas en el Precio"; el `breadcrumbLabel`
   cambia igual).
 - Foto del pilar: `cta/contacta-datamultiservices.webp` (asesor en su escritorio
-  con el logo). Si una página no trae foto propia, usa la de su subcategoría
-  del megamenú vía un helper nuevo `getMegaImageMeta(key)` en
-  `src/lib/megamenu-images.ts` (reusa `findMegaImage`).
+  con el logo). Si una página no tiene foto propia, importa la de su subcategoría
+  del megamenú directamente (sin helper: YAGNI, decidido al planear).
 - `VisitCard`: `.card shadow-lg max-w-5xl`, solapa el borde inferior del hero
   (margen negativo ≥990px). Título "Ven sin cita, *por orden de llegada*",
   las dos temporadas en líneas con ícono reloj (de `buildHoursTable(lang)`,
