@@ -1,5 +1,5 @@
 // ─── Producción: cambiar SITE_URL al desplegar ──────────────────────────
-export const SITE_URL = 'https://tudominio.com';
+export const SITE_URL = 'https://datasmultiservices.com'; // sin www: www redirige (301) aquí desde Cloudflare
 export const SITE_NAME = "Data's & Multiservices";
 export const OG_IMAGE = `${SITE_URL}/assets/og-image.webp`; // ← PROD: crear imagen 1200×675
 export const GSC_VERIFICATION = ''; // ← PROD: código de Google Search Console
@@ -48,7 +48,7 @@ export const BUSINESS = {
       'Closed January 1',
     ],
   },
-  email: '[PLACEHOLDER: email de contacto del negocio]',
+  email: 'help@datasmultiservices.com',
 } as const;
 
 export const TRUST_BAR_DEFAULT_ES = [

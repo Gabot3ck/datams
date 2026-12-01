@@ -174,7 +174,7 @@ Cada decisión indica:
   - **No dice "no somos Enrolled Agents":** todavía no está confirmado (1.7).
 - **Aviso en el formulario:** "No incluyas números de Seguro Social ni de cuentas bancarias", para no recibir datos sensibles por correo.
 - **Pendiente antes de publicar:** ⏳
-  - El **correo del negocio** que recibe los mensajes y que aparece en la política (hoy es un [PLACEHOLDER]).
+  - ~~El **correo del negocio**~~ ✅ `help@datasmultiservices.com` (2026-12-01). Falta que reciba correo (Cloudflare Email Routing) y configurarlo como destino del formulario en Cloudflare.
   - La **fecha de vigencia** de la política.
   - Crear las cuentas de **Turnstile** y **Resend**.
   - Que el cliente o un abogado **revise la política y el aviso legal**, sobre todo el plazo de conservación de los mensajes ([PLACEHOLDER]), el plazo para responder la solicitud de no venta y la limitación de responsabilidad.
@@ -624,7 +624,7 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 27 | ¿Les parecen bien "Compra de casa" y "Compra de terreno" en Real Estate, o quieren sumar "Venta de casas y terrenos"? Ver 3.15 | Si ofrecen la venta: nuevo ítem "Venta de casas y terrenos" en la pestaña Bienes Raíces |
 | 28 | Para la página Nosotros: ¿cuál es el nombre y el cargo de cada asesor? ¿Nos pueden enviar el retrato individual de la asesora que sale sentada a la derecha en la foto grupal, la foto grupal original ("como documento", no por WhatsApp) y sus valores, si tienen unos propios? | Hoy la página muestra "Asesor 1…5" y valores redactados por nosotros. Con la foto original, el hero puede pasar a ancho completo. Sin nombres reales no se publican datos estructurados de cada persona |
 | 29 | **(Prioritaria)** ¿Están registrados como Document Preparation Service en la Secretaría de Estado de Nevada, con fianza vigente? ¿Cuál es el número de registro? Ver 1.8 | Si lo están: el sitio puede usar "Servicios DMV" con el aviso de no afiliación (NRS 482.160) y conviene mostrar el número de registro como señal de confianza. Si no: hay que quitar "DMV" de la publicidad y hablar con un abogado antes de publicar |
-| 30 | **(Urgente)** ¿Cuál es el correo del negocio para recibir los mensajes del formulario de contacto? También aparece en la Política de Privacidad y el Aviso Legal. Ver 1.11 | Sin el correo, el formulario no puede enviar y las páginas legales muestran un [PLACEHOLDER] |
+| 30 | ✅ **Respondida (2026-12-01): `help@datasmultiservices.com`.** ¿Cuál es el correo del negocio para recibir los mensajes del formulario de contacto? También aparece en la Política de Privacidad y el Aviso Legal. Ver 1.11 | Sin el correo, el formulario no puede enviar y las páginas legales muestran un [PLACEHOLDER] |
 | 31 | **(Urgente)** ¿Cuánto tiempo guardan los mensajes que llegan por el formulario antes de borrarlos? ¿Desde qué fecha publicamos la Política de Privacidad y el Aviso Legal? Ver 1.11 | Se completan los dos [PLACEHOLDER] de los textos legales |
 | 32 | **(Urgente)** ¿Pueden revisar (ustedes o su abogado) la Política de Privacidad y el Aviso Legal antes de publicar? Ver 1.11 | Ajustamos lo que pidan; sin revisión, publicar es un riesgo legal |
 
@@ -674,3 +674,4 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 2026-11-28 | Nosotros: el cliente confirma 2 nombres. El retrato 1 es **David Takamura** y el retrato 3 es **Karol Bello**, que pasa al 2º lugar. Los otros 3 siguen como "Asesor 3…5" (pregunta 28 sigue abierta para ellos). Todavía no se publican datos estructurados de personas hasta tener el equipo completo |
 | 2026-11-28 | DMV en publicidad: la regla es NRS 482.160 (no 240A). Aviso con la fórmula de la ley en el footer y bajo la grilla de servicios del Home (sumando IRS y USCIS); "DMV" solo → "Servicios DMV"; logo del DMV reemplazado por un ícono propio. Popup descartado. Pregunta 29 al cliente (registro como Document Preparation Service) (1.8) |
 | 2026-11-28 | Nueva página `/contacto` con formulario (diseño de Scanavini, colores de esta web): 9 asuntos, teléfono +1/+52, mapa de Google y horario. Envío por función de Cloudflare + Turnstile + Resend. Nueva `/politica-de-privacidad` (NRS 603A) enlazada desde el formulario y el pie de página (1.11) |
+| 2026-12-01 | Dominio del sitio: **datasmultiservices.com**, sin "www" (quien escriba www. llega igual: Cloudflare lo redirige). Correo del negocio: **help@datasmultiservices.com**, que aparece en Contacto, la Política de Privacidad y el Aviso Legal (pregunta 30, 1.11) |

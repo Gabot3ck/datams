@@ -115,7 +115,6 @@ src/
 public/
 ├── assets/icons/             # flag_mexico.webp, flag_usa.webp
 ├── fonts/roboto/             # roboto-regular.woff2, roboto-bold.woff2
-├── robots.txt
 └── scripts/
     └── hero-slider.js        # Lógica real del slider (prev/next/dots/autoplay/keyboard/swipe)
 scripts/
@@ -283,19 +282,19 @@ Todo centralizado en `src/config/site.ts`:
 
 | Constante          | Acción para producción                        |
 |--------------------|-----------------------------------------------|
-| `SITE_URL`         | Dominio real (propaga a canonical, og, sitemap, robots, hreflang) |
+| `SITE_URL`         | ✅ `https://datasmultiservices.com` (sin www; www redirige 301 desde Cloudflare). Propaga a canonical, og, sitemap, robots, hreflang |
 | `OG_IMAGE`         | Crear `/public/assets/og-image.webp` 1200×675    |
 | `GSC_VERIFICATION` | Código de Google Search Console                |
-| `BUSINESS.email`   | Email de contacto real (también lo usa `/politica-de-privacidad`) |
+| `BUSINESS.email`   | ✅ `help@datasmultiservices.com` (lo usan `/contacto`, `/politica-de-privacidad` y `/aviso-legal`) |
 | Formulario `/contacto` | Cloudflare Pages → Environment variables: `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (ver `.env.example`). Crear el widget de Turnstile y la cuenta de Resend con el dominio verificado |
 | Placeholders de contenido | Buscar `[PLACEHOLDER:` en `src/` — precios, PTIN/EFIN, política de citas, brokerage de Real Estate (NAC 645.610) |
 
-También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto con `SITE_URL`.
+`robots.txt` lo genera `src/pages/robots.txt.ts` desde `SITE_URL` (no hay archivo en `public/`). Los tests usan `SITE_URL`, no un dominio escrito a mano.
 
 ## Pendientes
 
 > **⚠️ URGENTE antes de publicar (formulario de contacto y textos legales, 2026-11-29):**
-> - [ ] Email real del negocio → `BUSINESS.email` (lo usan `/politica-de-privacidad`, `/aviso-legal` y `CONTACT_TO`)
+> - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (falta poner `CONTACT_TO` en Cloudflare Pages)
 > - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
 > - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
 > - [ ] Claves de Cloudflare Turnstile y Resend (5 variables de `.env.example` en Cloudflare Pages)
@@ -303,7 +302,7 @@ También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto c
 > Sin esto el formulario no envía y las páginas legales muestran `[PLACEHOLDER]`. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
 
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
-- [x] `@astrojs/sitemap` y `public/robots.txt`
+- [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
 - [ ] Resto de páginas del clúster Taxes/IRS/ITIN ES (Plan 2: `docs/superpowers/plans/`)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
