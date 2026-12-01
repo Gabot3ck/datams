@@ -60,6 +60,7 @@
   --text-fluid-card: clamp(0.8125rem, 0.7636rem + 0.2174vw, 0.9375rem); /* 13 · 14 · 15 */
   --text-fluid-btn:  clamp(0.75rem, 0.6766rem + 0.3261vw, 0.9375rem);  /* 12 · 13.3 · 15 — todos los .btn */
   --text-fluid-btn--line-height: 1.25;
+  --text-fluid-caption: clamp(0.75rem, 0.725rem + 0.125vw, 0.875rem); /* 12 → 14 — descripciones del menú mobile */
   --text-fluid-xs:   clamp(0.8125rem, 0.7875rem + 0.125vw, 0.9375rem); /* 13 → 15 — antetítulos (.eyebrow) */
   --text-fluid-sm:   clamp(0.875rem, 0.85rem + 0.125vw, 1rem);       /* 14 → 16 */
   --text-fluid-base: clamp(1rem, 0.975rem + 0.125vw, 1.125rem);      /* 16 → 18 */

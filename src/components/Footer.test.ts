@@ -1,10 +1,11 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { describe, expect, it } from 'vitest';
 import Footer from './Footer.astro';
+import { SITE_URL } from '@config/site';
 
 const render = async (path: string) =>
   (await AstroContainer.create()).renderToString(Footer, {
-    request: new Request(`https://tudominio.com${path}`),
+    request: new Request(`${SITE_URL}${path}`),
   });
 
 describe('Footer', () => {
@@ -25,6 +26,23 @@ describe('Footer', () => {
   it('muestra el aviso "No somos abogados" (NRS 240A.150) en ambos idiomas', async () => {
     expect(await render('/')).toContain('No somos abogados en el estado de Nevada');
     expect(await render('/en')).toContain('We are not attorneys licensed to practice law in the State of Nevada');
+  });
+
+  it('Política de Privacidad y Aviso Legal van bajo "Nosotros", en ambos idiomas', async () => {
+    const link = (href: string, label: string) =>
+      new RegExp(`href="${href}"[^>]*>(?:(?!</a>)[\\s\\S])*${label}[^<]*</a>`);
+    for (const [path, labels] of [
+      ['/', ['Política de Privacidad', 'Aviso Legal']],
+      ['/en', ['Privacy Policy', 'Legal Notice']],
+    ] as const) {
+      const html = await render(path);
+      // Columna Nosotros: desde su <h2> hasta el bloque de Contacto (<address>)
+      const about = html.slice(html.indexOf('<h2'), html.indexOf('<address'));
+      expect(about).toMatch(link('/politica-de-privacidad', labels[0]));
+      expect(about).toMatch(link('/aviso-legal', labels[1]));
+      // Una sola vez cada uno (ya no van también abajo, junto al copyright)
+      expect(html.match(/href="\/aviso-legal"/g)?.length).toBe(1);
+    }
   });
 
   it('aviso de NRS 482.160 (no afiliación al DMV) y "Servicios DMV", en ambos idiomas (§1.8)', async () => {

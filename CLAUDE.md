@@ -86,6 +86,7 @@ src/
 │   ├── OfficeSection.astro     # Home: video 16:9 + 3 fotos (<990: video arriba + fila de 3; ≥990: video 3/4 + columna de 3, sin alto fijo) + CTA maps
 │   ├── FaqSection.astro        # Acordeón de FAQ del home — NO es service/FaqSection (HomePage importa este)
 │   ├── CtaSection.astro        # Home: CTA final (bg-brand) — NO es service/CtaBanner
+│   ├── contact/              # Contacto: ContactPage (orquestador), ContactForm (formulario + script de validación y envío a /api/contact con Turnstile), ContactInfo (mapa de Google embed + dirección, teléfono, WhatsApp, horario por temporada)
 │   ├── about/                # Nosotros: AboutPage (orquestador + script data-reveal), AboutHero (foto grupal ≤1024px), TeamGrid + TeamCard (2 cols desde mobile → 3 desde 990px), ValuesSection
 │   ├── Navbar.astro          # Header sticky: idioma + megamenú + mobile
 │   ├── MegaMenu.tsx          # React — portal a document.body, tabs por clic
@@ -99,7 +100,11 @@ src/
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
 │   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
+│   ├── contact.ts            # Formulario: 9 asuntos (sin "consulta legal"; "Servicios DMV"), teléfono +1/+52 con formato y validación, validateContact() — lo comparten el navegador y la función de Cloudflare
+│   ├── legal.ts              # Textos ES/EN de /politica-de-privacidad (NRS 603A) y /aviso-legal (NRS 240A.150, 482.160, AFSP). Los renderiza components/LegalPage.astro
 │   └── routes.ts             # registro ES↔EN + getAlternates() para hreflang/sitemap/switch de idioma
+├── lib/
+│   └── contact-handler.ts    # Lógica de POST /api/contact: honeypot → validación → Turnstile → correo con Resend (testeada con fetch falso)
 ├── layouts/
 │   ├── BaseLayout.astro
 │   └── ServiceLayout.astro   # BaseLayout + Breadcrumb + JSON-LD Service/FAQPage/ItemList + slot
@@ -110,11 +115,11 @@ src/
 public/
 ├── assets/icons/             # flag_mexico.webp, flag_usa.webp
 ├── fonts/roboto/             # roboto-regular.woff2, roboto-bold.woff2
-├── robots.txt
 └── scripts/
     └── hero-slider.js        # Lógica real del slider (prev/next/dots/autoplay/keyboard/swipe)
 scripts/
 ├── build-team-photos.mjs     # Fotos de Nosotros (sharp): recorte 3:4 y parche sobre la placa ajena del asesor 3
+├── build-megamenu-images.mjs # Imágenes del megamenú (sharp): <clave>.png → src/assets/images/megamenu/datamultiservices-<clave>.webp 960×1200
 └── check-links.mjs           # verificador de enlaces internos post-build (+ check-links.test.ts)
 vitest.config.ts              # tests con Vitest + Container API de Astro
 ```
@@ -186,6 +191,8 @@ interface NavItem {
 }
 ```
 
+**Menú mobile (<990px, patrón auna.org/pe)**: `#mobile-menu` es un panel `fixed` bajo el header (`top` = `--mobile-menu-top`, lo fija el script al abrir) con scroll propio; mientras está abierto `<html>` lleva `overflow-hidden`. 3 niveles con `<details name>` (acordeón exclusivo sin JS): categoría (`text-fluid-sm` 14→16, chevron, vino al abrir) → subcategorías sobre `bg-background-light` con +/− (`text-fluid-card` 13→15) → servicios con título (`text-fluid-card`) + `description` (`text-fluid-caption` 12→14, token creado para esto). Filas `min-h-11` con padding `fluid-*`. Se cierra con la X, Esc (foco a la hamburguesa), al tocar un enlace y al pasar a ≥990px.
+
 **Interlinking en mobile**: dentro de cada `<details>` de categoría, después del listado de sub-tabs:
 - Si `item.href !== '#'` → link "→ Ver todos los servicios de X" con `border-t`
 - Si `item.miniLinks` → los 4 mini-links separados por `·` con `border-t`
@@ -202,7 +209,7 @@ interface NavItem {
 ### MegaMenuPanel.tsx
 - Tabs: `onMouseEnter` cambia tab activo
 - Columna izquierda: `flex flex-col min-h-[400px]` — grid de items arriba + footer con `mt-auto`
-- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris
+- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris. En `Navbar.astro` cada subcategoría lleva `imageKey` (14 claves, iguales en ES/EN); `withMegaImages()` la convierte en URL optimizada (640px WebP) buscando `src/assets/images/megamenu/datamultiservices-<clave>.webp` con `import.meta.glob` — si el archivo no existe, no rompe el build
 - **Footer del panel** (siempre pegado al fondo, independiente del número de items):
   - Categorías con pilar (`pillarUrl`): text-link `"Ver todos los servicios de X →"` / `"See all services in X →"`
   - "Más Servicios": 4 mini-links separados por `·` (Negocio · DMV · Formularios Corte · Otros)
@@ -220,7 +227,7 @@ interface NavItem {
 - Fondo `bg-midnight` con el perfil de Las Vegas como borde superior (`FooterSkyline.astro`, SVG decorativo `aria-hidden`)
 - Perfil en orden real del Strip: Luxor (haz amarillo claro) · Excalibur · NY-NY (Estatua + Empire + Chrysler) · Paris (Eiffel + globo) · High Roller · Wynn/Encore · Stratosphere · letrero "Welcome to Fabulous Las Vegas" (letras negras, sin estrella). Eiffel y Estatua = SVG de descarga libre en `src/assets/svg/` (importados `?raw`); el resto es dibujo propio
 - Animación GSAP + ScrollTrigger en el `<script>` de `Footer.astro`: parallax de 3 capas (`data-layer`), ventanas, haz, ampolletas del letrero, noria girando y entrada de columnas (`data-fx-col`). Respeta `prefers-reduced-motion`
-- 4 columnas: Nosotros · Contacto (dirección + teléfono, **sin WhatsApp**) · **Servicios** (9 links de categoría) · Horario (`buildHoursTable()` de `site.ts`, sale de `BUSINESS.seasons`) + "Cómo llegar"
+- 4 columnas: Nosotros (+ links "Política de Privacidad" y "Aviso Legal": blancos, subrayados, `brand-light` al pasar el mouse) · Contacto (dirección + teléfono, **sin WhatsApp**) · **Servicios** (9 links de categoría) · Horario (`buildHoursTable()` de `site.ts`, sale de `BUSINESS.seasons`) + "Cómo llegar"
 - Abajo, centrado: divisor con Instagram/Facebook · logo · aviso "No somos abogados" (NRS 240A.150) · copyright · autor. Instagram y Facebook con URLs reales; autor = `#` (pendiente)
 - Los 9 links de categoría son el interlinking SEO principal — siempre visibles sin JS
 - Lang inferida desde `Astro.url.pathname`. Registrado en `BaseLayout.astro`
@@ -275,29 +282,41 @@ Todo centralizado en `src/config/site.ts`:
 
 | Constante          | Acción para producción                        |
 |--------------------|-----------------------------------------------|
-| `SITE_URL`         | Dominio real (propaga a canonical, og, sitemap, robots, hreflang) |
+| `SITE_URL`         | ✅ `https://datasmultiservices.com` (sin www; www redirige 301 desde Cloudflare). Propaga a canonical, og, sitemap, robots, hreflang |
 | `OG_IMAGE`         | Crear `/public/assets/og-image.webp` 1200×675    |
 | `GSC_VERIFICATION` | Código de Google Search Console                |
-| `BUSINESS.email`   | Email de contacto real                         |
+| `BUSINESS.email`   | ✅ `help@datasmultiservices.com` (lo usan `/contacto`, `/politica-de-privacidad` y `/aviso-legal`) |
+| Formulario `/contacto` | Cloudflare Pages → Environment variables: `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (ver `.env.example`). Crear el widget de Turnstile y la cuenta de Resend con el dominio verificado |
 | Placeholders de contenido | Buscar `[PLACEHOLDER:` en `src/` — precios, PTIN/EFIN, política de citas, brokerage de Real Estate (NAC 645.610) |
 
-También: `public/robots.txt` tiene el dominio hardcodeado — cambiarlo junto con `SITE_URL`.
+`robots.txt` lo genera `src/pages/robots.txt.ts` desde `SITE_URL` (no hay archivo en `public/`). Los tests usan `SITE_URL`, no un dominio escrito a mano.
 
 ## Pendientes
 
+> **⚠️ URGENTE antes de publicar (formulario de contacto y textos legales, 2026-11-29):**
+> - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (falta poner `CONTACT_TO` en Cloudflare Pages)
+> - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
+> - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
+> - [ ] Claves de Cloudflare Turnstile y Resend (5 variables de `.env.example` en Cloudflare Pages)
+> - [ ] Revisión de la política y el aviso legal por el cliente o un abogado
+> Sin esto el formulario no envía y las páginas legales muestran `[PLACEHOLDER]`. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
+
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
-- [x] `@astrojs/sitemap` y `public/robots.txt`
+- [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
 - [ ] Resto de páginas del clúster Taxes/IRS/ITIN ES (Plan 2: `docs/superpowers/plans/`)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
-- [ ] Integrar componente de formulario real en `/contacto`
+- [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
+- [ ] Claves de Turnstile y Resend + email real del negocio para activar el envío
+- [ ] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (textos EN listos en `src/config/legal.ts`; componentes bilingües); hoy los enlaces EN a privacidad y aviso legal apuntan a la versión ES
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)
 - [x] Imágenes hero responsive reales del slide 3 (Notary Public; la persona que atiende es generada con IA: no usarla en Nosotros ni junto a reseñas)
 - [x] Imágenes hero responsive reales del slide 4 (ITIN/EIN: dueño de un negocio de reparaciones junto a su camioneta; persona generada con IA)
 - [ ] `CommunitySection`: "5,000+" desborda a 320px (scroll horizontal)
-- [ ] Imágenes reales en subcategorías del mega menú (actualmente sin imagen → fondo gris)
+- [x] Imágenes reales en subcategorías del mega menú: las 14 (`imageKey` en Navbar + `src/lib/megamenu-images.ts`; si falta una → fondo gris). Generadas con IA, sin caras; las 3 de Notary Public usan la oficina real como referencia. Prompts y claves en `docs/megamenu-images/PROMPTS.md`
+- [x] Menú mobile estilo auna.org/pe (2026-11-30): panel fijo con scroll propio, 3 niveles. Diseño y plan en `docs/superpowers/`
 - [x] URLs reales en tarjetas de Services del Home (`/taxes`, `/notary-public`, `/negocio`)
 - [x] CTAs sin "Agendar cita" (solo orden de llegada): llamada `tel:` en Navbar, `ServiceHero` y `CtaSection`; "Cómo llegar" (`BUSINESS.directionsUrl`) en `CommunitySection`, menú mobile y `CtaBanner`. Ver `DECISIONES-NEGOCIO.md` §6.2
 - [ ] Copy por decidir: "Notary Public Certificada" (Community) y "Garantizamos tener el mejor reembolso" (WhyUs)

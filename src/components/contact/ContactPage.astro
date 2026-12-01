@@ -1,0 +1,51 @@
+---
+// Orquestador de Contacto (/contacto; /en/contact cuando se construya).
+// Layout del proyecto Scanavini: formulario a la izquierda y oficina + mapa a la derecha
+// (en mobile: formulario arriba). Colores y clases de esta web (.card, .section-title, tokens fluidos).
+import Breadcrumb from '../Breadcrumb.astro';
+import ContactForm from './ContactForm.astro';
+import ContactInfo from './ContactInfo.astro';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+const { lang } = Astro.props;
+
+const t = {
+  es: {
+    crumb: 'Contacto',
+    heading: 'Contáctanos',
+    intro: 'Déjanos tu mensaje y te respondemos en español. También puedes llamarnos o venir a la oficina sin cita.',
+    privacyHref: '/politica-de-privacidad',
+  },
+  en: {
+    crumb: 'Contact',
+    heading: 'Contact us',
+    intro: 'Leave us a message and we will reply in English or Spanish. You can also call us or walk in to our office.',
+    // /en/privacy-policy todavía no existe: se enlaza la versión en español.
+    privacyHref: '/politica-de-privacidad',
+  },
+}[lang];
+---
+
+<main class="bg-background-light">
+  <div class="container-custom pt-6">
+    <Breadcrumb lang={lang} currentLabel={t.crumb} />
+  </div>
+
+  <section aria-labelledby="contact-heading" class="container-custom pt-fluid-lg pb-section">
+    <header class="max-w-[40rem] mx-auto text-center">
+      <h1 id="contact-heading" class="section-title lg:text-fluid-4xl text-brand uppercase tracking-wide">{t.heading}</h1>
+      <p class="mt-fluid-sm text-fluid-body text-neutral-grey leading-relaxed">{t.intro}</p>
+    </header>
+
+    <div class="mt-fluid-xl grid gap-fluid-lg lg:grid-cols-2 lg:items-start">
+      <div class="card p-fluid-md md:p-fluid-lg min-w-0">
+        <ContactForm lang={lang} privacyHref={t.privacyHref} />
+      </div>
+      <div class="min-w-0">
+        <ContactInfo lang={lang} />
+      </div>
+    </div>
+  </section>
+</main>

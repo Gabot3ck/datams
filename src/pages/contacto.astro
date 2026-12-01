@@ -1,53 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { BUSINESS, buildLocalBusinessJsonLd } from '@config/site';
+import ContactPage from '../components/contact/ContactPage.astro';
+import { buildLocalBusinessJsonLd } from '@config/site';
 
-const title = "Contacto | Data's & Multiservices";
+const title = "Contacto: taxes y trámites en Las Vegas | Data's & Multiservices";
 const description =
-  "Visítanos en nuestra oficina de Las Vegas o escríbenos por WhatsApp. Atención en español todo el año, con horario extendido en temporada de taxes.";
+  "Escríbenos, llámanos al (702) 640-0088 o visítanos sin cita en Las Vegas. Taxes, ITIN, Notary Public y trámites con atención en español.";
 
-const jsonLd = buildLocalBusinessJsonLd('es');
-const mapsQuery = encodeURIComponent(
-  `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}`
-);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  name: title,
+  inLanguage: 'es',
+  about: buildLocalBusinessJsonLd('es'),
+};
 ---
+
 <BaseLayout {title} {description} lang="es" {jsonLd}>
-  <main class="container-custom py-section">
-    <h1 class="font-display text-fluid-5xl font-bold text-neutral-dark leading-tight">Contacto</h1>
-    <p class="text-fluid-body text-neutral-grey mt-fluid-sm max-w-xl leading-relaxed">
-      Estamos en Las Vegas y atendemos en español. Puedes escribirnos por WhatsApp, llamarnos o
-      visitarnos en la oficina.
-    </p>
-
-    <dl class="mt-fluid-lg grid gap-fluid-md text-fluid-base sm:grid-cols-2 max-w-2xl">
-      <div>
-        <dt class="eyebrow mb-1">Teléfono</dt>
-        <dd><a href={`tel:${BUSINESS.phone.replace('+', '')}`} class="text-neutral-dark hover:text-brand-light">{BUSINESS.phoneDisplay}</a></dd>
-      </div>
-      <div>
-        <dt class="eyebrow mb-1">WhatsApp</dt>
-        <dd><a href={BUSINESS.whatsapp} class="text-neutral-dark hover:text-brand-light">Escribir por WhatsApp</a></dd>
-      </div>
-      <div>
-        <dt class="eyebrow mb-1">Oficina</dt>
-        <dd>
-          <address class="not-italic text-neutral-dark">
-            {BUSINESS.address.street}<br />
-            {BUSINESS.address.city}, {BUSINESS.address.region} {BUSINESS.address.postalCode}
-          </address>
-          <a href={`https://www.google.com/maps/search/?api=1&query=${mapsQuery}`} class="text-sm text-brand-light hover:underline">Ver en el mapa →</a>
-        </dd>
-      </div>
-      <div>
-        <dt class="eyebrow mb-1">Horario</dt>
-        <dd class="text-neutral-dark">
-          {BUSINESS.hoursDisplay.es.map((line, i) => (
-            <>{i > 0 && <br />}{line}</>
-          ))}
-        </dd>
-      </div>
-    </dl>
-
-    {/* TODO(usuario): integrar aquí el componente de formulario de contacto de otro proyecto. */}
-  </main>
+  <ContactPage lang="es" />
 </BaseLayout>

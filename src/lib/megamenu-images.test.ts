@@ -1,0 +1,50 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import type { ImageMetadata } from "astro";
+import { findMegaImage, withMegaImages } from "./megamenu-images";
+
+const meta = (src: string) => ({ default: { src, width: 960, height: 1200, format: "webp" } as ImageMetadata });
+
+describe("findMegaImage", () => {
+  const modules = {
+    "../assets/images/megamenu/datamultiservices-taxes-personales.webp": meta("/a.webp"),
+    "../assets/images/megamenu/datamultiservices-taxes-negocio.webp": meta("/b.webp"),
+  };
+
+  it("encuentra la imagen por clave exacta", () => {
+    expect(findMegaImage(modules, "taxes-personales")?.src).toBe("/a.webp");
+    expect(findMegaImage(modules, "taxes-negocio")?.src).toBe("/b.webp");
+  });
+
+  it("no confunde claves que son prefijo de otra", () => {
+    expect(findMegaImage(modules, "taxes")).toBeUndefined();
+  });
+
+  it("devuelve undefined sin clave o si falta el archivo", () => {
+    expect(findMegaImage(modules, undefined)).toBeUndefined();
+    expect(findMegaImage(modules, "dmv")).toBeUndefined();
+  });
+});
+
+describe("withMegaImages", () => {
+  it("quita imageKey de lo que llega al componente React", async () => {
+    // "clave-inexistente" no tiene archivo: no se llama a getImage.
+    const [sub] = await withMegaImages([{ label: "X", imageKey: "clave-inexistente", items: [] }]);
+    expect(sub).toEqual({ label: "X", items: [] });
+  });
+});
+
+describe("Navbar — claves de imagen", () => {
+  const navbar = readFileSync(new URL("../components/Navbar.astro", import.meta.url), "utf8");
+  const keys = [...navbar.matchAll(/imageKey: "([^"]+)"/g)].map((m) => m[1]);
+  const docs = readFileSync(new URL("../../docs/megamenu-images/PROMPTS.md", import.meta.url), "utf8");
+
+  it("cada subcategoría ES y EN tiene clave (14 × 2)", () => {
+    expect(keys).toHaveLength(28);
+    expect(new Set(keys).size).toBe(14);
+  });
+
+  it("todas las claves tienen prompt documentado", () => {
+    for (const k of new Set(keys)) expect(docs).toContain(`**${k}**`);
+  });
+});
