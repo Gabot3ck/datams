@@ -53,6 +53,16 @@ describe('IncludesNav', () => {
     expect(html).toContain('aria-labelledby="otro-heading"');
     expect(html).toMatch(/<em[^>]*>acento<\/em>/);
   });
+  it('touch targets: enlaces de la nav y de los ítems con min-h-11', async () => {
+    const html = await render();
+    expect(html).toMatch(/<a[^>]*href="#incluye-servicios"[^>]*class="[^"]*min-h-11/);
+    expect(html).toMatch(/<a[^>]*href="\/taxes\/enmiendas"[^>]*class="[^"]*min-h-11/);
+  });
+  it('script: ResizeObserver y guarda de step 0', () => {
+    const src = readFileSync(new URL('./IncludesNav.astro', import.meta.url), 'utf8');
+    expect(src).toContain('new ResizeObserver(fitHeight)');
+    expect(src).toContain('if (!step) return 0;');
+  });
   it('script por instancia, solo dentro de su raíz', () => {
     const src = readFileSync(new URL('./IncludesNav.astro', import.meta.url), 'utf8');
     expect(src).toContain("querySelectorAll<HTMLElement>('[data-includes]')");

@@ -60,7 +60,7 @@ const gid = (g: IncludesGroup) => `${id}-${g.id}`;
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class:list={['size-5 shrink-0 mt-0.5', g.tone === 'exclude' ? 'text-accent-light' : 'text-brand']} aria-hidden="true"><path fill-rule="evenodd" d={g.tone === 'exclude' ? X_PATH : CHECK_PATH} clip-rule="evenodd" /></svg>
                   {it.href ? (
                     <div>
-                      <a href={it.href} class="text-fluid-sm font-semibold text-neutral-dark hover:text-brand hover:underline">{it.text}</a>
+                      <a href={it.href} class="inline-flex items-center min-h-11 text-fluid-sm font-semibold text-neutral-dark hover:text-brand hover:underline">{it.text}</a>
                       {it.description && <p class="text-fluid-card text-neutral-grey leading-relaxed mt-0.5">{it.description}</p>}
                     </div>
                   ) : (
@@ -114,6 +114,7 @@ const gid = (g: IncludesGroup) => `${id}-${g.id}`;
     // <990px: carrusel. Índice por posición horizontal; el alto sigue al panel visible
     const currentIndex = () => {
       const step = panels[1].offsetLeft - panels[0].offsetLeft;
+      if (!step) return 0;
       return Math.max(0, Math.min(panels.length - 1, Math.round(track.scrollLeft / step)));
     };
     const fitHeight = () => {
@@ -137,6 +138,9 @@ const gid = (g: IncludesGroup) => `${id}-${g.id}`;
     }));
     desktop.addEventListener('change', fitHeight);
     window.addEventListener('resize', fitHeight);
+    // El alto es fijo en px: recalcular si un panel cambia de tamaño (p. ej. al cargar la fuente)
+    const sizeObs = new ResizeObserver(fitHeight);
+    panels.forEach((p) => sizeObs.observe(p));
     fitHeight();
   });
 </script>
