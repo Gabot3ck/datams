@@ -1,0 +1,49 @@
+---
+// Tarjeta "Ven sin cita": va justo después de <ServiceHero showCta={false}> y
+// solapa su borde inferior con el margen negativo del contenedor.
+import { BUSINESS, buildHoursTable } from '@config/site';
+import { ICONS, ARROW_PATH, PHONE_PATH } from './icons';
+
+interface Props {
+  lang?: 'es' | 'en';
+}
+const { lang = 'es' } = Astro.props;
+
+const t = {
+  es: { pre: 'Ven sin cita,', accent: 'por orden de llegada', call: 'Llámanos:', directions: 'Cómo llegar' },
+  en: { pre: 'Walk in,', accent: 'no appointment needed', call: 'Call', directions: 'Get directions' },
+}[lang];
+
+const hours = buildHoursTable(lang);
+const address = `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}`;
+---
+
+<div class="container-custom relative z-10 -mt-fluid-md lg:-mt-[calc(var(--spacing-fluid-3xl)+1rem)]">
+  <aside class="card shadow-lg max-w-5xl mx-auto p-fluid-md flex flex-col md:flex-row md:items-center gap-fluid-md" aria-labelledby="visit-heading">
+    <div class="flex-1 min-w-0">
+      <h2 id="visit-heading" class="card-title mb-fluid-xs">{t.pre} <em class="not-italic text-brand">{t.accent}</em></h2>
+      <ul class="flex flex-col gap-1.5 text-fluid-card text-neutral-grey" role="list">
+        {hours.seasons.map((s) => (
+          <li class="flex items-start gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4 mt-0.5 shrink-0 text-brand" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d={ICONS.clock} /></svg>
+            <span><strong class="font-semibold text-neutral-dark">{s.label}</strong> ({s.dates}): {s.rows.map((r) => `${r.days} ${r.time}`).join(' · ')}</span>
+          </li>
+        ))}
+        <li class="flex items-start gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4 mt-0.5 shrink-0 text-brand" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d={ICONS.pin} /></svg>
+          <span>{address}</span>
+        </li>
+      </ul>
+    </div>
+    <div class="flex flex-wrap items-center gap-x-fluid-md gap-y-1 shrink-0">
+      <a href={`tel:${BUSINESS.phone}`} class="btn btn-primary">
+        {t.call} {BUSINESS.phoneDisplay}
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="shrink-0" aria-hidden="true"><path fill-rule="evenodd" d={PHONE_PATH} clip-rule="evenodd" /></svg>
+      </a>
+      <a href={BUSINESS.directionsUrl} class="text-link" target="_blank" rel="noopener">
+        {t.directions}
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d={ARROW_PATH} clip-rule="evenodd" /></svg>
+      </a>
+    </div>
+  </aside>
+</div>
