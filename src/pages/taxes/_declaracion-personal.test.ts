@@ -39,4 +39,24 @@ describe('/taxes/declaracion-personal', () => {
     const html = await render();
     expect(html).toContain('href="/taxes/"');
   });
+  it('el <main> no usa rayas largas ni "sin sorpresas"', async () => {
+    const html = await render();
+    const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+    expect(main).not.toMatch(/—/);
+    expect(main).not.toMatch(/sin sorpresas/i);
+  });
+  it('tiene los bloques "Lo que no cubre" y "Quién puede usar este servicio"', async () => {
+    const html = await render();
+    expect(html).toContain('Lo que no cubre');
+    expect(html).toContain('Quién puede usar este servicio');
+  });
+  it('enlaza a negocio, IRS y solicitar ITIN', async () => {
+    const html = await render();
+    for (const href of ['/taxes/declaracion-negocio', '/irs/', '/itin-ein/solicitar-itin'])
+      expect(html).toContain(`href="${href}"`);
+  });
+  it('emite un solo FAQPage', async () => {
+    const html = await render();
+    expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
+  });
 });

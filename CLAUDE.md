@@ -96,7 +96,8 @@ src/
 │   ├── FooterSkyline.astro   # SVG del perfil de Las Vegas (decorativo)
 │   ├── BaseLayout.astro      # Layout raíz con SEO completo — incluye Navbar + Footer
 │   └── service/              # ServiceHero, TrustBar, ServiceList, RelatedServices, ProcessSteps,
-│                              # DocsChecklist, InfoBlock, WhyUs, FaqSection, CtaBanner
+│                              # DocsChecklist, InfoBlock, WhyUs, FaqSection, CtaBanner,
+                              # VisitCard, FeatureGrid, PhotoCards, IncludesNav, icons.ts (íconos y paths compartidos)
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
 │   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
@@ -239,6 +240,10 @@ interface NavItem {
 - Los componentes son "tontos": todo el contenido entra por props/slot; `lang` solo cambia strings fijos de UI.
 - Estilos: derivados de la primera versión de `/taxes/index.astro`. No hardcodear hex — usar tokens.
 - URLs: pilares con barra final (`/taxes/`), hijas sin (`/taxes/enmiendas`). `canonicalURL()` lo normaliza.
+- Layout estilo Auna (`/taxes/` y `/taxes/declaracion-personal`). Pilar: `ServiceHero` (con `image`, `showCta={false}`) → `VisitCard` → `FeatureGrid` → `PhotoCards` → `IncludesNav` → `ProcessSteps layout="row"` con `cta` → `FaqSection` del Home. Hija: igual, pero `IncludesNav` va antes de `ProcessSteps` y `PhotoCards` después, con servicios relacionados.
+- Todas las secciones usan `bg-background-light` (tarjetas blancas con `.card`); sin `CtaBanner` ni sección de oficina. Sin "—" en el copy visible.
+- Ningún componente importa imágenes: entran por props `{ src: ImageMetadata; alt }`. Solo el hero es `eager`.
+- `ServiceLayout` incluye el script de `data-reveal` (la página no necesita el suyo). El `FaqSection` del Home se usa con `emitSchema={false}`: el FAQPage lo emite `ServiceLayout` desde `faqs`.
 
 ## Sistema de diseño
 
@@ -297,17 +302,19 @@ Todo centralizado en `src/config/site.ts`:
 > - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (falta poner `CONTACT_TO` en Cloudflare Pages)
 > - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
 > - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
-> - [ ] Claves de Cloudflare Turnstile y Resend (5 variables de `.env.example` en Cloudflare Pages)
+> - [x] Claves de Cloudflare Turnstile y Resend: 5 variables en Pages (Producción), formulario probado en producción 2026-12-01. Falta el entorno Vista previa. Ver `docs/DEPLOY.md`
 > - [ ] Revisión de la política y el aviso legal por el cliente o un abogado
 > Sin esto el formulario no envía y las páginas legales muestran `[PLACEHOLDER]`. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
 
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
 - [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
+- [x] Rediseño de `/taxes/` y `/taxes/declaracion-personal` con el layout estilo Auna
 - [ ] Resto de páginas del clúster Taxes/IRS/ITIN ES (Plan 2: `docs/superpowers/plans/`)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
-- [ ] Claves de Turnstile y Resend + email real del negocio para activar el envío
+- [x] Claves de Turnstile y Resend + email real del negocio para activar el envío (2026-12-01; guía en `docs/DEPLOY.md`)
+- [ ] Variables del formulario en el entorno Vista previa de Pages (para que `/contacto` envíe en las previews de `dev`)
 - [ ] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (textos EN listos en `src/config/legal.ts`; componentes bilingües); hoy los enlaces EN a privacidad y aviso legal apuntan a la versión ES
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
