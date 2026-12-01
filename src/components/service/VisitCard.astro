@@ -6,8 +6,9 @@ import { ICONS, ARROW_PATH, PHONE_PATH } from './icons';
 
 interface Props {
   lang?: 'es' | 'en';
+  id?: string;
 }
-const { lang = 'es' } = Astro.props;
+const { lang = 'es', id = 'visit-heading' } = Astro.props;
 
 const t = {
   es: { pre: 'Ven sin cita,', accent: 'por orden de llegada', call: 'Llámanos:', directions: 'Cómo llegar' },
@@ -19,9 +20,9 @@ const address = `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINES
 ---
 
 <div class="container-custom relative z-10 -mt-fluid-md lg:-mt-[calc(var(--spacing-fluid-3xl)+1rem)]">
-  <aside class="card shadow-lg max-w-5xl mx-auto p-fluid-md flex flex-col md:flex-row md:items-center gap-fluid-md" aria-labelledby="visit-heading">
+  <aside class="card shadow-lg max-w-5xl mx-auto p-fluid-md flex flex-col md:flex-row md:items-center gap-fluid-md" aria-labelledby={id}>
     <div class="flex-1 min-w-0">
-      <h2 id="visit-heading" class="card-title mb-fluid-xs">{t.pre} <em class="not-italic text-brand">{t.accent}</em></h2>
+      <h2 id={id} class="card-title mb-fluid-xs">{t.pre} <em class="not-italic text-brand">{t.accent}</em></h2>
       <ul class="flex flex-col gap-1.5 text-fluid-card text-neutral-grey" role="list">
         {hours.seasons.map((s) => (
           <li class="flex items-start gap-2">

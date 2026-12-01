@@ -37,4 +37,10 @@ describe('FeatureGrid', () => {
     expect(await render({ intro: 'Texto intro' })).toContain('Texto intro');
     expect(await render()).not.toContain('mb-fluid-lg" data-reveal');
   });
+
+  it('id opcional se aplica al h2 y a aria-labelledby', async () => {
+    const html = await render({ id: 'otro' });
+    expect(html).toMatch(/<h2[^>]*id="otro"/);
+    expect(html).toContain('aria-labelledby="otro"');
+  });
 });

@@ -99,7 +99,9 @@ const faqs = [
   { q: '¿Qué pasa si ya hice mis taxes con otra persona y tuvieron un error?',
     a: 'Revisamos tu declaración anterior y, si encontramos un error, preparamos la enmienda correspondiente.' },
 ];
-const itemList = groups[0].items.map((s) => ({ name: s.text, url: `${SITE_URL}${s.href!}` }));
+const itemList = groups[0].items
+  .filter((s): s is typeof s & { href: string } => Boolean(s.href))
+  .map((s) => ({ name: s.text, url: `${SITE_URL}${s.href}` }));
 ---
 
 <ServiceLayout
@@ -112,6 +114,7 @@ const itemList = groups[0].items.map((s) => ({ name: s.text, url: `${SITE_URL}${
   {itemList}
 >
   <ServiceHero
+    lang="es"
     eyebrow="Preparación de impuestos"
     heading="Taxes en Español"
     headingAccent="en Las Vegas"
@@ -123,7 +126,7 @@ const itemList = groups[0].items.map((s) => ({ name: s.text, url: `${SITE_URL}${
     <p>Tenemos oficina física en Las Vegas y atendemos por orden de llegada, también en la tarde y los sábados, porque sabemos que tu horario no siempre es de 9 a 5.</p>
   </ServiceHero>
 
-  <VisitCard />
+  <VisitCard lang="es" />
 
   <FeatureGrid
     eyebrow="Por qué elegirnos"
@@ -135,6 +138,7 @@ const itemList = groups[0].items.map((s) => ({ name: s.text, url: `${SITE_URL}${
   />
 
   <PhotoCards
+    lang="es"
     eyebrow="Nuestros servicios de taxes"
     heading="Todo lo que necesitas,"
     headingAccent="en un solo lugar"

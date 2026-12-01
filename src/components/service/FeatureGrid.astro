@@ -3,6 +3,7 @@ import { Picture } from 'astro:assets';
 import { ICONS, type IconName } from './icons';
 
 interface Props {
+  id?: string;
   eyebrow?: string;
   heading: string;
   headingAccent?: string;
@@ -10,10 +11,10 @@ interface Props {
   image: { src: ImageMetadata; alt: string };
   items: { icon: IconName; title: string; body: string }[];
 }
-const { eyebrow, heading, headingAccent, intro, image, items } = Astro.props;
+const { eyebrow, heading, headingAccent, intro, image, items, id = 'features-heading' } = Astro.props;
 ---
 
-<section class="py-section bg-background-light" aria-labelledby="features-heading">
+<section class="py-section bg-background-light" aria-labelledby={id}>
   <div class="container-custom flex flex-col sm:flex-row gap-fluid-xl lg:gap-section items-center">
     <div class="w-full sm:w-[38%] sm:shrink-0" data-reveal>
       <Picture
@@ -29,7 +30,7 @@ const { eyebrow, heading, headingAccent, intro, image, items } = Astro.props;
     </div>
     <div class="flex-1 min-w-0">
       {eyebrow && <span class="eyebrow" data-reveal>{eyebrow}</span>}
-      <h2 id="features-heading" class="section-title mt-fluid-sm mb-fluid-sm" data-reveal>
+      <h2 id={id} class="section-title mt-fluid-sm mb-fluid-sm" data-reveal>
         {heading}{headingAccent && <>{' '}<em>{headingAccent}</em></>}
       </h2>
       {intro && <p class="text-fluid-body text-neutral-grey leading-relaxed mb-fluid-lg" data-reveal>{intro}</p>}

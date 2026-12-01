@@ -41,7 +41,9 @@ describe('/taxes/declaracion-personal', () => {
   });
   it('el <main> no usa rayas largas ni "sin sorpresas"', async () => {
     const html = await render();
+    expect(html.indexOf('<main')).toBeGreaterThan(-1);
     const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+    expect(main.length).toBeGreaterThan(0);
     expect(main).not.toMatch(/—/);
     expect(main).not.toMatch(/sin sorpresas/i);
   });

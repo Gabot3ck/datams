@@ -97,7 +97,7 @@ src/
 │   ├── BaseLayout.astro      # Layout raíz con SEO completo — incluye Navbar + Footer
 │   └── service/              # ServiceHero, TrustBar, ServiceList, RelatedServices, ProcessSteps,
 │                              # DocsChecklist, InfoBlock, WhyUs, FaqSection, CtaBanner,
-                              # VisitCard, FeatureGrid, PhotoCards, IncludesNav, icons.ts (íconos y paths compartidos)
+│                              # VisitCard, FeatureGrid, PhotoCards, IncludesNav, icons.ts (íconos y paths compartidos)
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
 │   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
@@ -238,7 +238,7 @@ interface NavItem {
 - ServiceLayout props: `title`, `description`, `lang`, `breadcrumbLabel` (= H1 exacto), `service {name, serviceType}`, `faqs?`, `itemList?`.
 - El array `faqs` se pasa a la vez a `<ServiceLayout>` (para JSON-LD FAQPage) y a `<FaqSection>` (para render).
 - Los componentes son "tontos": todo el contenido entra por props/slot; `lang` solo cambia strings fijos de UI.
-- Estilos: derivados de la primera versión de `/taxes/index.astro`. No hardcodear hex — usar tokens.
+- Estilos: vienen de los componentes del layout estilo Auna (`ServiceHero`, `FeatureGrid`, `PhotoCards`, `ProcessSteps`, `IncludesNav`, `VisitCard`). No hardcodear hex — usar tokens.
 - URLs: pilares con barra final (`/taxes/`), hijas sin (`/taxes/enmiendas`). `canonicalURL()` lo normaliza.
 - Layout estilo Auna (`/taxes/` y `/taxes/declaracion-personal`). Pilar: `ServiceHero` (con `image`, `showCta={false}`) → `VisitCard` → `FeatureGrid` → `PhotoCards` → `IncludesNav` → `ProcessSteps layout="row"` con `cta` → `FaqSection` del Home. Hija: igual, pero `IncludesNav` va antes de `ProcessSteps` y `PhotoCards` después, con servicios relacionados.
 - Todas las secciones usan `bg-background-light` (tarjetas blancas con `.card`); sin `CtaBanner` ni sección de oficina. Sin "—" en el copy visible.

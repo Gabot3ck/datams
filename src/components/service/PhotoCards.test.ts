@@ -36,4 +36,10 @@ describe('PhotoCards', () => {
     expect(en).toContain('Learn more');
     expect(en).not.toContain('Ver más');
   });
+
+  it('id opcional se aplica al h2 y a aria-labelledby', async () => {
+    const html = await render({ id: 'otro' });
+    expect(html).toMatch(/<h2[^>]*id="otro"/);
+    expect(html).toContain('aria-labelledby="otro"');
+  });
 });

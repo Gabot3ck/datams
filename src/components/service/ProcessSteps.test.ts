@@ -36,7 +36,7 @@ describe('ProcessSteps', () => {
     it('4 pasos: lg:grid-cols-4 y número de cada paso', async () => {
       const html = await render({ heading: '¿Cómo', layout: 'row', steps: four });
       expect(html).toMatch(/<ol[^>]*lg:grid-cols-4/);
-      for (const n of [1, 2, 3, 4]) expect(html).toMatch(new RegExp(`>\s*${n}\s*</span>`));
+      for (const n of [1, 2, 3, 4]) expect(html).toMatch(new RegExp(String.raw`>\s*${n}\s*</span>`));
     });
     it('3 pasos: md:grid-cols-3', async () => {
       const html = await render({ heading: '¿Cómo', layout: 'row', steps: three });
@@ -62,5 +62,13 @@ describe('ProcessSteps', () => {
   it('sin layout no usa grid-cols', async () => {
     const html = await render({ heading: 'x', steps });
     expect(html).not.toContain('grid-cols');
+  });
+
+  it('id opcional se aplica al h2 y a aria-labelledby en ambos layouts', async () => {
+    for (const layout of ['list', 'row']) {
+      const html = await render({ heading: 'x', steps, layout, id: 'otro' });
+      expect(html).toMatch(/<h2[^>]*id="otro"/);
+      expect(html).toContain('aria-labelledby="otro"');
+    }
   });
 });

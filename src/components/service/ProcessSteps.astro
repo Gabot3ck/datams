@@ -2,6 +2,7 @@
 import { PHONE_PATH } from './icons';
 
 interface Props {
+  id?: string;
   heading: string;
   steps: { title: string; body: string }[];
   layout?: 'list' | 'row';
@@ -9,7 +10,7 @@ interface Props {
   headingAccent?: string;
   cta?: { label: string; href: string };
 }
-const { heading, steps, layout = 'list', eyebrow, headingAccent, cta } = Astro.props;
+const { heading, steps, layout = 'list', eyebrow, headingAccent, cta, id = 'process-heading' } = Astro.props;
 const isRow = layout === 'row';
 // Clases completas (Tailwind no detecta nombres interpolados). 3 pasos: conector desde md; 4 o más: desde lg.
 const threeCols = steps.length <= 3;
@@ -21,11 +22,11 @@ const connectorClass = threeCols
   : 'hidden lg:block absolute top-7 left-[calc(50%+2.5rem)] right-[calc(-50%+2.5rem)] border-t-2 border-dashed border-brand-extralight';
 ---
 {isRow ? (
-  <section class="py-section bg-background-light" aria-labelledby="process-heading">
+  <section class="py-section bg-background-light" aria-labelledby={id}>
     <div class="container-custom">
       <div class="text-center mb-fluid-xl" data-reveal>
         {eyebrow && <span class="eyebrow">{eyebrow}</span>}
-        <h2 id="process-heading" class="section-title mt-fluid-sm">
+        <h2 id={id} class="section-title mt-fluid-sm">
           {heading}{headingAccent && <>{' '}<em>{headingAccent}</em></>}
         </h2>
       </div>
@@ -52,10 +53,10 @@ const connectorClass = threeCols
     </div>
   </section>
 ) : (
-  <section class="py-section bg-background-light" aria-labelledby="process-heading">
+  <section class="py-section bg-background-light" aria-labelledby={id}>
     <div class="container-custom">
       <div class="max-w-3xl mx-auto">
-        <h2 id="process-heading" class="section-title mb-fluid-lg">
+        <h2 id={id} class="section-title mb-fluid-lg">
           {heading}
         </h2>
         <ol role="list" class="flex flex-col gap-fluid-sm">
