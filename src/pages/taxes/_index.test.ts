@@ -17,8 +17,25 @@ describe('/taxes/', () => {
   it('tiene un solo <h1> con el H1 de estrategia', async () => {
     const html = await render();
     expect((html.match(/<h1/g) ?? []).length).toBe(1);
-    expect(html).toContain('Taxes en Español en Las Vegas');
-    expect(html).toContain('Sin Sorpresas en el Precio');
+    expect(html).toContain('Taxes en Español');
+    expect(html).toContain('en Las Vegas');
+    expect(html).not.toContain('Sin Sorpresas');
+  });
+  it('el <main> no usa rayas largas', async () => {
+    const html = await render();
+    const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+    expect(main).not.toMatch(/—/);
+  });
+  it('tiene el bloque "Lo que no hacemos", la tarjeta de visita y los pasos', async () => {
+    const html = await render();
+    expect(html).toContain('Lo que no hacemos');
+    expect(html).toContain('Ven sin cita');
+    expect(html).toContain('¿Cómo');
+    expect(html).not.toContain('¿Listo para declarar');
+  });
+  it('emite un solo FAQPage', async () => {
+    const html = await render();
+    expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
   });
   it('enlaza a las 6 hijas con slugs finales', async () => {
     const html = await render();

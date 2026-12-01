@@ -40,18 +40,25 @@ const ctaText = ctaLabel ?? (lang === 'es' ? `Llámanos: ${BUSINESS.phoneDisplay
   <div class:list={['container-custom', image && 'grid gap-fluid-lg lg:grid-cols-[1.4fr_1fr] lg:items-center']}>
     <div class:list={[!image && 'max-w-3xl']}>
       <!-- Label -->
-      <p class="eyebrow mb-fluid-md">{eyebrow}</p>
+      <p class:list={['eyebrow', image ? 'mb-fluid-sm' : 'mb-fluid-md']}>{eyebrow}</p>
 
       <h1
         id="service-h1"
-        class="font-display text-fluid-5xl font-bold text-neutral-dark leading-[1.1] mb-fluid-md"
+        class:list={['font-display text-fluid-5xl font-bold text-neutral-dark leading-[1.1] mb-fluid-md', image && 'text-balance']}
       >
         {heading}{headingAccent && (
           <>{' '}<em class="not-italic text-brand">{headingAccent}</em></>
         )}
       </h1>
 
-      <div class="[&_p]:text-fluid-body [&_p]:text-neutral-grey [&_p]:leading-relaxed [&_p]:mb-fluid-sm [&_p]:max-w-2xl [&_p:last-of-type]:mb-fluid-lg">
+      <div
+        class:list={[
+          image
+            ? 'flex flex-col gap-fluid-sm text-fluid-body text-neutral-grey leading-relaxed'
+            : '[&_p]:text-fluid-body [&_p]:text-neutral-grey [&_p]:leading-relaxed [&_p]:mb-fluid-sm [&_p]:max-w-2xl [&_p:last-of-type]:mb-fluid-lg',
+          image && showCta && 'mb-fluid-lg',
+        ]}
+      >
         <slot />
       </div>
 

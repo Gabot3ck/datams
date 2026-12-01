@@ -179,6 +179,15 @@ Cada decisión indica:
   - Crear las cuentas de **Turnstile** y **Resend**.
   - Que el cliente o un abogado **revise la política y el aviso legal**, sobre todo el plazo de conservación de los mensajes ([PLACEHOLDER]), el plazo para responder la solicitud de no venta y la limitación de responsabilidad.
 
+### 1.12 Bloque público "Lo que no hacemos" en las páginas de taxes
+- **Situación:** las páginas de taxes ahora muestran, dentro de "Todo lo que incluye tu declaración", un bloque que dice qué no hace el negocio. Es una forma clara de cumplir lo que dicen 1.2, 1.3 y 1.4 sin esconderlo en el aviso legal.
+- **Texto publicado (aprobado por el usuario el 2026-11-30), con la frase de entrada "Preferimos que lo sepas desde el inicio.":**
+  1. No somos abogados ni damos asesoría legal.
+  2. Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.
+  3. No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.
+  4. No te representamos en apelaciones ante el IRS.
+- **Por qué importa:** deja por escrito el alcance real de la credencial AFSP (1.3 y 1.7) y evita que el cliente espere una representación que el negocio no puede dar. Si se confirma la credencial de Enrolled Agent (1.7), los puntos 2 a 4 se revisan.
+
 ---
 
 ## 2. Menú Taxes y "Ayuda con el IRS"
@@ -675,3 +684,4 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 2026-11-28 | DMV en publicidad: la regla es NRS 482.160 (no 240A). Aviso con la fórmula de la ley en el footer y bajo la grilla de servicios del Home (sumando IRS y USCIS); "DMV" solo → "Servicios DMV"; logo del DMV reemplazado por un ícono propio. Popup descartado. Pregunta 29 al cliente (registro como Document Preparation Service) (1.8) |
 | 2026-11-28 | Nueva página `/contacto` con formulario (diseño de Scanavini, colores de esta web): 9 asuntos, teléfono +1/+52, mapa de Google y horario. Envío por función de Cloudflare + Turnstile + Resend. Nueva `/politica-de-privacidad` (NRS 603A) enlazada desde el formulario y el pie de página (1.11) |
 | 2026-12-01 | Dominio del sitio: **datasmultiservices.com**, sin "www" (quien escriba www. llega igual: Cloudflare lo redirige). Correo del negocio: **help@datasmultiservices.com**, que aparece en Contacto, la Política de Privacidad y el Aviso Legal (pregunta 30, 1.11) |
+| 2026-12-01 | Rediseño de `/taxes/` con el nuevo estilo de páginas de servicio: el título deja de decir "Sin Sorpresas en el Precio" y pasa a "Taxes en Español en Las Vegas"; nuevo bloque público "Lo que no hacemos" (1.12) |
