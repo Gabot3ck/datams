@@ -1,0 +1,52 @@
+---
+import { Picture } from 'astro:assets';
+import { ARROW_PATH } from './icons';
+
+interface Props {
+  eyebrow?: string;
+  heading: string;
+  headingAccent?: string;
+  items: { title: string; body: string; href: string; image: { src: ImageMetadata; alt: string } }[];
+  lang?: 'es' | 'en';
+}
+const { eyebrow, heading, headingAccent, items, lang = 'es' } = Astro.props;
+const t = { es: { more: 'Ver más' }, en: { more: 'Learn more' } }[lang];
+---
+
+<section class="py-section bg-background-light" aria-labelledby="cards-heading">
+  <div class="container-custom">
+    <div class="text-center mb-fluid-xl" data-reveal>
+      {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+      <h2 id="cards-heading" class="section-title mt-fluid-sm">
+        {heading}{headingAccent && <> <em>{headingAccent}</em></>}
+      </h2>
+    </div>
+    <ul class="grid grid-cols-1 md:grid-cols-3 gap-fluid-md" role="list">
+      {items.map((c, i) => (
+        <li data-reveal data-reveal-delay={String(i + 1)}>
+          <a href={c.href} class="group relative block overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-shadow aspect-[16/10] md:aspect-[4/5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+            <Picture
+              src={c.image.src}
+              alt={c.image.alt}
+              formats={['webp']}
+              fallbackFormat="webp"
+              widths={[400, 640, 960]}
+              sizes="(min-width: 768px) 33vw, 100vw"
+              loading="lazy"
+              class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <span class="absolute inset-0 bg-gradient-to-t from-midnight/90 via-midnight/40 to-transparent" aria-hidden="true"></span>
+            <span class="absolute inset-x-0 bottom-0 p-fluid-md text-white">
+              <h3 class="text-fluid-base sm:text-fluid-md font-bold leading-snug">{c.title}</h3>
+              <p class="text-fluid-card text-white/85 leading-relaxed mt-1">{c.body}</p>
+              <span class="inline-flex items-center gap-1.5 mt-fluid-xs text-fluid-card font-semibold text-brand-extralight group-hover:underline">
+                {t.more}
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true"><path fill-rule="evenodd" d={ARROW_PATH} clip-rule="evenodd" /></svg>
+              </span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
