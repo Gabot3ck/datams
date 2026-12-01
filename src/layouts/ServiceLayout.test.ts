@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { loadRenderers } from 'astro:container';
 import { getContainerRenderer } from '@astrojs/react';
@@ -25,6 +27,16 @@ const render = async (props: Record<string, unknown>) => {
 };
 
 describe('ServiceLayout', () => {
+  it('main con fondo claro (el breadcrumb queda sobre el mismo gris)', async () => {
+    const html = await render({});
+    expect(html).toMatch(/<main[^>]*class="[^"]*bg-background-light/);
+  });
+  it('incluye el script de reveal', async () => {
+    // El Container no emite los <script> procesados por Astro: se verifica el fuente.
+    const src = readFileSync(fileURLToPath(new URL('./ServiceLayout.astro', import.meta.url)), 'utf8');
+    expect(src).toMatch(/<script>[\s\S]*IntersectionObserver[\s\S]*is-visible[\s\S]*\[data-reveal\]/);
+    expect(src).toContain('threshold: 0.12');
+  });
   it('emite JSON-LD Service', async () => {
     const html = await render({});
     expect(html).toContain('"@type":"Service"');
