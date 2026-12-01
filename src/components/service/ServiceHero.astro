@@ -1,4 +1,6 @@
 ---
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import { BUSINESS } from '@config/site';
 
 interface Props {
@@ -8,6 +10,9 @@ interface Props {
   ctaHref?: string;
   ctaLabel?: string;
   lang?: 'es' | 'en';
+  image?: { src: ImageMetadata; alt: string };
+  imagePosition?: string;
+  showCta?: boolean;
 }
 
 const {
@@ -17,14 +22,23 @@ const {
   ctaHref = `tel:${BUSINESS.phone}`,
   ctaLabel,
   lang = 'es',
+  image,
+  imagePosition = 'object-center',
+  showCta = true,
 } = Astro.props;
 
 const ctaText = ctaLabel ?? (lang === 'es' ? `Llámanos: ${BUSINESS.phoneDisplay}` : `Call ${BUSINESS.phoneDisplay}`);
 ---
 
-<section class="bg-white pt-fluid-xl pb-section" aria-labelledby="service-h1">
-  <div class="container-custom">
-    <div class="max-w-3xl">
+<section
+  class:list={[
+    'bg-background-light',
+    image ? 'pt-fluid-lg pb-fluid-xl lg:pb-[calc(var(--spacing-fluid-3xl)+3rem)]' : 'pt-fluid-xl pb-section',
+  ]}
+  aria-labelledby="service-h1"
+>
+  <div class:list={['container-custom', image && 'grid gap-fluid-lg lg:grid-cols-[1.4fr_1fr] lg:items-center']}>
+    <div class:list={[!image && 'max-w-3xl']}>
       <!-- Label -->
       <p class="eyebrow mb-fluid-md">{eyebrow}</p>
 
@@ -41,6 +55,7 @@ const ctaText = ctaLabel ?? (lang === 'es' ? `Llámanos: ${BUSINESS.phoneDisplay
         <slot />
       </div>
 
+      {showCta && (
       <a
         href={ctaHref}
         class="btn btn-primary"
@@ -61,6 +76,20 @@ const ctaText = ctaLabel ?? (lang === 'es' ? `Llámanos: ${BUSINESS.phoneDisplay
             clip-rule="evenodd"></path>
         </svg>
       </a>
+      )}
     </div>
+    {image && (
+      <Picture
+        src={image.src}
+        alt={image.alt}
+        formats={['webp']}
+        fallbackFormat="webp"
+        widths={[480, 720, 1080]}
+        sizes="(min-width: 990px) 38vw, 100vw"
+        loading="eager"
+        fetchpriority="high"
+        class:list={['w-full h-60 sm:h-80 lg:h-auto lg:aspect-[4/5] lg:max-h-[34rem] object-cover rounded-2xl shadow-xl', imagePosition]}
+      />
+    )}
   </div>
 </section>
