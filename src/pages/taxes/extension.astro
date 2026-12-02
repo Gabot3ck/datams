@@ -23,7 +23,7 @@ const description =
   "Te ayudamos a pedir la extensión de taxes (Formulario 4868) para tener más tiempo de declarar. Recuerda: da más tiempo para declarar, no para pagar.";
 
 const heroParagraphs = [
-  'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
+  'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde si la presentas dentro del nuevo plazo. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
   'Pero hay algo importante que casi todos confunden: la extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, tienes que pagar antes de la fecha límite de abril. Por eso, además de pedir la extensión, calculamos contigo un pago aproximado.',
 ];
 
@@ -73,7 +73,7 @@ const groups: IncludesGroup[] = [
     items: [
       { text: 'Si debes impuestos, el pago vence en la fecha límite de abril, aunque tengas extensión' },
       { text: 'Si pagas después, el IRS cobra intereses y una multa por pagar tarde, aunque hayas pedido la extensión' },
-      { text: 'La extensión sí evita la multa por declarar tarde, que es la más alta' },
+      { text: 'La extensión sí evita la multa por declarar tarde, que es la más alta, si presentas tu declaración dentro del nuevo plazo' },
       { text: '¿No puedes pagar todo? Revisa los acuerdos de pago con el IRS', href: '/irs/acuerdos-pago', description: 'Si no puedes pagar de una vez, te ayudamos a preparar tu solicitud de acuerdo de pago.' },
     ],
   },
@@ -106,8 +106,8 @@ const cards = [
 const faqs = [
   { q: '¿La extensión me da más tiempo para pagar mis impuestos?', a: 'No. La extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, el pago vence en la fecha límite de abril. Pagar después genera intereses y una multa por pago tardío.' },
   { q: '¿Cuánto tiempo me da la extensión?', a: 'Seis meses más para presentar tu declaración, es decir, hasta mediados de octubre. Es tiempo para declarar, no para pagar.' },
-  { q: '¿Qué pasa si no puedo pagar lo que debo?', a: 'Igual conviene pedir la extensión para evitar la multa por declarar tarde, y pagar lo que puedas. Para el resto, te ayudamos a preparar tu solicitud de acuerdo de pago con el IRS.' },
-  { q: '¿También piden extensión para mi negocio?', a: 'Esta página es solo para declaraciones de personas, con el Formulario 4868. Las declaraciones de negocio tienen otro formulario y otras fechas; llámanos y te orientamos.' },
+  { q: '¿Qué pasa si no puedo pagar lo que debo?', a: 'Igual conviene pedir la extensión para evitar la multa por declarar tarde (si presentas tu declaración dentro del nuevo plazo), y pagar lo que puedas. Para el resto, te ayudamos a preparar tu solicitud de acuerdo de pago con el IRS.' },
+  { q: '¿También pueden pedir extensión para mi negocio?', a: 'Esta página es solo para declaraciones de personas, con el Formulario 4868. Las declaraciones de negocio tienen otro formulario y otras fechas; llámanos y te orientamos.' },
 ];
 ---
 

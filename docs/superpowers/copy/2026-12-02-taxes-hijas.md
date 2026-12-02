@@ -193,7 +193,7 @@ const groups = [
   },
   {
     id: 'conceptos', nav: 'Part-year y nonresident', title: 'Part-year, nonresident y reciprocidad',
-    intro: 'Tres conceptos que explican casi todos los casos de varios estados:',
+    intro: 'Cuatro conceptos que explican casi todos los casos de varios estados:',
     items: [
       { text: 'Residente de medio año (part-year): viviste en un estado solo una parte del año y declaras ahí lo que ganaste mientras viviste' },
       { text: 'No residente (nonresident): no vives en el estado, pero ganaste dinero ahí, y declaras solo ese ingreso' },
@@ -251,7 +251,7 @@ const headingAccent = 'en Las Vegas';
 const hero = { key: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' };
 
 const heroParagraphs = [
-  'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
+  'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde si la presentas dentro del nuevo plazo. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
   'Pero hay algo importante que casi todos confunden: la extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, tienes que pagar antes de la fecha límite de abril. Por eso, además de pedir la extensión, calculamos contigo un pago aproximado.',
 ];
 
@@ -309,7 +309,7 @@ const groups = [
     items: [
       { text: 'Si debes impuestos, el pago vence en la fecha límite de abril, aunque tengas extensión' },
       { text: 'Si pagas después, el IRS cobra intereses y una multa por pagar tarde, aunque hayas pedido la extensión' },
-      { text: 'La extensión sí evita la multa por declarar tarde, que es la más alta' },
+      { text: 'La extensión sí evita la multa por declarar tarde, que es la más alta, si presentas tu declaración dentro del nuevo plazo' },
       { text: '¿No puedes pagar todo? Revisa los acuerdos de pago con el IRS', href: '/irs/acuerdos-pago', description: 'Si no puedes pagar de una vez, te ayudamos a preparar tu solicitud de acuerdo de pago.' },
     ],
   },
@@ -342,8 +342,8 @@ const cards = [
 const faqs = [
   { q: '¿La extensión me da más tiempo para pagar mis impuestos?', a: 'No. La extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, el pago vence en la fecha límite de abril. Pagar después genera intereses y una multa por pago tardío.' },
   { q: '¿Cuánto tiempo me da la extensión?', a: 'Seis meses más para presentar tu declaración, es decir, hasta mediados de octubre. Es tiempo para declarar, no para pagar.' },
-  { q: '¿Qué pasa si no puedo pagar lo que debo?', a: 'Igual conviene pedir la extensión para evitar la multa por declarar tarde, y pagar lo que puedas. Para el resto, te ayudamos a preparar tu solicitud de acuerdo de pago con el IRS.' },
-  { q: '¿También piden extensión para mi negocio?', a: 'Esta página es solo para declaraciones de personas, con el Formulario 4868. Las declaraciones de negocio tienen otro formulario y otras fechas; llámanos y te orientamos.' },
+  { q: '¿Qué pasa si no puedo pagar lo que debo?', a: 'Igual conviene pedir la extensión para evitar la multa por declarar tarde (si presentas tu declaración dentro del nuevo plazo), y pagar lo que puedas. Para el resto, te ayudamos a preparar tu solicitud de acuerdo de pago con el IRS.' },
+  { q: '¿También pueden pedir extensión para mi negocio?', a: 'Esta página es solo para declaraciones de personas, con el Formulario 4868. Las declaraciones de negocio tienen otro formulario y otras fechas; llámanos y te orientamos.' },
 ];
 ```
 
@@ -550,7 +550,7 @@ const groups = [
     intro: 'Pasó más tiempo del normal. Las causas más comunes:',
     items: [
       { text: 'Revisión del IRS: el IRS pide confirmar un dato o revisa tu declaración antes de pagar' },
-      { text: 'Ley PATH Act: si reclamaste el Earned Income Credit o el Additional Child Tax Credit, el IRS no puede emitir tu reembolso antes de mediados de febrero' },
+      { text: 'La PATH Act: si reclamaste el Earned Income Credit o el Additional Child Tax Credit, el IRS no puede emitir tu reembolso antes de mediados de febrero' },
       { text: 'Compensación (offset): el IRS puede usar tu reembolso para pagar otra deuda, como impuestos atrasados, manutención infantil o deudas estatales' },
       { text: 'Verificación de identidad: el IRS retiene el reembolso hasta confirmar que eres tú', href: '/irs/verificacion-identidad', description: 'Te guiamos paso a paso, pero la verificación la haces tú.' },
       { text: 'Datos que no coinciden: un nombre, un número o un monto distinto al de los registros del IRS' },
@@ -593,7 +593,7 @@ const cards = [
 
 const faqs = [
   { q: '¿Cuánto tarda normalmente un reembolso de taxes?', a: 'Si presentaste en línea, el IRS suele emitirlo en menos de 21 días. Si fue en papel, calcula unas 6 semanas o más. Son tiempos generales, no una promesa, y el IRS puede tardar más en algunos casos.' },
-  { q: '¿Por qué mi reembolso sigue retenido?', a: 'Las causas más comunes son una revisión del IRS, la ley PATH Act (que retiene los reembolsos con Earned Income Credit o Additional Child Tax Credit hasta mediados de febrero), una compensación por otra deuda o una verificación de identidad.' },
+  { q: '¿Por qué mi reembolso sigue retenido?', a: 'Las causas más comunes son una revisión del IRS, la PATH Act (que retiene los reembolsos con Earned Income Credit o Additional Child Tax Credit hasta mediados de febrero), una compensación por otra deuda o una verificación de identidad.' },
   { q: '¿Qué hago si mi cheque de reembolso se perdió o llegó dañado?', a: 'Se solicita un rastreo con el Formulario 3911. Te ayudamos a prepararlo con los datos correctos para que el IRS pueda investigar y, si corresponde, emitir un cheque nuevo.' },
   { q: '¿Qué pasa si no declaré en años anteriores y el IRS me debe dinero?', a: 'Para cobrar ese reembolso hay que presentar la declaración de ese año, y solo tienes 3 años para hacerlo. Pasado ese plazo, el dinero ya no se puede reclamar. Podemos preparar esas declaraciones atrasadas.' },
 ];
@@ -606,7 +606,7 @@ const faqs = [
 ```ts
 const title = "Formularios 1099-NEC para Contratistas | Las Vegas";
 const description =
-  "Preparamos y presentamos los formularios 1099-NEC, 1099-MISC y 1099-K: para quienes contratan y para quienes trabajan por contrato. En Las Vegas.";
+  "Preparamos y presentamos tus formularios 1099-NEC y te explicamos el 1099-MISC y el 1099-K. En español, con precio fijo según tu situación. Ven sin cita.";
 const service = { name: 'Formularios 1099-NEC para contratistas', serviceType: 'Form 1099 preparation' };
 
 const eyebrow = 'Formularios 1099';
