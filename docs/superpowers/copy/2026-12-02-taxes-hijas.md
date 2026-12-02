@@ -15,7 +15,7 @@ const service = { name: 'Declaración de impuestos de negocio y LLC', serviceTyp
 const eyebrow = 'Taxes de negocio';
 const heading = 'Declaración de Impuestos de Negocio y LLC';
 const headingAccent = 'en Las Vegas';
-const hero = { key: 'megamenu/taxes-negocio', alt: 'Documentos contables de un pequeño negocio sobre un escritorio' };
+const hero = { key: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' };
 
 const heroParagraphs = [
   'Tener tu propio negocio cambia la forma de declarar. Los ingresos del negocio, los gastos que sí puedes deducir y el impuesto de autoempleo se calculan aparte de tus taxes personales, y un error aquí puede costarte dinero o complicarte con el IRS. Por eso lo revisamos contigo, en español, antes de enviar nada.',
@@ -33,11 +33,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para los taxes de', headingAccent: 'tu negocio', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices revisando los números de un negocio con una clienta" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para los taxes de', headingAccent: 'tu negocio', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -105,9 +105,9 @@ const steps = [
 ];
 
 const cards = [
-  { title: 'Formularios 1099-NEC', body: 'Si pagaste a contratistas, preparamos y presentamos los formularios que el IRS exige.', href: '/taxes/formularios-1099', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos y calculadora sobre un escritorio' },
-  { title: 'Solicitar tu EIN', body: 'Te ayudamos a preparar tu solicitud de EIN para tu negocio o LLC.', href: '/itin-ein/solicitar-ein', imageKey: 'megamenu/itin-ein', alt: 'Documentos para la solicitud de un EIN sobre una mesa' },
-  { title: 'Asesoría de impuestos para tu negocio', body: 'Orientación para organizar tu negocio y entender tus obligaciones de impuestos.', href: '/negocio/asesoria-impuestos-negocio', imageKey: 'megamenu/negocio', alt: 'Dueño de un pequeño negocio revisando documentos en su mostrador' },
+  { title: 'Formularios 1099-NEC', body: 'Si pagaste a contratistas, preparamos y presentamos los formularios que el IRS exige.', href: '/taxes/formularios-1099', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' },
+  { title: 'Solicitar tu EIN', body: 'Te ayudamos a preparar tu solicitud de EIN para tu negocio o LLC.', href: '/itin-ein/solicitar-ein', imageKey: 'megamenu/itin-ein', alt: 'Persona llenando un formulario junto a una libreta azul, unas llaves y una mochila vino' },
+  { title: 'Asesoría de impuestos para tu negocio', body: 'Orientación para organizar tu negocio y entender tus obligaciones de impuestos.', href: '/negocio/asesoria-impuestos-negocio', imageKey: 'megamenu/negocio', alt: 'Cliente pagando con tarjeta en el mostrador de una tienda pequeña' },
 ];
 
 const faqs = [
@@ -131,7 +131,7 @@ const service = { name: 'Declaración de impuestos en todos los estados', servic
 const eyebrow = 'Taxes en varios estados';
 const heading = 'Declaraciones de Impuestos';
 const headingAccent = 'en Todos los Estados';
-const hero = { key: 'megamenu/taxes-personales', alt: 'Formularios de impuestos personales y un mapa de Estados Unidos sobre un escritorio' };
+const hero = { key: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' };
 
 const heroParagraphs = [
   'Si trabajaste en un estado distinto al que vives, te mudaste durante el año o trabajaste de forma remota para una empresa de otro estado, es posible que tengas que declarar en más de un estado. Es una de las situaciones que más confunde, y también donde más fácil es pagar de más o declarar de menos.',
@@ -149,11 +149,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tus', headingAccent: 'taxes en varios estados', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices revisando una declaración de varios estados con un cliente" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tus', headingAccent: 'taxes en varios estados', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -223,8 +223,8 @@ const steps = [
 
 const cards = [
   { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'office/fachada-las-vegas', alt: "Fachada de la oficina de Data's & Multiservices en Las Vegas" },
-  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Documentos y formularios de impuestos sobre un escritorio' },
-  { title: 'Seguimiento de tu reembolso', body: 'Si tu reembolso no ha llegado, te ayudamos a rastrearlo con el IRS.', href: '/taxes/seguimiento-reembolso', imageKey: 'megamenu/ayuda-irs', alt: 'Carta del IRS sobre una mesa junto a una taza de café' },
+  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' },
+  { title: 'Seguimiento de tu reembolso', body: 'Si tu reembolso no ha llegado, te ayudamos a rastrearlo con el IRS.', href: '/taxes/seguimiento-reembolso', imageKey: 'megamenu/ayuda-irs', alt: 'Persona leyendo una carta con otros sobres sobre el mesón de una cocina' },
 ];
 
 const faqs = [
@@ -248,7 +248,7 @@ const service = { name: 'Extensión de taxes personales', serviceType: 'Tax exte
 const eyebrow = 'Extensión de taxes';
 const heading = 'Extensión de Taxes';
 const headingAccent = 'en Las Vegas';
-const hero = { key: 'megamenu/taxes-personales', alt: 'Calendario, formularios de impuestos y calculadora sobre un escritorio' };
+const hero = { key: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' };
 
 const heroParagraphs = [
   'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
@@ -266,11 +266,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tu', headingAccent: 'extensión de taxes', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices explicando una extensión de taxes a un cliente" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tu', headingAccent: 'extensión de taxes', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -335,8 +335,8 @@ const steps = [
 
 const cards = [
   { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'office/fachada-las-vegas', alt: "Fachada de la oficina de Data's & Multiservices en Las Vegas" },
-  { title: 'Acuerdos de pago con el IRS', body: 'Si debes y no puedes pagar de una vez, te ayudamos a preparar tu solicitud.', href: '/irs/acuerdos-pago', imageKey: 'megamenu/ayuda-irs', alt: 'Carta del IRS sobre una mesa junto a una taza de café' },
-  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Documentos y formularios de impuestos sobre un escritorio' },
+  { title: 'Acuerdos de pago con el IRS', body: 'Si debes y no puedes pagar de una vez, te ayudamos a preparar tu solicitud.', href: '/irs/acuerdos-pago', imageKey: 'megamenu/ayuda-irs', alt: 'Persona leyendo una carta con otros sobres sobre el mesón de una cocina' },
+  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' },
 ];
 
 const faqs = [
@@ -360,7 +360,7 @@ const service = { name: 'Enmiendas de impuestos (Formulario 1040-X)', serviceTyp
 const eyebrow = 'Enmiendas de impuestos';
 const heading = 'Enmiendas de Impuestos (Formulario 1040-X)';
 const headingAccent = 'en Las Vegas';
-const hero = { key: 'megamenu/taxes-personales', alt: 'Formulario de impuestos con correcciones y una calculadora sobre un escritorio' };
+const hero = { key: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' };
 
 const heroParagraphs = [
   'Todos cometemos errores, y en taxes un error no tiene que quedarse para siempre. Si tu declaración tuvo un dato equivocado o te faltó incluir algo, se corrige con una declaración enmendada, el Formulario 1040-X. Puede ser de este año, de uno anterior, hecha con nosotros o con otra persona.',
@@ -378,11 +378,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tu', headingAccent: 'enmienda de impuestos', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices revisando una declaración anterior con un cliente" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tu', headingAccent: 'enmienda de impuestos', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -450,8 +450,8 @@ const steps = [
 
 const cards = [
   { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'office/fachada-las-vegas', alt: "Fachada de la oficina de Data's & Multiservices en Las Vegas" },
-  { title: 'Seguimiento de tu reembolso', body: 'Si tu reembolso no ha llegado, te ayudamos a rastrearlo con el IRS.', href: '/taxes/seguimiento-reembolso', imageKey: 'megamenu/taxes-negocio', alt: 'Documentos y formularios de impuestos sobre un escritorio' },
-  { title: 'Resolver una carta del IRS', body: 'Te explicamos qué dice tu carta y qué hacer.', href: '/irs/resolucion-cartas', imageKey: 'megamenu/ayuda-irs', alt: 'Carta del IRS sobre una mesa junto a una taza de café' },
+  { title: 'Seguimiento de tu reembolso', body: 'Si tu reembolso no ha llegado, te ayudamos a rastrearlo con el IRS.', href: '/taxes/seguimiento-reembolso', imageKey: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' },
+  { title: 'Resolver una carta del IRS', body: 'Te explicamos qué dice tu carta y qué hacer.', href: '/irs/resolucion-cartas', imageKey: 'megamenu/ayuda-irs', alt: 'Persona leyendo una carta con otros sobres sobre el mesón de una cocina' },
 ];
 
 const faqs = [
@@ -475,7 +475,7 @@ const service = { name: 'Seguimiento de reembolso de taxes', serviceType: 'Tax r
 const eyebrow = 'Seguimiento de reembolso';
 const heading = 'Seguimiento de tu Reembolso de Taxes';
 const headingAccent = 'que No Ha Llegado';
-const hero = { key: 'megamenu/ayuda-irs', alt: 'Carta del IRS sobre una mesa junto a una taza de café' };
+const hero = { key: 'megamenu/ayuda-irs', alt: 'Persona leyendo una carta con otros sobres sobre el mesón de una cocina' };
 
 const heroParagraphs = [
   'Esperar un reembolso que no llega genera mucha ansiedad, y la mayoría de las veces hay una razón concreta: el IRS lo está revisando, está retenido por una ley o ya se envió y se perdió en el camino. Te ayudamos a averiguar en qué punto está y qué hacer, sin darte vueltas.',
@@ -493,11 +493,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para el seguimiento de tu', headingAccent: 'reembolso', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices revisando el estatus de un reembolso con una clienta" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para el seguimiento de tu', headingAccent: 'reembolso', image: 'office/asesora-oficina', imageAlt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -586,8 +586,8 @@ const steps = [
 ];
 
 const cards = [
-  { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos personales y calculadora sobre un escritorio' },
-  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Documentos y formularios de impuestos sobre un escritorio' },
+  { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' },
+  { title: 'Enmiendas de impuestos', body: 'Si una declaración anterior tuvo un error, la corregimos.', href: '/taxes/enmiendas', imageKey: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' },
   { title: 'Verificación de identidad del IRS', body: 'Si el IRS te pidió confirmar tu identidad, te guiamos paso a paso.', href: '/irs/verificacion-identidad', imageKey: 'office/fachada-las-vegas', alt: "Fachada de la oficina de Data's & Multiservices en Las Vegas" },
 ];
 
@@ -612,7 +612,7 @@ const service = { name: 'Formularios 1099-NEC para contratistas', serviceType: '
 const eyebrow = 'Formularios 1099';
 const heading = 'Formularios 1099-NEC para Contratistas';
 const headingAccent = 'en Las Vegas';
-const hero = { key: 'megamenu/taxes-negocio', alt: 'Formularios 1099 y documentos contables sobre un escritorio' };
+const hero = { key: 'megamenu/taxes-negocio', alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' };
 
 const heroParagraphs = [
   'Si contratas a personas o empresas para trabajar para ti, el IRS te pide enviarles un formulario 1099-NEC, y entregarlo a tiempo. Si trabajas por contrato, tú recibes esos formularios y tienes que declarar ese ingreso. En los dos casos, saber cuál es cuál evita multas y dolores de cabeza.',
@@ -630,11 +630,11 @@ const features = [
 ];
 
 const sections = {
-  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tus', headingAccent: 'formularios 1099', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices revisando formularios 1099 con un cliente" },
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué elegirnos para tus', headingAccent: 'formularios 1099', image: 'office/asesor-oficina', imageAlt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" },
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
 };
 
 const groups = [
@@ -711,9 +711,9 @@ const steps = [
 ];
 
 const cards = [
-  { title: 'Taxes de negocio', body: 'Declaración para tu negocio o LLC, con atención aparte de tus impuestos personales.', href: '/taxes/declaracion-negocio', imageKey: 'megamenu/negocio', alt: 'Dueño de un pequeño negocio revisando documentos en su mostrador' },
-  { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos personales y calculadora sobre un escritorio' },
-  { title: 'Solicitar tu EIN', body: 'Te ayudamos a preparar tu solicitud de EIN para tu negocio o LLC.', href: '/itin-ein/solicitar-ein', imageKey: 'megamenu/itin-ein', alt: 'Documentos para la solicitud de un EIN sobre una mesa' },
+  { title: 'Taxes de negocio', body: 'Declaración para tu negocio o LLC, con atención aparte de tus impuestos personales.', href: '/taxes/declaracion-negocio', imageKey: 'megamenu/negocio', alt: 'Cliente pagando con tarjeta en el mostrador de una tienda pequeña' },
+  { title: 'Taxes personales', body: 'Para individuos y familias: W-2, contratistas 1099 o con ITIN.', href: '/taxes/declaracion-personal', imageKey: 'megamenu/taxes-personales', alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' },
+  { title: 'Solicitar tu EIN', body: 'Te ayudamos a preparar tu solicitud de EIN para tu negocio o LLC.', href: '/itin-ein/solicitar-ein', imageKey: 'megamenu/itin-ein', alt: 'Persona llenando un formulario junto a una libreta azul, unas llaves y una mochila vino' },
 ];
 
 const faqs = [
