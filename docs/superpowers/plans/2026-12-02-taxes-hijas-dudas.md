@@ -31,3 +31,9 @@ Formato: **página** · texto o decisión · por qué hay duda · propuesta.
 21. **Todas** · fotos de PhotoCards · con solo 5 fotos de megamenú + fachada, algunas tarjetas quedan con una foto que no coincide con el tema (p. ej. "declaracion-personal" con la fachada, "enmiendas" con `taxes-negocio`, "verificacion-identidad" con la fachada) · se evitó repetir foto dentro de cada página · el usuario puede pedir fotos nuevas o aceptar el reuso.
 22. **Todas** · "También en la tarde y los sábados" en el primer paso de varias páginas · viene del pilar `/taxes/`; el horario real es por temporada (ver `business-hours-seasonal`) y puede no cubrir todo el año · se usó la frase del pilar; si el horario cambia, revisar.
 23. **/taxes/extension** y **/taxes/seguimiento-reembolso** · FAQ y grupos explican tiempos y multas del IRS (5% por mes de atraso, intereses) sin cifras salvo "5 %" no incluido en la página · se evitó el porcentaje; si el cliente lo quiere, se puede agregar desde DECISIONES §2.9.
+
+## Encontradas en la revisión del código
+
+24. **/taxes/todos-los-estados** · intro "Tres conceptos" pero la lista tiene 4 ítems · error de conteo del copy · cambiar a "Cuatro conceptos" (o quitar el número).
+25. **/taxes/extension** · "evites multas e intereses innecesarios" · aun pagando a tiempo puede haber intereses sobre lo que quede por pagar; la frase promete de más · "evites la multa por declarar tarde" o "reduzcas multas e intereses".
+26. **Todas** · el `<ol>` de las pruebas se busca en todo el HTML (no solo en `<main>`) · podría pasar por un `<ol>` del navbar o footer · acotar a `mainOf(html)` en las pruebas.
