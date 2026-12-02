@@ -311,8 +311,9 @@ Todo centralizado en `src/config/site.ts`:
 - [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
 - [x] Rediseño de `/taxes/` y `/taxes/declaracion-personal` con el layout estilo Auna
 - [x] Las 6 hijas de Taxes hechas (2026-12-02): declaracion-negocio, todos-los-estados, extension, enmiendas, seguimiento-reembolso, formularios-1099
-- [ ] Resto del clúster ES: páginas de IRS e ITIN-EIN (Plan 2: `docs/superpowers/plans/`)
+- [x] Resto del clúster ES: páginas de IRS e ITIN-EIN, 11 páginas con pilares e hijas (2026-12-02; Plan 2: `docs/superpowers/plans/`)
 - [ ] Revisar dudas de copy de las hijas de Taxes: `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`
+- [ ] Revisar dudas de copy de IRS/ITIN: `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`

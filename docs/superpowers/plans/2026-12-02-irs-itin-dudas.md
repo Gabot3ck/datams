@@ -6,21 +6,22 @@ Copy en `docs/superpowers/copy/2026-12-02-irs-itin.md`.
 
 ## Cómo se resuelven
 
-**Preguntas al cliente** (a numerar en DECISIONES-NEGOCIO.md §7 desde la 40, o ya existentes):
+**Preguntas al cliente** (DECISIONES-NEGOCIO.md §7):
 - Duda 1 → pregunta 1 ya existente (cómo manejan hoy los documentos originales del ITIN)
 - Duda 2 → pregunta 5 ya existente (¿la primera consulta es gratis?)
-- Duda 3 → nueva: alcance real en deudas, acuerdos de pago y OIC (qué formularios llenan)
-- Duda 4 → nueva: a quién derivan cuando hace falta representación en cobranza o apelaciones
-- Duda 5 → nueva: auditorías (Formulario 2848, quién firma las declaraciones, qué pasa si el preparador ya no está)
-- Duda 6 → nueva: transcripciones (¿tienen acceso a e-Services o usan el Formulario 8821?)
-- Duda 7 → nueva: verificación de identidad (¿hay computadora en la oficina para que el cliente se verifique con ID.me? ¿ayudan con 14039 e IP PIN?)
-- Duda 8 → nueva: EIN (¿cobran? ¿lo piden en línea, y los casos sin SSN/ITIN por fax?)
-- Duda 9 → nueva: ITIN de dependientes y casos sin declaración (excepciones del W-7)
+- Duda 3 → pregunta 40 (alcance en deudas, acuerdos de pago y OIC)
+- Duda 4 → pregunta 41 (a quién derivan en cobranza y apelaciones)
+- Duda 5 → pregunta 42 (auditorías y Formulario 2848)
+- Duda 6 → pregunta 43 (transcripciones: e-Services o Formulario 8821)
+- Duda 7 → pregunta 44 (verificación de identidad: ID.me, 14039 e IP PIN)
+- Duda 8 → pregunta 45 (EIN: cobro y casos sin SSN ni ITIN)
+- Duda 9 → pregunta 46 (ITIN de dependientes y casos sin declaración)
 
 **Las resuelve el equipo (redacción, datos del IRS, técnica):**
 - Redacción: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
-- Datos del IRS que cambian cada año (sumar a DECISIONES §2.10): 21, 22, 23, 24, 25, 26, 27, 28, 29
-- Técnica y accesibilidad: 30, 31
+- Datos del IRS que cambian cada año (ya sumados a DECISIONES §2.10): 21, 22, 23, 24, 25, 26, 27, 28, 29
+- Técnica y accesibilidad: 30, 31, 32, 34 (verificar el encuadre de los heroes en 320, 768 y 1280 px)
+- De la revisión de código: 33 (meta de 119 caracteres, la decide el usuario) y 35 (ya aplicada)
 
 ## Preguntas al cliente
 

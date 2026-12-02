@@ -85,10 +85,11 @@ Cada decisión indica:
   2. Que la aprobación sea tan reciente que la lista todavía no la muestre.
   3. Que el acuerdo esté a nombre de otra entidad del cliente.
   - Si el cliente insiste en que son CAA, lo que cierra el tema es el **número de oficina o el acuerdo firmado con el IRS**.
-- **Consecuencia para la página de ITIN:** ⏳
+- **Consecuencia para la página de ITIN:** ✅ aplicada (2026-12-02) en `/itin-ein/solicitar-itin` y `/itin-ein/renovar-itin`; ⏳ falta la respuesta del cliente (pregunta 1)
   - **No usar** "no tienes que enviar tu pasaporte original", ni prometer que los documentos se devuelven el mismo día. Esas dos cosas solo las puede ofrecer un CAA.
   - **Lo seguro:** "te ayudamos a completar el formulario W-7 y a reunir tus documentos". Según las instrucciones del W-7, sin un agente autorizado los originales o copias certificadas se envían al IRS o se presentan en una oficina del IRS (Taxpayer Assistance Center).
   - El cliente debe confirmar cómo manejan hoy los documentos originales.
+  - ✅ **Regla aplicada:** las páginas dicen "te ayudamos a completar el W-7 y a reunir tus documentos" y, en la sección "Cómo se entregan los documentos al IRS", explican los dos caminos del IRS (enviarlos por correo, o llevarlos a una oficina del IRS) sin decir "pasaporte original", "mismo día" ni "CAA".
 
 ### 1.7 Enrolled Agents (EA): qué credencial publicamos
 - **Situación inicial:** el primer punto de "¿Por qué elegirnos?" decía "Agentes Enrolados certificados por el IRS: te representamos si algo sale mal".
@@ -198,11 +199,12 @@ El cliente pidió agregar dos ítems a la pestaña que entonces se llamaba "IRS 
 - **Reembolsos**: no cobrados, pendientes y atrasados.
 
 ### 2.2 Verificación de identidad → página nueva
-- **Decisión:** nuevo ítem **"Verificación de identidad del IRS"** con la página `/irs/verificacion-identidad`. ✅ en el menú · ⏳ la página se crea con el resto del clúster IRS.
+- **Decisión:** nuevo ítem **"Verificación de identidad del IRS"** con la página `/irs/verificacion-identidad`. ✅ en el menú · ✅ la página existe (2026-12-02).
 - **Por qué el nombre cambió:** "Resolución del IRS" repetía el nombre que tenía la pestaña ("IRS & Resolución Fiscal") y no le dice al visitante qué problema resuelve. "Verificación de identidad" es lo que la persona lee en su carta y lo que escribe en Google.
 - **Por qué una página propia:** es un problema muy común en la comunidad hispana (ITIN, declaraciones duplicadas, alguien que usó tu número). El IRS **retiene el reembolso** hasta que la persona se verifica. Ninguna página del sitio lo cubría, así que no le quita búsquedas a otra.
 - **Qué incluye la página:** cartas 5071C, 4883C y 5747C; ID.me; retención por verificación de ingresos; robo de identidad (formulario 14039 e IP PIN).
 - **Cuidado en el texto:** la verificación la hace la persona misma (en línea, por teléfono o en una oficina del IRS). El sitio dice "te guiamos paso a paso", nunca "verificamos por ti".
+  - ✅ **Aplicado (2026-12-02):** la página incluye las tres cartas, ID.me, el Formulario 14039 y el IP PIN. Responde "No" a "¿Pueden verificar mi identidad por mí?" y dice "te guiamos paso a paso". No da cifras de tiempo ni teléfonos del IRS (ver 2.10 y las dudas 7, 17 y 18 de `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`).
 
 ### 2.3 Reembolsos → un solo ítem, no tres
 - **Decisión:** "no cobrados", "pendientes" y "atrasados" quedan en **un solo ítem: "Seguimiento de reembolso"**. La descripción es *"Pendiente, atrasado o no cobrado: lo rastreamos con el IRS"*. ✅
@@ -287,6 +289,15 @@ Las páginas hijas de Taxes (2026-12-02) mencionan datos que el IRS puede cambia
 - **PATH Act:** el IRS no emite reembolsos con crédito por ingreso del trabajo (EITC) o crédito adicional por hijos (ACTC) antes de mediados de febrero.
 - **Plazo de 3 años** para reclamar un reembolso.
 - Las dudas de redacción de estas páginas están en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`.
+
+Las páginas de IRS e ITIN-EIN (2026-12-02) agregan estos datos, que se dejaron sin cifras o con la regla general. Revisarlos antes de cada temporada:
+- **Acuerdos de pago:** umbrales de deuda (10 mil, 50 mil y 100 mil dólares) y cargos de configuración según cómo se pida. No se pusieron cifras. Plazo del acuerdo a corto plazo: hasta 180 días, y aviso CP523 de intención de cancelar el acuerdo.
+- **Offer in Compromise:** tarifa de solicitud y pago inicial (20 % en la oferta de un solo pago). No se pusieron. Requisitos generales: estar al día con las declaraciones y los pagos del año.
+- **Plazos de las cartas:** CP2000 (por lo general unas semanas) y LT11 (por lo general 30 días). Manda la fecha impresa en la carta.
+- **Verificación de identidad:** tiempo de espera después de verificarte (el IRS ha publicado alrededor de 9 semanas). La página no promete plazo. Canal y proceso de ID.me, y canal de cada carta (5071C, 4883C, 5747C).
+- **ITIN:** 7 a 11 semanas para recibirlo, más en temporada alta. Calendario de ITIN vencidos por dígitos medios (verificar cuáles siguen vigentes en 2026 o quitar la mención). Si la renovación exige adjuntar la declaración.
+- **Transcripciones:** qué tan completos están los datos del año más reciente, tiempo de entrega por correo y tarifa de la copia (Formulario 4506). No se pusieron cifras.
+- Las dudas de redacción de estas páginas están en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`.
 
 ---
 
@@ -653,6 +664,13 @@ Las páginas hijas de Taxes (2026-12-02) mencionan datos que el IRS puede cambia
 | 37 | ¿Ayudan a llenar el Formulario 3911 (cuando se pierde el cheque de reembolso) y revisan junto al cliente el estatus del reembolso en las herramientas del IRS? Ver 2.10 | Si lo hacen: la página de seguimiento de reembolso queda como está. Si no: quitamos esos dos puntos |
 | 38 | ¿Tienen fotos propias (de la oficina, de la atención a clientes, de documentos) para las tarjetas de las páginas de servicios? Hoy se repiten pocas fotos y algunas no coinciden con el tema | Con fotos propias, las tarjetas muestran algo relacionado con cada servicio y se repiten menos |
 | 39 | En las páginas de Taxes decimos "también en la tarde y los sábados": ¿es verdad todo el año o solo en temporada de taxes? Ver 6.1 | Si no es todo el año: cambiamos la frase para que coincida con el horario de cada temporada |
+| 40 | Cuando una persona tiene una deuda con el IRS, o quiere un acuerdo de pago o una oferta para pagar menos (Offer in Compromise), ¿qué ayudan a llenar en la práctica? ¿Preparan el Formulario 9465 y el 433-F, y las solicitudes de oferta? ¿El cliente presenta la solicitud él mismo? (duda 3 de IRS/ITIN) Ver 1.3 | Si llenan los formularios y el cliente presenta: las páginas de deudas y acuerdos de pago quedan como están. Si no tocan la oferta: quitamos esa mención de la página de deudas |
+| 41 | Cuando alguien necesita que lo represente un profesional ante el IRS en cobranza (deudas, acuerdos de pago, ofertas) o en una apelación, ¿a quién lo derivan? ¿Tienen una persona de confianza (abogado de impuestos o Enrolled Agent) y quieren que lo digamos con nombre o en general? (duda 4 de IRS/ITIN) Ver 1.3 | Si hay una persona de confianza: se puede nombrar en las preguntas frecuentes de cartas, deudas y acuerdos de pago. Si no: queda el texto genérico "un abogado de impuestos o un Enrolled Agent" |
+| 42 | Si el IRS audita una declaración que ustedes prepararon: ¿cómo manejan el Formulario 2848 (poder para representar al cliente)? ¿Quién del equipo firma cada declaración y qué pasa si esa persona ya no trabaja ahí? ¿Cobran aparte por acompañar la auditoría? (duda 5 de IRS/ITIN) Ver 1.3 | Se ajusta la página de auditorías y su frase "te representamos ante el IRS en la auditoría de esa declaración". Si no pueden asegurar quién firma, se baja a "te ayudamos a prepararte" |
+| 43 | Para pedir la transcripción de impuestos de un cliente (el resumen de lo que el IRS tiene en su cuenta): ¿tienen acceso a las herramientas de preparadores del IRS (e-Services) o usan el Formulario 8821? ¿O el cliente la pide desde su propia cuenta del IRS (ID.me) con ustedes al lado? (duda 6 de IRS/ITIN) | Si tienen acceso o usan el 8821: la página puede decir que la piden por el cliente. Si no: queda "te ayudamos a pedirla" con el cliente presente |
+| 44 | Para la verificación de identidad del IRS: ¿hay una computadora o un teléfono en la oficina para que el cliente se verifique con ID.me (foto de su identificación y selfie) mientras lo acompañan? ¿Ayudan a llenar el Formulario 14039 (robo de identidad) y a entender el IP PIN? (duda 7 de IRS/ITIN) Ver 2.2 | Si lo hacen: la página queda como está. Si no: quitamos "te acompañamos en la oficina" y la ayuda con el 14039 |
+| 45 | Para el EIN (el número del negocio): ¿cobran por la solicitud y cuánto? ¿La piden en línea? ¿Atienden los casos de personas sin SSN ni ITIN, que se piden por fax o correo? (duda 8 de IRS/ITIN) | Si cobran: se confirma el texto "el servicio tiene precio" y se puede poner el precio. Si no atienden el caso sin SSN ni ITIN: se aclara en la página |
+| 46 | Para el ITIN: ¿atienden el ITIN de cónyuge y dependientes (que piden pruebas de residencia en EE. UU., como registros escolares o médicos)? ¿Y los casos de ITIN sin declaración (excepciones del W-7)? (duda 9 de IRS/ITIN) Ver 1.6 | Si no atienden esos casos: se quita "en algunos casos" de la página y se aclara el alcance. Si los atienden: se agrega la lista de pruebas |
 
 ---
 
@@ -704,3 +722,5 @@ Las páginas hijas de Taxes (2026-12-02) mencionan datos que el IRS puede cambia
 | 2026-12-01 | Rediseño de `/taxes/` con el nuevo estilo de páginas de servicio: el título deja de decir "Sin Sorpresas en el Precio" y pasa a "Taxes en Español en Las Vegas"; nuevo bloque público "Lo que no hacemos" (1.12) |
 | 2026-12-02 | Se publican las 6 páginas hijas de Taxes (declaración de negocio, todos los estados, extensión, enmiendas, seguimiento de reembolso y formularios 1099). Nueva lista de datos del IRS a actualizar cada año (2.10). Quedan pendientes la sección de años anteriores en declaración personal y las dudas de copy |
 | 2026-12-02 | Se agregan las preguntas 33 a 39 a la sección 7 con lo que hay que confirmar con el cliente sobre las páginas de Taxes: formularios 1099, 1120-S y 1065, LLC en Nevada, obligaciones de negocio en Nevada, estimación en la extensión, Formulario 3911, fotos propias y horario de tarde y sábados. La extensión de negocios (formulario 7004) sigue en la pregunta 12 |
+| 2026-12-02 | Se publican las 11 páginas del clúster IRS e ITIN-EIN: pilares `/irs/` y `/itin-ein/`, y las hijas resolución de cartas, verificación de identidad (2.2), auditorías, solución de deudas, acuerdos de pago, transcripciones, solicitar ITIN, renovar ITIN y solicitar EIN. Desaparecen los stubs de los pilares. La página de ITIN aplica la regla de 1.6 (sin "pasaporte original", "mismo día" ni "CAA"). Nueva lista de datos del IRS a actualizar cada año (2.10) |
+| 2026-12-02 | Se agregan las preguntas 40 a 46 a la sección 7 con lo que hay que confirmar con el cliente sobre IRS e ITIN-EIN: alcance en deudas y acuerdos de pago, a quién derivan en cobranza y apelaciones, auditorías y Formulario 2848, transcripciones, verificación de identidad, EIN, y ITIN de dependientes y sin declaración. Las dudas 1 y 2 de esa tanda siguen en las preguntas 1 y 5. Dudas en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` |
