@@ -291,7 +291,7 @@ Todo centralizado en `src/config/site.ts`:
 | `OG_IMAGE`         | Crear `/public/assets/og-image.webp` 1200×675    |
 | `GSC_VERIFICATION` | Código de Google Search Console                |
 | `BUSINESS.email`   | ✅ `help@datasmultiservices.com` (lo usan `/contacto`, `/politica-de-privacidad` y `/aviso-legal`) |
-| Formulario `/contacto` | Cloudflare Pages → Environment variables: `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (ver `.env.example`). Crear el widget de Turnstile y la cuenta de Resend con el dominio verificado |
+| Formulario `/contacto` | Cloudflare Pages → Environment variables: `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (ver `.env.example`). ✅ Cargadas en Producción (2026-12-01); falta Vista previa. Ver `docs/DEPLOY.md` |
 | Placeholders de contenido | Buscar `[PLACEHOLDER:` en `src/` — precios, PTIN/EFIN, política de citas, brokerage de Real Estate (NAC 645.610) |
 
 `robots.txt` lo genera `src/pages/robots.txt.ts` desde `SITE_URL` (no hay archivo en `public/`). Los tests usan `SITE_URL`, no un dominio escrito a mano.
@@ -299,7 +299,7 @@ Todo centralizado en `src/config/site.ts`:
 ## Pendientes
 
 > **⚠️ URGENTE antes de publicar (formulario de contacto y textos legales, 2026-11-29):**
-> - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (falta poner `CONTACT_TO` en Cloudflare Pages)
+> - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (`CONTACT_TO` cargado en Pages, Producción)
 > - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
 > - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
 > - [x] Claves de Cloudflare Turnstile y Resend: 5 variables en Pages (Producción), formulario probado en producción 2026-12-01. Falta el entorno Vista previa. Ver `docs/DEPLOY.md`
