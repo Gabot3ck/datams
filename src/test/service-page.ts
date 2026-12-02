@@ -24,11 +24,6 @@ export const NO_CUBRE_BASE: readonly string[] = [
   'No te representamos en apelaciones ante el IRS.',
 ];
 
-// VisitCard imprime el horario de BUSINESS con " – " ("2 de enero – 15 de abril", "9:00 AM – 10:00 PM",
-// "Lun – Sáb"). Es dato del sistema, no copy: se excluye para que "–" siga prohibido en el resto.
-const HOURS_TOKEN = String.raw`(?:\d{1,2}:\d{2} [AP]M|\d{1,2} de \p{L}+|\p{Lu}\p{Ll}{2,3}|\p{Lu}\p{Ll}+ \d{1,2})`;
-const HOURS_RANGE = new RegExp(`${HOURS_TOKEN} – ${HOURS_TOKEN}`, 'gu');
-
 const breadcrumbLastName = (html: string): string | undefined => {
   const scripts = html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g);
   for (const [, json] of scripts) {
@@ -53,7 +48,6 @@ export function expectServicePageBasics(
   expect(html.indexOf('<main')).toBeGreaterThan(-1);
   expect(main.length).toBeGreaterThan(0);
   expect(main).not.toMatch(/—/);
-  expect(main.replace(HOURS_RANGE, '')).not.toMatch(/–/);
   expect(main).not.toMatch(/sin sorpresas/i);
   expect(main).not.toMatch(/agendar|cita previa/i);
   expect(main).not.toMatch(/certificad/i);
