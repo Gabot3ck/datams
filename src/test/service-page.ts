@@ -54,7 +54,7 @@ export function expectServicePageBasics(
   expect(main).not.toMatch(/notari[oa]/i);
   expect(main).not.toMatch(/garantizamos/i);
   expect(main).not.toMatch(/negociamos/i);
-  expect(main).not.toMatch(/te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
+  expect(main).not.toMatch(/(?<!no )te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
   expect(main).toContain('Lo que no cubre');
   expect(main).toContain('No somos abogados');
 }
