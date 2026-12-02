@@ -17,6 +17,7 @@ export const ROUTES: RoutePair[] = [
   { es: '/taxes/declaracion-personal',  en: '/en/taxes/personal-tax-return',  enBuilt: false },
   { es: '/taxes/declaracion-negocio',   en: '/en/taxes/business-tax-return',  enBuilt: false },
   { es: '/taxes/todos-los-estados',     en: '/en/taxes/all-states',           enBuilt: false },
+  { es: '/taxes/extension',          en: '/en/taxes/tax-extension',        enBuilt: false },
   { es: '/taxes/enmiendas',             en: '/en/taxes/amended-returns',      enBuilt: false },
   { es: '/taxes/seguimiento-reembolso', en: '/en/taxes/refund-tracking',      enBuilt: false },
   { es: '/taxes/formularios-1099',      en: '/en/taxes/1099-forms',           enBuilt: false },

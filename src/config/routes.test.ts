@@ -15,6 +15,13 @@ describe('getAlternates', () => {
     expect(alt.es).toBe(`${SITE_URL}/taxes/enmiendas`);
   });
 
+  it('registra /taxes/extension con su gemela EN aún sin construir', () => {
+    const alt = getAlternates('/taxes/extension');
+    expect(alt.es).toBe(`${SITE_URL}/taxes/extension`);
+    expect(alt.en).toBeNull();
+    expect(ROUTES.some((r) => r.es === '/taxes/extension' && r.en === '/en/taxes/tax-extension')).toBe(true);
+  });
+
   it('desde la versión EN de la home resuelve la home ES', () => {
     const alt = getAlternates('/en');
     expect(alt.es).toBe(`${SITE_URL}/`);

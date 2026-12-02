@@ -9,6 +9,7 @@ const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/contacto'];
 export const KNOWN_PENDING = new Set([
   '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
   '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
+  '/taxes/extension', '/negocio/asesoria-impuestos-negocio',
   '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas',
   '/irs/acuerdos-pago', '/irs/transcripciones', '/irs/verificacion-identidad',
   '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',

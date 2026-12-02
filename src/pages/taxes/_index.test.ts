@@ -40,11 +40,11 @@ describe('/taxes/', () => {
     const html = await render();
     expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
   });
-  it('enlaza a las 6 hijas con slugs finales', async () => {
+  it('enlaza a las 7 hijas con slugs finales', async () => {
     const html = await render();
     for (const href of [
       '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
-      '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
+      '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
     ]) expect(html).toContain(`href="${href}"`);
   });
   it('no contiene los links obsoletos', async () => {
