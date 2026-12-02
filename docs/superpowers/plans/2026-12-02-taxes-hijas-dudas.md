@@ -34,6 +34,8 @@ Formato: **página** · texto o decisión · por qué hay duda · propuesta.
 
 ## Encontradas en la revisión del código
 
-24. **/taxes/todos-los-estados** · intro "Tres conceptos" pero la lista tiene 4 ítems · error de conteo del copy · cambiar a "Cuatro conceptos" (o quitar el número).
+24. **/taxes/todos-los-estados** (Resuelta en el código, 2026-12-02) · intro "Tres conceptos" pero la lista tiene 4 ítems · error de conteo del copy · cambiar a "Cuatro conceptos" (o quitar el número).
 25. **/taxes/extension** · "evites multas e intereses innecesarios" · aun pagando a tiempo puede haber intereses sobre lo que quede por pagar; la frase promete de más · "evites la multa por declarar tarde" o "reduzcas multas e intereses".
-26. **Todas** · el `<ol>` de las pruebas se busca en todo el HTML (no solo en `<main>`) · podría pasar por un `<ol>` del navbar o footer · acotar a `mainOf(html)` en las pruebas.
+26. **Todas** (Resuelta en el código, 2026-12-02) · el `<ol>` de las pruebas se busca en todo el HTML (no solo en `<main>`) · podría pasar por un `<ol>` del navbar o footer · acotar a `mainOf(html)` en las pruebas.
+27. **check-links** · `/negocio/asesoria-impuestos-negocio` está en `KNOWN_PENDING` pero no tiene efecto: `/negocio` no está en `GATE_PREFIXES` de `scripts/check-links.mjs`, así que ese enlace se clasifica como `warn` y nunca pasa por la degradación · propuesta: sumar `/negocio` a `GATE_PREFIXES` cuando se construya esa sección.
+28. **/taxes/declaracion-personal** y **home** (páginas aprobadas, no tocadas) · alts que no coinciden con la foto: en declaracion-personal, el hero y las tarjetas dicen "Carta del IRS sobre una mesa junto a una taza de café", "Documentos para la solicitud de ITIN sobre una mesa", "Documentos contables de un pequeño negocio sobre un escritorio" (la foto es un taller), el alt de la foto de asesora dice "con un cliente" y el de FAQ "respondiendo preguntas de un cliente" (es un retrato sobre fondo vino) · WCAG 1.1.1 · reescribir con lo que se ve, como en las 6 páginas nuevas.

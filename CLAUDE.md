@@ -112,6 +112,7 @@ src/
 ├── pages/
 │   ├── index.astro           # Home ES
 │   └── en/index.astro        # Home EN
+├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics, expectProcessSteps, NO_CUBRE_BASE
 ├── styles/global.css         # @theme tokens, fuentes, .container-custom, .title, .subtitle
 public/
 ├── assets/icons/             # flag_mexico.webp, flag_usa.webp
@@ -123,7 +124,6 @@ scripts/
 ├── build-megamenu-images.mjs # Imágenes del megamenú (sharp): <clave>.png → src/assets/images/megamenu/datamultiservices-<clave>.webp 960×1200
 └── check-links.mjs           # verificador de enlaces internos post-build (+ check-links.test.ts)
 vitest.config.ts              # tests con Vitest + Container API de Astro
-src/test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics, NO_CUBRE_BASE
 ```
 
 ## Componentes — notas críticas

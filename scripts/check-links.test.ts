@@ -30,4 +30,8 @@ describe('KNOWN_PENDING', () => {
     expect(classifyLink('/taxes/declaracion-negocio')).toBe('gate');
     expect(classifyLink('/contacto')).toBe('gate');
   });
+  it('cada entrada es un path absoluto y los de /irs siguen siendo "gate"', () => {
+    for (const path of KNOWN_PENDING) expect(path.startsWith('/')).toBe(true);
+    expect(classifyLink('/irs/auditorias')).toBe('gate');
+  });
 });
