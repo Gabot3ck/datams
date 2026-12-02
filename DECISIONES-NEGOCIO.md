@@ -214,8 +214,8 @@ El cliente pidió agregar dos ítems a la pestaña que entonces se llamaba "IRS 
 ### 2.4 Los dos sentidos de "no cobrados"
 | Caso | Dónde se explica | Estado |
 |---|---|---|
-| **Cheque perdido, dañado o sin cobrar** (formulario 3911) | Sección en la página de Seguimiento de reembolso | ⏳ |
-| **Reembolsos no reclamados**: años en que la persona no declaró y el IRS le debe dinero | Sección breve en Seguimiento, que lleva a "Declaraciones de años anteriores" dentro de Declaración de impuestos personales | ⏳ |
+| **Cheque perdido, dañado o sin cobrar** (formulario 3911) | Sección en la página de Seguimiento de reembolso | ✅ 2026-12-02 |
+| **Reembolsos no reclamados**: años en que la persona no declaró y el IRS le debe dinero | Sección breve en Seguimiento, que lleva a "Declaraciones de años anteriores" dentro de Declaración de impuestos personales | ✅ la sección en Seguimiento (2026-12-02) · ⏳ la sección `#anos-anteriores` en Declaración personal |
 
 - **Por qué así:** para cobrar un reembolso no reclamado hay que **presentar la declaración de ese año**, y ese es el servicio que se vende. Por eso el contenido principal vive en la página de declaración personal.
 - **Argumento de venta:** solo hay **3 años** para reclamar. Si el texto menciona años concretos, hay que actualizarlo cada año.
@@ -270,13 +270,23 @@ Ordenado de mayor a menor urgencia para el visitante:
 
 ### 2.9 "Extensión de taxes": evita la multa por declarar tarde, no por pagar tarde
 - **Pedido del cliente (2026-10-17):** agregar en Taxes Personales "Extensión de taxes", con la descripción "Para evitar multa".
-- **Decisión:** el ítem se llama **"Extensión de taxes"**, con la descripción **"Evita la multa por declarar tarde"** ("Tax extension", "Avoid the late-filing penalty" en inglés). URL: `/taxes/extension` (`/en/taxes/tax-extension`). Va en tercer lugar, después de "Declaraciones en todos los estados" y antes de "Enmiendas", siguiendo el orden en que la gente hace los trámites. La pestaña pasa de 4 a 5 ítems. ✅
+- **Decisión:** el ítem se llama **"Extensión de taxes"**, con la descripción **"Evita la multa por declarar tarde"** ("Tax extension", "Avoid the late-filing penalty" en inglés). URL: `/taxes/extension` (`/en/taxes/tax-extension`). Va en tercer lugar, después de "Declaraciones en todos los estados" y antes de "Enmiendas", siguiendo el orden en que la gente hace los trámites. La pestaña pasa de 4 a 5 ítems. ✅ Página `/taxes/extension` hecha el 2026-12-02. ✅
 - **Por qué no "Para evitar multa":** la extensión (formulario 4868) da más tiempo para **presentar** la declaración, no para **pagar**. Evita la multa por declarar tarde (5 % de lo adeudado por mes de atraso), pero **no** la multa por pagar tarde ni los intereses. Quien debe impuestos igual tiene que pagar antes del 15 de abril. "Para evitar multa" haría pensar que la extensión cubre todo, y esa persona después recibiría la multa por pago tardío.
 - **Para la página:**
   - Decir claro: "La extensión te da más tiempo para declarar, no para pagar".
   - Si la persona debe y no puede pagar, enlazar a "Acuerdos de pago con el IRS" (`/irs/acuerdos-pago`), con la redacción AFSP: "te ayudamos a preparar tu solicitud", sin prometer representación en cobranza (ver 1.7).
   - Solo personas (formulario 4868). La extensión de negocios (formulario 7004) no se incluye por ahora. ❓ Preguntar al cliente si también la ofrece.
 - **Keywords:** los datos de Ads no tienen búsquedas de "extensión de taxes". Va como grupo 11 tentativo (ver 5.2). ⏳
+
+### 2.10 Datos del IRS que hay que actualizar cada año
+Las páginas hijas de Taxes (2026-12-02) mencionan datos que el IRS puede cambiar. Revisarlos antes de cada temporada:
+- **Fechas límite:** declaración personal en abril; negocios (S-Corp y sociedades) el 15 de marzo; fin de la extensión a mediados de octubre. Si la fecha cae en fin de semana, se corre al siguiente día hábil.
+- **31 de enero:** fecha para entregar el formulario 1099-NEC a los contratistas.
+- **Enmiendas:** el IRS tarda unas 16 semanas en procesarlas, y a veces más.
+- **Reembolsos:** menos de 21 días con e-file y unas 6 semanas o más en papel (son tiempos generales, no una promesa).
+- **PATH Act:** el IRS no emite reembolsos con crédito por ingreso del trabajo (EITC) o crédito adicional por hijos (ACTC) antes de mediados de febrero.
+- **Plazo de 3 años** para reclamar un reembolso.
+- Las dudas de redacción de estas páginas están en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`.
 
 ---
 
@@ -685,3 +695,4 @@ Ordenado de mayor a menor urgencia para el visitante:
 | 2026-11-28 | Nueva página `/contacto` con formulario (diseño de Scanavini, colores de esta web): 9 asuntos, teléfono +1/+52, mapa de Google y horario. Envío por función de Cloudflare + Turnstile + Resend. Nueva `/politica-de-privacidad` (NRS 603A) enlazada desde el formulario y el pie de página (1.11) |
 | 2026-12-01 | Dominio del sitio: **datasmultiservices.com**, sin "www" (quien escriba www. llega igual: Cloudflare lo redirige). Correo del negocio: **help@datasmultiservices.com**, que aparece en Contacto, la Política de Privacidad y el Aviso Legal (pregunta 30, 1.11) |
 | 2026-12-01 | Rediseño de `/taxes/` con el nuevo estilo de páginas de servicio: el título deja de decir "Sin Sorpresas en el Precio" y pasa a "Taxes en Español en Las Vegas"; nuevo bloque público "Lo que no hacemos" (1.12) |
+| 2026-12-02 | Se publican las 6 páginas hijas de Taxes (declaración de negocio, todos los estados, extensión, enmiendas, seguimiento de reembolso y formularios 1099). Nueva lista de datos del IRS a actualizar cada año (2.10). Quedan pendientes la sección de años anteriores en declaración personal y las dudas de copy |
