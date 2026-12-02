@@ -22,6 +22,12 @@ describe('/irs/transcripciones', () => {
     expect(main).toMatch(/Wage (&|&amp;) Income/);
     expect(main).toContain('Verification of Non-filing');
   });
+  it('dice que la de ingresos reportados cubre más años y que por teléfono solo se piden dos tipos', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('suele cubrir más años');
+    expect(main).not.toContain('cubren menos años');
+    expect(main).toContain('solo se piden así las de cuenta y de declaración');
+  });
   it('enlaza a declaración personal, enmiendas, auditorías y cartas', async () => {
     const html = await render();
     for (const href of ['/taxes/declaracion-personal', '/taxes/enmiendas', '/irs/auditorias', '/irs/resolucion-cartas'])

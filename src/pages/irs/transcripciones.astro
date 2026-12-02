@@ -42,7 +42,7 @@ const groups: IncludesGroup[] = [
     id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
     items: [
       { text: 'Te ayudamos a elegir la transcripción que necesitas y los años que hay que pedir' },
-      { text: 'Te ayudamos a pedirla: en línea con tu cuenta del IRS, por correo o por teléfono' },
+      { text: 'Te ayudamos a pedirla: en línea con tu cuenta del IRS, por correo y, en algunos tipos, por teléfono' },
       { text: 'Explicación de qué dice tu transcripción, en español' },
       { text: 'Revisión de que los datos coincidan con tu declaración y tus documentos' },
       { text: 'Cuando falta un W-2 o un 1099, usamos la transcripción de ingresos reportados para completar tu declaración', href: '/taxes/declaracion-personal', description: 'Con esos datos preparamos tu declaración, incluso de años anteriores.' },
@@ -85,7 +85,7 @@ const groups: IncludesGroup[] = [
     items: [
       { text: 'En línea: con una cuenta en irs.gov, que se verifica con ID.me (una foto de tu identificación y de tu cara). Suele ser lo más rápido' },
       { text: 'Por correo: con el Formulario 4506-T. Tarda más, y se usa cuando no puedes verificarte en línea' },
-      { text: 'Por teléfono: pides que te la envíen por correo, y llega a tu dirección en el archivo del IRS' },
+      { text: 'Por teléfono: solo se piden así las de cuenta y de declaración, y te las envían por correo a tu dirección en el archivo del IRS. Las demás se piden en línea o con el Formulario 4506-T' },
       { text: 'Los datos del año más reciente pueden tardar en estar completos. Si es para un trámite con fecha, pídela con tiempo' },
       { text: 'Una transcripción no es lo mismo que una copia completa de tu declaración: esa se pide con el Formulario 4506, tarda más y puede tener costo' },
     ],
@@ -106,7 +106,7 @@ const groups: IncludesGroup[] = [
 const steps = [
   { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
   { title: 'Cuéntanos para qué la necesitas', body: 'Préstamo, inmigración, ayuda financiera u otro trámite. Con eso te decimos qué transcripción pedir y de qué años.' },
-  { title: 'La pedimos contigo', body: 'Te ayudamos a pedirla en línea, por correo o por teléfono, según lo que te convenga.' },
+  { title: 'La pedimos contigo', body: 'Te ayudamos a pedirla en línea, por correo o, en algunos tipos, por teléfono, según lo que te convenga.' },
   { title: 'Te explicamos qué dice', body: 'Cuando llega, la revisamos contigo, en español, y te decimos qué hacer con ella.' },
 ];
 
@@ -120,8 +120,8 @@ const faqs = [
   { q: '¿Cuál es la diferencia entre una transcripción y una copia de mi declaración?', a: 'La transcripción es un resumen de los datos que el IRS tiene. Es gratuita y se puede pedir en línea. La copia es la declaración completa tal como la presentaste, se pide con el Formulario 4506, tarda más y puede tener costo. Para un préstamo o un trámite casi siempre alcanza con la transcripción.' },
   { q: '¿Qué transcripción me pide el banco para un préstamo?', a: 'Por lo general, la Return Transcript (de declaración), de los años que te pidan. A veces piden también la de ingresos reportados. Pregúntale al banco cuál y de qué años, y te ayudamos a pedirla.' },
   { q: '¿Para qué sirve la carta de no declaración?', a: 'Es una carta del IRS que dice que no tiene una declaración tuya de ese año. Se pide en algunos casos para ayuda financiera, programas de vivienda u otros trámites que exigen demostrar que no declaraste.' },
-  { q: '¿Cómo la pido si no puedo crear la cuenta del IRS en línea?', a: 'Puedes pedirla por correo con el Formulario 4506-T o por teléfono, y te llega a tu dirección en el archivo del IRS, así que revisa que esté al día. Tarda más que en línea, y por eso conviene pedirla con tiempo.' },
-  { q: '¿Las transcripciones tienen todos los años?', a: 'Dependen del tipo. Las de cuenta y de declaración están disponibles por varios años, y las de ingresos reportados cubren menos años. Te decimos qué años sí puedes pedir según el trámite que tengas.' },
+  { q: '¿Cómo la pido si no puedo crear la cuenta del IRS en línea?', a: 'Puedes pedirla por correo con el Formulario 4506-T, o por teléfono si es la de cuenta o la de declaración (las demás se piden en línea o con el Formulario 4506-T). Te llega a tu dirección en el archivo del IRS, así que revisa que esté al día. Tarda más que en línea, y por eso conviene pedirla con tiempo.' },
+  { q: '¿Las transcripciones tienen todos los años?', a: 'Dependen del tipo. Las de cuenta y de declaración están disponibles por varios años. La de ingresos reportados suele cubrir más años que la de declaración, aunque los datos del año más reciente tardan en aparecer. Te decimos qué años sí puedes pedir según el trámite que tengas.' },
 ];
 ---
 
