@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
+import { expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
 import Page from './declaracion-personal.astro';
 
 const render = () => renderPage(Page, '/taxes/declaracion-personal');
@@ -14,7 +14,7 @@ describe('/taxes/declaracion-personal', () => {
   it('incluye checklist de documentos y pasos del proceso', async () => {
     const html = await render();
     expect(html).toContain('Formularios W-2 de cada trabajo');
-    expect(html).toMatch(/<ol/); // ProcessSteps
+    expectProcessSteps(html, ['Ven a la oficina', 'Trae tus documentos', 'Preparamos y revisamos contigo', 'Te damos tu comprobante']);
   });
   it('interlinking a hermanas y pilar', async () => {
     const html = await render();

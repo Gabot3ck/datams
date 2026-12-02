@@ -13,8 +13,21 @@ export const renderPage = async (page: AstroComponentFactory, path: string): Pro
     request: new Request('http://example.com' + path),
   });
 
-export const mainOf = (html: string): string =>
-  html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+export const mainOf = (html: string): string => {
+  const start = html.indexOf('<main');
+  const end = html.indexOf('</main>');
+  if (start === -1 || end === -1) throw new Error('El HTML renderizado no tiene <main>…</main>');
+  return html.slice(start, end);
+};
+
+const decodeEntities = (s: string): string =>
+  s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+
+/** Cada título de paso debe aparecer dentro de <main> (el breadcrumb ya usa un <ol>, por eso no se prueba <ol>). */
+export function expectProcessSteps(html: string, titles: string[]): void {
+  const main = decodeEntities(mainOf(html));
+  for (const t of titles) expect(main).toContain(t);
+}
 
 /** Textos literales del grupo "Lo que no cubre" (§1.12) que exige cada página nueva. */
 export const NO_CUBRE_BASE: readonly string[] = [
@@ -38,7 +51,8 @@ export function expectServicePageBasics(
   opts: { h1: string; pillarHref: string },
 ): void {
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
-  expect(html).toContain(opts.h1);
+  const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
+  expect(decodeEntities(h1.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim()).toBe(opts.h1);
   expect(html).toContain('"@type":"Service"');
   expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
   expect(html).toContain(`href="${opts.pillarHref}"`);

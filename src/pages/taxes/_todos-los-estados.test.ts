@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
+import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
 import Page from './todos-los-estados.astro';
 
 const render = () => renderPage(Page, '/taxes/todos-los-estados');
@@ -15,7 +15,7 @@ describe('/taxes/todos-los-estados', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expect(html).toMatch(/<ol/);
+    expectProcessSteps(html, ['Ven a la oficina', 'Cuéntanos dónde viviste y trabajaste', 'Preparamos y revisamos contigo', 'Te damos tu comprobante']);
   });
   it('explica part-year y Nevada', async () => {
     const main = mainOf(await render());

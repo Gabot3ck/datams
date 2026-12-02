@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
+import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
 import Page from './seguimiento-reembolso.astro';
 
 const render = () => renderPage(Page, '/taxes/seguimiento-reembolso');
@@ -15,7 +15,7 @@ describe('/taxes/seguimiento-reembolso', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expect(html).toMatch(/<ol/);
+    expectProcessSteps(html, ['Ven a la oficina', 'Cuéntanos qué pasó', 'Revisamos el estatus contigo', 'Te decimos el siguiente paso']);
   });
   it('menciona el Formulario 3911 y Where\'s My Refund', async () => {
     const main = mainOf(await render());

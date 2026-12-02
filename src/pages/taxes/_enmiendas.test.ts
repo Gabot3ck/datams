@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
+import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
 import Page from './enmiendas.astro';
 
 const render = () => renderPage(Page, '/taxes/enmiendas');
@@ -15,7 +15,7 @@ describe('/taxes/enmiendas', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expect(html).toMatch(/<ol/);
+    expectProcessSteps(html, ['Ven a la oficina', 'Trae la declaración que quieres corregir', 'Preparamos y revisamos contigo', 'La enviamos y te decimos qué esperar']);
   });
   it('menciona el 1040-X y el plazo de 3 años', async () => {
     const main = mainOf(await render());

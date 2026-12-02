@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
+import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
 import Page from './extension.astro';
 
 const render = () => renderPage(Page, '/taxes/extension');
@@ -15,7 +15,7 @@ describe('/taxes/extension', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expect(html).toMatch(/<ol/);
+    expectProcessSteps(html, ['Ven a la oficina', 'Trae lo que tengas', 'Presentamos tu extensión', 'Declaramos cuando estés listo']);
   });
   it('menciona el Formulario 4868 y aclara que no da más tiempo para pagar', async () => {
     const main = mainOf(await render());
