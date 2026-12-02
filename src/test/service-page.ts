@@ -48,7 +48,7 @@ const breadcrumbLastName = (html: string): string | undefined => {
 
 export function expectServicePageBasics(
   html: string,
-  opts: { h1: string; pillarHref: string },
+  opts: { h1: string; pillarHref: string; noCubreTitle?: string },
 ): void {
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
@@ -69,6 +69,6 @@ export function expectServicePageBasics(
   expect(main).not.toMatch(/garantizamos/i);
   expect(main).not.toMatch(/negociamos/i);
   expect(main).not.toMatch(/(?<!no )te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
-  expect(main).toContain('Lo que no cubre');
+  expect(main).toContain(opts.noCubreTitle ?? 'Lo que no cubre');
   expect(main).toContain('No somos abogados');
 }
