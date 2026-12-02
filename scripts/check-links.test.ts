@@ -26,13 +26,6 @@ describe('classifyLink', () => {
 });
 
 describe('KNOWN_PENDING', () => {
-  it('contiene las hijas de taxes que Plan 2 aún no construye', () => {
-    for (const path of [
-      '/taxes/formularios-1099',
-    ]) {
-      expect(KNOWN_PENDING.has(path)).toBe(true);
-    }
-  });
   it('classifyLink sigue devolviendo "gate" para esos paths (la degradación ocurre en main)', () => {
     expect(classifyLink('/taxes/declaracion-negocio')).toBe('gate');
     expect(classifyLink('/contacto')).toBe('gate');
