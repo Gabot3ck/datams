@@ -8,7 +8,7 @@ const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/contacto'];
 
 export const KNOWN_PENDING = new Set([
   '/negocio/asesoria-impuestos-negocio',
-  '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
+  '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
 ]); // Plan 2 / Tasks 17-18 los construyen; se van quitando a medida
 const ASSET_EXT = /\.(css|js|mjs|svg|ico|png|jpg|jpeg|gif|webp|avif|woff|woff2|xml|txt|json|pdf)$/i;
 
