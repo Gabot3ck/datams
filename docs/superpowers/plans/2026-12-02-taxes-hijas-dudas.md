@@ -3,6 +3,23 @@
 Se revisan con el usuario después de aplicar el código y se corrigen antes de pasar a las siguientes páginas.
 Formato: **página** · texto o decisión · por qué hay duda · propuesta.
 
+## Cómo se resuelven
+
+**Preguntas al cliente** (DECISIONES-NEGOCIO.md §7):
+- Duda 3 → pregunta 12 (formulario 7004)
+- Duda 5 → pregunta 33 (1099-NEC, 1120-S y 1065)
+- Duda 6 → pregunta 34 (crear LLC en Nevada)
+- Duda 8 → pregunta 35 (obligaciones de negocio en Nevada)
+- Duda 12 → pregunta 36 (estimación en la extensión)
+- Duda 19 → pregunta 37 (Formulario 3911 y estatus del reembolso)
+- Duda 21 → pregunta 38 (fotos propias)
+- Duda 22 → pregunta 39 (horario de tarde y sábados)
+
+**Las resuelve el equipo (redacción, datos del IRS, técnica):**
+- Redacción: 1, 2, 9, 10, 13, 16, 20, 25, 29
+- Datos del IRS que cambian cada año: 4, 7, 11, 14, 15, 17, 18, 23
+- Técnica y accesibilidad: 27, 28 (24 y 26 ya resueltas en el código)
+
 ## Ya conocidas al escribir el plan
 
 1. **/taxes/declaracion-personal** · bloque "Lo que no cubre" · su redacción difiere de la aprobada en DECISIONES-NEGOCIO §1.12 (la del pilar `/taxes/`) y junta cobranza y apelaciones en un punto · unificar con los 4 textos de §1.12.
