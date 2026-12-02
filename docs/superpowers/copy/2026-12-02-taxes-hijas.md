@@ -37,7 +37,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
@@ -153,7 +153,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
@@ -270,7 +270,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
@@ -382,7 +382,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
@@ -497,7 +497,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
@@ -634,7 +634,7 @@ const sections = {
   includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que incluye', headingAccent: 'este servicio' },
   steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
   cards: { eyebrow: 'Servicios relacionados', heading: 'También te puede', headingAccent: 'interesar' },
-  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: 'Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino' },
+  faq: { kicker: 'Resolvemos tus dudas', image: 'faq/preguntas-frecuentes-las-vegas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
 };
 
 const groups = [
