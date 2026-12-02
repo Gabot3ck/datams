@@ -31,8 +31,8 @@ describe('/irs/auditorias', () => {
     expect(main).not.toMatch(/negociamos|te la resolvemos|certificad/i);
   });
   it('enlaza a cartas, transcripciones y taxes personales', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/irs/resolucion-cartas', '/irs/transcripciones', '/taxes/declaracion-personal'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

@@ -26,7 +26,7 @@ describe('/irs/verificacion-identidad', () => {
     expect(main).not.toMatch(/verificamos (por ti|tu identidad)/i);
   });
   it('enlaza a cartas y a seguimiento de reembolso', async () => {
-    const html = await render();
-    for (const href of ['/irs/resolucion-cartas', '/taxes/seguimiento-reembolso']) expect(html).toContain(`href="${href}"`);
+    const main = mainOf(await render());
+    for (const href of ['/irs/resolucion-cartas', '/taxes/seguimiento-reembolso']) expect(main).toContain(`href="${href}"`);
   });
 });

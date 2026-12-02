@@ -28,8 +28,8 @@ describe('/itin-ein/solicitar-itin', () => {
     expect(main).not.toMatch(/te garantizamos tu ITIN/i);
   });
   it('enlaza a declaración personal, renovar ITIN y solicitar EIN', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/taxes/declaracion-personal', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

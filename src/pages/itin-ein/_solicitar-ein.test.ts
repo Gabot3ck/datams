@@ -26,8 +26,8 @@ describe('/itin-ein/solicitar-ein', () => {
     expect(main).not.toMatch(/certificad|te garantizamos/i);
   });
   it('enlaza a taxes de negocio, 1099 y solicitar ITIN', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/taxes/declaracion-negocio', '/taxes/formularios-1099', '/itin-ein/solicitar-itin'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

@@ -26,8 +26,8 @@ describe('/irs/resolucion-cartas', () => {
     expect(main).not.toMatch(/te la resolvemos|negociamos|te representamos en (?!cobranza|apelaciones)/i);
   });
   it('enlaza a verificación de identidad, deudas, auditorías y reembolso', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/irs/verificacion-identidad', '/irs/solucion-deudas', '/irs/auditorias', '/taxes/seguimiento-reembolso'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

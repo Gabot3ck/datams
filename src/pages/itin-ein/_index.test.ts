@@ -30,6 +30,6 @@ describe('/itin-ein/', () => {
   });
   it('no usa lenguaje de CAA', async () => {
     const main = mainOf(await render());
-    expect(main).not.toMatch(/pasaporte original|mismo día|Acceptance Agent|CAA/i);
+    expect(main).not.toMatch(/pasaporte original|mismo día|Acceptance Agent|\bCAA\b/i);
   });
 });

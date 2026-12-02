@@ -24,10 +24,10 @@ describe('/irs/', () => {
     expect(html).toContain('"@type":"ItemList"');
   });
   it('enlaza a las 6 hijas IRS y al seguimiento de reembolso', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of [
       '/irs/resolucion-cartas', '/irs/verificacion-identidad', '/irs/auditorias',
       '/irs/solucion-deudas', '/irs/acuerdos-pago', '/irs/transcripciones', '/taxes/seguimiento-reembolso',
-    ]) expect(html).toContain(`href="${href}"`);
+    ]) expect(main).toContain(`href="${href}"`);
   });
 });

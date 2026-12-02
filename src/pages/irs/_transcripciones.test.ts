@@ -29,8 +29,8 @@ describe('/irs/transcripciones', () => {
     expect(main).toContain('solo se piden así las de cuenta y de declaración');
   });
   it('enlaza a declaración personal, enmiendas, auditorías y cartas', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/taxes/declaracion-personal', '/taxes/enmiendas', '/irs/auditorias', '/irs/resolucion-cartas'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

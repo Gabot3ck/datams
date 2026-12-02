@@ -30,8 +30,8 @@ describe('/irs/solucion-deudas', () => {
     expect(main).not.toMatch(/reducimos tu deuda|pennies on the dollar|hablamos con el IRS por ti|negociamos/i);
   });
   it('enlaza a acuerdos de pago, cartas y taxes personales', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/irs/acuerdos-pago', '/irs/resolucion-cartas', '/taxes/declaracion-personal'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });

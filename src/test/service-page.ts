@@ -3,6 +3,7 @@ import { loadRenderers } from 'astro:container';
 import { getContainerRenderer } from '@astrojs/react';
 import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
 import { expect } from 'vitest';
+import { SITE_URL } from '@config/site';
 
 // Página de servicio → ServiceLayout → BaseLayout → Navbar → MegaMenu (React client:load).
 // El Container necesita el renderer de React registrado o lanza NoMatchingRenderer.
@@ -37,14 +38,18 @@ export const NO_CUBRE_BASE: readonly string[] = [
   'No te representamos en apelaciones ante el IRS.',
 ];
 
-const breadcrumbLastName = (html: string): string | undefined => {
+type Crumb = { name: string; item?: string };
+
+const breadcrumbItems = (html: string): Crumb[] => {
   const scripts = html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g);
   for (const [, json] of scripts) {
     const data = JSON.parse(json);
-    if (data['@type'] === 'BreadcrumbList') return data.itemListElement.at(-1)?.name;
+    if (data['@type'] === 'BreadcrumbList') return data.itemListElement;
   }
-  return undefined;
+  return [];
 };
+
+const noTrailingSlash = (u: string): string => u.replace(/\/$/, '');
 
 export function expectServicePageBasics(
   html: string,
@@ -55,8 +60,13 @@ export function expectServicePageBasics(
   expect(decodeEntities(h1.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim()).toBe(opts.h1);
   expect(html).toContain('"@type":"Service"');
   expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
-  expect(html).toContain(`href="${opts.pillarHref}"`);
-  expect(breadcrumbLastName(html)).toBe(opts.h1);
+  // El pilar se prueba por la BreadcrumbList (el Navbar también enlaza a los pilares).
+  // En los pilares el penúltimo crumb es el propio pilar, así que no se prueba posición.
+  const crumbs = breadcrumbItems(html);
+  expect(crumbs.map((c) => noTrailingSlash(c.item ?? ''))).toContain(
+    noTrailingSlash(SITE_URL + opts.pillarHref),
+  );
+  expect(crumbs.at(-1)?.name).toBe(opts.h1);
 
   const main = mainOf(html);
   expect(html.indexOf('<main')).toBeGreaterThan(-1);

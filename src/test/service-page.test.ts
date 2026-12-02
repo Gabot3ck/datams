@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { SITE_URL } from '@config/site';
 import { expectServicePageBasics } from './service-page';
 
 const ld = (data: object): string =>
@@ -10,7 +11,7 @@ const pillarHref = '/irs/';
 const buildHtml = (exclusionTitle: string): string =>
   `<html><head>${ld({ '@type': 'Service', name: h1 })}${ld({ '@type': 'FAQPage' })}${ld({
     '@type': 'BreadcrumbList',
-    itemListElement: [{ name: h1 }],
+    itemListElement: [{ name: 'Inicio', item: SITE_URL + '/' }, { name: h1, item: SITE_URL + pillarHref }],
   })}</head><body><main><h1>${h1}</h1><a href="${pillarHref}">Pilar</a><h2>${exclusionTitle}</h2><p>No somos abogados.</p></main></body></html>`;
 
 describe('expectServicePageBasics: título del bloque de exclusiones', () => {
@@ -23,6 +24,6 @@ describe('expectServicePageBasics: título del bloque de exclusiones', () => {
   });
 
   it('por defecto exige "Lo que no cubre"', () => {
-    expect(() => expectServicePageBasics(html, { h1, pillarHref })).toThrow();
+    expect(() => expectServicePageBasics(html, { h1, pillarHref })).toThrow(/Lo que no cubre/);
   });
 });

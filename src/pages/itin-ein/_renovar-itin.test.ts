@@ -28,8 +28,8 @@ describe('/itin-ein/renovar-itin', () => {
     expect(main).not.toMatch(/te garantizamos tu ITIN/i);
   });
   it('enlaza a solicitar ITIN, declaración personal y seguimiento de reembolso', async () => {
-    const html = await render();
+    const main = mainOf(await render());
     for (const href of ['/itin-ein/solicitar-itin', '/taxes/declaracion-personal', '/taxes/seguimiento-reembolso'])
-      expect(html).toContain(`href="${href}"`);
+      expect(main).toContain(`href="${href}"`);
   });
 });
