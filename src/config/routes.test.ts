@@ -4,8 +4,8 @@ import { SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
-    const alt = getAlternates('/taxes/declaracion-personal');
-    expect(alt.es).toBe(`${SITE_URL}/taxes/declaracion-personal`);
+    const alt = getAlternates('/irs/auditorias');
+    expect(alt.es).toBe(`${SITE_URL}/irs/auditorias`);
     expect(alt.en).toBeNull();
     expect(alt.xDefault).toBe(alt.es);
   });
@@ -15,10 +15,10 @@ describe('getAlternates', () => {
     expect(alt.es).toBe(`${SITE_URL}/taxes/enmiendas`);
   });
 
-  it('registra /taxes/extension con su gemela EN aún sin construir', () => {
+  it('registra /taxes/extension con su gemela EN (slug traducido)', () => {
     const alt = getAlternates('/taxes/extension');
     expect(alt.es).toBe(`${SITE_URL}/taxes/extension`);
-    expect(alt.en).toBeNull();
+    expect(alt.en).toBe(`${SITE_URL}/en/taxes/tax-extension`);
     expect(ROUTES.some((r) => r.es === '/taxes/extension' && r.en === '/en/taxes/tax-extension')).toBe(true);
   });
 
@@ -48,7 +48,11 @@ describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
   });
-  it('solo la home y Nosotros tienen enBuilt=true', () => {
-    expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual(['/', '/nosotros']);
+  it('enBuilt=true solo en la home, Nosotros y el clúster Taxes', () => {
+    expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
+      '/', '/nosotros',
+      '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
+      '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
+    ]);
   });
 });
