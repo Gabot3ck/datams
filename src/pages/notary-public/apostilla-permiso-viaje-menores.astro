@@ -1,0 +1,181 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+
+const title = "Apostilla de Permiso de Viaje de Menores | Las Vegas";
+
+const description =
+  "Te ayudamos a tramitar la apostilla del permiso de viaje de tu hijo, para países del Convenio de La Haya, en español. Verifica si tu viaje la pide.";
+
+const heroParagraphs = [
+  'A veces un consulado, una aerolínea o una autoridad piden que el permiso de viaje de un menor esté apostillado. No siempre es así: depende del país y de quién viaja con el menor. Antes de pagar este trámite, verifica si tu viaje lo pide.',
+  'Primero el permiso se firma ante notary public de Nevada. Después, la Secretaría de Estado de Nevada apostilla esa firma. Nosotros te ayudamos a tramitarla, en español.',
+];
+
+const featuresIntro = 'Revisa primero si realmente la piden. Si la piden, te ayudamos a hacerlo bien y a tiempo para tu viaje.';
+const features = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es la apostilla, quién la emite y en qué orden se hace.' },
+  { icon: 'support', title: 'Te ayudamos a tramitarla', body: 'Revisamos contigo que el permiso esté listo para apostillar y qué falta para el trámite.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Quien hace el trámite viene con una ID vigente con foto.' },
+  { icon: 'price', title: 'Precio claro antes de empezar', body: 'Te decimos cuánto cuesta nuestro servicio antes de empezar. La apostilla tiene un costo que fija la oficina.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si el viaje está cerca, llámanos antes de venir.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con el permiso y tu identificación. Te decimos cómo llegar.' },
+];
+
+const groups = [
+  {
+    id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
+    items: [
+      { text: 'Explicación de qué es una apostilla y quién la emite' },
+      { text: 'Revisión del permiso: que esté completo y firmado ante notary public de Nevada' },
+      { text: 'Te ayudamos a tramitar la apostilla ante la Secretaría de Estado de Nevada' },
+      { text: 'Orientación sobre el país de destino: si es del Convenio de La Haya o no' },
+      { text: 'Permiso de salida para menores', href: '/notary-public/permiso-salida-menores', description: 'Si todavía no tienes el permiso, aquí te explicamos cómo lo hacemos y lo firmas.' },
+      { text: 'Apostilla de carta poder', href: '/notary-public/apostilla-carta-poder', description: 'Si también necesitas apostillar una carta poder.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Qué necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'El permiso de viaje original, ya firmado ante notary public de Nevada' },
+      { text: 'Si todavía no lo firmas: tu identificación y los datos del viaje, y lo firmas con nosotros primero' },
+      { text: 'Una identificación vigente con foto de quien hace el trámite' },
+      { text: 'El país de destino y quién pidió la apostilla (consulado, aerolínea o autoridad)' },
+      { text: 'Lo que te pidieron, por escrito, si te dieron instrucciones' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Familias a las que un consulado, una aerolínea o una autoridad les pidió el permiso apostillado' },
+      { text: 'Quienes ya tienen el permiso firmado ante notary public de Nevada' },
+      { text: 'Quienes todavía no lo firman y quieren hacerlo con nosotros antes de apostillar' },
+      { text: 'No necesitas traer fotos del menor' },
+    ],
+  },
+  {
+    id: 'cuando', nav: 'Cuándo la piden', title: 'Cuándo la piden y cuándo no',
+    items: [
+      { text: 'La apostilla no siempre es obligatoria: depende del país, del consulado y de la aerolínea' },
+      { text: 'Verifícalo antes de pagar este trámite, y por escrito si puedes' },
+      { text: 'Si tu viaje no la pide, no necesitas este trámite: basta con el permiso firmado' },
+      { text: 'Si la piden, también pueden pedir traducción: pregúntalo' },
+    ],
+  },
+  {
+    id: 'orden', nav: 'En qué orden se hace', title: 'En qué orden se hace',
+    items: [
+      { text: 'Primero: el permiso se firma ante notary public de Nevada' },
+      { text: 'Segundo: la Secretaría de Estado de Nevada apostilla esa firma' },
+      { text: 'La apostilla certifica la firma y el sello del Notary Public, no el contenido del permiso' },
+      { text: 'Para países fuera del Convenio de La Haya, el estado emite una certificación y suele hacer falta además la legalización del consulado' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No tramitamos el pasaporte ni la visa del menor: esos trámites se hacen en otras oficinas.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Verifica si te piden la apostilla', body: 'Pregunta al consulado o a la aerolínea. Si la piden, ven con tu permiso y tu identificación. Sin cita: te atendemos por orden de llegada.' },
+  { title: 'Revisamos tu permiso y tu destino', body: 'Vemos que el permiso esté listo y a qué país irá el menor.' },
+  { title: 'Te ayudamos a tramitar la apostilla', body: 'Preparamos contigo lo que pide la Secretaría de Estado de Nevada y te explicamos cada parte.' },
+  { title: 'Recibes tu permiso apostillado', body: 'El tiempo y el costo de la apostilla los fija la oficina del gobierno. Te contamos qué esperar sin prometer plazos.' },
+];
+
+const cards = [
+  { title: 'Permiso de salida para menores', body: 'Si todavía no tienes el permiso, aquí lo hacemos y lo firmas ante notary public.', href: '/notary-public/permiso-salida-menores', image: { src: imgPoderes, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' } },
+  { title: 'Apostilla de acta de nacimiento', body: 'Si también te piden el acta de nacimiento de Nevada apostillada.', href: '/notary-public/apostillas-actas', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de carta poder', body: 'Para usar tu carta poder en un país del Convenio de La Haya.', href: '/notary-public/apostilla-carta-poder', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+];
+
+const faqs = [
+  { q: '¿El permiso de viaje de mi hijo necesita apostilla?', a: 'No siempre. Depende del país, del consulado o de la aerolínea. Verifícalo con ellos antes de pagar este trámite. Si te la piden, aquí te ayudamos a tramitarla.' },
+  { q: '¿Qué certifica la apostilla de un permiso de viaje?', a: 'Certifica la firma y el sello del Notary Public que firmó el permiso, no lo que dice el permiso. Por eso primero se firma ante notary public y después se apostilla.' },
+  { q: '¿Con la apostilla ya puede viajar mi hijo?', a: 'No lo podemos prometer. La aerolínea y las autoridades del país deciden qué aceptan. Pregunta antes qué piden y lleva el permiso original.' },
+  { q: '¿Quién emite la apostilla?', a: 'La Secretaría de Estado de Nevada, no un Notary Public ni nosotros. Te ayudamos a tramitarla. Tiene un costo que fija la oficina.' },
+  { q: '¿Ya firmé el permiso con otro Notary Public. Sirve?', a: 'Depende de dónde y ante quién se firmó. Para apostillar en Nevada, la firma debe ser de un Notary Public de Nevada. Llámanos o ven con el permiso y lo revisamos contigo.' },
+];
+
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Apostilla de Permiso de Viaje para Menores en Las Vegas"
+  service={{ name: 'Apostilla de permiso de viaje para menores', serviceType: 'Minor travel permit apostille assistance' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Apostilla de permiso de viaje"
+    heading="Apostilla de Permiso de Viaje para Menores"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para tu"
+    headingAccent="apostilla de permiso de viaje"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Servicios relacionados"
+    heading="También te puede"
+    headingAccent="interesar"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
