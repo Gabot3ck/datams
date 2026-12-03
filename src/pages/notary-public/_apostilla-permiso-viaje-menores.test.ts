@@ -9,6 +9,7 @@ describe('/notary-public/apostilla-permiso-viaje-menores', () => {
     expectServicePageBasics(await render(), {
       h1: 'Apostilla de Permiso de Viaje para Menores en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

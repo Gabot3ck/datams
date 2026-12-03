@@ -9,6 +9,7 @@ describe('/notary-public/affidavit', () => {
     expectServicePageBasics(await render(), {
       h1: 'Affidavit o Declaración Jurada en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

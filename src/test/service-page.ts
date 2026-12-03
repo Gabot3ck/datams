@@ -67,9 +67,43 @@ const breadcrumbItems = (html: string): Crumb[] => {
 
 const noTrailingSlash = (u: string): string => u.replace(/\/$/, '');
 
+/** Reglas de copy y legales (ES) que valen para el texto visible y para title, meta description y JSON-LD. */
+function expectLegalCopy(text: string): void {
+  expect(text).not.toMatch(/—/);
+  expect(text).not.toMatch(/sin sorpresas/i);
+  expect(text).not.toMatch(/agendar|cita previa/i);
+  // "Copia certificada" de un acta la emite el registro civil: es lo único permitido.
+  expect(text.replace(/copias? certificadas?/gi, '')).not.toMatch(/certificad/i);
+  expect(text).not.toMatch(/notariz/i);
+  expect(text).not.toMatch(/notari[oa]/i);
+  expect(text).not.toMatch(/licenciad/i);
+  expect(text).not.toMatch(/garantizamos/i);
+  expect(text).not.toMatch(/negociamos/i);
+  expect(text).not.toMatch(/(?<!no )te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
+}
+
+/** <title>, meta description y bloques ld+json (el Navbar y el Footer no meten nada de esto en el <head>). */
+function seoTexts(html: string): string[] {
+  const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/)?.[1] ?? '';
+  const meta = html.match(/<meta\s+name="description"\s+content="([^"]*)"/)?.[1] ?? '';
+  const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  return [decodeEntities(title), decodeEntities(meta), ...ld];
+}
+
+/** Los textos deben aparecer todos en `main` y en el orden dado. */
+function expectInOrder(main: string, texts: readonly string[]): void {
+  const clean = decodeEntities(main);
+  let last = -1;
+  for (const t of texts) {
+    const at = clean.indexOf(t);
+    expect(at, `falta o está fuera de orden: ${t}`).toBeGreaterThan(last);
+    last = at;
+  }
+}
+
 export function expectServicePageBasics(
   html: string,
-  opts: { h1: string; pillarHref: string; noCubreTitle?: string; lang?: 'es' | 'en' },
+  opts: { h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; lang?: 'es' | 'en' },
 ): void {
   if (opts.lang === 'en') return expectServicePageBasicsEn(html, opts);
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
@@ -88,18 +122,12 @@ export function expectServicePageBasics(
   const main = mainOf(html);
   expect(html.indexOf('<main')).toBeGreaterThan(-1);
   expect(main.length).toBeGreaterThan(0);
-  expect(main).not.toMatch(/—/);
-  expect(main).not.toMatch(/sin sorpresas/i);
-  expect(main).not.toMatch(/agendar|cita previa/i);
-  // "Copia certificada" de un acta la emite el registro civil: es lo único permitido.
-  expect(main.replace(/copias? certificadas?/gi, '')).not.toMatch(/certificad/i);
-  expect(main).not.toMatch(/notariz/i);
-  expect(main).not.toMatch(/notari[oa]/i);
-  expect(main).not.toMatch(/garantizamos/i);
-  expect(main).not.toMatch(/negociamos/i);
-  expect(main).not.toMatch(/(?<!no )te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
+  expectLegalCopy(main);
+  // Las mismas reglas valen para lo que ven Google y las redes: <title>, meta description y JSON-LD.
+  for (const t of seoTexts(html)) expectLegalCopy(t);
   expect(main).toContain(opts.noCubreTitle ?? 'Lo que no cubre');
   expect(main).toContain('No somos abogados');
+  if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
 }
 
 /** Lo mismo que expectServicePageBasics, con las reglas de copy y legales en inglés. */

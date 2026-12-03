@@ -9,6 +9,7 @@ describe('/notary-public/correccion-nombre', () => {
     expectServicePageBasics(await render(), {
       h1: 'Corrección de Nombre en Acta de Nacimiento en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

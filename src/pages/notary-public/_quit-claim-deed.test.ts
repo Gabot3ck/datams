@@ -9,6 +9,7 @@ describe('/notary-public/quit-claim-deed', () => {
     expectServicePageBasics(await render(), {
       h1: 'Quit Claim Deed en Español en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {
@@ -33,7 +34,7 @@ describe('/notary-public/quit-claim-deed', () => {
       .replace('Nosotros no la redactamos ni la registramos.', '')
       .replace('No redactamos ni registramos la escritura.', '')
       .replace('No redactamos la escritura ni damos asesoría legal.', '')
-      .replace('no la redactamos', '');
+      .replace('Aquí te atendemos con tu escritura ya preparada: no la redactamos', '');
     expect(main).not.toMatch(/redactamos|preparamos tu (testamento|contrato|escritura)/i);
   });
 });

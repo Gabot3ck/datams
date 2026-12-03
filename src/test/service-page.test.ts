@@ -41,13 +41,45 @@ describe('expectServicePageBasics: certificad* y notariz*', () => {
   it('rechaza "asesora certificada"', () => {
     expect(() =>
       expectServicePageBasics(withText('Tu asesora certificada te atiende.'), { h1, pillarHref }),
-    ).toThrow();
+    ).toThrow(/certificad/);
   });
 
   it('rechaza "notarizamos"', () => {
     expect(() =>
       expectServicePageBasics(withText('Notarizamos tu firma.'), { h1, pillarHref }),
-    ).toThrow();
+    ).toThrow(/notariz/);
+  });
+
+  it('rechaza "licenciado"', () => {
+    expect(() =>
+      expectServicePageBasics(withText('Nuestro licenciado te atiende.'), { h1, pillarHref }),
+    ).toThrow(/licenciad/);
+  });
+
+  it('rechaza "certificado" en el <title>', () => {
+    const html = buildHtml('Lo que no cubre').replace('<head>', '<head><title>Asesor certificado</title>');
+    expect(() => expectServicePageBasics(html, { h1, pillarHref })).toThrow(/certificad/);
+  });
+
+  it('rechaza "notario" en la meta description', () => {
+    const html = buildHtml('Lo que no cubre').replace('<head>', '<head><meta name="description" content="Tu notario en Las Vegas">');
+    expect(() => expectServicePageBasics(html, { h1, pillarHref })).toThrow(/notari/);
+  });
+});
+
+describe('expectServicePageBasics: orden de noCubreTexts', () => {
+  const texts = ['No somos abogados.', 'Segundo texto.'];
+  const withTexts = (body: string): string =>
+    buildHtml('Lo que no cubre').replace('<p>No somos abogados.</p>', body);
+
+  it('acepta los textos en orden', () => {
+    const html = withTexts('<p>No somos abogados.</p><p>Segundo texto.</p>');
+    expect(() => expectServicePageBasics(html, { h1, pillarHref, noCubreTexts: texts })).not.toThrow();
+  });
+
+  it('rechaza los textos desordenados', () => {
+    const html = withTexts('<p>Segundo texto.</p><p>No somos abogados.</p>');
+    expect(() => expectServicePageBasics(html, { h1, pillarHref, noCubreTexts: texts })).toThrow(/fuera de orden/);
   });
 });
 

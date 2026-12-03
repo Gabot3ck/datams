@@ -9,6 +9,7 @@ describe('/notary-public/titulos-casas-moviles', () => {
     expectServicePageBasics(await render(), {
       h1: 'Trámites de Título de Traila (Mobile Home) en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

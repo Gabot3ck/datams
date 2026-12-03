@@ -9,6 +9,7 @@ describe('/notary-public/apostillas-documentos', () => {
     expectServicePageBasics(await render(), {
       h1: 'Apostilla de Documentos Oficiales en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

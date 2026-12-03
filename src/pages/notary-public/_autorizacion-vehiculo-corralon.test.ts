@@ -9,6 +9,7 @@ describe('/notary-public/autorizacion-vehiculo-corralon', () => {
     expectServicePageBasics(await render(), {
       h1: 'Autorización para Retirar tu Vehículo del Corralón en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {
@@ -26,5 +27,8 @@ describe('/notary-public/autorizacion-vehiculo-corralon', () => {
     const main = mainOf(await render());
     expect(main).toContain('corralón');
     expect(main).not.toContain('href="/dmv');
+  });
+  it('no promete liberar ni recuperar el vehículo', async () => {
+    expect(mainOf(await render())).not.toMatch(/liberamos|recuperamos tu (carro|vehículo)/i);
   });
 });

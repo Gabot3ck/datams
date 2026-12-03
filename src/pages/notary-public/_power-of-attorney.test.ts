@@ -9,6 +9,7 @@ describe('/notary-public/power-of-attorney', () => {
     expectServicePageBasics(await render(), {
       h1: 'Power of Attorney en Español en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

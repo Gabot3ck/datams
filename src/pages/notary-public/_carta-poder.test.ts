@@ -9,6 +9,7 @@ describe('/notary-public/carta-poder', () => {
     expectServicePageBasics(await render(), {
       h1: 'Carta Poder en Español en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

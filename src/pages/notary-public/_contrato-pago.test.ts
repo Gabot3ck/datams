@@ -9,6 +9,7 @@ describe('/notary-public/contrato-pago', () => {
     expectServicePageBasics(await render(), {
       h1: 'Contrato de Acuerdo de Pago en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {
@@ -29,8 +30,7 @@ describe('/notary-public/contrato-pago', () => {
   });
   it('no ofrece redactar contratos', async () => {
     const main = mainOf(await render())
-      .replace('Nosotros no lo redactamos', '')
-      .replace('Pueden redactar nuestro contrato', '');
+      .replace('Nosotros no lo redactamos', '');
     expect(main).not.toMatch(/redactamos|preparamos tu (testamento|contrato|escritura)/i);
   });
 });

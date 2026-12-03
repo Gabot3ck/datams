@@ -9,6 +9,7 @@ describe('/notary-public/permiso-salida-menores', () => {
     expectServicePageBasics(await render(), {
       h1: 'Permiso de Salida para Menores en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {
@@ -26,5 +27,8 @@ describe('/notary-public/permiso-salida-menores', () => {
     const main = mainOf(await render());
     expect(main).toContain('href="/notary-public/apostilla-permiso-viaje-menores"');
     expect(main).not.toMatch(/siempre (es )?obligatori/i);
+  });
+  it('dice que no decide quién puede autorizar', async () => {
+    expect(mainOf(await render())).toContain('No decidimos quién puede autorizar');
   });
 });

@@ -9,6 +9,7 @@ describe('/notary-public/testamentos', () => {
     expectServicePageBasics(await render(), {
       h1: 'Firma de Testamento ante Notary Public en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

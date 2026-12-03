@@ -9,6 +9,7 @@ describe('/notary-public/apostilla-carta-poder', () => {
     expectServicePageBasics(await render(), {
       h1: 'Apostilla de Carta Poder en Las Vegas',
       pillarHref: '/notary-public/',
+      noCubreTexts: NO_CUBRE_NOTARY,
     });
   });
   it('incluye los textos de "Lo que no cubre" y los pasos del proceso', async () => {

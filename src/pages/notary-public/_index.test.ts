@@ -27,6 +27,7 @@ describe('/notary-public/', () => {
     expectServicePageBasics(await render(), {
       h1: 'Notary Public en Español en Las Vegas',
       pillarHref: '/',
+      noCubreTexts: NO_CUBRE_NOTARY,
       noCubreTitle: 'Lo que no hacemos',
     });
   });
@@ -42,6 +43,7 @@ describe('/notary-public/', () => {
     expect(html).toContain('"@type":"ItemList"');
     const list = html.match(/"@type":"ItemList"[\s\S]*?<\/script>/)?.[0] ?? '';
     for (const href of HIJAS) expect(list).toContain(href);
+    expect((list.match(/"@type":"ListItem"/g) ?? []).length).toBe(15);
   });
   it('enlaza a las 15 hijas dentro de <main>', async () => {
     const main = mainOf(await render());
