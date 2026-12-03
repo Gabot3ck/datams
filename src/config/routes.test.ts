@@ -48,7 +48,7 @@ describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
   });
-  it('enBuilt=true solo en la home, Nosotros, Taxes, IRS e ITIN-EIN', () => {
+  it('enBuilt=true solo en la home, Nosotros, Taxes, IRS, ITIN-EIN y Negocio', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/nosotros',
       '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
@@ -56,6 +56,7 @@ describe('ROUTES', () => {
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
       '/irs/transcripciones', '/irs/verificacion-identidad',
       '/itin-ein/', '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
+      '/negocio/asesoria-impuestos-negocio',
     ]);
   });
 });
