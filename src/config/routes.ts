@@ -1,4 +1,7 @@
-import { canonicalURL, stripTrailingSlash } from './site';
+import { canonicalURL, REAL_ESTATE_PENDING, stripTrailingSlash } from './site';
+
+/** Real Estate: noindex mientras falte el brokerage (NAC 645.610); se quita solo al cargar el dato en site.ts. */
+const RE_NOINDEX = REAL_ESTATE_PENDING ? ({ noindex: true } as const) : {};
 
 export interface RoutePair {
   es: string;
@@ -76,9 +79,9 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/traducciones-certificadas', en: '/en/immigration/certified-translations', enBuilt: true },
   { es: '/inmigracion/formularios-inmigracion', en: '/en/immigration/immigration-forms', enBuilt: true },
   // ── Real Estate ────────────────────────────────────────────────────
-  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: false },
-  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: false },
-  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: false },
+  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: true, ...RE_NOINDEX },
+  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: true, ...RE_NOINDEX },
+  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: true, ...RE_NOINDEX },
 ];
 
 /** Entrada de ROUTES para un pathname ES o EN (con o sin barra final). */

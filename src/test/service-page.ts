@@ -78,6 +78,22 @@ export const NO_CUBRE_INMIGRACION_EN: readonly string[] = [
   'We do not promise results, timelines or that your application will be approved.',
 ];
 
+/** Real Estate (DECISIONES §3.15): 4 filas fijas del bloque de exclusiones, iguales en las 3 páginas. */
+export const NO_CUBRE_REAL_ESTATE: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No revisamos contratos, títulos ni escrituras, ni damos asesoría fiscal: eso lo hace un abogado, una title o escrow company o un CPA.',
+  'No somos prestamistas ni aprobamos préstamos: lo decide tu prestamista.',
+  'No prometemos precios, tasas, plazos ni que te acepten una oferta.',
+];
+
+/** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not review contracts, titles or deeds, or give tax advice: an attorney, a title or escrow company or a CPA does that.',
+  'We are not lenders and do not approve loans: your lender decides.',
+  'We do not promise prices, rates, timelines or that an offer will be accepted.',
+];
+
 type Crumb = { name: string; item?: string };
 
 const breadcrumbItems = (html: string): Crumb[] => {
@@ -118,6 +134,8 @@ function expectLegalCopy(raw: string, allowCertified = false): void {
   expect(text).not.toMatch(/(ayudamos|vamos) a arreglar/i);
   expect(text).not.toMatch(/(?<!\bno )(te decimos si calificas|evaluamos tu caso|resolvemos tu caso)/i);
   expect(text).not.toMatch(/agilizamos/i);
+  // Real Estate (DECISIONES §3.15): "Realtor" es marca de la NAR; nunca "Real State".
+  expect(text).not.toMatch(/realtor|real state/i);
   expect(text).not.toMatch(/notariz/i);
   expect(text).not.toMatch(/notari[oa]/i);
   expect(text).not.toMatch(/licenciad/i);
@@ -203,6 +221,7 @@ function expectLegalCopyEn(raw: string, allowNotary = false, allowCertified = fa
   expect(text).not.toMatch(/we handle your case|fix your (immigration )?(papers|status)/i);
   expect(text).not.toMatch(/get (you )?(your |a )?green card|\bwe('ll| can| will)? (evaluate your case|tell you (if|whether) you qualify)/i);
   expect(text).not.toMatch(/expedite/i);
+  expect(text).not.toMatch(/realtor|real state/i);
   if (!allowNotary) {
     expect(text).not.toMatch(/notariz/i);
     expect(text).not.toMatch(/\bnotary\b(?! public)/i);

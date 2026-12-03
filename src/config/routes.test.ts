@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getAlternates, inSitemap, isNoindex, ROUTES, type RoutePair } from './routes';
-import { SITE_URL } from './site';
+import { REAL_ESTATE_PENDING, SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
@@ -67,11 +67,13 @@ describe('ROUTES', () => {
       '/inmigracion/renovacion-permiso-trabajo', '/inmigracion/asilo', '/inmigracion/pasaporte-americano',
       '/inmigracion/pasaporte-otros-paises', '/inmigracion/tarjeta-social-security', '/inmigracion/affidavit-of-support',
       '/inmigracion/cartas-buena-moral', '/inmigracion/traducciones-certificadas', '/inmigracion/formularios-inmigracion',
+      '/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno',
     ]);
   });
 
-  it('solo /inmigracion/asilo es noindex (decisión del usuario 2026-12-03)', () => {
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo']);
+  it('noindex: asilo (decisión del usuario 2026-12-03) y Real Estate mientras falte el brokerage', () => {
+    const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : [])]);
   });
 });
 

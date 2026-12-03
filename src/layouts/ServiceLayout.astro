@@ -1,7 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
-import { buildServiceJsonLd, canonicalURL } from '@config/site';
+import { buildServiceJsonLd, canonicalURL, type AreaServed } from '@config/site';
 
 interface Props {
   title: string;
@@ -10,7 +10,7 @@ interface Props {
   robots?: string;
   image?: string;
   breadcrumbLabel: string;
-  service: { name: string; serviceType: string };
+  service: { name: string; serviceType: string; provider?: false; areaServed?: AreaServed };
   faqs?: { q: string; a: string }[];
   itemList?: { name: string; url: string }[];
 }
@@ -25,6 +25,8 @@ const serviceJsonLd = buildServiceJsonLd({
   serviceType: service.serviceType,
   url,
   lang,
+  provider: service.provider,
+  areaServed: service.areaServed,
 });
 
 const faqJsonLd = faqs && faqs.length

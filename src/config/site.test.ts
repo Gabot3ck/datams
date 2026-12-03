@@ -78,6 +78,15 @@ describe('buildServiceJsonLd', () => {
     const area = jsonld.areaServed as Record<string, unknown>;
     expect(area.name).toBe('Las Vegas');
   });
+  it('sin provider y con otra área si se pide (Real Estate: el proveedor es el brokerage, NAC 645.610)', () => {
+    const re = buildServiceJsonLd({
+      name: 'Compra de terreno', description: 'x', serviceType: 'Land buyer assistance',
+      url: 'https://tudominio.com/bienes-raices/comprar-terreno', lang: 'es',
+      provider: false, areaServed: { '@type': 'State', name: 'Nevada' },
+    });
+    expect(re).not.toHaveProperty('provider');
+    expect(re.areaServed).toEqual({ '@type': 'State', name: 'Nevada' });
+  });
 });
 
 describe('buildLocalBusinessJsonLd', () => {
@@ -119,7 +128,7 @@ describe('buildOpeningHoursSpecification', () => {
   it('LocalBusiness y Service usan openingHoursSpecification', () => {
     expect(buildLocalBusinessJsonLd('es').openingHoursSpecification.length).toBeGreaterThan(0);
     const svc = buildServiceJsonLd({ name: 'x', description: 'x', serviceType: 'x', url: 'x', lang: 'es' });
-    expect(svc.provider.openingHoursSpecification.length).toBeGreaterThan(0);
+    expect(svc.provider?.openingHoursSpecification.length ?? 0).toBeGreaterThan(0);
   });
 });
 
