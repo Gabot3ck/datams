@@ -34,7 +34,7 @@ describe('KNOWN_PENDING', () => {
     for (const path of KNOWN_PENDING) expect(path.startsWith('/')).toBe(true);
     expect(classifyLink('/irs/auditorias')).toBe('gate');
     expect(classifyLink('/notary-public/affidavit')).toBe('gate');
-    expect(KNOWN_PENDING.has('/negocio/asesoria-impuestos-negocio')).toBe(true);
+    expect(KNOWN_PENDING.has('/negocio/asesoria-impuestos-negocio')).toBe(false);
     expect(KNOWN_PENDING.has('/notary-public/apostillas-documentos')).toBe(false);
   });
 });

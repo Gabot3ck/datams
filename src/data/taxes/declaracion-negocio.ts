@@ -247,7 +247,7 @@ const en: ServicePageContent = {
       { title: 'Apply for your EIN', body: 'We help you prepare your EIN application for your business or LLC.',
         href: '/en/itin-ein/ein-application',
         image: { src: imgItin, alt: 'Person filling out a form next to a blue notebook, some keys and a burgundy backpack' } },
-      { title: 'Tax guidance for your business', body: 'Guidance to organize your business and understand your tax obligations.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgNegocio, alt: 'Customer paying by card at the counter of a small shop' } },
+      { title: 'Tax guidance for your business', body: 'Guidance to organize your business and understand your tax obligations.', href: '/en/business/business-tax-advice', image: { src: imgNegocio, alt: 'Customer paying by card at the counter of a small shop' } },
     ],
   },
   faq: {
