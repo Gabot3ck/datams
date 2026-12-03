@@ -271,8 +271,8 @@ El pilar `/itin-ein/` se queda con el slide 4 del hero y
 
 | Clave | Página | Lugar | Ángulo | Historia | Estado |
 |---|---|---|---|---|---|
-| `renovar-itin` | /itin-ein/renovar-itin | Mesa del comedor, mañana de colegio (no de noche: esa es `extension`) | Cenital 3/4 | "Para declarar con mi familia necesito mi ITIN vigente" | v2 pendiente |
-| `solicitar-ein` | /itin-ein/solicitar-ein | Casa vacía que se está pintando | Altura de ojos | "Mi primer contrato: me piden un EIN" | v2 pendiente |
+| `renovar-itin` | /itin-ein/renovar-itin | Mesa del comedor, mañana de colegio (no de noche: esa es `extension`) | Cenital 3/4 | "Para declarar con mi familia necesito mi ITIN vigente" | ✅ aprobada (v2) |
+| `solicitar-ein` | /itin-ein/solicitar-ein | Casa vacía que se está pintando | Altura de ojos | "Mi primer contrato: me piden un EIN" | ✅ aprobada (v2; "CONTRACT" legible, aceptado: genérico) |
 
 **Por qué se descartaron las v1 (2026-12-02):** `renovar-itin` llegó con
 franjas desenfocadas arriba y abajo, y la escena (ordenar un clóset) no cuenta
