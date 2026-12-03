@@ -13,6 +13,7 @@ export const GROUPS = {
   taxes: ['todos-los-estados', 'extension', 'enmiendas', 'seguimiento-reembolso', 'formularios-1099'],
   irs: ['auditorias', 'verificacion-identidad', 'acuerdos-pago', 'solucion-deudas', 'transcripciones'],
   'itin-ein': ['renovar-itin', 'solicitar-ein'],
+  negocio: ['asesoria-impuestos-negocio'],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',

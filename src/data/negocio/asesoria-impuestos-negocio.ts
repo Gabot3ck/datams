@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-negocio.webp';
+import heroImg from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDeclaracion from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
@@ -18,7 +18,8 @@ const es: ServicePageContent = {
     eyebrow: "Taxes de negocio",
     heading: "Asesoría de Impuestos para Negocios",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Cliente pagando con tarjeta en el terminal del mostrador de una tienda pequeña, mientras la dueña sostiene una bolsa de papel' },
+    image: { src: heroImg, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' },
+    imagePosition: 'object-[50%_68%]',
     paragraphs: [
       'Cuando tienes tu propio negocio, los impuestos no son solo una declaración al año. Hay fechas, formularios y registros que llevar durante todo el año, y es fácil no saber por dónde empezar. Aquí te orientamos, en español, para que entiendas qué te toca y lo tengas organizado.',
       'Sirve si ya tienes un Sole Proprietor, una LLC o una S-Corp, o si estás por abrir tu negocio y quieres saber qué impuestos vienen. Es orientación de impuestos para entender tus obligaciones, no asesoría legal.',
@@ -159,7 +160,8 @@ const en: ServicePageContent = {
     eyebrow: "Business taxes",
     heading: "Small Business Tax Advice",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Customer paying by card at a small shop counter terminal while the owner holds a paper bag' },
+    image: { src: heroImg, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' },
+    imagePosition: 'object-[50%_68%]',
     paragraphs: [
       'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you, in English or Spanish, so you understand what applies to you and keep it organized.',
       'It works whether you are a sole proprietor, already have an LLC or an S-Corp, or are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',

@@ -324,6 +324,37 @@ names on the buckets or shirt, no logos, no readable text, no faces.
 ```
 Revisar: que los tarros no tengan marca (Behr, Sherwin-Williams…).
 
+## Escenas — Negocio
+
+`/negocio/asesoria-impuestos-negocio` (eyebrow "Taxes de negocio") hoy usa
+`negocio` del megamenú, que queda para el futuro pilar `/negocio/`.
+Historia: el dueño de un negocio que crece y quiere **entender** sus impuestos
+(estructura Sole Proprietor / LLC / S-Corp, fechas clave, pagos trimestrales).
+Es orientación, no representación (AFSP). Lugar nuevo en la serie: un food
+truck después del cierre (no taller, tienda, reparto, salón ni pintura).
+Manos: mujer de unos 40, piel morena oscura, manga de chaqueta de cocina
+arremangada.
+
+| Clave | Página | Lugar | Ángulo | Historia | Estado |
+|---|---|---|---|---|---|
+| `asesoria-impuestos-negocio` | /negocio/asesoria-impuestos-negocio | Mostrador de un food truck, después del cierre | Altura de ojos | "Mi negocio crece: quiero entender mis impuestos" | ✅ aprobada (`imagePosition` 50% 68%; números del calendario y pantalla tipo Excel aceptados) |
+
+**asesoria-impuestos-negocio**
+```
+Eye-level view inside a small food truck after closing time, warm evening
+light and soft string lights outside the open service window: on the
+stainless steel counter, a woman's hands (in her 40s, deep brown skin, the
+rolled-up sleeve of a white chef's jacket) hold a pen over an open notebook
+with a simple hand-drawn diagram of three boxes joined by arrows (no readable
+words). Next to it, a laptop with a blurred spreadsheet, a small desk
+calendar with four dates circled, a stack of receipts held with a clip and a
+cup of coffee. Clean cooking equipment softly out of focus in the background.
+Proud, thoughtful mood of a growing business. No brand names, no menu board
+text, no logos, no readable text, no faces.
+```
+Revisar: que no se lea un menú ni un nombre en el food truck; que el
+calendario no tenga números legibles.
+
 ## Escenas — Notary Public
 
 Se quedan con la imagen del megamenú las páginas "dueñas" de cada
@@ -536,7 +567,7 @@ Taxes ya están en las páginas.
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).
