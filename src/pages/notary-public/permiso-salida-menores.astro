@@ -1,0 +1,184 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+
+const title = "Permiso de Salida para Menores | Las Vegas";
+
+const description =
+  "Permiso para que tu hijo viaje sin ti: firma ante notary public en Las Vegas, en español. Te decimos qué suelen pedir aerolíneas y consulados.";
+
+const heroParagraphs = [
+  'Si tu hijo va a viajar sin uno de sus padres o con otra persona, aerolíneas y consulados suelen pedir una autorización firmada por quien lo autoriza. Te ayudamos a llenar el formato con tus datos y firmas ante notary public, en español.',
+  'Los requisitos cambian según el país, la aerolínea y quién acompaña al menor. Antes de viajar, pregunta a la aerolínea y al consulado qué piden. Aquí te decimos qué suelen pedir, para que llegues preparado.',
+];
+
+const featuresIntro = 'Que un viaje con tu hijo se complique por un papel es lo último que quieres. Prepara el permiso con tiempo y revisa qué piden antes de viajar.';
+const features = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos cada parte del permiso y cómo es la firma, sin tecnicismos.' },
+  { icon: 'support', title: 'Llenamos el formato contigo', body: 'Con los datos que tú decides: quién viaja, con quién, adónde y cuándo.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Quien autoriza viene con una ID vigente con foto para confirmar su identidad.' },
+  { icon: 'price', title: 'Precio claro antes de firmar', body: 'Te decimos cuánto cuesta antes de empezar.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si el viaje está cerca, llámanos antes de venir.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu identificación y los datos del viaje.' },
+];
+
+const groups = [
+  {
+    id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
+    items: [
+      { text: 'Explicación de qué es el permiso y cuándo suelen pedirlo' },
+      { text: 'Te ayudamos a llenar el formato con los datos del menor, de la persona que lo acompaña y del viaje' },
+      { text: 'Revisión de que el permiso esté completo y sin firmar antes de la firma' },
+      { text: 'Confirmación de la identidad de quien autoriza y firma ante notary public' },
+      { text: 'Apostilla de permiso de viaje para menores', href: '/notary-public/apostilla-permiso-viaje-menores', description: 'Si el consulado, la aerolínea o la autoridad te piden el permiso apostillado, te ayudamos a tramitarla.' },
+      { text: 'Carta poder', href: '/notary-public/carta-poder', description: 'Si lo que necesitas es autorizar a alguien para otro trámite, mira esta página.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Qué necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'Una identificación vigente con foto de quien autoriza' },
+      { text: 'Nombre completo y fecha de nacimiento del menor' },
+      { text: 'Datos del pasaporte del menor, si ya lo tiene' },
+      { text: 'Nombre completo de la persona con quien viaja el menor, o indicar que viaja solo' },
+      { text: 'Datos del viaje: destino, fechas y aerolínea, si los tienes' },
+      { text: 'Lo que te pidió la aerolínea o el consulado, por escrito, si te dieron un formato' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Padres, madres o personas que autorizan el viaje de un menor' },
+      { text: 'Quienes quieren que su hijo viaje con un familiar u otra persona de confianza' },
+      { text: 'Quienes entienden lo que firman y lo firman por voluntad propia' },
+      { text: 'Quien autoriza viene en persona con su ID: no firmamos por otra persona' },
+      { text: 'No necesitas traer fotos del menor' },
+    ],
+  },
+  {
+    id: 'que-piden', nav: 'Qué suelen pedir', title: 'Qué suelen pedir aerolíneas y consulados',
+    intro: 'Esto cambia según el país, la aerolínea y quién acompaña al menor. Son ejemplos, no reglas:',
+    items: [
+      { text: 'Cuando el menor viaja con uno de sus padres, muchas veces no piden un permiso especial. Pregunta igual a la aerolínea' },
+      { text: 'Cuando viaja con otra persona o solo, es común que pidan una autorización firmada por quienes lo autorizan, ante notary public' },
+      { text: 'A veces piden además apostilla o traducción, según el país' },
+      { text: 'Algunos países tienen su propio formato de salida de menores: pregunta en el consulado si te sirve en lugar de este permiso' },
+    ],
+  },
+  {
+    id: 'antes-viajar', nav: 'Antes de viajar', title: 'Antes de viajar',
+    items: [
+      { text: 'Pregunta a la aerolínea y al consulado del país de destino qué piden, y por escrito si puedes' },
+      { text: 'Lleva el permiso original, no una foto ni una copia, salvo que te digan otra cosa' },
+      { text: 'Si te piden apostilla, mira la página de apostilla de permiso de viaje' },
+      { text: 'Pasaporte y visa del menor se tramitan en otras oficinas: no los hacemos aquí' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No decidimos quién puede autorizar el viaje de un menor.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Ven con tu ID y los datos del viaje', body: 'Sin cita: te atendemos por orden de llegada. Trae tu identificación y los datos del menor y de quien lo acompaña.' },
+  { title: 'Llenamos el permiso contigo', body: 'Con los datos que tú decides, te ayudamos a llenar el formato. Si la aerolínea te dio uno, lo revisamos sin firmar.' },
+  { title: 'Revisas todo antes de firmar', body: 'Lees el permiso con calma y preguntas lo que no entiendas. Tú decides si firmas.' },
+  { title: 'Firmas ante notary public', body: 'Confirmamos tu identidad, firmas frente a nosotros y tu firma queda con el sello del Notary Public.' },
+];
+
+const cards = [
+  { title: 'Apostilla de permiso de viaje para menores', body: 'Si te piden el permiso apostillado, te ayudamos a tramitarla.', href: '/notary-public/apostilla-permiso-viaje-menores', image: { src: imgApostillas, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' } },
+  { title: 'Carta poder', body: 'Para autorizar a alguien a hacer otro trámite por ti.', href: '/notary-public/carta-poder', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de acta de nacimiento', body: 'Si también necesitas el acta de nacimiento de Nevada apostillada.', href: '/notary-public/apostillas-actas', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+];
+
+const faqs = [
+  { q: '¿Necesito un permiso para viajar con mi hijo?', a: 'Depende del país, de la aerolínea y de quién viaje con el menor. Cuando viaja con uno de sus padres, muchas veces no piden un permiso especial, pero conviene preguntar. Si viaja con otra persona o solo, es común que pidan una autorización firmada. Verifícalo con la aerolínea y el consulado antes de viajar.' },
+  { q: '¿Quién tiene que firmar el permiso?', a: 'Firma quien autoriza el viaje, y viene a la oficina con su identificación vigente con foto. Quién debe autorizar según tu caso no lo decidimos nosotros: pregúntalo en el consulado o consulta a un abogado de Nevada.' },
+  { q: '¿El permiso necesita apostilla?', a: 'No siempre. Depende del país, del consulado o de la aerolínea. Pregunta antes de pagar ese trámite. Si te la piden, te ayudamos a tramitarla en la página de apostilla de permiso de viaje.' },
+  { q: '¿Lo van a aceptar en el aeropuerto?', a: 'No lo podemos prometer. La aerolínea y las autoridades del país deciden qué aceptan. Por eso conviene preguntarles qué piden y llevar el permiso original.' },
+  { q: '¿Qué traigo para hacer el permiso?', a: 'Tu identificación, los datos del menor (nombre completo, fecha de nacimiento y pasaporte si ya lo tiene), los de la persona con quien viaja y los del viaje. No necesitas traer fotos del menor.' },
+];
+
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Permiso de Salida para Menores en Las Vegas"
+  service={{ name: 'Permiso de salida para menores', serviceType: 'Minor travel permission notary signing' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Permiso de salida"
+    heading="Permiso de Salida para Menores"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para tu"
+    headingAccent="permiso de salida"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Servicios relacionados"
+    heading="También te puede"
+    headingAccent="interesar"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
