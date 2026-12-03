@@ -214,7 +214,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Customer paying by card at a small shop counter terminal while the owner holds a paper bag' },
     paragraphs: [
       'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you, in English or Spanish, so you understand what applies to you and keep it organized.',
-      'It works whether you already have a Sole Proprietor business, an LLC or an S-Corp, or you are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',
+      'It works whether you are a sole proprietor, already have an LLC or an S-Corp, or are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',
     ],
   },
   features: {
