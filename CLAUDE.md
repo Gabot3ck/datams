@@ -133,8 +133,9 @@ vitest.config.ts              # tests con Vitest + Container API de Astro
 - Props: `lang`, `autoplay`, `interval`, `classSection`, `id`
 - Dos `<script>` blocks: `is:inline src="/scripts/hero-slider.js"` (lógica del slider) + GSAP (animaciones panel)
 - **IMPORTANTE**: `hero-slider.js` cargado con `<script is:inline src="/scripts/hero-slider.js">` — sin esto los botones no funcionan
-- `public/scripts/hero-slider.js` maneja: prev/next/dots/autoplay/keyboard/swipe/WeakMap state
-- GSAP anima title → subtitle → cta en secuencia via `MutationObserver` en `opacity-100`
+- `public/scripts/hero-slider.js` maneja: prev/next/dots/autoplay/keyboard/WeakMap state + sincronía con el scroll en <990px
+- **<990px (mobile y tablet): se desliza con el dedo** como el carrusel de reseñas. `[data-hero-track]` es una fila `scroll-snap` (sin loop: el último slide es el final; el autoplay vuelve al 1). Cada `[data-hero-slide]` lleva su imagen **y su panel de texto** (`max-lg:opacity-100!` pisa el fundido). Sin flechas (`max-lg:hidden`), solo puntos de 44px. El autoplay se pausa al tocar y sigue 8 s después. **≥990px:** fundido + flechas como antes. Test: `Hero.test.ts`
+- GSAP anima title → subtitle → cta en secuencia via `MutationObserver` en `opacity-100` (solo ≥990px; en <990px el texto se desliza con su slide)
 - Imágenes: los 4 slides tienen m/t/d propias (`datamultiservices-taxes-nevada-1{m,t,d}.webp`, `datamultiservices-ayuda-irs-nevada-2{m,t,d}.webp`, `datamultiservices-notary-public-las-vegas-3{m,t,d}.webp`, `datamultiservices-ayuda-itin-ein-las-vegas-4{m,t,d}.webp`). Specs de tamaño y encuadre en `README.md` → "Hero slider — imágenes"; prompts y proceso en `docs/hero-images/PROMPTS.md`. El dueño del slide 4 es generado con IA: no usarlo en Nosotros ni junto a reseñas
 - Encuadre por imagen: `mobilePosition` / `tabletPosition` / `desktopPosition` en `slideImages` (clase `object-[x%_y%]`, default `object-center`). El foco va en esa misma coordenada → queda fijo en pantalla aunque cambie el recorte
 - Altura: `min-h` 500/400/500 → `xl:70vh` → desde 1440px `aspect-[2.75/1]` (no volver a vh en pantallas grandes: quedaba muy alto)
