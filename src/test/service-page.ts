@@ -38,6 +38,14 @@ export const NO_CUBRE_BASE: readonly string[] = [
   'No te representamos en apelaciones ante el IRS.',
 ];
 
+/** Versión EN de NO_CUBRE_BASE (misma regla AFSP: §1.7 y §1.12). */
+export const NO_CUBRE_BASE_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'With the IRS, we only assist you in audits of returns we prepared.',
+  'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.',
+  'We do not represent you in IRS appeals.',
+];
+
 /** Textos literales de "Lo que no hacemos / no cubre" de las 16 páginas de Notary Public. */
 export const NO_CUBRE_NOTARY: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
@@ -61,8 +69,9 @@ const noTrailingSlash = (u: string): string => u.replace(/\/$/, '');
 
 export function expectServicePageBasics(
   html: string,
-  opts: { h1: string; pillarHref: string; noCubreTitle?: string },
+  opts: { h1: string; pillarHref: string; noCubreTitle?: string; lang?: 'es' | 'en' },
 ): void {
+  if (opts.lang === 'en') return expectServicePageBasicsEn(html, opts);
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
   expect(decodeEntities(h1.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim()).toBe(opts.h1);
@@ -91,4 +100,33 @@ export function expectServicePageBasics(
   expect(main).not.toMatch(/(?<!no )te representamos (en|ante)[^.]*(deuda|pago|cobranza)/i);
   expect(main).toContain(opts.noCubreTitle ?? 'Lo que no cubre');
   expect(main).toContain('No somos abogados');
+}
+
+/** Lo mismo que expectServicePageBasics, con las reglas de copy y legales en inglés. */
+function expectServicePageBasicsEn(html: string, opts: { h1: string; pillarHref: string; noCubreTitle?: string }): void {
+  expect(html).toMatch(/<html[^>]*lang="en(-US)?"/);
+  expect((html.match(/<h1/g) ?? []).length).toBe(1);
+  const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
+  expect(decodeEntities(h1.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim()).toBe(opts.h1);
+  expect(html).toContain('"@type":"Service"');
+  expect((html.match(/"@type":"FAQPage"/g) ?? []).length).toBe(1);
+  const crumbs = breadcrumbItems(html);
+  expect(crumbs[0]?.name).toBe('Home');
+  expect(crumbs.map((c) => noTrailingSlash(c.item ?? ''))).toContain(
+    noTrailingSlash(SITE_URL + opts.pillarHref),
+  );
+  expect(crumbs.at(-1)?.name).toBe(opts.h1);
+
+  const main = decodeEntities(mainOf(html));
+  expect(main).not.toMatch(/—/);
+  expect(main).not.toMatch(/no surprises/i);
+  expect(main).not.toMatch(/(book|schedule|make) an? appointment/i);
+  expect(main).not.toMatch(/certifi/i);
+  expect(main).not.toMatch(/notariz/i);
+  expect(main).not.toMatch(/\bnotary\b(?! public)/i);
+  expect(main).not.toMatch(/guarantee/i);
+  expect(main).not.toMatch(/negotiat/i);
+  expect(main).not.toMatch(/(?<!not )represent you (in|before)[^.]*(debt|payment|collection)/i);
+  expect(main).toContain(opts.noCubreTitle ?? "What's not covered");
+  expect(main).toContain('We are not attorneys');
 }
