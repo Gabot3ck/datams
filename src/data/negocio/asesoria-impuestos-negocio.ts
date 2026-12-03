@@ -34,9 +34,9 @@ const es: ServicePageContent = {
       { icon: 'language', title: 'Atención en español', body: 'Hablamos tu idioma y explicamos cada término sin tecnicismos, desde que llegas hasta que terminamos.' },
       { icon: 'support', title: 'Te explicamos tu estructura', body: 'Sole Proprietor, LLC o S-Corp: te contamos en general cómo tributa cada una y qué cambia para ti.' },
       { icon: 'clock', title: 'Te avisamos las fechas clave', body: 'Cada tipo de negocio tiene sus propias fechas. Te decimos cuáles son las tuyas para que no te tomen por sorpresa.' },
-      { icon: 'afsp', title: 'Preparadores con PTIN y AFSP', body: 'Nuestro equipo tiene PTIN y el programa AFSP del IRS. Te decimos con claridad qué sí y qué no podemos hacer por ti.' },
+      { icon: 'afsp', title: 'Preparadores con PTIN y AFSP', body: 'Preparadores con PTIN que completaron el Annual Filing Season Program del IRS. Te decimos con claridad qué sí y qué no podemos hacer por ti.' },
       { icon: 'pin', title: 'Conocemos Nevada', body: 'Te explicamos cómo se ve el panorama de impuestos para un negocio en Las Vegas, incluidas las obligaciones del estado y de la ciudad.' },
-      { icon: 'idcard', title: 'Con SSN o ITIN', body: 'Te atendemos tengas Social Security o ITIN. Si tu negocio necesita un EIN, te ayudamos a prepararlo.' },
+      { icon: 'idcard', title: 'Con SSN o ITIN', body: 'Te atendemos tengas Social Security o ITIN. Si tu negocio necesita un EIN, te ayudamos a preparar la solicitud.' },
     ],
   },
   includes: {
@@ -54,12 +54,13 @@ const es: ServicePageContent = {
           { text: 'Tu declaración de negocio', href: '/taxes/declaracion-negocio', description: 'Cuando llegue la fecha, preparamos la declaración de tu negocio o LLC.' },
           { text: 'Formularios 1099-NEC para tus contratistas', href: '/taxes/formularios-1099', description: 'Si le pagas a contratistas, te explicamos y preparamos los formularios.' },
           { text: 'Solicitud de EIN', href: '/itin-ein/solicitar-ein', description: 'Si tu negocio todavía no tiene EIN, te ayudamos a preparar la solicitud.' },
+          { text: 'Plan de pagos con el IRS', href: '/irs/acuerdos-pago', description: 'Si debes y no puedes pagar todo, te ayudamos a preparar tu solicitud.' },
           { text: 'Extensión de tu declaración', href: '/taxes/extension', description: 'Si necesitas más tiempo para declarar, te explicamos cómo funciona.' },
         ],
       },
       {
         id: 'estructuras', nav: 'Sole Proprietor, LLC y S-Corp', title: 'Sole Proprietor, LLC y S-Corp: lo básico',
-        intro: 'Te lo explicamos en términos generales. Elegir qué tipo de entidad conviene es una decisión legal y no la tomamos por ti.',
+        intro: 'Te lo explicamos en términos generales. Elegir qué tipo de entidad conviene es una decisión legal y de impuestos, y no la tomamos por ti.',
         items: [
           { text: 'Sole Proprietor: el negocio y tú son la misma persona ante el IRS. Las ganancias se reportan en tu declaración personal' },
           { text: 'LLC: puede tener un solo dueño o socios, y su forma de declarar depende de cómo esté configurada' },
@@ -95,7 +96,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Sole Proprietor y LLC de un solo dueño: declaran con tu declaración personal, con fecha límite en abril' },
           { text: 'S-Corp y sociedades (LLC con socios): su fecha límite es el 15 de marzo' },
-          { text: 'Pagos estimados trimestrales, si tu negocio tuvo ganancias: en abril, junio, septiembre y enero' },
+          { text: 'Pagos estimados trimestrales, si esperas deber impuestos al final del año: en abril, junio, septiembre y enero' },
           { text: 'Formularios 1099-NEC para contratistas: el 31 de enero' },
         ],
       },
@@ -104,7 +105,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'No te decimos qué tipo de entidad te conviene: esa decisión es legal y la tomas con un abogado o un CPA.' },
+          { text: 'No te decimos qué tipo de entidad te conviene: esa decisión es legal y de impuestos, y la tomas con un abogado o un CPA.' },
           { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
@@ -140,10 +141,10 @@ const es: ServicePageContent = {
     image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿La asesoría de impuestos de negocio es asesoría legal?', a: 'No. Es orientación de impuestos: te explicamos qué obligaciones tiene tu negocio y cómo organizarte. No somos abogados, así que no damos asesoría legal ni decidimos por ti temas como el tipo de entidad.' },
-      { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
+      { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
       { q: 'Nevada no tiene impuesto estatal sobre la renta. ¿Entonces mi negocio no paga impuestos?', a: 'Sí tiene obligaciones. Nevada no cobra impuesto estatal sobre la renta, pero tu negocio igual declara al IRS a nivel federal y puede tener licencia, permisos y otros impuestos o cuotas del estado y de la ciudad. Te explicamos cuáles suelen aplicar y dónde confirmarlos.' },
       { q: '¿Cuándo conviene venir?', a: 'Entre más temprano, mejor: al abrir tu negocio, a mitad de año o antes de que termine el año. Así llevas tus registros desde el inicio y no los reconstruyes a última hora. También puedes venir cuando ya tengas dudas o una fecha encima.' },
-      { q: 'Debo impuestos o recibí una carta del IRS. ¿Me pueden ayudar?', a: 'Te ayudamos a entender qué dice la carta y cuáles son tus opciones, y te acompañamos en auditorías de declaraciones que preparamos nosotros. No te representamos en cobranza ni en apelaciones. Mira nuestra página de ayuda con el IRS.' },
+      { q: 'Debo impuestos o recibí una carta del IRS. ¿Me pueden ayudar?', a: 'Te ayudamos a entender qué dice la carta y cuáles son tus opciones, y te acompañamos en auditorías de declaraciones que preparamos nosotros. No te representamos en cobranza ni en apelaciones. Si debes y no puedes pagar todo, te ayudamos a preparar tu solicitud de plan de pagos.' },
     ],
   },
 };
@@ -161,7 +162,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Customer paying by card at a small shop counter terminal while the owner holds a paper bag' },
     paragraphs: [
       'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you, in English or Spanish, so you understand what applies to you and keep it organized.',
-      'It works whether you already have a Sole Proprietorship, an LLC or an S-Corp, or you are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',
+      'It works whether you already have a Sole Proprietor business, an LLC or an S-Corp, or you are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',
     ],
   },
   features: {
@@ -174,9 +175,9 @@ const en: ServicePageContent = {
       { icon: 'language', title: 'Service in English and Spanish', body: 'We speak your language and explain every term without jargon, from the moment you walk in until we are done.' },
       { icon: 'support', title: 'We explain your structure', body: 'Sole Proprietor, LLC or S-Corp: we tell you in general terms how each one is taxed and what changes for you.' },
       { icon: 'clock', title: 'We tell you the key dates', body: 'Each type of business has its own dates. We tell you yours so they do not catch you by surprise.' },
-      { icon: 'afsp', title: 'Preparers with a PTIN and the AFSP', body: 'Our team holds a PTIN and the IRS AFSP. We tell you clearly what we can and cannot do for you.' },
+      { icon: 'afsp', title: 'Preparers with a PTIN and the AFSP', body: 'Preparers with a PTIN who completed the IRS Annual Filing Season Program (AFSP). We tell you clearly what we can and cannot do for you.' },
       { icon: 'pin', title: 'We know Nevada', body: 'We explain what the tax picture looks like for a business in Las Vegas, including state and city obligations.' },
-      { icon: 'idcard', title: 'With SSN or ITIN', body: 'We help you whether you have a Social Security number or an ITIN. If your business needs an EIN, we help you prepare it.' },
+      { icon: 'idcard', title: 'With SSN or ITIN', body: 'We help you whether you have a Social Security number or an ITIN. If your business needs an EIN, we help you prepare the application.' },
     ],
   },
   includes: {
@@ -194,12 +195,13 @@ const en: ServicePageContent = {
           { text: 'Your business tax return', href: '/en/taxes/business-tax-return', description: 'When the time comes, we prepare the return for your business or LLC.' },
           { text: '1099-NEC forms for your contractors', href: '/en/taxes/1099-forms', description: 'If you pay contractors, we explain and prepare the forms.' },
           { text: 'EIN application', href: '/en/itin-ein/ein-application', description: 'If your business does not have an EIN yet, we help you prepare the application.' },
+          { text: 'IRS payment plan', href: '/en/irs/payment-plans', description: 'If you owe and cannot pay in full, we help you prepare your request.' },
           { text: 'Extension for your return', href: '/en/taxes/tax-extension', description: 'If you need more time to file, we explain how it works.' },
         ],
       },
       {
         id: 'estructuras', nav: 'Sole Proprietor, LLC and S-Corp', title: 'Sole Proprietor, LLC and S-Corp: the basics',
-        intro: 'We explain this in general terms. Choosing which type of entity is best for you is a legal decision, and we do not make it for you.',
+        intro: 'We explain this in general terms. Choosing which type of entity is best for you is a legal and tax decision, and we do not make it for you.',
         items: [
           { text: 'Sole Proprietor: you and the business are the same person for the IRS. Profits are reported on your personal return' },
           { text: 'LLC: it can have one owner or partners, and how it files depends on how it is set up' },
@@ -235,7 +237,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Sole Proprietor and single-owner LLC: filed with your personal return, with an April deadline' },
           { text: 'S-Corp and partnerships (LLC with partners): the deadline is March 15' },
-          { text: 'Quarterly estimated payments, if your business had a profit: April, June, September and January' },
+          { text: 'Quarterly estimated payments, if you expect to owe tax at year end: April, June, September and January' },
           { text: '1099-NEC forms for contractors: January 31' },
         ],
       },
@@ -244,7 +246,7 @@ const en: ServicePageContent = {
         intro: 'We would rather you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'We do not tell you which type of entity is best for you: that is a legal decision, made with an attorney or a CPA.' },
+          { text: 'We do not tell you which type of entity is best for you: that is a legal and tax decision, made with an attorney or a CPA.' },
           { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
@@ -280,10 +282,10 @@ const en: ServicePageContent = {
     image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Is business tax advice the same as legal advice?', a: 'No. It is tax guidance: we explain what obligations your business has and how to organize. We are not attorneys, so we do not give legal advice or decide for you matters such as the type of entity.' },
-      { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },
+      { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal and tax decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },
       { q: 'Nevada has no state income tax. Does that mean my business pays no taxes?', a: 'It still has obligations. Nevada has no state income tax, but your business still files with the IRS at the federal level and may have a license, permits and other state and city taxes or fees. We explain which ones usually apply and where to confirm them.' },
       { q: 'When is the best time to come in?', a: 'The earlier the better: when you open your business, midyear or before the year ends. That way you keep your records from the start and do not rebuild them at the last minute. You can also come when you already have questions or a date coming up.' },
-      { q: 'I owe taxes or received an IRS letter. Can you help?', a: 'We help you understand what the letter says and what your options are, and we assist you in audits of returns we prepared. We do not represent you in collections or appeals. See our IRS help page.' },
+      { q: 'I owe taxes or received an IRS letter. Can you help?', a: 'We help you understand what the letter says and what your options are, and we assist you in audits of returns we prepared. We do not represent you in collections or appeals. If you owe and cannot pay in full, we help you prepare your payment plan request.' },
     ],
   },
 };

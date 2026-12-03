@@ -12,8 +12,11 @@ describeEnServicePages([
 ], '/en/taxes/');
 
 describe('/en/business/business-tax-advice', () => {
-  it('no promete ahorro ni usa "certified" o "enrolled agent"', async () => {
+  it('no promete ahorro ni se presenta como enrolled agent', async () => {
     const main = mainOf(await renderPage(BusinessAdvice, '/en/business/business-tax-advice'));
-    expect(main).not.toMatch(/maximiz|certified|enrolled agent|save (you )?(money|on taxes)/i);
+    expect(main).not.toMatch(/maximiz|enrolled agent|save (you )?(money|on taxes)|pay less|lower (your )?tax|reduce (your )?tax|tax savings/i);
+  });
+  it("enlaza al plan de pagos del IRS desde What's included", async () => {
+    expect(mainOf(await renderPage(BusinessAdvice, '/en/business/business-tax-advice'))).toContain('href="/en/irs/payment-plans"');
   });
 });
