@@ -112,7 +112,8 @@ src/
 ├── pages/
 │   ├── index.astro           # Home ES
 │   └── en/index.astro        # Home EN
-├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics, expectProcessSteps, NO_CUBRE_BASE
+├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/<slug-es>.ts
+├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics (lang es|en), expectProcessSteps, NO_CUBRE_BASE(_EN)
 ├── styles/global.css         # @theme tokens, fuentes, .container-custom, .title, .subtitle
 public/
 ├── assets/icons/             # flag_mexico.webp, flag_usa.webp
@@ -235,7 +236,8 @@ interface NavItem {
 - Lang inferida desde `Astro.url.pathname`. Registrado en `BaseLayout.astro`
 
 ### Páginas de servicio (src/components/service/ + ServiceLayout.astro)
-- Patrón: un `.astro` por página que compone componentes de sección dentro de `<ServiceLayout>`.
+- **Taxes (bilingüe, desde 2026-12-02):** el texto ES y EN de cada página vive junto en `src/data/taxes/<slug-es>.ts` (`content = { es, en }`, tipo `ServicePageContent` de `src/data/service-page.ts`). El diseño es uno solo, `components/service/ServicePage.astro` (`layout="pillar" | "child"`). Las páginas son cáscaras: `src/pages/taxes/<slug>.astro` → `<ServicePage lang="es" content={content.es} />` y `src/pages/en/taxes/<slug-en>.astro` → `content.en`. Todo cambio de copy se hace en los dos idiomas a la vez. En EN se dice "Service in English and Spanish" (hay atención en inglés); enlaces a IRS/ITIN aún en ES con comentario `TODO EN:`. Tests EN: `src/pages/en/taxes/_taxes-en.test.ts` (`expectServicePageBasics` con `lang: 'en'`, `NO_CUBRE_BASE_EN`)
+- IRS e ITIN-EIN (y Notary Public) siguen con el patrón anterior: un `.astro` por página que compone componentes de sección dentro de `<ServiceLayout>`. Al traducirlas, pasarlas a `ServicePage` + `src/data/<categoría>/` como Taxes.
 - ServiceLayout props: `title`, `description`, `lang`, `breadcrumbLabel` (= H1 exacto), `service {name, serviceType}`, `faqs?`, `itemList?`.
 - El array `faqs` se pasa a la vez a `<ServiceLayout>` (para JSON-LD FAQPage) y a `<FaqSection>` (para render).
 - Los componentes son "tontos": todo el contenido entra por props/slot; `lang` solo cambia strings fijos de UI.
@@ -315,7 +317,9 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Revisar dudas de copy de las hijas de Taxes: `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`
 - [ ] Revisar dudas de copy de IRS/ITIN: `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
-- [ ] Páginas EN del clúster (arquitectura lista: poner `enBuilt: true` en `routes.ts` al crearlas)
+- [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
+- [ ] Páginas EN de IRS e ITIN-EIN (mismo patrón que Taxes; al crearlas, cambiar los 11 `TODO EN:` de `src/data/taxes/` y poner `enBuilt: true`)
+- [ ] Al responder las dudas de Taxes (DECISIONES §7 n.º 33–39 y dudas 30–32), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md` → "Versión en inglés"
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
 - [x] Claves de Turnstile y Resend + email real del negocio para activar el envío (2026-12-01; guía en `docs/DEPLOY.md`)
 - [ ] Variables del formulario en el entorno Vista previa de Pages (para que `/contacto` envíe en las previews de `dev`)

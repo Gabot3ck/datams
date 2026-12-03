@@ -57,3 +57,44 @@ Formato: **página** · texto o decisión · por qué hay duda · propuesta.
 27. **check-links** · `/negocio/asesoria-impuestos-negocio` está en `KNOWN_PENDING` pero no tiene efecto: `/negocio` no está en `GATE_PREFIXES` de `scripts/check-links.mjs`, así que ese enlace se clasifica como `warn` y nunca pasa por la degradación · propuesta: sumar `/negocio` a `GATE_PREFIXES` cuando se construya esa sección.
 28. **/taxes/declaracion-personal** y **home** (páginas aprobadas, no tocadas) · alts que no coinciden con la foto: en declaracion-personal, el hero y las tarjetas dicen "Carta del IRS sobre una mesa junto a una taza de café", "Documentos para la solicitud de ITIN sobre una mesa", "Documentos contables de un pequeño negocio sobre un escritorio" (la foto es un taller), el alt de la foto de asesora dice "con un cliente" y el de FAQ "respondiendo preguntas de un cliente" (es un retrato sobre fondo vino) · WCAG 1.1.1 · reescribir con lo que se ve, como en las 6 páginas nuevas.
 29. **/taxes/formularios-1099** · párrafo del hero: "preparamos y presentamos los formularios que te corresponden" va justo después de mencionar el 1099-K · puede leerse como que presentamos el 1099-K (lo emiten las plataformas de pago) · precisar "preparamos y presentamos tus 1099-NEC".
+
+## Versión en inglés (2026-12-02)
+
+Desde el 2026-12-02 las 8 páginas de Taxes existen también en inglés (`/en/taxes/...`). El texto ES y el EN de cada página viven **juntos** en `src/data/taxes/<slug-es>.ts` (objetos `es` y `en`).
+**Al resolver cualquier duda de este archivo, corregir los dos objetos en el mismo cambio.** La EN se tradujo del ES vigente, con las mismas dudas abiertas.
+
+Campos EN que dependen de cada duda (archivo en `src/data/taxes/` · campos del objeto `en`):
+
+| Duda | Archivo | Campos EN |
+|---|---|---|
+| 1 | declaracion-personal | `includes` grupo `no-cubre`: la EN **ya usa** los 4 textos de §1.12 + "Business and LLC taxes are a separate service." Al unificar el ES, queda igual que la EN |
+| 3 | extension | `faq.items[3]`; `no-cubre` ítem 5 |
+| 4 | formularios-1099 | grupo `tipos` ítem 4; `faq.items[2]` |
+| 5 | formularios-1099 · declaracion-negocio · index | 1099: `description`, `hero.paragraphs[1]`, grupo `incluye`, `process.steps[3]`. Negocio: grupo `incluye` ítems 2 y 5, `related.cards[0]`. Pilar: grupo `servicios` ítem 6 |
+| 6 | declaracion-negocio | `no-cubre` ítem 5; `hero.paragraphs[1]`; `features.items[1]` |
+| 7 | declaracion-negocio | grupo `fechas` (título e ítems 0 y 1); `faq.items[1]` |
+| 9 | todos-los-estados | grupo `conceptos` ítem 2; grupo `incluye` ítem 3; `faq.items[1]` |
+| 10 | todos-los-estados | `hero.paragraphs[1]`; `faq.items[0]` |
+| 11 | extension | `features.items[1]`; `faq.items[1]` |
+| 12 | extension | `hero.paragraphs[1]`; `features.items[2]`; grupo `incluye` ítem 2; `process.steps[2]` |
+| 13 | extension | `related.cards[1]`; `faq.items[2]`; grupo `pagar` ítem 4 |
+| 14 | enmiendas | grupo `cuando` ítem 4; `faq.items[0]` |
+| 15 | enmiendas | `features.items[4]`; `process.steps[3]`; `faq.items[1]` |
+| 16 | enmiendas | grupo `cuando` ítems 2 y 3; `faq.items[2]` |
+| 17 | seguimiento-reembolso | grupo `pendiente` ítems 1 y 2; `faq.items[0]` |
+| 18 | seguimiento-reembolso | grupo `atrasado` ítem 2; `faq.items[1]` |
+| 19 | seguimiento-reembolso | `hero.paragraphs[1]`; grupo `incluye` (ítem del 3911 y el de "Where's My Refund?"); grupo `no-cobrado` ítems 1 a 3; `process.steps[2]` y `[3]`; `faq.items[2]` |
+| 2 y 20 | seguimiento-reembolso | grupo `incluye` ítem 6 (`href: '/en/taxes/personal-tax-return'`, sin ancla); `faq.items[3]` |
+| 21 y 28 | las 8 | `related.cards[*].image.alt`; en declaracion-personal también `features.image.alt` y `faq.image.alt`. El alt "blue notebook" (es un pasaporte) está en declaracion-negocio y formularios-1099 |
+| 22 | las 8 | `process.steps[0]` ("including evenings and Saturdays"); en el pilar además `description` y `hero.paragraphs[1]` |
+| 23 | extension | `faq.items[0]`; grupo `pagar` ítems 1 a 3 |
+| 25 | extension | `features.items[2]` ("avoid unnecessary penalties and interest") |
+| 29 | formularios-1099 | `hero.paragraphs[1]`; `description` |
+
+**Enlaces EN pendientes:** las tarjetas o ítems que van a IRS o ITIN-EIN apuntan todavía a la página ES y llevan un comentario `TODO EN: <url>` (11 en total, `grep -rn "TODO EN" src/data/taxes`). Cambiarlos cuando se construyan esas páginas en inglés.
+
+### Dudas nuevas de la traducción
+
+30. **/taxes/declaracion-personal (ES y EN)** · meta description "revisando cada deducción para tu reembolso máximo" / "for your maximum refund" · se parece a la promesa de "el mejor reembolso" que ya está en duda (WhyUs, ver `CLAUDE.md`) · propuesta: "para que no se te escape ninguna deducción" / "so you don't miss a deduction".
+31. **/en/taxes/ (FAQ)** · "Do I need an appointment or can I walk straight into the office?" · es la traducción natural de "¿Necesito cita…?", y la respuesta dice que no hace falta cita · se dejó así; los tests solo prohíben ofrecer cita ("book/schedule an appointment").
+32. **H1 EN** · el pilar pasó de "Taxes en Español en Las Vegas" a "Tax Preparation in Las Vegas" (no "Taxes in Spanish"); lo bilingüe va en la description y en "Service in English and Spanish" · confirmar el enfoque.
