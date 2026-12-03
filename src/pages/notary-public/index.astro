@@ -1,0 +1,220 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import type { IconName } from '../../components/service/icons';
+import { BUSINESS, SITE_URL } from '@config/site';
+
+import heroImg from '../../assets/images/banners/datamultiservices-notary-public-las-vegas-3d.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+
+const title = "Notary Public en Español | Las Vegas";
+const description =
+  "Notary Public en español en Las Vegas: carta poder, permisos para menores, affidavits, contratos y apostillas. Ven por orden de llegada. No somos abogados.";
+const service = { name: 'Notary Public', serviceType: 'Notary public services' };
+
+const eyebrow = 'Notary Public';
+const heading = 'Notary Public en Español';
+const headingAccent = 'en Las Vegas';
+// Las personas de la foto son generadas con IA: el alt no las presenta como empleados.
+const hero = { alt: 'Mujer con saco negro señalando el documento que firma un hombre con camisa a cuadros, en una oficina con diplomas enmarcados', imagePosition: 'object-[70%_50%]' };
+
+const heroParagraphs = [
+  'Un Notary Public de Nevada confirma tu identidad y certifica tu firma. Eso es lo que hacemos: traes tu documento, firmas frente a nosotros y todo se explica en español. No hace falta cita: te atendemos por orden de llegada.',
+  'Atendemos poderes y autorizaciones, documentos legales y apostillas. Si no sabes cuál de estos trámites necesitas, empieza por "¿Cuál es tu caso?" más abajo, o llámanos y te orientamos sobre qué traer.',
+];
+
+const featuresIntro = 'Firmar un documento importante en otro idioma da nervios. Aquí te explicamos cada paso en español y te decimos desde el inicio qué hacemos y qué no.';
+const features: { icon: IconName; title: string; body: string }[] = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué vamos a hacer, qué debes traer y cómo es la firma, sin tecnicismos.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Confirmamos tu identidad con una ID vigente con foto antes de la firma.' },
+  { icon: 'support', title: 'Firmas con calma', body: 'Revisamos contigo que el documento esté completo y sin firmar. Tú decides si firmas.' },
+  { icon: 'price', title: 'Precio claro antes de firmar', body: 'Te decimos cuánto cuesta antes de empezar.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu documento y tu identificación. Te decimos cómo llegar.' },
+];
+
+const sections = {
+  features: { eyebrow: 'Por qué elegirnos', heading: 'Por qué firmar con nosotros', headingAccent: 'ante notary public', imageAlt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
+  cards: { eyebrow: 'Lo que más nos piden', heading: 'Los trámites que', headingAccent: 'más nos piden' },
+  includes: { eyebrow: 'Antes de venir', heading: 'Todo lo que necesitas', headingAccent: 'saber antes de firmar' },
+  steps: { eyebrow: 'Sin complicaciones', heading: '¿Cómo', headingAccent: 'funciona?' },
+  faq: { kicker: 'Resolvemos tus dudas', imageAlt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
+};
+
+const groups: IncludesGroup[] = [
+  {
+    id: 'servicios-poderes', nav: 'Poderes y Autorizaciones', title: 'Poderes y Autorizaciones',
+    intro: 'Elige el trámite que se parece más a lo que necesitas. Si no estás seguro, llámanos o ven a la oficina y lo revisamos juntos.',
+    items: [
+      { text: 'Power of Attorney', href: '/notary-public/power-of-attorney', description: 'Autoriza a otra persona a actuar en tu nombre en Estados Unidos, con tu firma ante notary public.' },
+      { text: 'Carta poder', href: '/notary-public/carta-poder', description: 'Para trámites dentro y fuera de EE.UU. Tú decides qué autorizas y a quién.' },
+      { text: 'Permiso de salida para menores', href: '/notary-public/permiso-salida-menores', description: 'Autorización para que un menor viaje sin uno de sus padres o con otra persona.' },
+      { text: 'Autorización retiro de vehículo', href: '/notary-public/autorizacion-vehiculo-corralon', description: 'Carta para que otra persona retire tu vehículo del corralón.' },
+      { text: 'Trámites de título de traila (mobile home)', href: '/notary-public/titulos-casas-moviles', description: 'Firmas para el traspaso o el duplicado del título de una mobile home.' },
+    ],
+  },
+  {
+    id: 'servicios-documentos', nav: 'Documentos Legales', title: 'Documentos Legales',
+    items: [
+      { text: 'Affidavit o declaración jurada', href: '/notary-public/affidavit', description: 'Firma tu declaración jurada ante notary public.' },
+      { text: 'Contrato de renta', href: '/notary-public/contrato-renta', description: 'Firma de contratos de arrendamiento ante notary public.' },
+      { text: 'Contrato de acuerdo de pago', href: '/notary-public/contrato-pago', description: 'Acuerdos de pago entre personas, firmados ante notary public.' },
+      { text: 'Testamentos', href: '/notary-public/testamentos', description: 'Firma de tu testamento ya redactado ante notary public.' },
+      { text: 'Quit Claim Deed', href: '/notary-public/quit-claim-deed', description: 'Escritura para pasar tu parte de una propiedad a otra persona, con tu firma ante notary public.' },
+      { text: 'Corrección de nombre en acta', href: '/notary-public/correccion-nombre', description: 'Te ayudamos a reunir lo necesario para corregir un error en un acta de nacimiento de Nevada.' },
+    ],
+  },
+  {
+    id: 'servicios-apostillas', nav: 'Apostillas', title: 'Apostillas',
+    items: [
+      { text: 'Apostilla de acta de nacimiento', href: '/notary-public/apostillas-actas', description: 'Te ayudamos a tramitar la apostilla de actas de nacimiento de Nevada.' },
+      { text: 'Apostilla de carta poder', href: '/notary-public/apostilla-carta-poder', description: 'Para usar tu carta poder en un país del Convenio de La Haya.' },
+      { text: 'Apostilla de permiso de viaje para menores', href: '/notary-public/apostilla-permiso-viaje-menores', description: 'Para cuando el consulado, la aerolínea o la autoridad piden el permiso apostillado.' },
+      { text: 'Apostilla de otros documentos', href: '/notary-public/apostillas-documentos', description: 'Actas de matrimonio, sentencias y otros documentos oficiales de Nevada.' },
+    ],
+  },
+  {
+    id: 'caso', nav: '¿Cuál es tu caso?', title: '¿Cuál es tu caso?',
+    intro: 'Según lo que necesitas hacer, empieza por aquí:',
+    items: [
+      { text: 'Voy a viajar con mi hijo sin su papá o su mamá', href: '/notary-public/permiso-salida-menores', description: 'Permiso de salida para menores.' },
+      { text: 'Alguien va a hacer un trámite por mí en México u otro país', href: '/notary-public/carta-poder', description: 'Carta poder, y la apostilla si te la piden.' },
+      { text: 'Quiero que alguien actúe por mí con mi banco o mi propiedad en Estados Unidos', href: '/notary-public/power-of-attorney', description: 'Power of Attorney.' },
+      { text: 'Necesito que un documento de Nevada valga en otro país', href: '/notary-public/apostillas-actas', description: 'Apostillas, según el tipo de documento.' },
+      { text: 'Me pidieron un affidavit', href: '/notary-public/affidavit', description: 'Declaración jurada ante notary public.' },
+      { text: 'Vamos a firmar un contrato de renta', href: '/notary-public/contrato-renta', description: 'Contrato de renta con firma ante notary public.' },
+      { text: 'Se llevaron mi carro al corralón y no puedo ir yo', href: '/notary-public/autorizacion-vehiculo-corralon', description: 'Carta de autorización para que otra persona lo retire.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Qué traer', title: 'Qué traer a tu primera visita',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'Una identificación vigente con foto de cada persona que va a firmar' },
+      { text: 'El documento que vas a firmar, completo y sin firmar. Si todavía no lo tienes, te decimos qué datos reunir' },
+      { text: 'Todas las personas que firman, presentes en la oficina. No firmamos por otra persona' },
+      { text: 'Los datos del trámite o de la otra persona, si el documento los pide (nombres completos, direcciones, números)' },
+      { text: 'Si te lo pidió una institución, su formato o sus instrucciones por escrito' },
+    ],
+  },
+  {
+    id: 'quien', nav: 'Quién puede usar este servicio', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Personas que necesitan firmar un documento ante notary public y prefieren hacerlo en español' },
+      { text: 'Quienes necesitan que otra persona haga un trámite por ellos, en Estados Unidos o en otro país' },
+      { text: 'Familias que van a viajar con un menor sin uno de sus padres' },
+      { text: 'Quienes necesitan una apostilla para usar un documento de Nevada en otro país' },
+      { text: 'Quienes entienden lo que van a firmar y firman por voluntad propia' },
+    ],
+  },
+  {
+    id: 'no-hacemos', nav: 'Lo que no hacemos', title: 'Lo que no hacemos', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No firmamos por otra persona ni documentos que ya vengan firmados.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Llega con tu ID y tu documento', body: 'Sin cita: te atendemos por orden de llegada. Trae una identificación vigente con foto y el documento sin firmar.' },
+  { title: 'Revisamos que esté completo y sin firmar', body: 'Vemos contigo que el documento tenga todos sus datos y que quienes firman estén presentes.' },
+  { title: 'Firmas ante notary public', body: 'Confirmamos tu identidad, firmas frente a nosotros y tu firma queda con el sello del Notary Public.' },
+];
+
+const cards = [
+  { title: 'Carta poder', body: 'Para que otra persona haga un trámite por ti, dentro o fuera de EE.UU.', href: '/notary-public/carta-poder', image: { src: imgPoderes, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' } },
+  { title: 'Permiso de salida para menores', body: 'Para cuando tu hijo viaja sin uno de sus padres o con otra persona.', href: '/notary-public/permiso-salida-menores', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de acta de nacimiento', body: 'Te ayudamos a tramitar la apostilla de actas de nacimiento de Nevada.', href: '/notary-public/apostillas-actas', image: { src: imgApostillas, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' } },
+];
+
+const faqs = [
+  { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
+  { q: '¿Necesito cita para firmar?', a: 'No. Te atendemos por orden de llegada. Si es urgente o tienes dudas sobre qué traer, llámanos antes de venir.' },
+  { q: '¿Qué identificación necesito?', a: 'Una identificación vigente con foto, como tu licencia, tu ID de Nevada o tu pasaporte. Si tienes otro tipo de identificación, llámanos antes y te decimos si sirve. Cada persona que firma debe traer la suya.' },
+  { q: '¿Pueden redactar mi documento?', a: 'No. No somos abogados ni damos asesoría legal, y no decidimos qué debe decir tu documento. Tú traes el documento, o en algunos trámites te ayudamos a llenar un formato con los datos que tú decides. Para redactar algo que no sea un formato estándar, necesitas a un abogado de Nevada.' },
+  { q: '¿Qué es una apostilla y quién la emite?', a: 'Es un sello que hace que un documento de Nevada sea reconocido en países del Convenio de La Haya. La emite la Secretaría de Estado de Nevada, no un Notary Public. Nosotros te ayudamos a tramitarla. Cada país o institución decide si la pide.' },
+  { q: '¿Puedo firmar si no hablo inglés?', a: 'Te atendemos en español y te explicamos cada paso del trámite. Lo que sí debe pasar es que entiendas lo que firmas. Si tu documento está en inglés, revisa con quien te lo pidió qué dice antes de venir: nosotros no podemos traducirlo ni decirte si te conviene firmarlo.' },
+];
+
+const itemList = groups
+  .filter((g) => g.id.startsWith('servicios'))
+  .flatMap((g) => g.items)
+  .filter((s): s is typeof s & { href: string } => Boolean(s.href))
+  .map((s) => ({ name: s.text, url: `${SITE_URL}${s.href}` }));
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel={`${heading} ${headingAccent}`}
+  {service}
+  {faqs}
+  {itemList}
+>
+  <ServiceHero
+    lang="es"
+    {eyebrow}
+    {heading}
+    {headingAccent}
+    image={{ src: heroImg, alt: hero.alt }}
+    imagePosition={hero.imagePosition}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow={sections.features.eyebrow}
+    heading={sections.features.heading}
+    headingAccent={sections.features.headingAccent}
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: sections.features.imageAlt }}
+    items={features}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow={sections.cards.eyebrow}
+    heading={sections.cards.heading}
+    headingAccent={sections.cards.headingAccent}
+    items={cards}
+  />
+
+  <IncludesNav eyebrow={sections.includes.eyebrow} heading={sections.includes.heading} headingAccent={sections.includes.headingAccent} {groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow={sections.steps.eyebrow}
+    heading={sections.steps.heading}
+    headingAccent={sections.steps.headingAccent}
+    {steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <FaqSection
+    lang="es"
+    {faqs}
+    image={{ src: faqImg, alt: sections.faq.imageAlt }}
+    kicker={sections.faq.kicker}
+    emitSchema={false}
+  />
+</ServiceLayout>

@@ -8,7 +8,6 @@ const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contac
 
 export const KNOWN_PENDING = new Set([
   '/negocio/asesoria-impuestos-negocio',
-  '/notary-public/',
   '/notary-public/power-of-attorney',
   '/notary-public/carta-poder',
   '/notary-public/permiso-salida-menores',
