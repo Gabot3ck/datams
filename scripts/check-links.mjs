@@ -14,7 +14,6 @@ export const KNOWN_PENDING = new Set([
   '/notary-public/permiso-salida-menores',
   '/notary-public/autorizacion-vehiculo-corralon',
   '/notary-public/titulos-casas-moviles',
-  '/notary-public/contrato-renta',
   '/notary-public/contrato-pago',
   '/notary-public/testamentos',
   '/notary-public/quit-claim-deed',
