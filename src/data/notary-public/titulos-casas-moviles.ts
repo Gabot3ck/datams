@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-titulos-casas-moviles-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Título de traila",
     heading: "Trámites de Título de Traila (Mobile Home)",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' },
+    image: { src: heroImg, alt: 'Hombre con una carpeta de documentos apoyado en la baranda de los escalones de su casa móvil' },
     paragraphs: [
       'Si compras o vendes una traila (mobile home), o perdiste su título, el trámite lo maneja la Nevada Housing Division. Nosotros no emitimos el título: te ayudamos a reunir lo que piden y las firmas de cada persona se hacen ante notary public, en español.',
       '¿Tu trailer es un remolque de carga, de viaje o de botes? Ese título se maneja en el DMV, no aquí. Esta página es solo para trailas o mobile homes.',
@@ -151,7 +151,7 @@ const en: ServicePageContent = {
     eyebrow: "Mobile home title",
     heading: "Mobile Home Title Services",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Hands signing a document on a wine-colored folder while another person holds the page, with a stamp on the desk' },
+    image: { src: heroImg, alt: 'Man holding a folder of documents by the railing of his mobile home steps' },
     paragraphs: [
       'If you are buying or selling a mobile home, or you lost its title, the Nevada Housing Division handles the process. We do not issue the title: we help you gather what they ask for, and each person signs before a notary public, in English or Spanish.',
       'Is your trailer a cargo, travel or boat trailer? That title is handled at the DMV, not here. This page is only for mobile homes.',

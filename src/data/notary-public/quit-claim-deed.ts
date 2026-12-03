@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-quit-claim-deed-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgContacta from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Quit claim deed",
     heading: "Quit Claim Deed en Español",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' },
+    image: { src: heroImg, alt: 'Mujer mayor entregando la llave de la casa y una carpeta a su hijo en la puerta' },
     paragraphs: [
       'Un quit claim deed es una escritura con la que pasas tu parte de una propiedad a otra persona, sin garantías. Se usa, por ejemplo, entre familiares. Aquí te atendemos para la firma ante notary public: un Notary Public de Nevada confirma tu identidad y certifica tu firma en la escritura.',
       'La escritura ya debe estar preparada por un abogado o por una compañía de títulos. Nosotros no la redactamos ni la registramos. Antes de firmar, cambiar el nombre en un título puede tener consecuencias que solo un abogado puede explicarte. Tú decides si firmas.',
@@ -153,7 +153,7 @@ const en: ServicePageContent = {
     eyebrow: "Quitclaim deed",
     heading: "Quitclaim Deed Signing",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Stack of documents with a fountain pen, a stamp and an ink pad next to a wine-colored folder' },
+    image: { src: heroImg, alt: 'Older woman handing the house key and a folder to her son at the front door' },
     paragraphs: [
       'A quitclaim deed is a deed you use to transfer your share of a property to another person, without warranties. It is used, for example, between relatives. We help you here with signing before a Notary Public: a Nevada Notary Public confirms your identity and notarizes your signature on the deed.',
       'The deed must already be prepared by an attorney or a title company. We do not draft or record it. Before you sign, changing a name on a title can have consequences that only an attorney can explain to you. You decide whether you sign.',

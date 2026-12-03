@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-permiso-salida-menores-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Permiso de salida",
     heading: "Permiso de Salida para Menores",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' },
+    image: { src: heroImg, alt: 'Abuela y niña de la mano con una maleta pequeña en un aeropuerto' },
     paragraphs: [
       'Si tu hijo va a viajar con uno solo de sus padres, con otra persona o solo, aerolíneas y consulados pueden pedir una autorización firmada por quien lo autoriza. Te ayudamos a llenar el formato con tus datos y firmas ante notary public, en español.',
       'Los requisitos cambian según el país, la aerolínea y quién acompaña al menor. Antes de viajar, pregunta a la aerolínea y al consulado qué piden. Aquí te decimos qué suelen pedir, para que llegues preparado.',
@@ -154,7 +154,7 @@ const en: ServicePageContent = {
     eyebrow: "Travel consent",
     heading: "Minor Travel Consent",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Hands signing a document on a wine-colored folder while another person holds the page, with a stamp on the desk' },
+    image: { src: heroImg, alt: 'Grandmother and girl holding hands with a small suitcase in an airport' },
     paragraphs: [
       'If your child will travel with only one parent, with another person or alone, airlines and consulates may ask for an authorization signed by the person granting it. We help you fill out the form with your details and you sign before a notary public, in English or Spanish.',
       'Requirements vary by country, airline and who accompanies the minor. Before you travel, ask the airline and the consulate what they require. Here we tell you what they often ask for, so you arrive prepared.',

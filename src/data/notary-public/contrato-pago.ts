@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-pago-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Acuerdo de pago entre personas",
     heading: "Contrato de Acuerdo de Pago",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' },
+    image: { src: heroImg, alt: 'Dos hombres firmando un acuerdo de pago sobre la compuerta de una camioneta' },
     paragraphs: [
       'Esta página es para un acuerdo de pago entre personas: dos particulares que acuerdan cómo y cuándo se va a pagar una cantidad, por ejemplo un préstamo entre familiares o amigos, y quieren dejarlo firmado. ¿Buscas un acuerdo de pago con el IRS? Eso es otro trámite: mira Acuerdos de pago con el IRS.',
       'El contrato ya debe estar redactado por ustedes o por su abogado. Nosotros no lo redactamos ni decidimos qué lleva. Los dos vienen con su ID y el contrato sin firmar, y firman ante notary public, en español, por orden de llegada.',
@@ -154,7 +154,7 @@ const en: ServicePageContent = {
     eyebrow: "Payment agreement between individuals",
     heading: "Payment Agreement Signing",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Stack of documents with a fountain pen, a stamp and an ink pad next to a wine-colored folder' },
+    image: { src: heroImg, alt: 'Two men signing a payment agreement on the tailgate of a pickup truck' },
     paragraphs: [
       'This page is for a payment agreement between individuals: two private parties who agree on how and when an amount will be paid, for example a loan between relatives or friends, and want to sign it. Looking for a payment plan with the IRS? That is a different process: see IRS payment plans.',
       'The contract must already be drafted by you or by your attorney. We do not draft it or decide what it says. Both of you come with your ID and the unsigned contract, and sign before a Notary Public, in English or Spanish, first come, first served.',

@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Contrato de renta",
     heading: "Contrato de Renta con Firma ante Notary Public",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' },
+    image: { src: heroImg, alt: 'Dueña e inquilino firmando un contrato de renta en la cocina de un departamento vacío' },
     paragraphs: [
       'Si vas a rentar o a dar en renta una casa, un apartamento o un cuarto, lo normal es dejar el acuerdo por escrito y que los dos firmen. Aquí puedes firmar tu contrato de renta ante notary public: un Notary Public de Nevada confirma la identidad de cada firmante y certifica sus firmas.',
       'El contrato ya debe estar redactado, por ustedes, por su abogado o por la inmobiliaria. Nosotros no lo redactamos ni decidimos qué lleva. Vienen los dos, con su ID y el contrato sin firmar, y firman en español, por orden de llegada.',
@@ -154,7 +154,7 @@ const en: ServicePageContent = {
     eyebrow: "Rental agreement",
     heading: "Rental Agreement Signing Before a Notary Public",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Stack of documents with a fountain pen, a stamp and an ink pad next to a wine-colored binder' },
+    image: { src: heroImg, alt: 'Landlord and tenant signing a rental agreement in the kitchen of an empty apartment' },
     paragraphs: [
       'If you are going to rent or lease out a house, an apartment or a room, the usual thing is to put the agreement in writing and have both parties sign. Here you can sign your rental agreement before a notary public: a Nevada Notary Public confirms each signer\'s identity and notarizes their signatures.',
       'The agreement must already be drafted, by you, by your attorney or by the property manager. We do not draft it or decide what goes in it. Both of you come, with your IDs and the unsigned agreement, and sign in English or Spanish, first come, first served.',

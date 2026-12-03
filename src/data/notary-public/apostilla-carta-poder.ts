@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostilla-carta-poder-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Apostilla de carta poder",
     heading: "Apostilla de Carta Poder",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' },
+    image: { src: heroImg, alt: 'Hombre guardando un documento con sello dorado en un sobre de envío' },
     paragraphs: [
       'Si vas a usar tu carta poder en otro país, es posible que te pidan una apostilla. Primero se firma la carta ante notary public de Nevada. Después, la Secretaría de Estado de Nevada apostilla esa firma. Nosotros te ayudamos a tramitarla, en español.',
       'La apostilla certifica la firma y el sello del Notary Public, no lo que dice la carta. Y no todos los destinos la piden: pregunta allá antes de pagar este trámite.',
@@ -151,7 +151,7 @@ const en: ServicePageContent = {
     eyebrow: "Letter of attorney apostille",
     heading: "Letter of Attorney Apostille",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Official document with a gold seal and wine-colored ribbons on a desk, with a globe in the background' },
+    image: { src: heroImg, alt: 'Man sliding a document with a gold seal into a shipping envelope' },
     paragraphs: [
       "If you will use your letter of attorney in another country, you may be asked for an apostille. First the letter is signed before a Nevada Notary Public. Then the Nevada Secretary of State apostilles that signature. We help you request it, in English or Spanish.",
       "The apostille confirms the signature and seal of the Notary Public, not what the letter says. And not every destination asks for it: ask there before you pay for this process.",

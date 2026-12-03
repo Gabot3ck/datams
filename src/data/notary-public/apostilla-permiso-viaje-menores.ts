@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostilla-permiso-viaje-menores-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Apostilla de permiso de viaje",
     heading: "Apostilla de Permiso de Viaje para Menores",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' },
+    image: { src: heroImg, alt: 'Manos guardando una carpeta con sello dorado en una maleta de niño, junto a dos pasaportes' },
     paragraphs: [
       'A veces un consulado, una aerolínea o una autoridad piden que el permiso de viaje de un menor esté apostillado. No siempre es así: depende del país y de quién viaja con el menor. Antes de pagar este trámite, verifica si tu viaje lo pide.',
       'Primero el permiso se firma ante notary public de Nevada. Después, la Secretaría de Estado de Nevada apostilla esa firma. Nosotros te ayudamos a tramitarla, en español.',
@@ -151,7 +151,7 @@ const en: ServicePageContent = {
     eyebrow: "Travel consent apostille",
     heading: "Minor Travel Consent Apostille",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Official document with a gold seal and wine-colored ribbons on a desk, with a globe in the background' },
+    image: { src: heroImg, alt: "Hands placing a folder with a gold seal into a child's suitcase, next to two passports" },
     paragraphs: [
       "Sometimes a consulate, an airline or an authority asks that a minor's travel consent be apostilled. That is not always the case: it depends on the country and on who travels with the minor. Before you pay for this process, check whether your trip requires it.",
       "First the consent is signed before a Nevada Notary Public. Then the Nevada Secretary of State apostilles that signature. We help you request it, in English or Spanish.",

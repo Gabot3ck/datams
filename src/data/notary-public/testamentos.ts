@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-testamentos-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Testamentos",
     heading: "Firma de Testamento ante Notary Public",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' },
+    image: { src: heroImg, alt: 'Manos de una pareja mayor juntas sobre un documento en la sala de su casa' },
     paragraphs: [
       'Un testamento dice quién recibe tus bienes cuando ya no estés. Redactarlo es trabajo de un abogado de Nevada. Aquí no lo redactamos: si ya tienes tu testamento redactado, te atendemos para la firma ante notary public. Preferimos que lo sepas desde el inicio, para que no pierdas el viaje.',
       'Un Notary Public de Nevada confirma tu identidad y certifica tu firma. No decide qué dice tu testamento, no te dice a quién dejar qué y no verifica que sea válido. Esa parte es de tu abogado. Si ya lo tienes, ven con tu documento sin firmar y tu ID, sin cita.',
@@ -152,7 +152,7 @@ const en: ServicePageContent = {
     eyebrow: "Wills",
     heading: "Will Signing Before a Notary Public",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Stack of documents with a fountain pen, a stamp and an ink pad next to a wine-colored folder' },
+    image: { src: heroImg, alt: 'An elderly couple holding hands over a document in their living room' },
     paragraphs: [
       "A will says who receives your property when you are gone. Drafting it is the work of a Nevada attorney. We do not draft it here: if you already have your will drafted, we help you with signing before a Notary Public. We prefer that you know this from the start, so you don't make the trip for nothing.",
       "A Nevada Notary Public confirms your identity and notarizes your signature. They do not decide what your will says, do not tell you who to leave what to and do not verify that it is valid. That part is for your attorney. If you already have it, come with your unsigned document and your ID, no appointment needed.",

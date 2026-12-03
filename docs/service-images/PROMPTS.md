@@ -102,6 +102,18 @@ Distintas de las 14 del megamenú (ver su tabla) y entre sí.
 | `transcripciones` | Hombre joven (20s), piel morena clara, reloj de pulsera sencillo |
 | `renovar-itin` | Mujer de unos 50, piel morena, anillo plateado, manga de suéter tejido |
 | `solicitar-ein` | Mujer de unos 30, piel trigueña, camisa de trabajo con manchas de pintura (v2; la v1 era delantal de salón) |
+| `carta-poder` | Mujer de unos 40, piel clara, uñas cortas nude, reloj plateado |
+| `permiso-salida-menores` | Abuela de unos 60, piel trigueña, pulsera sencilla + niña de unos 6 |
+| `autorizacion-vehiculo-corralon` | Hombre de unos 30, piel morena oscura, borde de chaleco reflectante |
+| `titulos-casas-moviles` | Hombre de unos 60, piel muy bronceada, camisa de trabajo desteñida |
+| `contrato-renta` | Dueña: mujer de unos 50, piel clara, pulsera dorada · inquilino: hombre de unos 20, piel trigueña, sudadera |
+| `contrato-pago` | Vendedor: hombre de unos 50, piel clara, camiseta gris · comprador: hombre de unos 40, piel morena clara, camisa de trabajo |
+| `testamentos` | Pareja de unos 80, piel morena clara, argollas |
+| `quit-claim-deed` | Madre de unos 60, piel clara con pecas, anillo dorado · hijo de unos 30, piel trigueña, franela |
+| `correccion-nombre` | Mujer de unos 20, piel trigueña, pulsera dorada delgada |
+| `apostillas-actas` | Padre de unos 30, piel morena oscura + recién nacido |
+| `apostilla-carta-poder` | Hombre de unos 40, piel oliva, puños de suéter azul marino |
+| `apostilla-permiso-viaje-menores` | Madre de unos 30, piel morena clara, coletero en la muñeca |
 
 ## Escenas — Taxes
 
@@ -312,6 +324,195 @@ names on the buckets or shirt, no logos, no readable text, no faces.
 ```
 Revisar: que los tarros no tengan marca (Behr, Sherwin-Williams…).
 
+## Escenas — Notary Public
+
+Se quedan con la imagen del megamenú las páginas "dueñas" de cada
+subcategoría: `/notary-public/power-of-attorney` (`notary-poderes`),
+`/notary-public/affidavit` (`notary-documentos`) y
+`/notary-public/apostillas-documentos` (`notary-apostillas`). El pilar se
+queda con el slide 3 del hero. Las otras 12 llevan imagen propia.
+
+Reglas propias de Notary Public (además de las generales):
+
+- **NRS 240.085 / 240A.150:** nada que sugiera despacho de abogados: sin
+  mazos, balanzas, libros de leyes, diplomas ni escritorios de "licenciado".
+- **Historias del cliente, no la firma en la oficina.** Doce firmas en el
+  mismo escritorio serían la misma foto; la firma ante Notary Public ya la
+  muestran el megamenú y el slide 3. Cada escena cuenta **para qué** necesita
+  el documento.
+- Sellos de apostilla y de notario **en blanco**, sin texto ni escudos. Sin
+  banderas (la bandera de México o EE.UU. es el recurso típico del fraude de
+  "notarios"). Pasaportes solo con tapa lisa, sin emblema.
+- Ninguna repite lugar con las 12 heroes de Taxes, IRS e ITIN ni con el
+  megamenú. Las llaves aparecen solo en dos escenas (corralón y quit claim).
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `carta-poder` | /notary-public/carta-poder | Sofá, videollamada con la familia | Sobre el hombro | "Le doy poder a mi hermano allá para un trámite" |
+| `permiso-salida-menores` | /notary-public/permiso-salida-menores | Terminal del aeropuerto | Altura de cintura | "Mi hija viaja con su abuela" |
+| `autorizacion-vehiculo-corralon` | /notary-public/autorizacion-vehiculo-corralon | Reja de un corralón | Altura de ojos | "Otra persona va a sacar mi auto" |
+| `titulos-casas-moviles` | /notary-public/titulos-casas-moviles | Escalones de una traila en un parque de casas móviles | Contrapicado leve | "Pongo la traila a mi nombre" |
+| `contrato-renta` | /notary-public/contrato-renta | Mesón de cocina de un departamento vacío | Altura de ojos | "Dueña e inquilino firman el contrato" |
+| `contrato-pago` | /notary-public/contrato-pago | Compuerta de una camioneta en la entrada de una casa | Cenital 3/4 | "Vendo mi camioneta en cuotas" |
+| `testamentos` | /notary-public/testamentos | Sala con lámpara, tarde | Primer plano | "Dejamos todo en orden" |
+| `quit-claim-deed` | /notary-public/quit-claim-deed | Umbral de la puerta de entrada | Primer plano | "Le paso la casa a mi hijo" |
+| `correccion-nombre` | /notary-public/correccion-nombre | Mesa de biblioteca pública | Cenital | "Mi nombre está mal escrito en el acta" |
+| `apostillas-actas` | /notary-public/apostillas-actas | Cuna con manta suave | Cenital, macro | "El acta de mi bebé para la doble nacionalidad" |
+| `apostilla-carta-poder` | /notary-public/apostilla-carta-poder | Mostrador de una tienda de envíos | Altura de ojos | "El poder viaja a otro país" |
+| `apostilla-permiso-viaje-menores` | /notary-public/apostilla-permiso-viaje-menores | Cama, preparando el viaje | Cenital | "La carpeta de viaje de mi hijo" |
+
+**Estado (2026-12-02):** 10 de 12 en las páginas (en `src/data/notary-public/`,
+alts ES y EN).
+- Con franjas de relleno, resueltas con `CROPS`: `titulos-casas-moviles`,
+  `contrato-pago`, `apostilla-carta-poder` y `apostilla-permiso-viaje-menores`.
+- `testamentos`: los portarretratos salieron con caras nítidas; se desenfocan
+  con `BLURS` en el script.
+- **Pendiente `carta-poder`:** además de las franjas, la videollamada muestra
+  una cara nítida. La pantalla está en perspectiva y la tapa el documento, así
+  que no se puede desenfocar bien con el script: corregir en Higgsfield con
+  `Edit the base image. Keep everything exactly as it is. Change only: blur the
+  laptop screen heavily so the person on it is a soft shape with no recognizable
+  face.` El recorte de `CROPS` ya está listo para la versión corregida.
+- **Pendiente `apostillas-actas`:** no llegó (la imagen de la bebé).
+- Ojo con los nombres: `apostillas-actas.png` traía la biblioteca
+  (`correccion-nombre`) y `correccion-nombre.png` la llave
+  (`quit-claim-deed`). Se convirtieron desde copias con el nombre correcto.
+- En los alts no usar "certificado" / "certificate": los tests de Notary lo
+  prohíben (regla legal).
+
+**carta-poder**
+```
+Over-the-shoulder view on a living room sofa in the evening: a laptop on the
+coffee table shows a video call with an older man in another home, heavily
+blurred into soft shapes and warm colors, no recognizable face. In the
+foreground, a woman's hands (in her 40s, fair skin, short nude nails, a
+silver watch) hold a signed one-page document toward the camera of the
+laptop, as if showing it. A pen and a plain folder on the sofa cushion. No
+flags, no logos on the laptop, no readable text, no faces.
+```
+Si la pantalla sale nítida: `Change only: blur the laptop screen heavily so the person is a soft shape with no recognizable face.`
+
+**permiso-salida-menores**
+```
+Waist-height view in a bright airport terminal, people only as soft blurred
+shapes far behind: a grandmother's hand (in her 60s, medium-brown skin, a
+simple bracelet) holds a small girl's hand (about 6 years old, colorful
+sleeve) while her other hand pulls a small carry-on suitcase. The girl
+carries a little backpack with a plush toy hanging from it. Both cropped at
+the waist: no faces. Soft daylight through big windows. No airline logos, no
+signs, no flight boards, no passports visible, no readable text, no faces.
+```
+
+**autorizacion-vehiculo-corralon**
+```
+Eye-level view in front of the chain-link fence of a tow yard on a sunny Las
+Vegas day, parked cars and a tow truck softly out of focus behind the fence:
+a man's hands (in his 30s, dark brown skin, the edge of a reflective work
+vest) hold a car key and a folded one-page document with a signature, lines
+blurred and unreadable. Desert light, slightly dusty air. No license plates,
+no company names or signs, no logos, no readable text, no faces.
+```
+Revisar: sin placas legibles ni letreros del corralón.
+
+**titulos-casas-moviles**
+```
+Slightly low-angle view of the wooden front steps of a single-wide mobile
+home in a Las Vegas mobile home park, beige siding, a small potted cactus on
+the step: a man's hands (in his 60s, deep tan skin, a faded work shirt cuff)
+hold a plain document folder against his chest with one hand and rest the
+other on the step railing, as if he just arrived home with the papers. Gravel
+yard and a neighbor's mobile home softly out of focus. Late afternoon light.
+No house numbers, no signs, no logos, no readable text, no faces.
+```
+
+**contrato-renta**
+```
+Eye-level view of the kitchen counter of a clean, empty apartment with bright
+daylight: two people sign the same rental agreement from opposite sides of
+the counter. On the left, the landlord's hand (a woman in her 50s, fair skin,
+a gold bracelet) holds the page flat; on the right, the new tenant's hand (a
+man in his 20s, medium-brown skin, hoodie sleeve) signs with a pen. A small
+plant and a moving box at the edge of the frame. No keys, no "for rent"
+signs, no logos, no readable text, no faces.
+```
+
+**contrato-pago**
+```
+Three-quarter top-down view of the open tailgate of a used pickup truck parked
+in a home driveway on a sunny morning: on the tailgate, a one-page payment
+agreement with a simple table of monthly payments (blurred, unreadable), a
+pen and a small receipt booklet. Two men's hands: the seller (in his 50s,
+fair skin, gray t-shirt sleeve) points at the payment table while the buyer
+(in his 40s, light-brown skin, work shirt cuff) signs. No cash, no license
+plates, no logos, no readable text, no faces.
+```
+
+**testamentos**
+```
+Close-up in a cozy living room in the late afternoon, lit by a warm table
+lamp: an elderly couple's hands (both in their 80s, light-brown skin, wedding
+rings, her hand resting on top of his) lie together on a document placed on a
+small side table, a pen beside it. In the soft background, a shelf with
+family photo frames, all blurred so no one is recognizable, and a vase with
+flowers. Calm, loving, peaceful mood. No law books, no gavel, no scales, no
+readable text, no faces.
+```
+
+**quit-claim-deed**
+```
+Close-up at the open front door of a single-story Las Vegas home, warm
+morning light from outside: an older woman's hand (in her 60s, fair skin,
+light freckles, a thin gold ring) places a house key in the open palm of her
+adult son's hand (in his 30s, medium-brown skin, flannel sleeve). Between
+them, she also holds a plain folder with a few documents. The doorframe and
+a doormat with no text frame the scene; desert landscaping softly out of
+focus outside. No house numbers, no "sold" signs, no readable text, no faces.
+```
+
+**correccion-nombre**
+```
+Top-down view of a wooden study table in a quiet public library, bookshelves
+softly blurred at the edges of the frame: an old certificate with a
+decorative border lies on the table, all text blurred and unreadable except
+the layout. A young woman's hand (in her 20s, medium-brown skin, a thin gold
+bracelet) circles one line on it with a pencil. Beside it, a notebook with a
+handwritten note (blurred) and a pair of glasses. No seals, no emblems, no
+government logos, no readable names, no faces.
+```
+
+**apostillas-actas**
+```
+Top-down macro view of a crib with a soft cream blanket: a newborn baby's
+tiny hand holds the finger of its father's hand (in his 30s, deep brown
+skin). Beside them, partly on the blanket, the corner of a certificate with
+a decorative border and a blank embossed gold seal sticker, text blurred and
+unreadable. Warm, tender morning light. No flags, no emblems, no government
+seals, no readable text, no faces.
+```
+Revisar: el sello dorado en blanco (sin escudo ni texto).
+
+**apostilla-carta-poder**
+```
+Eye-level view at the counter of a small neighborhood shipping store, shelves
+of plain boxes softly out of focus behind: a man's hands (in his 40s, olive
+skin, navy sweater cuffs) slide a document with a blank gold foil seal and a
+short ribbon into a large plain courier envelope. A roll of packing tape and
+a small scale on the counter. No carrier logos (no FedEx, UPS, DHL or USPS),
+no flags, no readable text, no faces.
+```
+Revisar: el sobre y el mostrador sin logos de empresas de envío.
+
+**apostilla-permiso-viaje-menores**
+```
+Top-down view of a bed with a light quilt where a child's trip is being
+prepared: a small open suitcase with folded kids' clothes, a child's crayon
+drawing of an airplane, a plain document folder open to show a page with a
+blank gold seal sticker, and two closed passports with plain dark covers (no
+emblems, no text). A mother's hands (in her 30s, light-tan skin, a hair tie
+on the wrist) place the folder into the suitcase pocket. Soft daylight. No
+flags, no airline logos, no readable text, no faces.
+```
+
 ## Alts propuestos (ES)
 
 Ajustar a lo que realmente salga en la imagen elegida (WCAG 1.1.1). Los de
@@ -326,10 +527,22 @@ Taxes ya están en las páginas.
 | `transcripciones` | Mano sacando hojas recién impresas de una impresora en casa |
 | `renovar-itin` | Manos desdoblando una carta antigua junto a los papeles de impuestos de este año y una mochila escolar |
 | `solicitar-ein` | Manos de una pintora firmando un contrato sobre un tarro de pintura en una casa vacía |
+| `carta-poder` | Mujer mostrando un documento firmado en una videollamada con su familia |
+| `permiso-salida-menores` | Abuela y niña de la mano con una maleta pequeña en el aeropuerto |
+| `autorizacion-vehiculo-corralon` | Manos con la llave de un auto y una autorización firmada frente a la reja de un corralón |
+| `titulos-casas-moviles` | Hombre con una carpeta de documentos en los escalones de su casa móvil |
+| `contrato-renta` | Dueña e inquilino firmando un contrato de renta en la cocina de un departamento vacío |
+| `contrato-pago` | Dos hombres firmando un acuerdo de pago sobre la compuerta de una camioneta |
+| `testamentos` | Manos de una pareja mayor juntas sobre un documento en la sala de su casa |
+| `quit-claim-deed` | Madre entregando la llave de la casa y una carpeta a su hijo en la puerta |
+| `correccion-nombre` | Mano marcando con lápiz un renglón de un acta en una biblioteca |
+| `apostillas-actas` | Mano de un bebé recién nacido tomando el dedo de su papá junto a un certificado con sello dorado |
+| `apostilla-carta-poder` | Manos guardando un documento con sello dorado en un sobre de envío |
+| `apostilla-permiso-viaje-menores` | Madre guardando una carpeta con sello dorado en la maleta de su hijo |
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).

@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-correccion-nombre-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Corrección de acta",
     heading: "Corrección de Nombre en Acta de Nacimiento",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' },
+    image: { src: heroImg, alt: 'Mano marcando con lápiz un renglón de un acta en una biblioteca' },
     paragraphs: [
       '¿Tu acta de nacimiento de Nevada tiene un error en el nombre o en el apellido? Suele requerir un affidavit, según lo que pida la Office of Vital Records, y documentos que prueben el dato correcto. La corrección la decide esa oficina. Te ayudamos a reunir lo necesario y a firmar el affidavit ante notary public.',
       'Una corrección es arreglar un error. Cambiar tu nombre porque tú lo decides es otra cosa: eso lo decide una corte. ¿Tu acta es de México? Se corrige en México, y no lo tramitamos desde Las Vegas.',
@@ -153,7 +153,7 @@ const en: ServicePageContent = {
     eyebrow: "Birth certificate correction",
     heading: "Name Correction on a Birth Certificate",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Stack of documents with a fountain pen, a stamp and an ink pad next to a wine-colored folder' },
+    image: { src: heroImg, alt: 'Hand circling a line on an old record with a pencil in a library' },
     paragraphs: [
       'Does your Nevada birth certificate have an error in the first or last name? It usually requires an affidavit, depending on what the Office of Vital Records asks for, and documents that prove the correct information. That office decides the correction. We help you gather what you need and sign the affidavit before a Notary Public.',
       'A correction fixes an error. Changing your name because you choose to is something else: a court decides that. Is your birth certificate from Mexico? It is corrected in Mexico, and we do not handle it from Las Vegas.',

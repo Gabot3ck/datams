@@ -13,6 +13,11 @@ export const GROUPS = {
   taxes: ['todos-los-estados', 'extension', 'enmiendas', 'seguimiento-reembolso', 'formularios-1099'],
   irs: ['auditorias', 'verificacion-identidad', 'acuerdos-pago', 'solucion-deudas', 'transcripciones'],
   'itin-ein': ['renovar-itin', 'solicitar-ein'],
+  'notary-public': [
+    'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
+    'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
+    'apostillas-actas', 'apostilla-carta-poder', 'apostilla-permiso-viaje-menores',
+  ],
 };
 
 // Recorte previo (fracciones de la imagen fuente) si el sujeto sale chico o si
@@ -24,7 +29,34 @@ const CROPS = {
   'taxes/enmiendas': { left: 0.325, top: 0.204, width: 0.577 },
   // Franjas desenfocadas arriba y abajo (foto real entre 23% y 78%); quita también la cara de perfil
   'taxes/formularios-1099': { left: 0.35, top: 0.236, width: 0.536 },
+  // Notary Public: franjas de relleno (foto real entre los % indicados del alto)
+  'notary-public/carta-poder': { left: 0.15, top: 0.21, width: 0.585 }, // 20–80%; quita la mejilla de la mujer
+  'notary-public/titulos-casas-moviles': { left: 0.25, top: 0.22, width: 0.56 }, // 21–79%
+  'notary-public/contrato-pago': { left: 0.2, top: 0.23, width: 0.54 }, // 22–78%
+  'notary-public/apostilla-carta-poder': { left: 0.14, top: 0.16, width: 0.62 }, // 15–79%
+  'notary-public/apostilla-permiso-viaje-menores': { left: 0.22, top: 0.24, width: 0.52 }, // 23–77%
 };
+
+// Zonas a desenfocar (fracciones de la imagen fuente) cuando la imagen muestra
+// una cara reconocible que no se pidió: pantallas y portarretratos.
+const BLURS = {
+  'notary-public/testamentos': [
+    { left: 0.2, top: 0.18, width: 0.42, height: 0.21 }, // tres portarretratos a la izquierda
+    { left: 0.855, top: 0.26, width: 0.145, height: 0.13 }, // portarretrato a la derecha
+  ],
+};
+
+async function blurred(file, id) {
+  const zones = BLURS[id];
+  if (!zones) return file;
+  const { width: W, height: H } = await sharp(file).metadata();
+  const patches = await Promise.all(zones.map(async (z) => {
+    const r = { left: Math.round(W * z.left), top: Math.round(H * z.top), width: Math.round(W * z.width), height: Math.round(H * z.height) };
+    const input = await sharp(file).extract(r).blur(40).toBuffer();
+    return { input, left: r.left, top: r.top };
+  }));
+  return sharp(file).composite(patches).png().toBuffer();
+}
 
 async function cropped(file, id) {
   const c = CROPS[id];
@@ -57,7 +89,7 @@ for (const f of files) {
   found.add(key);
   const dest = join(out, `datamultiservices-${group}-${key}-las-vegas.webp`);
   // 4:5 al ancho máximo que pide ServiceHero (widths hasta 1080).
-  await sharp(await cropped(join(src, f), `${group}/${key}`))
+  await sharp(await cropped(await blurred(join(src, f), `${group}/${key}`), `${group}/${key}`))
     .resize(1080, 1350, { fit: 'cover', position: 'centre' })
     .webp({ quality: 80 })
     .toFile(dest);

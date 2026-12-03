@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-autorizacion-vehiculo-corralon-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Retiro de vehículo",
     heading: "Autorización para Retirar tu Vehículo del Corralón",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' },
+    image: { src: heroImg, alt: 'Hombre con chaleco reflectante sosteniendo una llave y una autorización firmada frente a la reja de un corralón' },
     paragraphs: [
       'Si se llevaron tu carro al corralón y no puedes ir tú por él, el corralón puede pedir una carta firmada por el dueño que autorice a otra persona a retirarlo. Te ayudamos a llenar la carta con tus datos y firmas ante notary public, en español.',
       'Cada corralón decide qué pide. Llámalos antes para saber qué necesitan, y ven por orden de llegada con tu identificación y los datos del vehículo.',
@@ -152,7 +152,7 @@ const en: ServicePageContent = {
     eyebrow: "Vehicle release",
     heading: "Authorization to Release Your Vehicle from the Tow Yard",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Hands signing a document on a wine-colored folder while another person holds the page, with a stamp on the desk' },
+    image: { src: heroImg, alt: 'Man in a safety vest holding a key and a signed authorization at the fence of a tow yard' },
     paragraphs: [
       "If your car was towed and you can't go get it yourself, the tow yard may ask for a letter signed by the owner that authorizes someone else to pick it up. We help you fill out the letter with your information and signatures before a notary public, in English or Spanish.",
       'Each tow yard decides what it requires. Call them first to find out what they need, then walk in with your ID and your vehicle information, first come, first served.',
