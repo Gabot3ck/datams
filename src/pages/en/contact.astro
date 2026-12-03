@@ -1,0 +1,21 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import ContactPage from '@components/contact/ContactPage.astro';
+import { buildLocalBusinessJsonLd } from '@config/site';
+
+const title = "Contact Us: Taxes and Services in Las Vegas | Data's & Multiservices";
+const description =
+  'Send us a message, call (702) 640-0088 or walk in to our Las Vegas office. Taxes, ITIN, Notary Public and more, in English or Spanish.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  name: title,
+  inLanguage: 'en',
+  about: buildLocalBusinessJsonLd('en'),
+};
+---
+
+<BaseLayout {title} {description} lang="en" {jsonLd}>
+  <ContactPage lang="en" />
+</BaseLayout>

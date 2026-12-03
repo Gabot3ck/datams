@@ -15,8 +15,11 @@ export interface LegalDoc {
   sections: { heading: string; body: Block[] }[];
 }
 
-export const EFFECTIVE_DATE = '[PLACEHOLDER: fecha de publicación]';
-export const RETENTION = '[PLACEHOLDER: plazo de conservación]';
+// Día en que el formulario empezó a enviar en producción (decisión 2026-12-02).
+export const EFFECTIVE_DATE = { es: '1 de diciembre de 2026', en: 'December 1, 2026' };
+// Plazo elegido por el negocio (2026-12-02). Ni la ley federal ni NRS 603A fijan un plazo
+// máximo o mínimo para mensajes de contacto: basta con declararlo y cumplirlo.
+export const RETENTION = { es: 'durante 3 meses', en: '3 months' };
 
 const { street, city, region, postalCode } = BUSINESS.address;
 const ADDRESS = `${street}, ${city}, ${region} ${postalCode}`;
@@ -73,7 +76,7 @@ export const PRIVACY: Record<'es' | 'en', LegalDoc> = {
         ],
       },
       { heading: '6. No vendemos tus datos', body: ['No vendemos tu información personal a nadie, y no la compartimos a cambio de dinero. Si quieres pedir expresamente que no la vendamos, escríbenos o llámanos a los datos de la sección 1. Atenderemos tu solicitud dentro del plazo que marca la ley de Nevada.'] },
-      { heading: '7. Cuánto tiempo guardamos tus mensajes', body: [`El formulario no guarda tus datos en una base de datos. Tu mensaje llega al correo del negocio. Lo conservamos ${RETENTION} y luego lo eliminamos, salvo que la ley nos exija guardarlo.`] },
+      { heading: '7. Cuánto tiempo guardamos tus mensajes', body: [`El formulario no guarda tus datos en una base de datos. Tu mensaje llega al correo del negocio. Lo conservamos ${RETENTION.es} y luego lo eliminamos, salvo que la ley nos exija guardarlo.`] },
       { heading: '8. Seguridad', body: ['Usamos medidas razonables para proteger tu información: conexión cifrada y servicios reconocidos. Ningún sistema en internet es 100 % seguro, así que no podemos garantizarlo. No incluyas en el formulario datos sensibles, como tu número de Seguro Social, números de cuenta o contraseñas. Si necesitamos esos datos, te los pediremos en persona.'] },
       { heading: '9. Revisar o corregir tus datos', body: ['Puedes pedirnos que revisemos, corrijamos o eliminemos los datos que nos enviaste por el formulario. Escríbenos o llámanos con tu nombre y el correo que usaste. Podemos pedirte datos para confirmar que eres tú.'] },
       { heading: '10. Datos que entregas en persona', body: ['Los documentos y la información que nos das en la oficina para tus trámites no se rigen por esta política del sitio. Se rigen por el servicio que contrates con nosotros.'] },
@@ -126,7 +129,7 @@ export const PRIVACY: Record<'es' | 'en', LegalDoc> = {
         ],
       },
       { heading: '6. We do not sell your data', body: ['We do not sell your personal information to anyone, and we do not share it in exchange for money. To make an express request that we not sell it, email or call us using the details in section 1. We will respond within the time set by Nevada law.'] },
-      { heading: '7. How long we keep your messages', body: [`The form does not save your data in a database. Your message arrives in the business email. We keep it for ${RETENTION} and then delete it, unless the law requires us to keep it.`] },
+      { heading: '7. How long we keep your messages', body: [`The form does not save your data in a database. Your message arrives in the business email. We keep it for ${RETENTION.en} and then delete it, unless the law requires us to keep it.`] },
       { heading: '8. Security', body: ['We use reasonable measures to protect your information, such as encrypted connections and reputable services. No internet system is 100% secure, so we cannot guarantee it. Do not put sensitive data in the form, such as your Social Security number, account numbers, or passwords. If we need them, we will ask for them in person.'] },
       { heading: '9. Reviewing or correcting your data', body: ['You can ask us to review, correct, or delete the data you sent through the form. Email or call us with your name and the email address you used. We may ask for details to confirm it is you.'] },
       { heading: '10. Data you give us in person', body: ['Documents and information you give us at the office for your paperwork are not governed by this website policy. They are governed by the service you hire from us.'] },

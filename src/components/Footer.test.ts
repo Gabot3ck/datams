@@ -31,17 +31,17 @@ describe('Footer', () => {
   it('Política de Privacidad y Aviso Legal van bajo "Nosotros", en ambos idiomas', async () => {
     const link = (href: string, label: string) =>
       new RegExp(`href="${href}"[^>]*>(?:(?!</a>)[\\s\\S])*${label}[^<]*</a>`);
-    for (const [path, labels] of [
-      ['/', ['Política de Privacidad', 'Aviso Legal']],
-      ['/en', ['Privacy Policy', 'Legal Notice']],
+    for (const [path, labels, hrefs] of [
+      ['/', ['Política de Privacidad', 'Aviso Legal'], ['/politica-de-privacidad', '/aviso-legal']],
+      ['/en', ['Privacy Policy', 'Legal Notice'], ['/en/privacy-policy', '/en/legal-notice']],
     ] as const) {
       const html = await render(path);
       // Columna Nosotros: desde su <h2> hasta el bloque de Contacto (<address>)
       const about = html.slice(html.indexOf('<h2'), html.indexOf('<address'));
-      expect(about).toMatch(link('/politica-de-privacidad', labels[0]));
-      expect(about).toMatch(link('/aviso-legal', labels[1]));
+      expect(about).toMatch(link(hrefs[0], labels[0]));
+      expect(about).toMatch(link(hrefs[1], labels[1]));
       // Una sola vez cada uno (ya no van también abajo, junto al copyright)
-      expect(html.match(/href="\/aviso-legal"/g)?.length).toBe(1);
+      expect(html.match(new RegExp(`href="${hrefs[1]}"`, 'g'))?.length).toBe(1);
     }
   });
 

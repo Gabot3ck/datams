@@ -50,3 +50,5 @@ skills-lock.json
 docs/megamenu-images/*.png
 # Referencias de terceros (Pinterest/stock): solo inspiración, nunca al repo
 docs/megamenu-images/*-refe.*
+docs/service-images/*.png
+docs/service-images/*-refe.*

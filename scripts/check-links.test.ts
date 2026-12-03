@@ -19,23 +19,22 @@ describe('classifyLink', () => {
     expect(classifyLink('/')).toBe('gate');
   });
   it('marca como "warn" secciones aún no construidas', () => {
-    expect(classifyLink('/notary-public/affidavit')).toBe('warn');
+    expect(classifyLink('/dmv/renovar-licencia')).toBe('warn');
     expect(classifyLink('/nosotros')).toBe('warn');
     expect(classifyLink('/en/taxes')).toBe('warn');
   });
 });
 
 describe('KNOWN_PENDING', () => {
-  it('contiene las hijas de taxes que Plan 2 aún no construye', () => {
-    for (const path of [
-      '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
-      '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
-    ]) {
-      expect(KNOWN_PENDING.has(path)).toBe(true);
-    }
-  });
   it('classifyLink sigue devolviendo "gate" para esos paths (la degradación ocurre en main)', () => {
     expect(classifyLink('/taxes/declaracion-negocio')).toBe('gate');
     expect(classifyLink('/contacto')).toBe('gate');
+  });
+  it('cada entrada es un path absoluto y los de /irs siguen siendo "gate"', () => {
+    for (const path of KNOWN_PENDING) expect(path.startsWith('/')).toBe(true);
+    expect(classifyLink('/irs/auditorias')).toBe('gate');
+    expect(classifyLink('/notary-public/affidavit')).toBe('gate');
+    expect(KNOWN_PENDING.has('/negocio/asesoria-impuestos-negocio')).toBe(false);
+    expect(KNOWN_PENDING.has('/notary-public/apostillas-documentos')).toBe(false);
   });
 });

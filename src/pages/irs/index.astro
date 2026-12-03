@@ -1,16 +1,6 @@
 ---
-import ServiceLayout from '../../layouts/ServiceLayout.astro';
-// TODO(Plan 2): contenido real del pilar IRS
+import ServicePage from '@components/service/ServicePage.astro';
+import { content } from '../../data/irs/index';
 ---
-<ServiceLayout
-  title="Ayuda con el IRS en Español | Las Vegas"
-  description="Cartas, auditorías, deudas, planes de pago, verificación de identidad y transcripciones del IRS: te explicamos qué hacer, en español y en Las Vegas."
-  breadcrumbLabel="Ayuda con el IRS en Español en Las Vegas"
-  service={{ name: 'Ayuda con el IRS', serviceType: 'Tax resolution' }}
-  robots="noindex,follow"
->
-  <section class="container-custom py-section">
-    <h1 class="font-display text-fluid-5xl font-bold text-neutral-dark">Ayuda con el IRS en Español en Las Vegas</h1>
-    <p class="text-fluid-body text-neutral-grey mt-fluid-sm">[PLACEHOLDER: contenido del pilar IRS — Plan 2]</p>
-  </section>
-</ServiceLayout>
+
+<ServicePage lang="es" content={content.es} layout="pillar" />
