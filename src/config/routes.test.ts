@@ -48,7 +48,7 @@ describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
   });
-  it('enBuilt=true solo en la home, Nosotros, Taxes, IRS, ITIN-EIN y Negocio', () => {
+  it('enBuilt=true: páginas generales, menú Taxes (Taxes, IRS, ITIN-EIN), Notary Public y Negocio', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/contacto', '/nosotros', '/politica-de-privacidad', '/aviso-legal',
       '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
@@ -57,6 +57,11 @@ describe('ROUTES', () => {
       '/irs/transcripciones', '/irs/verificacion-identidad',
       '/itin-ein/', '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
       '/negocio/asesoria-impuestos-negocio',
+      '/notary-public/', '/notary-public/power-of-attorney', '/notary-public/carta-poder', '/notary-public/permiso-salida-menores',
+      '/notary-public/autorizacion-vehiculo-corralon', '/notary-public/titulos-casas-moviles', '/notary-public/affidavit',
+      '/notary-public/contrato-renta', '/notary-public/contrato-pago', '/notary-public/testamentos', '/notary-public/quit-claim-deed',
+      '/notary-public/correccion-nombre', '/notary-public/apostillas-actas', '/notary-public/apostilla-carta-poder',
+      '/notary-public/apostilla-permiso-viaje-menores', '/notary-public/apostillas-documentos',
     ]);
   });
 });
