@@ -54,6 +54,14 @@ export const NO_CUBRE_NOTARY: readonly string[] = [
   'No prometemos que una institución, consulado o país acepte tu documento.',
 ];
 
+/** Versión EN de NO_CUBRE_NOTARY: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_NOTARY_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not decide what your document should say or whether you should sign it.',
+  'We do not issue apostilles or vital records: government offices issue them.',
+  'We do not promise that an institution, consulate or country will accept your document.',
+];
+
 type Crumb = { name: string; item?: string };
 
 const breadcrumbItems = (html: string): Crumb[] => {
@@ -103,7 +111,11 @@ function expectInOrder(main: string, texts: readonly string[]): void {
 
 export function expectServicePageBasics(
   html: string,
-  opts: { h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; lang?: 'es' | 'en' },
+  opts: {
+    h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; lang?: 'es' | 'en';
+    /** Solo EN: permite "notary"/"notarized" (páginas de Notary Public). */
+    allowNotary?: boolean;
+  },
 ): void {
   if (opts.lang === 'en') return expectServicePageBasicsEn(html, opts);
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
@@ -130,8 +142,32 @@ export function expectServicePageBasics(
   if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
 }
 
+/**
+ * Reglas de copy y legales en inglés, para el texto visible y para title, meta description y JSON-LD.
+ * `allowNotary`: en las páginas de Notary Public, "notary" y "notarize/notarized" son el término
+ * correcto en inglés (NRS 240.085 prohíbe la traducción literal en otro idioma, no el inglés; duda E13).
+ */
+function expectLegalCopyEn(text: string, allowNotary = false): void {
+  expect(text).not.toMatch(/—/);
+  expect(text).not.toMatch(/no surprises/i);
+  expect(text).not.toMatch(/(book|schedule|make) an? appointment/i);
+  // "Birth/marriage certificate" (actas, también en el slug apostille-birth-certificate) y "certified copy"
+  // (la emite el registro civil) son documentos, no credenciales.
+  expect(text.replace(/(birth|marriage)[- ]certificates?|certified cop(y|ies)/gi, '')).not.toMatch(/certifi/i);
+  if (!allowNotary) {
+    expect(text).not.toMatch(/notariz/i);
+    expect(text).not.toMatch(/\bnotary\b(?! public)/i);
+  }
+  expect(text).not.toMatch(/guarantee/i);
+  expect(text).not.toMatch(/negotiat/i);
+  expect(text).not.toMatch(/(?<!not )represent you (in|before)[^.]*(debt|payment|collection)/i);
+}
+
 /** Lo mismo que expectServicePageBasics, con las reglas de copy y legales en inglés. */
-function expectServicePageBasicsEn(html: string, opts: { h1: string; pillarHref: string; noCubreTitle?: string }): void {
+function expectServicePageBasicsEn(
+  html: string,
+  opts: { h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; allowNotary?: boolean },
+): void {
   expect(html).toMatch(/<html[^>]*lang="en(-US)?"/);
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
@@ -146,16 +182,9 @@ function expectServicePageBasicsEn(html: string, opts: { h1: string; pillarHref:
   expect(crumbs.at(-1)?.name).toBe(opts.h1);
 
   const main = decodeEntities(mainOf(html));
-  expect(main).not.toMatch(/—/);
-  expect(main).not.toMatch(/no surprises/i);
-  expect(main).not.toMatch(/(book|schedule|make) an? appointment/i);
-  // "Birth certificate" es el nombre del acta, no una credencial: es lo único permitido.
-  expect(main.replace(/birth certificates?/gi, '')).not.toMatch(/certifi/i);
-  expect(main).not.toMatch(/notariz/i);
-  expect(main).not.toMatch(/\bnotary\b(?! public)/i);
-  expect(main).not.toMatch(/guarantee/i);
-  expect(main).not.toMatch(/negotiat/i);
-  expect(main).not.toMatch(/(?<!not )represent you (in|before)[^.]*(debt|payment|collection)/i);
+  expectLegalCopyEn(main, opts.allowNotary);
+  for (const t of seoTexts(html)) expectLegalCopyEn(t, opts.allowNotary);
   expect(main).toContain(opts.noCubreTitle ?? "What's not covered");
   expect(main).toContain('We are not attorneys');
+  if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
 }

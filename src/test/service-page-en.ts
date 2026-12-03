@@ -22,7 +22,12 @@ const hrefsOf = (html: string) => [...html.matchAll(/href="([^"#]+)/g)].map((m) 
  * Batería común de una página de servicio EN hecha con ServicePage y su gemela ES.
  * `pillarHref`: pilar EN de la categoría (lo exige la BreadcrumbList).
  */
-export function describeEnServicePages(cases: EnServicePageCase[], pillarHref: string): void {
+export function describeEnServicePages(
+  cases: EnServicePageCase[],
+  pillarHref: string,
+  opts: { noCubreTexts?: readonly string[]; allowNotary?: boolean } = {},
+): void {
+  const noCubreTexts = opts.noCubreTexts ?? NO_CUBRE_BASE_EN;
   describe.each(cases)('$en', ({ es, en, page, esPage, content, pillar }) => {
     const render = () => renderPage(page, en);
 
@@ -32,12 +37,14 @@ export function describeEnServicePages(cases: EnServicePageCase[], pillarHref: s
         h1: content.en.breadcrumbLabel,
         pillarHref,
         noCubreTitle: pillar ? "What we don't do" : "What's not covered",
+        noCubreTexts,
+        allowNotary: opts.allowNotary,
       });
     });
 
     it('incluye los 4 textos legales de "What\'s not covered"', async () => {
       const main = mainOf(await render()).replace(/&#39;/g, "'");
-      for (const t of NO_CUBRE_BASE_EN) expect(main).toContain(t);
+      for (const t of noCubreTexts) expect(main).toContain(t);
     });
 
     it('el H1 es heading + headingAccent, en ES y EN', () => {
