@@ -1,0 +1,185 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import type { IconName } from '../../components/service/icons';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+
+const title = "Power of Attorney en Español | Las Vegas";
+
+const description =
+  "Firma tu power of attorney ante notary public en Las Vegas, con atención en español. Te explicamos cómo es el trámite y qué traer. No somos abogados.";
+
+const heroParagraphs = [
+  'Un power of attorney es un documento en el que tú autorizas a otra persona a actuar en tu nombre en Estados Unidos: con tu banco, con una propiedad o en otros trámites. Tú decides qué poderes le das y a quién. Nosotros no opinamos sobre eso.',
+  'Te explicamos cómo es el trámite, en español, te ayudamos a llenar el formato con los datos que tú decides y firmas ante notary public. Si lo que necesitas es un trámite puntual o que se use en otro país, mira la carta poder.',
+];
+
+const featuresIntro = 'Dar poder a otra persona es una decisión importante. Aquí te explicamos el trámite con calma y tú decides todo lo demás.';
+
+const features = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es el documento, cómo es la firma y qué debes traer, sin tecnicismos.' },
+  { icon: 'support', title: 'Tú decides los poderes', body: 'Te ayudamos a llenar el formato con los datos que tú decides: qué autorizas y a quién.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Confirmamos tu identidad con una ID vigente con foto antes de la firma.' },
+  { icon: 'price', title: 'Precio claro antes de firmar', body: 'Te decimos cuánto cuesta antes de empezar.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu identificación y los datos de la persona que vas a autorizar.' },
+];
+
+const groups = [
+  {
+    id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
+    items: [
+      { text: 'Explicación general de qué es un power of attorney y cómo es la firma' },
+      { text: 'Te ayudamos a llenar el formato con los datos que tú decides: quién te representa y qué puede hacer' },
+      { text: 'Si tu banco o la institución te dio su propio formato, lo revisamos contigo para que esté completo y sin firmar' },
+      { text: 'Confirmación de tu identidad y firma ante notary public' },
+      { text: 'Carta poder', href: '/notary-public/carta-poder', description: 'Si necesitas un trámite puntual o que se use en otro país, mira esta página.' },
+      { text: 'Apostilla de carta poder', href: '/notary-public/apostilla-carta-poder', description: 'Si lo vas a usar fuera de Estados Unidos y te piden apostilla, te ayudamos a tramitarla.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Qué necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'Una identificación vigente con foto de quien va a firmar' },
+      { text: 'El nombre completo y la dirección de la persona que vas a autorizar' },
+      { text: 'Lo que quieres que esa persona pueda hacer, escrito o claro en tu cabeza: lo decides tú' },
+      { text: 'El formato del banco o de la institución, si te pidieron uno, sin firmar' },
+      { text: 'Los datos de las cuentas o propiedades, si el poder se refiere a alguna' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Personas que necesitan que alguien actúe por ellas en Estados Unidos' },
+      { text: 'Quienes entienden lo que firman y lo firman por voluntad propia' },
+      { text: 'Quienes pueden venir en persona a la oficina, porque no firmamos por otra persona' },
+      { text: 'Por lo general solo debe venir quien firma; confirma con la institución si pide algo más' },
+    ],
+  },
+  {
+    id: 'tipos', nav: 'Qué es y qué tipos hay', title: 'Qué es y qué tipos hay',
+    intro: 'Una explicación general, sin recomendaciones:',
+    items: [
+      { text: 'Es un documento en el que una persona autoriza a otra a actuar en su nombre' },
+      { text: 'Hay poderes amplios, poderes limitados a un trámite y poderes que siguen vigentes si la persona ya no puede decidir por sí misma' },
+      { text: 'Cuál necesitas y qué poderes conviene dar lo decides tú, o lo consultas con un abogado de Nevada' },
+      { text: 'La persona que firma debe entender lo que firma' },
+    ],
+  },
+  {
+    id: 'antes-firmar', nav: 'Antes de firmar', title: 'Antes de firmar',
+    items: [
+      { text: 'A quién nombras y qué poderes le das lo decides tú: nosotros no opinamos' },
+      { text: 'Pregunta a tu banco o a la institución si aceptan el poder y si piden un formato propio' },
+      { text: 'Un Notary Public no puede certificar una firma en un documento donde él mismo está nombrado, ni la de un pariente' },
+      { text: 'Si el poder se va a usar fuera de Estados Unidos, pregunta allá qué piden y si hace falta apostilla' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No te decimos qué tipo de poder darle, qué poderes incluir ni a quién nombrar.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Ven con tu ID y tus datos', body: 'Sin cita: te atendemos por orden de llegada. Trae tu identificación y los datos de la persona que vas a autorizar.' },
+  { title: 'Llenamos el formato contigo', body: 'Con los datos que tú decides, te ayudamos a llenar el formato. Si ya traes uno, lo revisamos para que esté completo y sin firmar.' },
+  { title: 'Revisas todo antes de firmar', body: 'Lees el documento con calma y preguntas lo que no entiendas. Tú decides si firmas.' },
+  { title: 'Firmas ante notary public', body: 'Confirmamos tu identidad, firmas frente a nosotros y tu firma queda con el sello del Notary Public.' },
+];
+
+const cards = [
+  { title: 'Carta poder', body: 'Para un trámite puntual, dentro o fuera de EE.UU.', href: '/notary-public/carta-poder', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de carta poder', body: 'Si lo vas a usar en otro país del Convenio de La Haya.', href: '/notary-public/apostilla-carta-poder', image: { src: imgApostillas, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' } },
+  { title: 'Testamentos', body: 'Firma de un testamento que ya está redactado.', href: '/notary-public/testamentos', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+];
+
+const faqs = [
+  { q: '¿Cuál es la diferencia entre un power of attorney y una carta poder?', a: 'El power of attorney es el documento formal para que alguien actúe por ti en Estados Unidos, por ejemplo con tu banco o una propiedad. La carta poder se usa más para un trámite puntual, muchas veces en México u otro país. Si no sabes cuál te piden, pregúntalo a la institución antes de firmar.' },
+  { q: '¿Qué tipo de poder me conviene?', a: 'Eso no te lo podemos decir: no somos abogados ni damos asesoría. Qué poderes das y a quién los das lo decides tú. Si tienes dudas sobre qué te conviene, consulta a un abogado de Nevada.' },
+  { q: '¿Mi banco lo va a aceptar?', a: 'No lo podemos prometer. Cada banco o institución decide qué documento acepta, y algunos piden su propio formato. Pregunta antes qué piden y, si te dan un formato, tráelo sin firmar.' },
+  { q: '¿Quién tiene que venir a la oficina?', a: 'Quien firma el poder debe venir en persona, con una identificación vigente con foto. Por lo general no hace falta que venga la persona que autorizas, salvo que la institución pida otra cosa. No firmamos por otra persona.' },
+  { q: '¿Tengo que traer el documento ya escrito?', a: 'Si te lo dio tu banco o un abogado, tráelo sin firmar. Si no tienes uno, te ayudamos a llenar un formato con los datos que tú decides. Si necesitas un documento redactado a la medida de tu caso, hay que acudir a un abogado de Nevada.' },
+];
+
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Power of Attorney en Español en Las Vegas"
+  service={{ name: 'Power of Attorney', serviceType: 'Power of attorney notary signing' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Power of Attorney"
+    heading="Power of Attorney en Español"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para tu"
+    headingAccent="power of attorney"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Servicios relacionados"
+    heading="También te puede"
+    headingAccent="interesar"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
