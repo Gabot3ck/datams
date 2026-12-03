@@ -19,6 +19,14 @@ export const GROUPS = {
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
     'apostillas-actas', 'apostilla-carta-poder', 'apostilla-permiso-viaje-menores',
   ],
+  // `tramites-en-espanol` = pilar /inmigracion/. peticiones-familiares y
+  // traducciones-certificadas se quedan con la imagen del megamenú.
+  inmigracion: [
+    'tramites-en-espanol', 'ciudadania-americana', 'renovacion-daca', 'residencia-permanente',
+    'renovacion-residencia', 'permiso-trabajo', 'renovacion-permiso-trabajo', 'asilo',
+    'pasaporte-americano', 'pasaporte-otros-paises', 'tarjeta-social-security',
+    'affidavit-of-support', 'cartas-buena-moral', 'formularios-inmigracion',
+  ],
 };
 
 // Recorte previo (fracciones de la imagen fuente) si el sujeto sale chico o si

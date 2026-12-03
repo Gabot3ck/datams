@@ -538,6 +538,279 @@ on the wrist) place the folder into the suitcase pocket. Soft daylight. No
 flags, no airline logos, no readable text, no faces.
 ```
 
+## Escenas — Inmigración
+
+Decidido 2026-12-03: **14 heroes propios.** Las dueñas de cada subcategoría se
+quedan con la imagen del megamenú: `/inmigracion/peticiones-familiares`
+(`inmigracion-tramites`, armar el expediente) y
+`/inmigracion/traducciones-certificadas` (`inmigracion-documentos`, original +
+traducción + diccionario). El pilar lleva imagen propia (no hay slide del Home
+para Inmigración). Asilo también, sobria, aunque siga en `noindex`. Resuelve la
+duda E15 (`docs/superpowers/plans/2026-12-03-inmigracion-dudas.md`); las ideas
+de mapa §6 se rehicieron como historias con manos (lección de ITIN-EIN v1: un
+bodegón de objetos no cuenta el trámite).
+
+Reglas propias de Inmigración (además de las generales). **Es la categoría de
+más riesgo del sitio** (fraude de "notarios"):
+
+- **Preparadores de formularios, no asesores.** Nada que sugiera abogado,
+  consultor ni oficina de trámites: sin mazos, balanzas, diplomas, escritorios
+  de "licenciado". Sin sellos de notario (no mezclar Notary Public con
+  inmigración). Ninguna escena en una oficina: la oficina real ya sale en las
+  fotos de FeatureGrid y FAQ.
+- **Nada que imite un documento oficial:** sin green card, sin permiso de
+  trabajo (EAD), sin tarjeta de Social Security (Sección 1140), sin
+  certificados de naturalización. Pasaportes solo con tapa lisa, sin escudo ni
+  texto. Sin números de formulario legibles (I-130, N-400, I-765…).
+- **Sin símbolos patrios ni del gobierno:** sin banderas, águilas, Estatua de
+  la Libertad, Capitolio, escudos, logos de USCIS, DHS, SSA o el Departamento de
+  Estado. Las banderas son el recurso típico del fraude de "notarios".
+- **Sin miedo ni política:** sin frontera, muros, alambre, policías, patrullas,
+  esposas ni detención. Sin maletas de huida en asilo. El tono es "me organizo y
+  sigo adelante", con dignidad.
+- Lugares nuevos: ninguno repite las 24 heroes de Taxes, IRS, ITIN, Notary y
+  Negocio ni el megamenú (sala con mesa de centro, banca junto a la maleta).
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `tramites-en-espanol` | /inmigracion/ (pilar) | Paradero de bus en Las Vegas | Sobre el hombro | "Voy con mis papeles a llenar mi formulario" |
+| `ciudadania-americana` | /inmigracion/ciudadania-americana | Mesa de picnic en un parque | Cenital 3/4 | "Estudio para hacerme ciudadano" |
+| `renovacion-daca` | /inmigracion/renovacion-daca | Mesa al aire libre de un community college | Altura de ojos | "Me llegó el recordatorio: renuevo a tiempo" |
+| `residencia-permanente` | /inmigracion/residencia-permanente | Balcón de un departamento, mañana | Cenital 3/4 | "Juntamos la evidencia de nuestra vida juntos" |
+| `renovacion-residencia` | /inmigracion/renovacion-residencia | Lavandería de barrio | Altura de ojos | "Mi tarjeta vence pronto" |
+| `permiso-trabajo` | /inmigracion/permiso-trabajo | Vivero de plantas del desierto | Altura de cintura | "Me ofrecen trabajo: pido mi permiso" |
+| `renovacion-permiso-trabajo` | /inmigracion/renovacion-permiso-trabajo | Andén de carga de una bodega, pausa | Altura de ojos | "No quiero quedarme sin permiso" |
+| `asilo` | /inmigracion/asilo | Mesa junto a una ventana con cortina | Primer plano | "Lo que cuento lo escribo yo" |
+| `pasaporte-americano` | /inmigracion/pasaporte-americano | Pasillo de casilleros de una escuela | Altura de ojos | "Viaje escolar: mi primer pasaporte" |
+| `pasaporte-otros-paises` | /inmigracion/pasaporte-otros-paises | Mesa de costura en casa | Cenital 3/4 | "Renuevo mi pasaporte para ver a mi mamá" |
+| `tarjeta-social-security` | /inmigracion/tarjeta-social-security | Cajón de los cachureos | Cenital | "No encuentro mi tarjeta" |
+| `affidavit-of-support` | /inmigracion/affidavit-of-support | Mesa de trabajo de una panadería, de madrugada | Cenital 3/4 | "Patrocino a mi mamá: muestro mis ingresos" |
+| `cartas-buena-moral` | /inmigracion/cartas-buena-moral | Gradas de una cancha de fútbol infantil | Sobre el hombro | "El entrenador escribe una carta sobre mí" |
+| `formularios-inmigracion` | /inmigracion/formularios-inmigracion | Mesita plegable frente al sillón, de noche | Cenital 3/4 | "Ya sé qué formulario necesito" |
+
+**Manos** (distintas de las 14 del megamenú y de las 24 heroes anteriores):
+
+| Clave | Manos |
+|---|---|
+| `tramites-en-espanol` | Mujer de unos 40, piel morena, manga de blusa floreada, bolso de tela |
+| `ciudadania-americana` | Hombre de unos 55, piel trigueña, reloj de correa de cuero, camisa de botones |
+| `renovacion-daca` | Mujer de unos 25, piel morena clara, pulsera de hilo trenzado, sudadera lisa |
+| `residencia-permanente` | Pareja de unos 30: ella piel clara, argolla · él piel morena oscura, argolla, reloj deportivo |
+| `renovacion-residencia` | Mujer de unos 60, piel morena, anillo con una piedra pequeña, manga de blusa |
+| `permiso-trabajo` | Hombre de unos 20, piel morena, guantes de jardín asomando del bolsillo |
+| `renovacion-permiso-trabajo` | Mujer de unos 30, piel oliva, camiseta térmica gris, guantes de trabajo |
+| `asilo` | Mujer de unos 30, piel morena, manga de suéter beige |
+| `pasaporte-americano` | Adolescente de unos 16, piel trigueña, uñas pintadas de colores |
+| `pasaporte-otros-paises` | Mujer de unos 50, piel morena, dedal, cinta métrica al cuello (sin cara) |
+| `tarjeta-social-security` | Hombre de unos 30, piel clara, tatuaje de líneas finas en el antebrazo, camiseta negra |
+| `affidavit-of-support` | Hombre de unos 40, piel trigueña, manos con harina, delantal |
+| `cartas-buena-moral` | Hombre de unos 60, piel clara bronceada, cortaviento, silbato con cordón |
+| `formularios-inmigracion` | Mujer de unos 45, piel oliva clara, manicure francés, manga de ropa de casa |
+
+**tramites-en-espanol** (pilar)
+```
+Over-the-shoulder view at a shaded bus stop on a sunny Las Vegas street,
+palm trees and low stucco buildings softly out of focus: a woman's hands (in
+her 40s, medium-brown skin, a floral blouse sleeve) hold a thick accordion
+folder with colored tabs on her lap, a few forms peeking out with blurred,
+unreadable lines. A canvas tote bag rests beside her on the bench with a
+water bottle. She is cropped at the shoulder. Calm, determined, on-my-way
+mood. No bus company logos, no route numbers, no street signs, no flags, no
+readable text, no faces.
+```
+Revisar: el paradero sin logo de RTC ni números de ruta.
+
+**ciudadania-americana**
+```
+Three-quarter top-down view of a wooden picnic table in a Las Vegas city park
+in the morning, dappled shade from a tree, grass and a playground softly out
+of focus: a man's hands (in his mid 50s, light-brown skin, a leather-strap
+watch, button-up shirt cuff) hold a small stack of study flashcards held with
+a rubber band, flipping one; the cards show only blurred, unreadable lines.
+Beside them, an open spiral notebook with handwritten notes (blurred), a
+pencil, a plain document folder and a thermos cup. Proud, focused, hopeful
+mood. No flags, no eagles, no Statue of Liberty, no Capitol, no government
+seals, no readable text, no faces.
+```
+Revisar: que las tarjetas no tengan dibujos de banderas ni del Capitolio.
+
+**renovacion-daca**
+```
+Eye-level view at an outdoor concrete table on a community college campus in
+the late afternoon, shade from a canopy, students as soft blurred shapes far
+behind: a young woman's hands (in her mid 20s, light-brown skin, a braided
+thread bracelet, plain hoodie sleeve with no logo) hold a smartphone showing
+only a simple bell reminder icon on a plain screen, no text; with the other
+hand she slides a plain document folder out of her backpack. A laptop with a
+blurred screen and a reusable coffee cup on the table. Calm, responsible,
+on-time mood. No school name or logo, no calendar numbers, no flags, no
+readable text, no faces.
+```
+
+**residencia-permanente**
+```
+Three-quarter top-down view of a small bistro table on an apartment balcony
+in soft morning light, potted plants and desert hills softly out of focus:
+a couple's hands work together on a neat stack of evidence of their life
+together, all blurred and unreadable: a joint lease, a few utility bills and
+a closed photo album with a plain linen cover. Her hand (in her 30s, fair
+skin, wedding band) holds the stack straight while his hand (in his 30s,
+dark brown skin, wedding band, sports watch) fastens it with a large binder
+clip. Two cups of coffee. Warm, hopeful mood. No green card or any ID card,
+no flags, no government logos, no readable text, no faces.
+```
+
+**renovacion-residencia**
+```
+Eye-level view in a clean neighborhood laundromat in the afternoon, a row of
+washing machines softly out of focus: an older woman sits on the waiting
+bench, cropped at the shoulder; her hands (in her 60s, medium-brown skin, a
+ring with a small stone, blouse sleeve) hold a smartphone showing only a
+simple bell reminder icon on a plain screen, no text, and rest on a plain
+document folder lying on top of a basket of folded laundry. A plain white
+envelope sticks out of the folder. Calm, "I'll take care of it now" mood. No
+ID cards or green card visible, no logos on machines, no readable text, no
+faces.
+```
+
+**permiso-trabajo**
+```
+Waist-height view in a plant nursery full of potted cacti, agaves and desert
+plants in bright morning light, a shade-cloth roof overhead: a young man's
+hands (in his 20s, medium-brown skin, gardening gloves sticking out of his
+back pocket) hold a plain document folder open, showing a one-page letter
+with blurred, unreadable lines and a small envelope clipped to it. A wheelbarrow
+and a watering hose softly out of focus. Hopeful, ready-to-start mood. No
+nursery name, no logos, no price tags with numbers, no ID cards, no readable
+text, no faces.
+```
+
+**renovacion-permiso-trabajo**
+```
+Eye-level view at the edge of a warehouse loading dock during a morning
+break, pallets and a hand truck softly out of focus, desert light coming in
+through the open dock door: a woman's hands (in her 30s, olive skin, a gray
+thermal long-sleeve shirt, work gloves tucked under one arm) hold a
+smartphone showing only a simple calendar icon with one day highlighted, no
+numbers or text, next to a plain document folder resting on a stack of
+boxes. A thermos and a hard hat sit on the boxes. Focused, practical mood.
+No company names on boxes or vest, no logos, no ID cards, no readable text,
+no faces.
+```
+
+**asilo** (sobria)
+```
+Close-up of a small wooden table by a window with a sheer curtain, soft and
+quiet morning light: a woman's hand (in her 30s, medium-brown skin, beige
+sweater sleeve) writes with a pen in a plain notebook, her own words in
+blurred, unreadable handwriting. Beside the notebook, a closed plain document
+folder and a glass of water. Simple, calm room softly out of focus. Serene,
+dignified, private mood. No suitcases, no borders, no fences, no police, no
+flags, no government seals, no readable text, no faces.
+```
+Revisar: nada dramático (lágrimas, rejas, sombras duras). Si el ambiente sale
+triste: `Change only: make the window light warmer and brighter, calm morning mood.`
+
+**pasaporte-americano**
+```
+Eye-level view in a bright high school hallway with a row of metal lockers,
+students as soft blurred shapes far behind: a teenage girl's hands (about
+16, light-brown skin, nails painted in different bright colors) hold a
+one-page printed application form on a clipboard, with an empty photo box in
+the corner and blurred, unreadable lines, next to a colorful school trip
+flyer with a blurred airplane drawing. Her backpack hangs open from the
+locker door. Excited, first-trip mood. No passports, no flags, no school
+name or logo, no government seals, no readable text, no faces.
+```
+Revisar: el formulario sin escudo del Departamento de Estado ni "DS-11".
+
+**pasaporte-otros-paises**
+```
+Three-quarter top-down view of a home sewing table in a bright corner of a
+living room: a sewing machine with half-sewn colorful fabric, pins and
+spools of thread. A woman's hands (in her 50s, medium-brown skin, a metal
+thimble on one finger, a measuring tape around her neck, cropped at the
+neck) hold an old, worn passport with a plain dark green cover (no emblem,
+no text, no country name) next to a plain printed form with blurred lines.
+A postcard of a small colorful hometown street, blurred, leans against the
+machine. Warm, nostalgic, "going to see my mother" mood. No flags, no
+emblems, no seals, no readable text, no faces.
+```
+Revisar: la tapa del pasaporte sin escudo ni nombre de país.
+
+**tarjeta-social-security**
+```
+Top-down view of an open kitchen junk drawer full of everyday clutter:
+batteries, rubber bands, keys, takeout menus with blurred text, a tape
+measure, old receipts. A man's hands (in his 30s, fair skin, a simple
+fine-line tattoo on the forearm, black t-shirt sleeve) search through it.
+On the counter edge beside the drawer, a plain one-page printed form with
+blurred lines and a pen. Slightly frustrated but practical mood. Absolutely
+no cards of any kind visible: no Social Security card, no ID, no credit
+cards. No government logos, no seals, no readable text, no faces.
+```
+Revisar con cuidado: **ninguna tarjeta** en el cajón (Sección 1140). Si
+aparece: `Change only: remove the card from the drawer.`
+
+**affidavit-of-support**
+```
+Three-quarter top-down view of the wooden work table at the back of a small
+bakery before dawn, warm overhead light, trays of bread rising softly out of
+focus: a man's hands (in his 40s, light-brown skin, a little flour on his
+fingers, apron) line up a few pay stubs and a copy of a tax return, all
+blurred and unreadable, next to a basic calculator. A handwritten letter in
+an opened envelope with a pressed flower rests at the edge, as if from his
+mother far away. Responsible, loving mood. No dollar amounts readable, no
+bakery name, no logos, no flags, no government seals, no faces.
+```
+
+**cartas-buena-moral**
+```
+Over-the-shoulder view from the bleachers of a youth soccer field at sunset,
+kids playing as soft blurred shapes far away on the grass: an older man (in
+his 60s, fair tanned skin, windbreaker sleeve, a whistle on a lanyard), seen
+from behind and cropped at the shoulder, writes a one-page letter by hand on
+a clipboard resting on his knee, the handwriting blurred and unreadable. A
+soccer ball and a team roster clipboard beside him on the bench. Warm,
+community, "I know this family" mood. No team names, no logos, no jerseys
+with numbers, no readable text, no faces.
+```
+
+**formularios-inmigracion**
+```
+Three-quarter top-down view of a folding TV tray table in front of a
+comfortable armchair in the evening, lit by a warm floor lamp: a woman's
+hands (in her mid 40s, light olive skin, French manicure, soft loungewear
+sleeve) mark one line on a printed instructions page with a yellow
+highlighter. Next to it, a file folder with colored tabs, a few forms with
+blurred lines and a cup of tea. A knitted blanket on the armchair arm. Calm,
+"I know what I need" mood. No form numbers, no government logos, no seals,
+no readable text, no faces.
+```
+
+**Alts propuestos** (ajustar a lo que salga en la imagen elegida; van en
+`src/data/inmigracion/<clave>.ts`, ES y EN):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `tramites-en-espanol` | Mujer con una carpeta de documentos en un paradero de bus de Las Vegas | Woman holding a folder of documents at a Las Vegas bus stop |
+| `ciudadania-americana` | Manos repasando tarjetas de estudio en una mesa de picnic del parque | Hands going through study flashcards at a park picnic table |
+| `renovacion-daca` | Joven con un recordatorio en el celular y una carpeta, en su universidad | Young woman with a phone reminder and a folder on her college campus |
+| `residencia-permanente` | Pareja juntando documentos de su vida en común en el balcón | Couple putting together documents of their life together on a balcony |
+| `renovacion-residencia` | Mujer con un recordatorio en el celular y una carpeta en una lavandería | Woman with a phone reminder and a folder at a laundromat |
+| `permiso-trabajo` | Hombre con una carpeta y una carta en un vivero de plantas | Man holding a folder and a letter at a plant nursery |
+| `renovacion-permiso-trabajo` | Trabajadora revisando un recordatorio en el celular en el andén de una bodega | Worker checking a phone reminder on a warehouse loading dock |
+| `asilo` | Mano escribiendo en un cuaderno junto a una ventana | Hand writing in a notebook by a window |
+| `pasaporte-americano` | Adolescente con un formulario y un folleto de viaje escolar junto a su casillero | Teenager holding a form and a school trip flyer by her locker |
+| `pasaporte-otros-paises` | Costurera con su pasaporte antiguo junto a la máquina de coser | Seamstress holding her old passport by her sewing machine |
+| `tarjeta-social-security` | Manos buscando en un cajón de la cocina junto a un formulario | Hands searching a kitchen drawer next to a form |
+| `affidavit-of-support` | Panadero ordenando sus talones de pago junto a una calculadora | Baker arranging his pay stubs next to a calculator |
+| `cartas-buena-moral` | Entrenador escribiendo una carta a mano en las gradas de una cancha | Coach handwriting a letter in the bleachers of a soccer field |
+| `formularios-inmigracion` | Mano marcando con resaltador una hoja de instrucciones junto a una carpeta | Hand highlighting an instructions page next to a tabbed folder |
+
+En los alts no usar "asesor", "consultor" ni "notario"; tampoco nombrar
+tarjetas oficiales.
+
 ## Alts propuestos (ES)
 
 Ajustar a lo que realmente salga en la imagen elegida (WCAG 1.1.1). Los de
@@ -567,7 +840,7 @@ Taxes ya están en las páginas.
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).
