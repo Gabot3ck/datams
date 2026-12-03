@@ -4,8 +4,8 @@ import { SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
-    const alt = getAlternates('/irs/auditorias');
-    expect(alt.es).toBe(`${SITE_URL}/irs/auditorias`);
+    const alt = getAlternates('/itin-ein/solicitar-itin');
+    expect(alt.es).toBe(`${SITE_URL}/itin-ein/solicitar-itin`);
     expect(alt.en).toBeNull();
     expect(alt.xDefault).toBe(alt.es);
   });
@@ -48,11 +48,13 @@ describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
   });
-  it('enBuilt=true solo en la home, Nosotros y el clúster Taxes', () => {
+  it('enBuilt=true solo en la home, Nosotros, Taxes e IRS', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/nosotros',
       '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
       '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
+      '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
+      '/irs/transcripciones', '/irs/verificacion-identidad',
     ]);
   });
 });

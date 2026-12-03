@@ -243,7 +243,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Personal taxes', body: 'For individuals and families: W-2, 1099 contractors or with an ITIN.', href: '/en/taxes/personal-tax-return', image: { src: imgFachada, alt: "Front of the Data's & Multiservices office in Las Vegas" } },
       { title: 'Refund tracking', body: "If your refund hasn't arrived, we help you track it with the IRS.", href: '/en/taxes/refund-tracking', image: { src: imgNegocio, alt: 'Receipt, tablet with charts and papers on a workshop workbench' } },
-      { title: 'Resolve an IRS letter', body: 'We explain what your letter says and what to do.', href: '/irs/resolucion-cartas', /* TODO EN: /en/irs/irs-letters */ image: { src: imgIrs, alt: 'Person reading a letter with other envelopes on a kitchen counter' } },
+      { title: 'Resolve an IRS letter', body: 'We explain what your letter says and what to do.', href: '/en/irs/irs-letters', image: { src: imgIrs, alt: 'Person reading a letter with other envelopes on a kitchen counter' } },
     ],
   },
   faq: {

@@ -202,7 +202,7 @@ const en: ServicePageContent = {
           { text: 'If you owe taxes, payment is due on the April deadline, even with an extension' },
           { text: 'If you pay later, the IRS charges interest and a late payment penalty, even if you requested the extension' },
           { text: 'The extension does avoid the late filing penalty, which is the higher one, if you file your tax return within the new deadline' },
-          { text: "Can't pay everything? Look at IRS payment plans", href: '/irs/acuerdos-pago', /* TODO EN: /en/irs/payment-plans */ description: "If you can't pay all at once, we help you prepare your payment plan request." },
+          { text: "Can't pay everything? Look at IRS payment plans", href: '/en/irs/payment-plans', description: "If you can't pay all at once, we help you prepare your payment plan request." },
         ],
       },
       {
@@ -236,7 +236,7 @@ const en: ServicePageContent = {
     headingAccent: "be interested in",
     cards: [
       { title: 'Personal taxes', body: 'For individuals and families: W-2, 1099 contractors or with an ITIN.', href: '/en/taxes/personal-tax-return', image: { src: imgFachada, alt: "Front of the Data's & Multiservices office in Las Vegas" } },
-      { title: 'IRS payment plans', body: "If you owe and can't pay all at once, we help you prepare your request.", href: '/irs/acuerdos-pago', /* TODO EN: /en/irs/payment-plans */ image: { src: imgIrs, alt: 'Person reading a letter with other envelopes on a kitchen counter' } },
+      { title: 'IRS payment plans', body: "If you owe and can't pay all at once, we help you prepare your request.", href: '/en/irs/payment-plans', image: { src: imgIrs, alt: 'Person reading a letter with other envelopes on a kitchen counter' } },
       { title: 'Amended tax returns', body: 'If a previous tax return had an error, we correct it.', href: '/en/taxes/amended-returns', image: { src: imgNegocio, alt: 'Receipt, tablet with charts and papers on a workshop workbench' } },
     ],
   },

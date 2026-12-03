@@ -200,7 +200,7 @@ const en: ServicePageContent = {
           { text: 'Delayed refund: we identify why it was delayed and what to do' },
           { text: 'Uncashed refund: we help you prepare Form 3911 if your check was lost, arrived damaged or never arrived' },
           { text: 'Unclaimed refunds from years you did not file', href: '/en/taxes/personal-tax-return', description: "If you didn't file in previous years, the IRS may owe you money. There is a 3-year deadline to claim it." },
-          { text: 'IRS identity verification', href: '/irs/verificacion-identidad', /* TODO EN: /en/irs/identity-verification */ description: 'If the IRS held your refund to verify your identity, we guide you step by step.' },
+          { text: 'IRS identity verification', href: '/en/irs/identity-verification', description: 'If the IRS held your refund to verify your identity, we guide you step by step.' },
         ],
       },
       {
@@ -242,7 +242,7 @@ const en: ServicePageContent = {
           { text: 'IRS review: the IRS asks you to confirm some information or reviews your tax return before paying' },
           { text: 'The PATH Act: if you claimed the Earned Income Credit or the Additional Child Tax Credit, the IRS cannot issue your refund before mid-February' },
           { text: 'Offset: the IRS can use your refund to pay another debt, such as back taxes, child support or state debts' },
-          { text: 'Identity verification: the IRS holds the refund until it confirms it is you', href: '/irs/verificacion-identidad', /* TODO EN: /en/irs/identity-verification */ description: 'We guide you step by step, but you are the one who completes the verification.' },
+          { text: 'Identity verification: the IRS holds the refund until it confirms it is you', href: '/en/irs/identity-verification', description: 'We guide you step by step, but you are the one who completes the verification.' },
           { text: 'Mismatched information: a name, a number or an amount that differs from IRS records' },
         ],
       },
@@ -287,7 +287,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Personal taxes', body: 'For individuals and families: W-2, 1099 contractors or with an ITIN.', href: '/en/taxes/personal-tax-return', image: { src: imgPersonales, alt: 'Tax forms, calculator and a wine-colored folder on a wooden desk' } },
       { title: 'Amended tax returns', body: 'If a previous tax return had an error, we correct it.', href: '/en/taxes/amended-returns', image: { src: imgNegocio, alt: 'Receipt, tablet with charts and papers on a workshop workbench' } },
-      { title: 'IRS identity verification', body: 'If the IRS asked you to confirm your identity, we guide you step by step.', href: '/irs/verificacion-identidad', /* TODO EN: /en/irs/identity-verification */ image: { src: imgFachada, alt: "Front of the Data's & Multiservices office in Las Vegas" } },
+      { title: 'IRS identity verification', body: 'If the IRS asked you to confirm your identity, we guide you step by step.', href: '/en/irs/identity-verification', image: { src: imgFachada, alt: "Front of the Data's & Multiservices office in Las Vegas" } },
     ],
   },
   faq: {

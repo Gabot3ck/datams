@@ -230,7 +230,7 @@ const en: ServicePageContent = {
       { title: 'Personal taxes', body: 'For individuals and families: W-2, 1099 contractors or with an ITIN.', href: '/en/taxes/personal-tax-return', image: { src: imgPersonales, alt: 'Desk with personal tax forms and a calculator' } },
       { title: 'Business taxes', body: 'Sole Proprietor or LLC: we file your business taxes separately.', href: '/en/taxes/business-tax-return', image: { src: imgNegocio, alt: 'Small business accounting documents on a desk' } },
       { title: 'IRS help', body: 'We explain what your IRS letter says and what to do.',
-        href: '/irs/', // TODO EN: /en/irs/
+        href: '/en/irs/',
         image: { src: imgIrs, alt: 'IRS letter on a table next to a cup of coffee' } },
     ],
   },

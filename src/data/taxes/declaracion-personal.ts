@@ -229,7 +229,7 @@ const en: ServicePageContent = {
         href: '/itin-ein/solicitar-itin', // TODO EN: /en/itin-ein/itin-application
         image: { src: imgItin, alt: 'Documents for an ITIN application on a table' } },
       { title: 'IRS help', body: 'We help you understand IRS letters and what they ask you to do.',
-        href: '/irs/', // TODO EN: /en/irs/
+        href: '/en/irs/',
         image: { src: imgIrs, alt: 'IRS letter on a table next to a cup of coffee' } },
     ],
   },
