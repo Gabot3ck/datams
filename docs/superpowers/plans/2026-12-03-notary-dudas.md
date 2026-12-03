@@ -2,6 +2,31 @@
 
 Ninguna bloquea: cada una trae el supuesto seguro con el que se escribe el copy. Estrategia en `docs/superpowers/copy/2026-12-03-notary-mapa.md`. Formato: **dónde** · duda · supuesto seguro · qué cambia según la respuesta. "Pregunta N" = DECISIONES-NEGOCIO.md §7.
 
+## Cómo se resuelven
+
+**Preguntas al cliente** (DECISIONES-NEGOCIO.md §7):
+- C1 → preguntas 3 y 29 ya existentes (registro como Document Preparation Service) y 15 (aviso literal)
+- C2 → pregunta 8 ya existente (T1 o solo firmas)
+- C3 → preguntas 10, 16 y 9 ya existentes (testamentos y abogado de confianza)
+- C4 → pregunta 21 ya existente (trailer: mobile home o remolque)
+- C5 → pregunta 47 (contrato de renta y de acuerdo de pago)
+- C6 → pregunta 48 (quit claim deed)
+- C7 → pregunta 49 (apostillas: cómo, cuánto, actas mexicanas, traducciones)
+- C8 → pregunta 50 (corrección de nombre en acta)
+- C9 → pregunta 51 (permiso de salida; incluye la duda A6 sobre la presencia del menor)
+- C10 → pregunta 52 (corralón)
+- C11 → pregunta 53 (tarifa, comisiones de Notary Public, servicio a domicilio y firma remota)
+- C12 → pregunta 54 (bloque fijo "Lo que no hacemos")
+- C13 → pregunta 14 ya existente (prioridad de Notary Public)
+- A1 → pregunta 55 (identificaciones que acepta la oficina)
+
+**Las resuelve el equipo (datos oficiales, técnica):**
+- Verificar en fuentes oficiales: E1 a E7 y E15 a E17 (E15 a E17 salieron de las revisiones de la tanda)
+- Keywords: E8. Imágenes y encuadres en 320, 768 y 1280 px: E9
+- Decisiones del usuario: E10 (menú aprobado), E11 (noindex), E12 (retoques a IRS), E13 (EN), E14 (estrategia local)
+- Del copy: A2 a A5, A7, A9, A10, B1 a B7 y B9 (B2 se resuelve al pasar el texto a `.astro`; B4 al existir `/inmigracion/affidavit-of-support`)
+- **Resueltas: A8 y B8** (parentesco del Notary Public). La regla de que un Notary Public no puede actuar si es parte del documento o pariente de quien firma está verificada en NRS 240.065; el texto simple de las páginas es correcto, sin sugerir asesoría. Ya no depende de E1
+
 ## Para el cliente
 
 C1. **Las 16 páginas** · ¿Están registrados como Document Preparation Service con fianza (pregunta 3 y 29), y qué aviso literal usan (pregunta 15)? · Supuesto: el aviso "No somos abogados ni damos asesoría legal." va visible en cada página, y "te ayudamos a llenar el formato con tus datos" solo aparece en carta poder, power of attorney, permiso de salida, carta del corralón, affidavit y formularios del gobierno. · Si no están registrados: se quita "te ayudamos a llenar" y el copy pasa a "trae tu documento y firma ante notary public" en las 16 páginas; la regla 2 del bloque fijo cambia.
@@ -59,6 +84,12 @@ E12. **Retoques a páginas ya hechas** · `/irs/acuerdos-pago` debería tener un
 E13. **EN** · No hay páginas en inglés de Notary en esta tanda. En inglés "notarized" y "notary public" son correctos y sí se pueden usar; el público EN son estadounidenses nativos (sin "in Spanish" como diferenciador). Slugs EN propuestos para más adelante: `/en/notary-public/…` con los mismos finales. · Supuesto: `enBuilt: false`. · Sin cambio.
 
 E14. **Estrategia local obsoleta** · `reference-md/CONTENT-STRATEGY.md` conserva palabras de la familia prohibida en el perfil del avatar (§1: "notarios falsos", "licencia de notario", y una búsqueda de ejemplo) y en la lista de pendientes. Son citas de cómo busca el público y no copy; las dejé como están y las anoto aquí. Los bloques §3 y §4 de Notary sí se limpiaron. · Supuesto: no se editan las citas del avatar. · Si el usuario prefiere limpiarlas: cambiar por "Notary Public falsos" y "comisión de Notary Public".
+
+E15. **Apostilla de actas de nacimiento y matrimonio** · La Secretaría de Estado de Nevada pide la copia certificada de nacimiento a la Office of Vital Records del estado. ¿Acepta copias del Southern Nevada Health District? Las actas de matrimonio las emite el Clerk del condado: ¿cómo se piden para apostillar? Páginas afectadas: `/notary-public/apostillas-actas` y `/notary-public/correccion-nombre`. · Supuesto: "copia certificada emitida por la entidad que la expidió", sin nombrar la oficina ni el trámite del Clerk. · Con la confirmación: se nombra la oficina correcta y se agrega cómo pedir el acta de matrimonio.
+
+E16. **Nombre de la oficina de títulos de mobile home** · Confirmar el nombre vigente: "Nevada Housing Division" o "Manufactured Housing Division". Páginas afectadas: las de mobile home y las demás que lo mencionan. · Supuesto: se usa "Nevada Housing Division" (DECISIONES §3.3). · Con la confirmación: se ajusta el nombre en todas las páginas a la vez (relacionada con E6 y A3).
+
+E17. **Mecanismo de corrección de nombre en Nevada** · Confirmar si existe un affidavit de corrección, quién lo firma y qué pruebas pide la Office of Vital Records (documentos de apoyo, quién puede solicitarlo). Página afectada: `/notary-public/correccion-nombre`. · Supuesto: "firma del affidavit ante notary public" con duda abierta, y ejemplos genéricos de documentos de apoyo. · Con la confirmación: se reemplazan los ejemplos por la lista oficial (relacionada con E7 y B5).
 
 ## Dudas del copy
 
