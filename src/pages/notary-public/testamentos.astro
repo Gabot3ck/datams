@@ -1,0 +1,184 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import type { IconName } from '../../components/service/icons';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+
+const title = "Testamento en Las Vegas | Notary Public";
+
+const description =
+  "Firma tu testamento ya redactado ante notary public en Las Vegas, con atención en español. No redactamos testamentos ni damos asesoría legal.";
+
+const heroParagraphs = [
+  'Un testamento dice quién recibe tus bienes cuando ya no estés. Redactarlo es trabajo de un abogado de Nevada. Aquí no lo redactamos: si ya tienes tu testamento redactado, te atendemos para la firma ante notary public. Preferimos que lo sepas desde el inicio, para que no pierdas el viaje.',
+  'Un Notary Public de Nevada confirma tu identidad y certifica tu firma. No decide qué dice tu testamento, no te dice a quién dejar qué y no verifica que sea válido. Esa parte es de tu abogado. Si ya lo tienes, ven con tu documento sin firmar y tu ID, sin cita.',
+];
+
+const featuresIntro = 'Si tu testamento ya está redactado, la firma ante notary public se hace en una visita. Lo demás lo ve tu abogado.';
+
+const features: { icon: IconName; title: string; body: string }[] = [
+  { icon: 'language', title: 'Te atendemos en español', body: 'Te explicamos cómo es la firma ante notary public antes de empezar.' },
+  { icon: 'idcard', title: 'Identidad confirmada', body: 'El Notary Public revisa tu ID vigente con foto y comprueba que firmas por voluntad propia.' },
+  { icon: 'support', title: 'Te decimos qué hacemos y qué no', body: 'Hacemos la firma ante notary public. No redactamos testamentos ni damos asesoría legal.' },
+  { icon: 'clock', title: 'Sin cita, por orden de llegada', body: 'Llega con tu testamento sin firmar y te atendemos en la misma visita.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu documento y tu identificación. Si tienes dudas antes de venir, llámanos.' },
+  { icon: 'pin', title: 'Fácil de ubicar', body: 'Usa "Cómo llegar" para ver la ruta desde donde estés.' },
+];
+
+const groups: IncludesGroup[] = [
+  {
+    id: 'incluye', nav: 'Qué hacemos y qué no', title: 'Qué hacemos y qué no hacemos con tu testamento',
+    items: [
+      { text: 'Sí: firma ante notary public de un testamento que ya está redactado' },
+      { text: 'Sí: verificación de tu identidad con una ID vigente con foto' },
+      { text: 'Sí: certificación de tu firma por el Notary Public' },
+      { text: 'No: redactar tu testamento. Eso lo hace un abogado de Nevada' },
+      { text: 'No: decirte a quién dejar qué ni cuál es la mejor forma de repartir tus bienes' },
+      { text: 'No: asegurar que tu testamento sea válido ni que evite trámites de sucesión' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Documentos que necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'Tu testamento ya redactado, completo y sin firmar' },
+      { text: 'Tu ID vigente con foto (licencia, pasaporte o identificación consular)' },
+      { text: 'Las instrucciones de tu abogado sobre la firma, si te las dio: por ejemplo, si piden testigos' },
+      { text: 'Los testigos que pida tu abogado o el estado, en persona y con su ID' },
+      { text: 'No firmes el testamento antes de venir: la firma se hace delante del Notary Public' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Personas que ya tienen su testamento redactado y quieren firmarlo ante notary public' },
+      { text: 'Quienes pueden firmar en persona, con ID vigente con foto y entendiendo lo que firman' },
+      { text: 'Quienes buscan a alguien independiente: un Notary Public no puede firmar si está nombrado en el documento o es pariente de quien firma' },
+    ],
+  },
+  {
+    id: 'redactado', nav: 'Dónde conseguir tu testamento', title: 'Si todavía no tienes tu testamento redactado',
+    items: [
+      { text: 'Redactar un testamento es trabajo de un abogado de Nevada' },
+      { text: 'Un abogado te puede explicar qué incluir, a quién dejar qué y qué otras opciones existen, como un living trust' },
+      { text: 'Cuando tu abogado te entregue el testamento, ven y firmas ante notary public' },
+      { text: 'Lo que pida el estado para la firma, como testigos, lo confirma tu abogado' },
+      { text: 'Trámites de sucesión y planificación de bienes también son de un abogado' },
+    ],
+  },
+  {
+    id: 'firma', nav: 'Cómo es la firma', title: 'Cómo es la firma ante notary public',
+    items: [
+      { text: 'Llegas con tu ID y tu testamento sin firmar' },
+      { text: 'El Notary Public confirma quién eres y que firmas por voluntad propia' },
+      { text: 'Firmas delante de él, con los testigos presentes si tu documento los pide' },
+      { text: 'El Notary Public certifica tu firma con su sello' },
+      { text: 'No podemos firmar por otra persona ni un testamento que ya venga firmado' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No redactamos testamentos ni trusts.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Ven con tu testamento y tu ID', body: 'Te atendemos sin cita, por orden de llegada. Trae el testamento ya redactado y sin firmar, y tu ID vigente con foto.' },
+  { title: 'Revisamos que esté completo', body: 'Vemos que el documento tenga todas las páginas y que no esté firmado. Si falta algo, te decimos qué.' },
+  { title: 'Confirmamos tu identidad', body: 'El Notary Public revisa tu ID y comprueba que firmas por voluntad propia.' },
+  { title: 'Firmas ante notary public', body: 'Firmas delante del Notary Public, con los testigos si tu documento los pide, y él certifica tu firma.' },
+];
+
+const cards = [
+  { title: 'Power of Attorney', body: 'Si quieres que otra persona pueda actuar por ti en Estados Unidos, firma un poder ante notary public.', href: '/notary-public/power-of-attorney', image: { src: imgPoderes, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' } },
+  { title: 'Quit Claim Deed', body: 'Si quieres pasar una propiedad a otra persona, la escritura se firma ante notary public.', href: '/notary-public/quit-claim-deed', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+  { title: 'Affidavit o declaración jurada', body: 'Si te pidieron una declaración jurada, se firma ante notary public con juramento.', href: '/notary-public/affidavit', image: { src: imgApostillas, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' } },
+];
+
+const faqs = [
+  { q: '¿Pueden redactar mi testamento?', a: 'No. Redactar un testamento es trabajo de un abogado de Nevada. Nosotros hacemos la firma ante notary public de un testamento que ya está redactado.' },
+  { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
+  { q: '¿Necesito testigos para firmar?', a: 'Eso depende de lo que pida el estado y de lo que te indique tu abogado, y puede cambiar. Pregúntale a quien redactó tu testamento qué necesitas, y si te pide testigos, tráelos en persona y con su ID.' },
+  { q: '¿Mi testamento será válido si lo firmo aquí?', a: 'No lo podemos asegurar. El Notary Public certifica tu firma, pero no verifica el contenido ni decide si el testamento es válido o qué efecto tendrá. Eso es una pregunta para tu abogado.' },
+  { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Trae tu testamento sin firmar y tu ID vigente con foto.' },
+];
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Firma de Testamento ante Notary Public en Las Vegas"
+  service={{ name: 'Firma de testamento ante notary public', serviceType: 'Notary Public will signing' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Testamentos"
+    heading="Firma de Testamento ante Notary Public"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para la firma de tu"
+    headingAccent="testamento"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Servicios relacionados"
+    heading="También te puede"
+    headingAccent="interesar"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
