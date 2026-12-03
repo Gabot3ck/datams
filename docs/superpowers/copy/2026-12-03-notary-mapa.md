@@ -364,7 +364,7 @@ Reglas de enlace:
 - **Pares hacer ↔ apostillar** (DECISIONES §3.8): carta poder ↔ apostilla de carta poder; permiso de salida ↔ apostilla de permiso. Cada una enlaza a la otra en el cuerpo, además de la tarjeta.
 - **Affidavit → I-864:** línea obligatoria con enlace **cuando exista** `/inmigracion/affidavit-of-support`.
 - **Contrato de acuerdo de pago → IRS:** línea con enlace a `/irs/acuerdos-pago`; y `/irs/acuerdos-pago` debería recibir una línea de vuelta ("¿Buscas un acuerdo de pago entre personas?") al retocar esa página (duda E12).
-- **Pilar:** enlaza a las 15 hijas por el grupo `servicios`. Se enlaza `/contacto` en CTA y `/nosotros` en la sección de confianza.
+- **Pilar:** enlaza a las 15 hijas por el grupo `servicios`. No enlaza `/contacto` ni `/nosotros` (solo las hijas corralón y contrato de renta llevan `/contacto` en sus tarjetas).
 - **Corralón y mobile home:** no hay enlace al DMV todavía; cuando exista `/dmv/duplicado-titulo`, agregar la línea de derivación con enlace (duda E12).
 - Anchors descriptivos ("Apostilla de carta poder"), no "haz clic aquí".
 
