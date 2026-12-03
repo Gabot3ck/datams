@@ -8,6 +8,8 @@ import IncludesNav from '../../components/service/IncludesNav.astro';
 import ProcessSteps from '../../components/service/ProcessSteps.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { BUSINESS } from '@config/site';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import type { IconName } from '../../components/service/icons';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
@@ -27,7 +29,7 @@ const heroParagraphs = [
 ];
 
 const featuresIntro = 'Con un carro en el corralón cada día cuenta. Haz la carta rápido y revisa antes con el corralón qué piden.';
-const features = [
+const features: { icon: IconName; title: string; body: string }[] = [
   { icon: 'clock', title: 'Sin cita, por orden de llegada', body: 'Si es urgente, llámanos antes de venir y ven directo a la oficina.' },
   { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué dice la carta y cómo es la firma, sin tecnicismos.' },
   { icon: 'support', title: 'Llenamos la carta contigo', body: 'Con los datos de tu vehículo y de la persona que tú decides que lo retire.' },
@@ -36,7 +38,7 @@ const features = [
   { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu ID y los datos del vehículo. Te decimos cómo llegar.' },
 ];
 
-const groups = [
+const groups: IncludesGroup[] = [
   {
     id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
     items: [

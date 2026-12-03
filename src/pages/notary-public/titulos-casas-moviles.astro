@@ -8,6 +8,8 @@ import IncludesNav from '../../components/service/IncludesNav.astro';
 import ProcessSteps from '../../components/service/ProcessSteps.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { BUSINESS } from '@config/site';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import type { IconName } from '../../components/service/icons';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
@@ -27,7 +29,7 @@ const heroParagraphs = [
 ];
 
 const featuresIntro = 'Un traspaso con un papel incompleto se atora. Revisamos contigo qué te falta antes de firmar.';
-const features = [
+const features: { icon: IconName; title: string; body: string }[] = [
   { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué firma cada persona y qué debes reunir, sin tecnicismos.' },
   { icon: 'support', title: 'Te ayudamos a reunir lo que piden', body: 'Revisamos contigo los formularios y los datos de la traila antes de la firma.' },
   { icon: 'idcard', title: 'Revisamos la identificación', body: 'Cada persona que firma viene con una ID vigente con foto.' },
@@ -36,7 +38,7 @@ const features = [
   { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tus documentos. Te decimos cómo llegar.' },
 ];
 
-const groups = [
+const groups: IncludesGroup[] = [
   {
     id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
     items: [

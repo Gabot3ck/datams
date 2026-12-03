@@ -30,7 +30,7 @@ const heroParagraphs = [
 
 const featuresIntro = 'Dar poder a otra persona es una decisión importante. Aquí te explicamos el trámite con calma y tú decides todo lo demás.';
 
-const features = [
+const features: { icon: IconName; title: string; body: string }[] = [
   { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es el documento, cómo es la firma y qué debes traer, sin tecnicismos.' },
   { icon: 'support', title: 'Tú decides los poderes', body: 'Te ayudamos a llenar el formato con los datos que tú decides: qué autorizas y a quién.' },
   { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Confirmamos tu identidad con una ID vigente con foto antes de la firma.' },
@@ -39,7 +39,7 @@ const features = [
   { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu identificación y los datos de la persona que vas a autorizar.' },
 ];
 
-const groups = [
+const groups: IncludesGroup[] = [
   {
     id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
     items: [

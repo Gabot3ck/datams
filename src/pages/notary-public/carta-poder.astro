@@ -8,6 +8,8 @@ import IncludesNav from '../../components/service/IncludesNav.astro';
 import ProcessSteps from '../../components/service/ProcessSteps.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { BUSINESS } from '@config/site';
+import type { IncludesGroup } from '../../components/service/IncludesNav.astro';
+import type { IconName } from '../../components/service/icons';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
@@ -28,7 +30,7 @@ const heroParagraphs = [
 
 const featuresIntro = 'Una carta poder mal llenada puede hacerte perder un viaje a la oficina. La revisamos contigo antes de firmar.';
 
-const features = [
+const features: { icon: IconName; title: string; body: string }[] = [
   { icon: 'language', title: 'Todo en español', body: 'Te explicamos cada parte de la carta y cómo es la firma, sin tecnicismos.' },
   { icon: 'support', title: 'Tú decides qué autorizas', body: 'Te ayudamos a llenar el formato con tus datos, el trámite y la persona que tú decides.' },
   { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Confirmamos tu identidad con una ID vigente con foto antes de la firma.' },
@@ -37,7 +39,7 @@ const features = [
   { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu identificación y los datos del trámite.' },
 ];
 
-const groups = [
+const groups: IncludesGroup[] = [
   {
     id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
     items: [
