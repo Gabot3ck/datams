@@ -81,7 +81,7 @@ E11. **Publicar páginas con dudas abiertas** · Decisión propuesta: publicar t
 
 E12. **Retoques a páginas ya hechas** · `/irs/acuerdos-pago` debería tener una línea "¿Buscas un acuerdo de pago entre personas?" con enlace a `/notary-public/contrato-pago` (anti-canibalización). Cuando existan `/inmigracion/affidavit-of-support` y `/dmv/duplicado-titulo`, agregar los enlaces pendientes de affidavit y de mobile home. · Supuesto: se hace en una tarea aparte. · Sin el retoque, riesgo de canibalización con "acuerdo de pago".
 
-E13. **EN** · No hay páginas en inglés de Notary en esta tanda. En inglés "notarized" y "notary public" son correctos y sí se pueden usar; el público EN son estadounidenses nativos (sin "in Spanish" como diferenciador). Slugs EN propuestos para más adelante: `/en/notary-public/…` con los mismos finales. · Supuesto: `enBuilt: false`. · Sin cambio.
+E13. **EN** · **Resuelta 2026-12-03:** las 16 páginas ya existen en inglés (ver "Versión en inglés de Notary Public" al final). Nota original: En inglés "notarized" y "notary public" son correctos y sí se pueden usar; el público EN son estadounidenses nativos (sin "in Spanish" como diferenciador). Slugs EN propuestos para más adelante: `/en/notary-public/…` con los mismos finales. · Supuesto: `enBuilt: false`. · Sin cambio.
 
 E14. **Estrategia local obsoleta** · `reference-md/CONTENT-STRATEGY.md` conserva palabras de la familia prohibida en el perfil del avatar (§1: "notarios falsos", "licencia de notario", y una búsqueda de ejemplo) y en la lista de pendientes. Son citas de cómo busca el público y no copy; las dejé como están y las anoto aquí. Los bloques §3 y §4 de Notary sí se limpiaron. · Supuesto: no se editan las citas del avatar. · Si el usuario prefiere limpiarlas: cambiar por "Notary Public falsos" y "comisión de Notary Public".
 
@@ -96,3 +96,30 @@ E17. **Mecanismo de corrección de nombre en Nevada** · Confirmar si existe un 
 Las dudas que surgieron al redactar están al final de cada archivo de copy, en la sección `## Dudas nuevas`:
 - A1–A10: `docs/superpowers/copy/2026-12-03-notary-a.md` (pilar, Poderes y Apostillas).
 - B1–B9: `docs/superpowers/copy/2026-12-03-notary-b.md` (Documentos Legales).
+
+## Versión en inglés de Notary Public (2026-12-03)
+
+Las 16 páginas existen en inglés en `/en/notary-public/…`. El texto ES y EN de cada página vive junto en `src/data/notary-public/<slug-es>.ts` (`content = { es, en }`). **Al responder cualquier duda, corregir `es` y `en` en el mismo cambio.**
+
+| Duda | Archivos (`es` + `en`) |
+|---|---|
+| C1, C11, C12 | las 16 (C12: también `NO_CUBRE_NOTARY_EN` en `src/test/service-page.ts`) |
+| C2, C4 | `titulos-casas-moviles` |
+| C3 | `testamentos` |
+| C5 | `contrato-renta`, `contrato-pago` |
+| C6 | `quit-claim-deed` |
+| C7 | `apostillas-actas`, `apostilla-carta-poder`, `apostilla-permiso-viaje-menores`, `apostillas-documentos`, `index` |
+| C8 | `correccion-nombre`, `apostillas-actas` |
+| C9 | `permiso-salida-menores`, `apostilla-permiso-viaje-menores` |
+| C10 | `autorizacion-vehiculo-corralon` |
+| C13 | `index` |
+| E11 (`noindex`) | si se aplica, va en las dos versiones de las 4 páginas |
+
+Decisiones de la traducción:
+- En inglés "notary", "notarize" y "notarized" son el término correcto (E13): el test EN de Notary los permite (`allowNotary`). "Certify/certified" sigue prohibido salvo "certified copy" y "birth/marriage certificate" (nombres de documentos). Donde el ES dice que el Notary Public "certifica" la firma, el EN dice "notarizes"; la apostilla "confirms" el documento.
+- Los 4 textos fijos de "What's not covered" / "What we don't do" están en `NO_CUBRE_NOTARY_EN`, en el mismo orden que el ES.
+- Se conservan los matices del ES sobre llenar formatos ("we help you fill out a form with the details you decide", "we prepare it here" en carta poder y permiso de menores). Si C1/C5/C9 restringen eso, cambia en las dos versiones.
+
+Dudas nuevas:
+- N1. **"Carta poder" en inglés** · "Letter of attorney" no es un término habitual en EE. UU.; se usa "Carta Poder (Letter of Attorney)" en title y H1 y el slug `/en/notary-public/letter-of-attorney` (ya estaba en `routes.ts` y en el menú). · Alternativa: "Simple Power of Attorney (Carta Poder)".
+- N2. **Menú EN (amplía E10)** · Las descripciones EN de `Navbar.astro` también contradicen las páginas, p. ej. Wills "Drafting and notarization of last will and testament". Sección aprobada: no se tocó.

@@ -112,7 +112,7 @@ src/
 ├── pages/
 │   ├── index.astro           # Home ES
 │   └── en/index.astro        # Home EN
-├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/ e itin-ein/<slug-es>.ts
+├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/, itin-ein/ y notary-public/<slug-es>.ts
 ├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics (lang es|en), expectProcessSteps, NO_CUBRE_BASE(_EN)
 ├── styles/global.css         # @theme tokens, fuentes, .container-custom, .title, .subtitle
 public/
@@ -236,8 +236,7 @@ interface NavItem {
 - Lang inferida desde `Astro.url.pathname`. Registrado en `BaseLayout.astro`
 
 ### Páginas de servicio (src/components/service/ + ServiceLayout.astro)
-- **Taxes, IRS e ITIN-EIN (bilingües, desde 2026-12-02):** el texto ES y EN de cada página vive junto en `src/data/<taxes|irs|itin-ein>/<slug-es>.ts` (`content = { es, en }`, tipo `ServicePageContent` de `src/data/service-page.ts`). El diseño es uno solo, `components/service/ServicePage.astro` (`layout="pillar" | "child"`). Las páginas son cáscaras: `src/pages/taxes/<slug>.astro` → `<ServicePage lang="es" content={content.es} />` y `src/pages/en/taxes/<slug-en>.astro` → `content.en`. Todo cambio de copy se hace en los dos idiomas a la vez. En EN se dice "Service in English and Spanish" (hay atención en inglés); un enlace a una página sin gemela EN se deja en ES con el comentario `/* TODO EN: <url> */`. Tests EN: `describeEnServicePages()` de `src/test/service-page-en.ts` (usado en `src/pages/en/taxes/_taxes-en.test.ts` y `src/pages/en/irs/_irs-en.test.ts`)
-- Notary Public sigue con el patrón anterior: un `.astro` por página que compone componentes de sección dentro de `<ServiceLayout>`. Al traducirlas, pasarlas a `ServicePage` + `src/data/<categoría>/` como Taxes.
+- **Taxes, IRS, ITIN-EIN y Notary Public (bilingües, desde 2026-12-02/03):** el texto ES y EN de cada página vive junto en `src/data/<taxes|irs|itin-ein|notary-public>/<slug-es>.ts` (`content = { es, en }`, tipo `ServicePageContent` de `src/data/service-page.ts`). El diseño es uno solo, `components/service/ServicePage.astro` (`layout="pillar" | "child"`). Las páginas son cáscaras: `src/pages/taxes/<slug>.astro` → `<ServicePage lang="es" content={content.es} />` y `src/pages/en/taxes/<slug-en>.astro` → `content.en`. Todo cambio de copy se hace en los dos idiomas a la vez. En EN se dice "Service in English and Spanish" (hay atención en inglés); un enlace a una página sin gemela EN se deja en ES con el comentario `/* TODO EN: <url> */`. Tests EN: `describeEnServicePages()` de `src/test/service-page-en.ts` (un `_<categoría>-en.test.ts` por carpeta de `src/pages/en/`; Notary pasa `NO_CUBRE_NOTARY_EN` y `allowNotary`: en inglés "notary/notarized" sí se usa)
 - ServiceLayout props: `title`, `description`, `lang`, `breadcrumbLabel` (= H1 exacto), `service {name, serviceType}`, `faqs?`, `itemList?`.
 - El array `faqs` se pasa a la vez a `<ServiceLayout>` (para JSON-LD FAQPage) y a `<FaqSection>` (para render).
 - Los componentes son "tontos": todo el contenido entra por props/slot; `lang` solo cambia strings fijos de UI.
@@ -329,7 +328,9 @@ Todo centralizado en `src/config/site.ts`:
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
 - [x] Claves de Turnstile y Resend + email real del negocio para activar el envío (2026-12-01; guía en `docs/DEPLOY.md`)
 - [ ] Variables del formulario en el entorno Vista previa de Pages (para que `/contacto` envíe en las previews de `dev`)
-- [ ] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (textos EN listos en `src/config/legal.ts`; componentes bilingües); hoy los enlaces EN a privacidad y aviso legal apuntan a la versión ES
+- [x] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (2026-12-03; textos de `src/config/legal.ts`; el Footer y el formulario EN ya enlazan a las versiones EN)
+- [x] Notary Public EN: las 16 páginas (2026-12-03) en `src/data/notary-public/`
+- [ ] Al responder las dudas de Notary Public (C1–C13, E10, E11, N1–N2), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-03-notary-dudas.md` → "Versión en inglés de Notary Public"
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)
