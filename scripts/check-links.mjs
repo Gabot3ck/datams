@@ -8,8 +8,7 @@ const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contac
 
 export const KNOWN_PENDING = new Set([
   '/negocio/asesoria-impuestos-negocio',
-  '/notary-public/apostillas-documentos',
-]); // Plan 2 / Tasks 17-18 los construyen; se van quitando a medida
+]); // pendientes de construir; se van quitando a medida
 const ASSET_EXT = /\.(css|js|mjs|svg|ico|png|jpg|jpeg|gif|webp|avif|woff|woff2|xml|txt|json|pdf)$/i;
 
 export function classifyLink(href) {

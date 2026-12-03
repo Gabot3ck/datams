@@ -1,0 +1,177 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+
+const title = "Apostillar Documentos de Nevada | Las Vegas";
+const description =
+  "Te ayudamos a tramitar la apostilla de actas de matrimonio, sentencias y otros documentos oficiales de Nevada. Atención en español en Las Vegas.";
+
+const heroParagraphs = [
+  'Una apostilla es el sello que permite que un documento oficial de Nevada sea reconocido en otro país del Convenio de La Haya. En Nevada la emite la Secretaría de Estado, no un Notary Public. Nosotros te ayudamos a tramitarla, en español.',
+  'Aquí atendemos documentos oficiales de Nevada, como actas de matrimonio y sentencias. Algunos trámites tienen su propia página: los encuentras al final.',
+];
+
+const featuresIntro = 'Cada documento tiene su camino para apostillarse. Revisamos el tuyo contigo antes de empezar para no perder tiempo.';
+const features = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es la apostilla, quién la emite y qué documento llevar, sin tecnicismos.' },
+  { icon: 'support', title: 'Te ayudamos a tramitarla', body: 'Revisamos contigo que tu documento sea el correcto y qué falta para el trámite.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Te pedimos una ID vigente con foto para el trámite.' },
+  { icon: 'price', title: 'Precio claro antes de empezar', body: 'Te decimos cuánto cuesta nuestro servicio antes de empezar. La apostilla tiene un costo que fija la oficina.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si tienes dudas sobre qué traer, llámanos antes.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu documento y tu identificación. Te decimos cómo llegar.' },
+];
+
+const groups = [
+  {
+    id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
+    items: [
+      { text: 'Explicación de qué es una apostilla y quién la emite' },
+      { text: 'Revisión de tu documento: que sea de Nevada y que sea la copia que se puede apostillar' },
+      { text: 'Te ayudamos a tramitar la apostilla ante la Secretaría de Estado de Nevada' },
+      { text: 'Orientación sobre el país de destino: si es del Convenio de La Haya o no' },
+      { text: 'Qué hacer si tu documento es federal o de otro estado' },
+      { text: 'Corrección de nombre en acta', href: '/notary-public/correccion-nombre', description: 'Si un acta de nacimiento de Nevada tiene un error, se corrige antes de apostillar.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Qué necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'La copia certificada del documento, emitida por la oficina o el tribunal que lo expidió en Nevada' },
+      { text: 'Una identificación vigente con foto de quien hace el trámite' },
+      { text: 'El país de destino y para qué vas a usar el documento' },
+      { text: 'Lo que te pidió la oficina o el consulado del otro país, por escrito, si te dieron instrucciones' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Quienes necesitan usar un documento oficial de Nevada en otro país' },
+      { text: 'Quienes tienen una copia certificada del documento, o saben dónde pedirla' },
+      { text: 'Quienes ya saben a qué país o institución irá el documento' },
+    ],
+  },
+  {
+    id: 'cuales', nav: 'Qué se puede apostillar', title: 'Qué documentos de Nevada se pueden apostillar',
+    items: [
+      { text: 'Actas de matrimonio emitidas en Nevada' },
+      { text: 'Sentencias y otros documentos de un tribunal de Nevada, en copia certificada' },
+      { text: 'Otros documentos oficiales emitidos por una oficina del estado' },
+      { text: 'No cualquier documento puede apostillarse: te decimos si el tuyo califica antes de pagar el trámite' },
+    ],
+  },
+  {
+    id: 'federales', nav: 'Federales y otros estados', title: 'Documentos federales y de otros estados',
+    items: [
+      { text: 'La Secretaría de Estado de Nevada solo apostilla documentos de Nevada' },
+      { text: 'Los documentos federales, como los antecedentes penales del FBI, los apostilla el Departamento de Estado de EE.UU.' },
+      { text: 'Un documento de otro estado se apostilla en ese estado' },
+      { text: 'Los documentos de otros países se apostillan en el país que los emitió' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No tramitamos documentos federales ni de otros estados.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Ven con tu documento y tu ID', body: 'Sin cita: te atendemos por orden de llegada. Trae la copia certificada y tu identificación.' },
+  { title: 'Revisamos tu documento y tu destino', body: 'Vemos que sea de Nevada, que sea la copia correcta y a qué país irá.' },
+  { title: 'Te ayudamos a tramitar la apostilla', body: 'Preparamos contigo lo que pide la Secretaría de Estado de Nevada y te explicamos cada parte.' },
+  { title: 'Recibes tu documento apostillado', body: 'El tiempo y el costo de la apostilla los fija la oficina del gobierno. Te contamos qué esperar sin prometer plazos.' },
+];
+
+const cards = [
+  { title: 'Apostilla de acta de nacimiento', body: 'Para actas de nacimiento emitidas en Nevada.', href: '/notary-public/apostillas-actas', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de carta poder', body: 'Para usar tu carta poder en un país del Convenio de La Haya.', href: '/notary-public/apostilla-carta-poder', image: { src: imgPoderes, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' } },
+  { title: 'Corrección de nombre en acta', body: 'Si un acta de Nevada tiene un error, te ayudamos a reunir lo necesario para corregirlo.', href: '/notary-public/correccion-nombre', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+];
+
+const faqs = [
+  { q: '¿Qué documentos de Nevada se pueden apostillar?', a: 'Actas de matrimonio, sentencias y otros documentos oficiales emitidos en Nevada, en copia certificada de la oficina o el tribunal que los expidió. No cualquier documento puede apostillarse. Tráenos el tuyo y te decimos si califica.' },
+  { q: '¿Necesito una copia certificada?', a: 'Para actas y sentencias, sí: se apostillan sobre copias certificadas de la oficina o el tribunal que las emitió. Una copia simple o una foto no sirve. Si no la tienes, llámanos y te decimos dónde pedirla.' },
+  { q: '¿Pueden apostillar un documento federal o de otro estado?', a: 'No. La Secretaría de Estado de Nevada solo apostilla documentos de Nevada. Los documentos federales los apostilla el Departamento de Estado de EE.UU., y los de otro estado se apostillan en ese estado.' },
+  { q: '¿Cuánto cuesta y cuánto tarda?', a: 'La apostilla tiene un costo que fija la oficina, y el tiempo lo decide ella: no podemos prometer plazos. Lo nuestro, te lo decimos antes de empezar.' },
+  { q: '¿Con la apostilla me van a aceptar el documento en otro país?', a: 'No lo podemos prometer. La apostilla certifica que el documento es oficial, pero cada país o institución decide qué más pide, como traducción. Pregunta antes de presentarlo.' },
+];
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Apostilla de Documentos Oficiales en Las Vegas"
+  service={{ name: 'Apostilla de documentos oficiales de Nevada', serviceType: 'Official document apostille assistance' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Apostilla de documentos"
+    heading="Apostilla de Documentos Oficiales"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para tu"
+    headingAccent="apostilla de documentos"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Trámites con página propia"
+    heading="Apostillas que tienen"
+    headingAccent="su propia página"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
