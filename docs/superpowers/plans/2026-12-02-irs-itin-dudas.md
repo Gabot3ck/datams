@@ -104,3 +104,24 @@ Campos EN que dependen de cada duda (archivo en `src/data/irs/` · campos del ob
 
 36. **/en/irs/tax-debt-resolution** · H1 "IRS Tax Debt Help in English or Spanish, No Obligation" (ES: "Solución de Deudas con el IRS, en Español y Sin Compromiso") · en inglés se evitó "resolution"/"resolve" por la regla AFSP (la URL sí dice `tax-debt-resolution`, ya fijada en el menú) · "No Obligation" depende de la duda 2.
 37. **/en/taxes/amended-returns** · la tarjeta "Resolve an IRS letter" (traducción fiel de "Resolver una carta del IRS") lleva a una página que en inglés se llama "IRS letter help" · propuesta: "Help with an IRS letter" en EN y, si se quiere, "Ayuda con una carta del IRS" en ES.
+
+## Versión en inglés de ITIN-EIN (2026-12-02)
+
+Las 4 páginas de ITIN-EIN también existen en inglés (`/en/itin-ein/...`), con el texto ES y EN junto en `src/data/itin-ein/<slug-es>.ts`. **Al resolver una duda de ITIN-EIN, corregir `es` y `en` en el mismo cambio.**
+
+| Duda | Archivo | Campos EN |
+|---|---|---|
+| 1 | solicitar-itin · renovar-itin | ITIN: grupo `incluye` ítem 4, grupo `documentos-irs` (todo), `process.steps[3]`, `faq.items[1]`. Renovar: grupo `incluye` ítem 5, `features.items[3]`, `process.steps[3]` |
+| 8 | solicitar-ein · index | EIN: `features.items[0]`, `[2]` y `[4]`, grupo `incluye` ítems 2 y 3, grupo `como`, `faq.items[0]` y `[1]`. Pilar: `features.items[0]`, `faq.items[4]` |
+| 9 | solicitar-itin · renovar-itin · index | ITIN: grupo `incluye` ítem 3, grupo `documentos` ítem 2, grupo `requisitos` ítem 2, `faq.items[2]`. Renovar: grupo `incluye` ítem 3, `faq.items[4]`. Pilar: grupo `documentos` ítem 1, grupo `quien` ítem 4 |
+| 26 | solicitar-itin | grupo `tiempos` ítem 1; `faq.items[3]` |
+| 27 | renovar-itin | grupo `incluye` ítem 0; grupo `requisitos` ítem 1; grupo `vencimiento` ítem 1; `faq.items[0]` |
+| 28 | renovar-itin | grupo `incluye` ítem 4; `process.steps[3]`; `faq.items[2]` |
+| 30 y 34 | index · renovar-itin · solicitar-itin | `hero.imagePosition` es compartido con el ES; alts del hero y de `related.cards[0]` traducidos uno a uno |
+| 35 | solicitar-ein | grupo `incluye` ítem 1; grupo `para-que` ítem 4; `features.items[1]` |
+
+Con esto no quedan enlaces `TODO EN:` en `src/data/`: las páginas EN de Taxes, IRS e ITIN-EIN se enlazan entre sí en inglés.
+
+### Dudas nuevas de la traducción
+
+38. **/en/itin-ein/itin-application** · "copia oficial sellada por la agencia que lo emitió" quedó "official copy stamped by the agency that issued it" · el IRS llama a eso "certified copy" en las instrucciones del W-7, pero el ES evita "certificada" y la EN lo sigue · si el cliente lo pide, usar el término del IRS en los dos idiomas ("copia certificada por la agencia que la emitió" / "certified copy from the issuing agency"), que es un documento, no una credencial.
