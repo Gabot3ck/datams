@@ -1,0 +1,180 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import ServiceHero from '../../components/service/ServiceHero.astro';
+import VisitCard from '../../components/service/VisitCard.astro';
+import FeatureGrid from '../../components/service/FeatureGrid.astro';
+import PhotoCards from '../../components/service/PhotoCards.astro';
+import IncludesNav from '../../components/service/IncludesNav.astro';
+import ProcessSteps from '../../components/service/ProcessSteps.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { BUSINESS } from '@config/site';
+
+import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
+import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
+import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
+import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
+
+const title = "Apostilla de Carta Poder | Las Vegas";
+
+const description =
+  "¿Tu carta poder debe valer en México u otro país del Convenio de La Haya? Te ayudamos a tramitar la apostilla en Nevada, en español.";
+
+const heroParagraphs = [
+  'Si vas a usar tu carta poder en otro país, es posible que te pidan una apostilla. Primero se firma la carta ante notary public de Nevada. Después, la Secretaría de Estado de Nevada apostilla esa firma. Nosotros te ayudamos a tramitarla, en español.',
+  'La apostilla certifica la firma y el sello del Notary Public, no lo que dice la carta. Y no todos los destinos la piden: pregunta allá antes de pagar este trámite.',
+];
+
+const featuresIntro = 'El orden importa: primero la firma y después la apostilla. Te explicamos cada paso para que no repitas trámites.';
+const features = [
+  { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es la apostilla, quién la emite y en qué orden se hace.' },
+  { icon: 'support', title: 'Te ayudamos a tramitarla', body: 'Revisamos contigo que tu carta esté lista para apostillar y qué falta para el trámite.' },
+  { icon: 'idcard', title: 'Revisamos tu identificación', body: 'Te pedimos una ID vigente con foto para el trámite.' },
+  { icon: 'price', title: 'Precio claro antes de empezar', body: 'Te decimos cuánto cuesta nuestro servicio antes de empezar. La apostilla tiene un costo que fija la oficina.' },
+  { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si tienes dudas sobre qué traer, llámanos antes.' },
+  { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu carta o con los datos para hacerla. Te decimos cómo llegar.' },
+];
+
+const groups = [
+  {
+    id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
+    items: [
+      { text: 'Explicación de qué es una apostilla y quién la emite' },
+      { text: 'Revisión de tu carta poder: que esté completa y firmada ante notary public de Nevada' },
+      { text: 'Te ayudamos a tramitar la apostilla ante la Secretaría de Estado de Nevada' },
+      { text: 'Orientación sobre el país de destino: si es del Convenio de La Haya o no' },
+      { text: 'Carta poder', href: '/notary-public/carta-poder', description: 'Si todavía no tienes la carta, aquí te explicamos cómo la hacemos y la firmas.' },
+      { text: 'Power of Attorney', href: '/notary-public/power-of-attorney', description: 'Si lo que necesitas es el documento formal para actuar en Estados Unidos.' },
+    ],
+  },
+  {
+    id: 'documentos', nav: 'Documentos que traer', title: 'Qué necesitas traer',
+    intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
+    items: [
+      { text: 'La carta poder original, ya firmada ante notary public de Nevada' },
+      { text: 'Si todavía no la firmas: tu identificación y los datos de la carta, y la firmas con nosotros primero' },
+      { text: 'Una identificación vigente con foto de quien hace el trámite' },
+      { text: 'El país de destino y la oficina donde se va a usar' },
+      { text: 'Lo que te pidió esa oficina o su consulado, por escrito, si te dieron instrucciones' },
+    ],
+  },
+  {
+    id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
+    items: [
+      { text: 'Quienes van a usar su carta poder en México u otro país del Convenio de La Haya' },
+      { text: 'Quienes ya tienen la carta firmada ante notary public de Nevada' },
+      { text: 'Quienes todavía no la firman y quieren hacerlo con nosotros antes de apostillar' },
+      { text: 'Quienes ya saben que la oficina de destino pide apostilla' },
+    ],
+  },
+  {
+    id: 'orden', nav: 'En qué orden se hace', title: 'En qué orden se hace',
+    items: [
+      { text: 'Primero: la carta poder se firma ante notary public de Nevada' },
+      { text: 'Segundo: la Secretaría de Estado de Nevada apostilla esa firma' },
+      { text: 'La apostilla certifica la firma y el sello del Notary Public, no el contenido de la carta' },
+      { text: 'Si hay un error en la carta, se corrige y se firma de nuevo antes de apostillar' },
+    ],
+  },
+  {
+    id: 'destino', nav: 'Según el país', title: 'Según el país de destino',
+    items: [
+      { text: 'Países del Convenio de La Haya: basta la apostilla' },
+      { text: 'Países fuera del Convenio: el estado emite una certificación y suele hacer falta además la legalización del consulado' },
+      { text: 'El destino puede pedir también traducción: pregúntalo antes' },
+      { text: 'Algunas oficinas no piden apostilla: pregunta primero para no pagar de más' },
+    ],
+  },
+  {
+    id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
+    intro: 'Preferimos que lo sepas desde el inicio.',
+    items: [
+      { text: 'No somos abogados ni damos asesoría legal.' },
+      { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
+      { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
+      { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+      { text: 'No decidimos qué formato ni qué requisitos pide el país o la oficina donde vas a usar la carta.' },
+    ],
+  },
+];
+
+const steps = [
+  { title: 'Ven con tu carta y tu ID', body: 'Sin cita: te atendemos por orden de llegada. Trae la carta firmada o los datos para hacerla, y tu identificación.' },
+  { title: 'Revisamos tu carta y tu destino', body: 'Vemos que la carta esté lista y a qué país irá, para saber si hace falta apostilla.' },
+  { title: 'Te ayudamos a tramitar la apostilla', body: 'Preparamos contigo lo que pide la Secretaría de Estado de Nevada y te explicamos cada parte.' },
+  { title: 'Recibes tu carta apostillada', body: 'El tiempo y el costo de la apostilla los fija la oficina del gobierno. Te contamos qué esperar sin prometer plazos.' },
+];
+
+const cards = [
+  { title: 'Carta poder', body: 'Si todavía no tienes la carta, aquí la hacemos y la firmas ante notary public.', href: '/notary-public/carta-poder', image: { src: imgPoderes, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' } },
+  { title: 'Power of Attorney', body: 'El documento formal para que alguien actúe por ti en Estados Unidos.', href: '/notary-public/power-of-attorney', image: { src: imgDocumentos, alt: 'Pila de documentos con una pluma fuente, un sello y una almohadilla de tinta junto a un archivador vino' } },
+  { title: 'Apostilla de otros documentos', body: 'Actas de matrimonio, sentencias y otros documentos oficiales de Nevada.', href: '/notary-public/apostillas-documentos', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
+];
+
+const faqs = [
+  { q: '¿Qué certifica la apostilla de una carta poder?', a: 'Certifica la firma y el sello del Notary Public que firmó tu carta, no lo que dice la carta. Por eso primero firmas la carta ante notary public y después se apostilla.' },
+  { q: '¿Mi carta poder va a valer en México con la apostilla?', a: 'No lo podemos prometer. Cada oficina o institución en México decide qué pide, y algunas piden su propio formato o traducción. Pregunta allá antes de pagar este trámite.' },
+  { q: '¿Quién emite la apostilla?', a: 'La Secretaría de Estado de Nevada, no un Notary Public ni nosotros. Te ayudamos a tramitarla. Tiene un costo que fija la oficina.' },
+  { q: '¿Ya firmé mi carta con otro Notary Public. Sirve?', a: 'Depende de dónde y ante quién se firmó. Para apostillar en Nevada, la firma debe ser de un Notary Public de Nevada. Llámanos o ven con la carta y la revisamos contigo.' },
+  { q: '¿Sirve para países que no son del Convenio de La Haya?', a: 'Para esos países el estado emite una certificación, y suele hacer falta además la legalización del consulado. El país de destino te dice qué pide.' },
+];
+---
+
+<ServiceLayout
+  {title}
+  {description}
+  lang="es"
+  breadcrumbLabel="Apostilla de Carta Poder en Las Vegas"
+  service={{ name: 'Apostilla de carta poder', serviceType: 'Power of attorney apostille assistance' }}
+  {faqs}
+>
+  <ServiceHero
+    lang="es"
+    eyebrow="Apostilla de carta poder"
+    heading="Apostilla de Carta Poder"
+    headingAccent="en Las Vegas"
+    image={{ src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' }}
+    showCta={false}
+  >
+    {heroParagraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard lang="es" />
+
+  <FeatureGrid
+    eyebrow="Por qué elegirnos"
+    heading="Por qué elegirnos para tu"
+    headingAccent="apostilla de carta poder"
+    intro={featuresIntro}
+    image={{ src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" }}
+    items={features}
+  />
+
+  <IncludesNav eyebrow="Antes de venir" heading="Todo lo que incluye" headingAccent="este servicio" groups={groups} />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow="Sin complicaciones"
+    heading="¿Cómo"
+    headingAccent="funciona?"
+    steps={steps}
+    cta={{ label: `Llámanos: ${BUSINESS.phoneDisplay}`, href: `tel:${BUSINESS.phone}` }}
+  />
+
+  <PhotoCards
+    lang="es"
+    eyebrow="Servicios relacionados"
+    heading="También te puede"
+    headingAccent="interesar"
+    items={cards}
+  />
+
+  <FaqSection
+    lang="es"
+    faqs={faqs}
+    image={{ src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" }}
+    kicker="Resolvemos tus dudas"
+    emitSchema={false}
+  />
+</ServiceLayout>
