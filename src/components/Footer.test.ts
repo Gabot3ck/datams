@@ -80,4 +80,13 @@ describe('Footer', () => {
     expect(html).toContain('Desarrollado por Gabriel Castillo');
     expect(await render('/en')).toContain('Built by Gabriel Castillo');
   });
+
+  it('el autor enlaza a su LinkedIn, subrayado y en pestaña nueva', async () => {
+    const html = await render('/');
+    const link = html.match(/<a [^>]*>\s*Desarrollado por Gabriel Castillo\s*<\/a>/)?.[0] ?? '';
+    expect(link).toContain('href="https://www.linkedin.com/in/jgabriel-castillo/"');
+    expect(link).toContain('target="_blank"');
+    expect(link).toContain('rel="noopener noreferrer"');
+    expect(link).toMatch(/class="[^"]*(?<!hover:)\bunderline\b/);
+  });
 });

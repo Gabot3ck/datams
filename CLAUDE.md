@@ -231,7 +231,7 @@ interface NavItem {
 - Perfil en orden real del Strip: Luxor (haz amarillo claro) · Excalibur · NY-NY (Estatua + Empire + Chrysler) · Paris (Eiffel + globo) · High Roller · Wynn/Encore · Stratosphere · letrero "Welcome to Fabulous Las Vegas" (letras negras, sin estrella). Eiffel y Estatua = SVG de descarga libre en `src/assets/svg/` (importados `?raw`); el resto es dibujo propio
 - Animación GSAP + ScrollTrigger en el `<script>` de `Footer.astro`: parallax de 3 capas (`data-layer`), ventanas, haz, ampolletas del letrero, noria girando y entrada de columnas (`data-fx-col`). Respeta `prefers-reduced-motion`
 - 4 columnas: Nosotros (+ links "Política de Privacidad" y "Aviso Legal": blancos, subrayados, `brand-light` al pasar el mouse) · Contacto (dirección + teléfono, **sin WhatsApp**) · **Servicios** (9 links de categoría) · Horario (`buildHoursTable()` de `site.ts`, sale de `BUSINESS.seasons`) + "Cómo llegar"
-- Abajo, centrado: divisor con Instagram/Facebook · logo · aviso "No somos abogados" (NRS 240A.150) · copyright · autor. Instagram y Facebook con URLs reales; autor = `#` (pendiente)
+- Abajo, centrado: divisor con Instagram/Facebook · logo · aviso "No somos abogados" (NRS 240A.150) · copyright · autor. Instagram, Facebook y autor (LinkedIn, subrayado) con URLs reales
 - Los 9 links de categoría son el interlinking SEO principal — siempre visibles sin JS
 - Lang inferida desde `Astro.url.pathname`. Registrado en `BaseLayout.astro`
 
@@ -346,7 +346,7 @@ Todo centralizado en `src/config/site.ts`:
 - [x] `Navbar.test.ts` tolera CRLF (regex `\r?\n`); suite completa en verde
 - [ ] Limitar el ancho de párrafos: `max-w-*` está redefinido en `@theme` (xs=425px, md=768px…), así que esas clases casi no limitan
 - [ ] Nosotros: nombres y cargos reales en `config/team.ts`, retrato de la 6ª persona y foto grupal original (pregunta 28); con nombres reales, sumar JSON-LD `Person`
-- [ ] Footer: link del autor sigue en `#` (Instagram y Facebook ya tienen URL real)
+- [x] Footer: link del autor a LinkedIn (2026-12-03)
 - [x] Title y meta del Home con "Taxes en Las Vegas" (628da2a)
 
 ## Comandos
