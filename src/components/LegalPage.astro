@@ -28,7 +28,7 @@ const effective = lang === 'es' ? 'Vigente desde:' : 'Effective date:';
       <h1 class="section-title lg:text-fluid-4xl text-brand uppercase tracking-wide">{doc.h1}</h1>
       <p class="mt-fluid-sm text-fluid-body text-neutral-grey leading-relaxed">{doc.intro}</p>
       <p class="mt-fluid-xs text-fluid-card text-neutral-grey">
-        <strong class="font-semibold text-neutral-dark">{effective}</strong> {EFFECTIVE_DATE}
+        <strong class="font-semibold text-neutral-dark">{effective}</strong> {EFFECTIVE_DATE[lang]}
       </p>
     </header>
 

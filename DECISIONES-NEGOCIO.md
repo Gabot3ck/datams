@@ -174,11 +174,12 @@ Cada decisión indica:
   - **Referencias usadas como guía de estructura (sin copiar texto):** la política de privacidad de theprofessionalmultiservices.com y los términos y aviso legal de guzmantaxaccounting.com. Se descartó lo que no aplica: GDPR, newsletter, pagos, cuentas, cookies propias, analítica, cláusula de indemnización y lo propio de un CPA.
   - **No dice "no somos Enrolled Agents":** todavía no está confirmado (1.7).
 - **Aviso en el formulario:** "No incluyas números de Seguro Social ni de cuentas bancarias", para no recibir datos sensibles por correo.
+- **Mensajes del formulario: se guardan 3 meses** (2026-12-02). Ni la ley federal ni la de Nevada (NRS 603A) fijan un plazo máximo o mínimo para mensajes de contacto: exigen que la política diga qué se hace con los datos, que se cumpla y que estén protegidos. La política dice que, pasados los 3 meses, el mensaje se borra salvo que la ley obligue a guardarlo. **Hay que cumplirlo:** borrar del correo los mensajes del formulario con más de 3 meses. Si el mensaje se vuelve un trámite (una declaración, por ejemplo), lo que se guarde en ese expediente sigue las reglas de ese servicio.
 - **Pendiente antes de publicar:** ⏳
   - ~~El **correo del negocio**~~ ✅ `help@datasmultiservices.com` (2026-12-01). Falta que reciba correo (Cloudflare Email Routing) y configurarlo como destino del formulario en Cloudflare.
-  - La **fecha de vigencia** de la política.
+  - ~~La **fecha de vigencia** de la política~~ ✅ 1 de diciembre de 2026, día en que el formulario empezó a enviar en producción (decidido 2026-12-02).
   - Crear las cuentas de **Turnstile** y **Resend**.
-  - Que el cliente o un abogado **revise la política y el aviso legal**, sobre todo el plazo de conservación de los mensajes ([PLACEHOLDER]), el plazo para responder la solicitud de no venta y la limitación de responsabilidad.
+  - Que el cliente o un abogado **revise la política y el aviso legal**, sobre todo el plazo para responder la solicitud de no venta y la limitación de responsabilidad.
 
 ### 1.12 Bloque público "Lo que no hacemos" en las páginas de taxes
 - **Situación:** las páginas de taxes ahora muestran, dentro de "Todo lo que incluye tu declaración", un bloque que dice qué no hace el negocio. Es una forma clara de cumplir lo que dicen 1.2, 1.3 y 1.4 sin esconderlo en el aviso legal.

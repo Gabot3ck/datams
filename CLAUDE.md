@@ -303,11 +303,11 @@ Todo centralizado en `src/config/site.ts`:
 
 > **⚠️ URGENTE antes de publicar (formulario de contacto y textos legales, 2026-11-29):**
 > - [x] Email real del negocio → `BUSINESS.email` = `help@datasmultiservices.com` (`CONTACT_TO` cargado en Pages, Producción)
-> - [ ] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts`
-> - [ ] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts`
+> - [x] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts` = 1 de diciembre de 2026
+> - [x] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts` = 3 meses (2026-12-02)
 > - [x] Claves de Cloudflare Turnstile y Resend: 5 variables en Pages (Producción), formulario probado en producción 2026-12-01. Falta el entorno Vista previa. Ver `docs/DEPLOY.md`
 > - [ ] Revisión de la política y el aviso legal por el cliente o un abogado
-> Sin esto el formulario no envía y las páginas legales muestran `[PLACEHOLDER]`. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
+> Falta solo la revisión legal: publicar sin ella es un riesgo. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
 
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
 - [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
