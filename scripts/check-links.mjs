@@ -4,10 +4,26 @@ import { join, extname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const DIST = 'dist';
-const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/contacto'];
+const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contacto'];
 
 export const KNOWN_PENDING = new Set([
   '/negocio/asesoria-impuestos-negocio',
+  '/notary-public/',
+  '/notary-public/power-of-attorney',
+  '/notary-public/carta-poder',
+  '/notary-public/permiso-salida-menores',
+  '/notary-public/autorizacion-vehiculo-corralon',
+  '/notary-public/titulos-casas-moviles',
+  '/notary-public/affidavit',
+  '/notary-public/contrato-renta',
+  '/notary-public/contrato-pago',
+  '/notary-public/testamentos',
+  '/notary-public/quit-claim-deed',
+  '/notary-public/correccion-nombre',
+  '/notary-public/apostillas-actas',
+  '/notary-public/apostilla-carta-poder',
+  '/notary-public/apostilla-permiso-viaje-menores',
+  '/notary-public/apostillas-documentos',
 ]); // Plan 2 / Tasks 17-18 los construyen; se van quitando a medida
 const ASSET_EXT = /\.(css|js|mjs|svg|ico|png|jpg|jpeg|gif|webp|avif|woff|woff2|xml|txt|json|pdf)$/i;
 

@@ -19,7 +19,7 @@ describe('classifyLink', () => {
     expect(classifyLink('/')).toBe('gate');
   });
   it('marca como "warn" secciones aún no construidas', () => {
-    expect(classifyLink('/notary-public/affidavit')).toBe('warn');
+    expect(classifyLink('/dmv/renovar-licencia')).toBe('warn');
     expect(classifyLink('/nosotros')).toBe('warn');
     expect(classifyLink('/en/taxes')).toBe('warn');
   });
@@ -33,5 +33,7 @@ describe('KNOWN_PENDING', () => {
   it('cada entrada es un path absoluto y los de /irs siguen siendo "gate"', () => {
     for (const path of KNOWN_PENDING) expect(path.startsWith('/')).toBe(true);
     expect(classifyLink('/irs/auditorias')).toBe('gate');
+    expect(classifyLink('/notary-public/affidavit')).toBe('gate');
+    expect(KNOWN_PENDING.has('/notary-public/')).toBe(true);
   });
 });

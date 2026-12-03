@@ -38,6 +38,14 @@ export const NO_CUBRE_BASE: readonly string[] = [
   'No te representamos en apelaciones ante el IRS.',
 ];
 
+/** Textos literales de "Lo que no hacemos / no cubre" de las 16 páginas de Notary Public. */
+export const NO_CUBRE_NOTARY: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No decidimos qué debe decir tu documento ni si te conviene firmarlo.',
+  'No emitimos apostillas ni actas: las emiten oficinas del gobierno.',
+  'No prometemos que una institución, consulado o país acepte tu documento.',
+];
+
 type Crumb = { name: string; item?: string };
 
 const breadcrumbItems = (html: string): Crumb[] => {
@@ -74,7 +82,9 @@ export function expectServicePageBasics(
   expect(main).not.toMatch(/—/);
   expect(main).not.toMatch(/sin sorpresas/i);
   expect(main).not.toMatch(/agendar|cita previa/i);
-  expect(main).not.toMatch(/certificad/i);
+  // "Copia certificada" de un acta la emite el registro civil: es lo único permitido.
+  expect(main.replace(/copias? certificadas?/gi, '')).not.toMatch(/certificad/i);
+  expect(main).not.toMatch(/notariz/i);
   expect(main).not.toMatch(/notari[oa]/i);
   expect(main).not.toMatch(/garantizamos/i);
   expect(main).not.toMatch(/negociamos/i);
