@@ -317,6 +317,7 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Revisar dudas de copy de las hijas de Taxes: `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`
 - [ ] Revisar dudas de copy de IRS/ITIN: `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`
 - [x] Notary Public ES: pilar `/notary-public/` y 15 hijas (2026-12-03, sin publicar; `noindex` propuesto en 4 páginas hasta resolver dudas, E11)
+- [x] Asesoría de impuestos para negocios ES/EN (2026-12-03): `/negocio/asesoria-impuestos-negocio` ↔ `/en/business/business-tax-advice`, texto en `src/data/negocio/`. Miga de pan bajo Taxes con `pillarPending` en `Breadcrumb.astro` hasta que exista el pilar `/negocio/` (al crearlo, quitar `pillarPending` y revisar `parent`). Dudas 1–15 en `docs/superpowers/copy/2026-12-03-asesoria-impuestos-negocio.md` (DECISIONES §7 n.º 56–57). Pendiente aprobar la descripción del menú "maximizar deducciones"
 - [ ] Revisar dudas de Notary Public: `docs/superpowers/plans/2026-12-03-notary-dudas.md` (preguntas al cliente 47 a 55 en DECISIONES §7; E10: textos del menú que contradicen las reglas)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
