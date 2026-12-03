@@ -22,7 +22,6 @@ const es: ServicePageContent = {
     paragraphs: [
       'Un affidavit es una declaración escrita en la que juras que lo que dices es cierto. La firmas frente a un Notary Public, que te toma el juramento y certifica tu firma. Escuelas, bancos, cortes, consulados y empleadores lo piden con distintos nombres: affidavit, declaración jurada o carta jurada.',
       'Tú decides qué dice tu declaración: nosotros no decidimos el contenido. Si la institución te dio el texto, tráelo. Firmas ante notary public, en español, por orden de llegada. ¿Buscas el Affidavit of Support (I-864) para inmigración? Es otro trámite y no es esta página.',
-      // TODO: cuando exista /inmigracion/affidavit-of-support, enlazar "Affidavit of Support (I-864)" a esa URL (el verificador de enlaces fallaría hoy).
     ],
   },
   features: {
@@ -86,6 +85,7 @@ const es: ServicePageContent = {
           { text: 'Cortes y oficinas de gobierno: para aportar una declaración firmada bajo juramento' },
           { text: 'Consulados y trámites en otro país: para dejar por escrito un hecho' },
           { text: 'Empleadores o caseros: para confirmar ingresos o una situación de vivienda' },
+          { text: 'Affidavit of Support (I-864)', href: '/inmigracion/affidavit-of-support', description: 'Si te lo piden para inmigración, es otro trámite: el formulario de patrocinio económico de USCIS.' },
         ],
       },
       {
@@ -160,7 +160,6 @@ const en: ServicePageContent = {
     paragraphs: [
       'An affidavit is a written statement in which you swear that what you say is true. You sign it in front of a Notary Public, who administers the oath and notarizes your signature. Schools, banks, courts, consulates and employers ask for it under different names: affidavit, sworn statement or sworn letter.',
       'You decide what your statement says: we do not decide the content. If the institution gave you the text, bring it. You sign before a notary public, in English or Spanish, first come, first served. Looking for the Affidavit of Support (I-864) for immigration? That is a different process and not this page.',
-      // TODO: cuando exista /inmigracion/affidavit-of-support, enlazar "Affidavit of Support (I-864)" a esa URL (el verificador de enlaces fallaría hoy).
     ],
   },
   features: {
@@ -224,6 +223,7 @@ const en: ServicePageContent = {
           { text: 'Courts and government offices: to provide a statement signed under oath' },
           { text: 'Consulates and processes in another country: to put a fact in writing' },
           { text: 'Employers or landlords: to confirm income or a housing situation' },
+          { text: 'Affidavit of Support (I-864)', href: '/en/immigration/affidavit-of-support', description: 'If you need it for immigration, it is a different process: the USCIS financial sponsorship form.' },
         ],
       },
       {

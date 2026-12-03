@@ -11,6 +11,16 @@ describe('canonicalURL', () => {
   it('conserva la barra final de un pilar', () => {
     expect(canonicalURL('/taxes/')).toBe(`${SITE_URL}/taxes/`);
   });
+  it.each([
+    ['/en/immigration', '/en/immigration/'],
+    ['/en/business', '/en/business/'],
+    ['/en/court', '/en/court/'],
+    ['/en/other', '/en/other/'],
+    ['/bienes-raices', '/bienes-raices/'],
+    ['/en/real-estate', '/en/real-estate/'],
+  ])('reconoce el pilar EN de slug traducido y Real Estate: %s', (path, expected) => {
+    expect(canonicalURL(path)).toBe(`${SITE_URL}${expected}`);
+  });
   it('quita la barra final de una página hija', () => {
     expect(canonicalURL('/taxes/enmiendas/')).toBe(`${SITE_URL}/taxes/enmiendas`);
   });

@@ -28,6 +28,15 @@ describe('Breadcrumb', () => {
     const en = await renderAt('/en/real-estate/buy-a-home', { lang: 'en', currentLabel: 'Buying a home' });
     expect(en).toContain('href="/en/real-estate/"');
   });
+  it.each([
+    ['/en/immigration/us-citizenship', '/en/immigration/', 'Immigration'],
+    ['/en/court/divorce', '/en/court/', 'Court Forms'],
+    ['/en/other/appointments', '/en/other/', 'Other Services'],
+  ])('EN: la clave de categoría es el segmento real de la URL (%s)', async (path, pillar, label) => {
+    const html = await renderAt(path, { lang: 'en', currentLabel: 'Page' });
+    expect(html).toContain(`href="${pillar}"`);
+    expect(html).toContain(label);
+  });
   it('JSON-LD BreadcrumbList con URLs absolutas', async () => {
     const html = await renderAt('/itin-ein/renovar-itin', { lang: 'es', currentLabel: 'Renovar ITIN' });
     expect(html).toContain('"@type":"BreadcrumbList"');

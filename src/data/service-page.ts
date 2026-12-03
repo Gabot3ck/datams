@@ -28,7 +28,13 @@ export interface ServicePageContent {
   /** H1 exacto (heading + headingAccent del hero). */
   breadcrumbLabel: string;
   service: { name: string; serviceType: string };
-  hero: SectionHeading & { image: Img; imagePosition?: string; paragraphs: string[] };
+  hero: SectionHeading & {
+    image: Img;
+    imagePosition?: string;
+    /** Aviso legal que debe verse destacado (recuadro) antes de los párrafos. Ej.: gratuidad del Social Security (DECISIONES §1.9). */
+    notice?: string;
+    paragraphs: string[];
+  };
   features: SectionHeading & {
     intro: string;
     image: Img;

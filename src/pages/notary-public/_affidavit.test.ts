@@ -23,9 +23,9 @@ describe('/notary-public/affidavit', () => {
     for (const href of ['/notary-public/carta-poder', '/notary-public/correccion-nombre', '/notary-public/contrato-pago'])
       expect(main).toContain(`href="${href}"`);
   });
-  it('menciona declaración jurada y no enlaza a inmigración', async () => {
+  it('menciona declaración jurada y manda el I-864 a su propia página (DECISIONES §4.2)', async () => {
     const main = mainOf(await render());
     expect(main).toMatch(/declaración jurada/i);
-    expect(main).not.toContain('href="/inmigracion/');
+    expect(main).toContain('href="/inmigracion/affidavit-of-support"');
   });
 });

@@ -331,6 +331,7 @@ Todo centralizado en `src/config/site.ts`:
 - [x] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (2026-12-03; textos de `src/config/legal.ts`; el Footer y el formulario EN ya enlazan a las versiones EN)
 - [x] Notary Public EN: las 16 páginas (2026-12-03) en `src/data/notary-public/`
 - [ ] Al responder las dudas de Notary Public (C1–C13, E10, E11, N1–N2), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-03-notary-dudas.md` → "Versión en inglés de Notary Public"
+- [x] Inmigración ES + EN (2026-12-03): pilar y 15 hijas en `src/data/inmigracion/` (`/inmigracion/*` ↔ `/en/immigration/*`). Regla: preparadores de formularios, no asesores; bloque fijo `NO_CUBRE_INMIGRACION(_EN)`. `asilo` lleva `noindex: true` en `routes.ts`, que es la única fuente de la `<meta robots>` y de la exclusión del sitemap. El aviso de Social Security va en `hero.notice` (recuadro). **Bloquea publicar:** el menú (sección aprobada) dice "Renovamos tu permiso DACA a tiempo" y "Traducciones oficiales" (duda E1), y el registro NRS 240A sigue sin respuesta. Preguntas 58–70; dudas en `docs/superpowers/plans/2026-12-03-inmigracion-dudas.md`
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)

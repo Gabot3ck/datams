@@ -4,6 +4,7 @@ export const SITE_NAME = "Data's & Multiservices";
 export const OG_IMAGE = `${SITE_URL}/assets/og-image.webp`; // ← PROD: crear imagen 1200×675
 export const GSC_VERIFICATION = ''; // ← PROD: código de Google Search Console
 
+
 export const BUSINESS = {
   phone: '+17026400088',
   phoneDisplay: '(702) 640-0088',
@@ -65,7 +66,9 @@ export const TRUST_BAR_DEFAULT_ES = [
 
 const PILLAR_PATHS = new Set([
   '/taxes', '/irs', '/itin-ein', '/notary-public', '/inmigracion',
-  '/negocio', '/dmv', '/corte', '/otros',
+  '/negocio', '/dmv', '/corte', '/otros', '/bienes-raices',
+  // Pilares EN con slug traducido (se comparan sin el prefijo /en).
+  '/immigration', '/business', '/court', '/other', '/real-estate',
 ]);
 
 /** Quita barras finales, conservando '/' para la home.

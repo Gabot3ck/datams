@@ -57,6 +57,11 @@ const cta = { label: c.process.ctaLabel, href: `tel:${BUSINESS.phone}` };
     imagePosition={c.hero.imagePosition}
     showCta={false}
   >
+    {c.hero.notice && (
+      <p role="note" class="rounded-xl border-2 border-brand bg-brand-extralight/40 px-fluid-md py-fluid-sm font-bold text-neutral-dark">
+        {c.hero.notice}
+      </p>
+    )}
     {c.hero.paragraphs.map((p) => <p>{p}</p>)}
   </ServiceHero>
 

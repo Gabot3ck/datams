@@ -12,6 +12,8 @@ export interface EnServicePageCase {
   esPage: AstroComponentFactory;
   content: ServicePageI18n;
   pillar?: boolean;
+  /** Permite "certified/certification" (solo traducciones certificadas). */
+  allowCertified?: boolean;
 }
 
 const builtEn = new Set(ROUTES.filter((r) => r.enBuilt).map((r) => r.en.replace(/\/$/, '')));
@@ -28,7 +30,7 @@ export function describeEnServicePages(
   opts: { noCubreTexts?: readonly string[]; allowNotary?: boolean } = {},
 ): void {
   const noCubreTexts = opts.noCubreTexts ?? NO_CUBRE_BASE_EN;
-  describe.each(cases)('$en', ({ es, en, page, esPage, content, pillar }) => {
+  describe.each(cases)('$en', ({ es, en, page, esPage, content, pillar, allowCertified }) => {
     const render = () => renderPage(page, en);
 
     it('cumple lo básico de una página de servicio en inglés', async () => {
@@ -39,6 +41,7 @@ export function describeEnServicePages(
         noCubreTitle: pillar ? "What we don't do" : "What's not covered",
         noCubreTexts,
         allowNotary: opts.allowNotary,
+        allowCertified,
       });
     });
 
