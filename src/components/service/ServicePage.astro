@@ -1,0 +1,113 @@
+---
+/**
+ * Diseño de una página de servicio estilo Auna. El contenido (ES o EN) entra
+ * completo por `content`; ver src/data/service-page.ts.
+ * - layout="child": IncludesNav → ProcessSteps → PhotoCards (servicios relacionados).
+ * - layout="pillar": PhotoCards (servicios de la categoría) → IncludesNav → ProcessSteps,
+ *   y emite el JSON-LD ItemList con los ítems enlazados del primer grupo de IncludesNav.
+ */
+import ServiceLayout from '@layouts/ServiceLayout.astro';
+import ServiceHero from './ServiceHero.astro';
+import VisitCard from './VisitCard.astro';
+import FeatureGrid from './FeatureGrid.astro';
+import PhotoCards from './PhotoCards.astro';
+import IncludesNav from './IncludesNav.astro';
+import ProcessSteps from './ProcessSteps.astro';
+import FaqSection from '@components/FaqSection.astro';
+import { BUSINESS, SITE_URL } from '@config/site';
+import type { Lang, ServicePageContent } from '../../data/service-page';
+
+interface Props {
+  lang: Lang;
+  content: ServicePageContent;
+  layout?: 'child' | 'pillar';
+}
+
+const { lang, content: c, layout = 'child' } = Astro.props;
+const isPillar = layout === 'pillar';
+
+const itemList = isPillar
+  ? c.includes.groups[0].items
+      .filter((s): s is typeof s & { href: string } => Boolean(s.href))
+      .map((s) => ({ name: s.text, url: `${SITE_URL}${s.href}` }))
+  : undefined;
+
+const cta = { label: c.process.ctaLabel, href: `tel:${BUSINESS.phone}` };
+---
+
+<ServiceLayout
+  title={c.title}
+  description={c.description}
+  {lang}
+  breadcrumbLabel={c.breadcrumbLabel}
+  service={c.service}
+  faqs={c.faq.items}
+  {itemList}
+>
+  <ServiceHero
+    {lang}
+    eyebrow={c.hero.eyebrow}
+    heading={c.hero.heading}
+    headingAccent={c.hero.headingAccent}
+    image={c.hero.image}
+    imagePosition={c.hero.imagePosition}
+    showCta={false}
+  >
+    {c.hero.paragraphs.map((p) => <p>{p}</p>)}
+  </ServiceHero>
+
+  <VisitCard {lang} />
+
+  <FeatureGrid
+    eyebrow={c.features.eyebrow}
+    heading={c.features.heading}
+    headingAccent={c.features.headingAccent}
+    intro={c.features.intro}
+    image={c.features.image}
+    items={c.features.items}
+  />
+
+  {isPillar && (
+    <PhotoCards
+      {lang}
+      eyebrow={c.related.eyebrow}
+      heading={c.related.heading}
+      headingAccent={c.related.headingAccent}
+      items={c.related.cards}
+    />
+  )}
+
+  <IncludesNav
+    eyebrow={c.includes.eyebrow}
+    heading={c.includes.heading}
+    headingAccent={c.includes.headingAccent}
+    groups={c.includes.groups}
+  />
+
+  <ProcessSteps
+    layout="row"
+    eyebrow={c.process.eyebrow}
+    heading={c.process.heading}
+    headingAccent={c.process.headingAccent}
+    steps={c.process.steps}
+    {cta}
+  />
+
+  {!isPillar && (
+    <PhotoCards
+      {lang}
+      eyebrow={c.related.eyebrow}
+      heading={c.related.heading}
+      headingAccent={c.related.headingAccent}
+      items={c.related.cards}
+    />
+  )}
+
+  <FaqSection
+    {lang}
+    faqs={c.faq.items}
+    image={c.faq.image}
+    kicker={c.faq.kicker}
+    emitSchema={false}
+  />
+</ServiceLayout>
