@@ -202,7 +202,7 @@ const en: ServicePageContent = {
           { text: 'A copy of the tax return they are reviewing' },
           { text: 'Your W-2s, 1099s and other income forms for that year' },
           { text: 'Receipts, invoices and statements that support your expenses or deductions' },
-          { text: 'Birth records and proof of residency for your dependents, if you claimed them' },
+          { text: 'Birth certificates and proof of residency for your dependents, if you claimed them' },
           { text: 'If you have a business: sales and expense records, mileage and business bank accounts' },
           { text: 'Official ID and Social Security number or ITIN' },
         ],

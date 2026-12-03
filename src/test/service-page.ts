@@ -149,7 +149,8 @@ function expectServicePageBasicsEn(html: string, opts: { h1: string; pillarHref:
   expect(main).not.toMatch(/—/);
   expect(main).not.toMatch(/no surprises/i);
   expect(main).not.toMatch(/(book|schedule|make) an? appointment/i);
-  expect(main).not.toMatch(/certifi/i);
+  // "Birth certificate" es el nombre del acta, no una credencial: es lo único permitido.
+  expect(main.replace(/birth certificates?/gi, '')).not.toMatch(/certifi/i);
   expect(main).not.toMatch(/notariz/i);
   expect(main).not.toMatch(/\bnotary\b(?! public)/i);
   expect(main).not.toMatch(/guarantee/i);
