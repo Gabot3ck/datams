@@ -72,3 +72,35 @@ Copy en `docs/superpowers/copy/2026-12-02-irs-itin.md`.
 34. **/itin-ein/renovar-itin** · hero con `imagePosition` `object-[38%_50%]` (del copy) sobre la panorámica 4d · no se verificó visualmente en 320, 768 y 1280 px (ver duda 30) · confirmar que el hombre no se corta en mobile. Los alts coinciden con lo que se ve; solo es aproximado el de la tarjeta "Solicitar tu ITIN Number" (la "libreta azul" parece un pasaporte). No se cambió.
 
 35. **/itin-ein/solicitar-ein** · el ítem "Orientación para elegir el tipo de entidad en el formulario: Sole Proprietor, LLC, sociedad o corporación" podía leerse como asesoría legal sobre qué entidad formar · el negocio no es despacho de abogados · se cambió a "Te ayudamos a indicar en el formulario el tipo de entidad que ya tiene tu negocio: ...". También se cambió "Te decimos si en tu caso conviene tener uno" por "Te explicamos si tu caso lo requiere" (aplicado en página y copy doc). Alts coinciden con lo que se ve; el de la tarjeta 1099 ("escritorio de madera") describe una foto de formularios sobre escritorio, correcto.
+
+## Versión en inglés de IRS (2026-12-02)
+
+Desde el 2026-12-02 las 7 páginas de IRS existen también en inglés (`/en/irs/...`). El texto ES y EN de cada página vive **junto** en `src/data/irs/<slug-es>.ts` (objetos `es` y `en`). **Al resolver una duda de IRS, corregir los dos objetos en el mismo cambio.** ITIN-EIN sigue solo en español (dudas 1, 8, 9, 26 a 28, 34 y 35 no tienen EN todavía).
+
+Campos EN que dependen de cada duda (archivo en `src/data/irs/` · campos del objeto `en`):
+
+| Duda | Archivo | Campos EN |
+|---|---|---|
+| 2 | solucion-deudas | `hero.headingAccent` y `breadcrumbLabel` ("No Obligation"); `faq.items[4]` (sin "free") |
+| 3 | solucion-deudas · acuerdos-pago | Deudas: `features.items[4]`, grupo `incluye` ítems 1 y 4, grupo `opciones`, `process.steps[3]`, `faq.items[0]` y `[3]`, `hero.paragraphs`. Acuerdos: `hero.paragraphs[1]`, `features.items[1]` y `[4]`, grupo `incluye` ítem 2 (único lugar con 9465 y 433-F), `process.steps[2]` y `[3]`, `faq.items[4]` |
+| 4 | solucion-deudas · acuerdos-pago · resolucion-cartas | "tax attorney or an Enrolled Agent": `faq.items[3]` (deudas), `faq.items[4]` (acuerdos), `faq.items[2]` (cartas); en cartas también `features.items[4]` y grupo `incluye` ítem 5 |
+| 5 | auditorias · index | Auditorías: `description`, `hero.paragraphs[1]`, `features.items[1]` y `[2]`, grupo `incluye` ítem 1, `process.steps[3]`, `related.cards[1]`, `faq.items[1]`. Pilar: grupo `servicios` ítem 2, `related.cards[1]`, `faq.items[1]` |
+| 6 | transcripciones | `hero.paragraphs[1]`; grupo `incluye` ítem 1; grupo "cómo pedirla" (todos); `process.steps[2]`; `faq.items[3]` |
+| 7 | verificacion-identidad | `hero.paragraphs[1]`; `features.items[1]` y `[5]`; grupo `incluye` ítems 1 y 4; grupos de cartas/ID.me y de robo de identidad (14039, IP PIN); `process.steps[2]`; `faq.items[1]` a `[3]` |
+| 10 | resolucion-cartas | `title`, `hero.heading`/`headingAccent`, `breadcrumbLabel` (EN: "Got an IRS Letter? We Help You Understand It", sin "en español") |
+| 11 y 33 | auditorias | `description` (EN 126 caracteres, sin problema de largo) |
+| 13 | solucion-deudas | `hero.paragraphs[1]`; grupo `opciones` ítem 3 ("for pennies", "erase", "reduce" entre comillas) |
+| 14 | solucion-deudas | grupo `opciones` ítem 2; `faq.items[1]` |
+| 15, 16 y 24 | resolucion-cartas | grupo de cartas ítems 0, 2 y 4; `faq.items[2]` |
+| 17 a 19 | verificacion-identidad | grupo de cartas ítems 0 a 3; grupo de robo de identidad ítem 2; `faq.items[2]` |
+| 20 | las 7 | alts de `related.cards[*]` y del hero, traducidos uno a uno |
+| 21 a 23 | acuerdos-pago · solucion-deudas | Acuerdos: grupo `tipos` ítems 0 y 3, grupo `atrasas` ítem 0, `faq.items[0]`. Deudas: grupo `opciones` ítem 1, `faq.items[0]` |
+| 24 | index · auditorias | `faq.items[3]` (pilar); `faq.items[2]` (auditorías) |
+| 25 | verificacion-identidad | `faq.items[4]` |
+| 29 | transcripciones | grupo "cómo pedirla" ítems 3 y 4; `faq.items[0]` y `[4]` |
+| 30 y 32 | index · verificacion-identidad · auditorias | `hero.imagePosition` es compartido: ES y EN usan el mismo encuadre (lo prueba `_irs-en.test.ts`) |
+
+### Dudas nuevas de la traducción
+
+36. **/en/irs/tax-debt-resolution** · H1 "IRS Tax Debt Help in English or Spanish, No Obligation" (ES: "Solución de Deudas con el IRS, en Español y Sin Compromiso") · en inglés se evitó "resolution"/"resolve" por la regla AFSP (la URL sí dice `tax-debt-resolution`, ya fijada en el menú) · "No Obligation" depende de la duda 2.
+37. **/en/taxes/amended-returns** · la tarjeta "Resolve an IRS letter" (traducción fiel de "Resolver una carta del IRS") lleva a una página que en inglés se llama "IRS letter help" · propuesta: "Help with an IRS letter" en EN y, si se quiere, "Ayuda con una carta del IRS" en ES.
