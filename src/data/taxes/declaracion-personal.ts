@@ -226,7 +226,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Business taxes', body: 'A return for your business or LLC, handled separately from your personal taxes.', href: '/en/taxes/business-tax-return', image: { src: imgNegocio, alt: 'Small business accounting documents on a desk' } },
       { title: 'Apply for your ITIN', body: 'We help you prepare your ITIN application if you do not have a Social Security number yet.',
-        href: '/itin-ein/solicitar-itin', // TODO EN: /en/itin-ein/itin-application
+        href: '/en/itin-ein/itin-application',
         image: { src: imgItin, alt: 'Documents for an ITIN application on a table' } },
       { title: 'IRS help', body: 'We help you understand IRS letters and what they ask you to do.',
         href: '/en/irs/',

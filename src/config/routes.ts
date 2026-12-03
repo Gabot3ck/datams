@@ -30,10 +30,10 @@ export const ROUTES: RoutePair[] = [
   { es: '/irs/transcripciones',         en: '/en/irs/irs-transcripts',        enBuilt: true  },
   { es: '/irs/verificacion-identidad', en: '/en/irs/identity-verification', enBuilt: true  },
   // ── ITIN / EIN ─────────────────────────────────────────────────────
-  { es: '/itin-ein/',                   en: '/en/itin-ein/',                  enBuilt: false },
-  { es: '/itin-ein/solicitar-itin',    en: '/en/itin-ein/itin-application',  enBuilt: false },
-  { es: '/itin-ein/renovar-itin',      en: '/en/itin-ein/itin-renewal',      enBuilt: false },
-  { es: '/itin-ein/solicitar-ein',     en: '/en/itin-ein/ein-application',   enBuilt: false },
+  { es: '/itin-ein/',                   en: '/en/itin-ein/',                  enBuilt: true  },
+  { es: '/itin-ein/solicitar-itin',    en: '/en/itin-ein/itin-application',  enBuilt: true  },
+  { es: '/itin-ein/renovar-itin',      en: '/en/itin-ein/itin-renewal',      enBuilt: true  },
+  { es: '/itin-ein/solicitar-ein',     en: '/en/itin-ein/ein-application',   enBuilt: true  },
   // ── Notary Public ──────────────────────────────────────────────────
   { es: '/notary-public/', en: '/en/notary-public/', enBuilt: false },
   { es: '/notary-public/power-of-attorney', en: '/en/notary-public/power-of-attorney', enBuilt: false },

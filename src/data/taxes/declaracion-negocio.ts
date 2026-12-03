@@ -245,7 +245,7 @@ const en: ServicePageContent = {
     cards: [
       { title: '1099-NEC forms', body: 'If you paid contractors, we prepare and file the forms the IRS requires.', href: '/en/taxes/1099-forms', image: { src: imgPersonales, alt: 'Tax forms, a calculator and a burgundy folder on a wooden desk' } },
       { title: 'Apply for your EIN', body: 'We help you prepare your EIN application for your business or LLC.',
-        href: '/itin-ein/solicitar-ein', // TODO EN: /en/itin-ein/ein-application
+        href: '/en/itin-ein/ein-application',
         image: { src: imgItin, alt: 'Person filling out a form next to a blue notebook, some keys and a burgundy backpack' } },
       { title: 'Tax guidance for your business', body: 'Guidance to organize your business and understand your tax obligations.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgNegocio, alt: 'Customer paying by card at the counter of a small shop' } },
     ],

@@ -263,7 +263,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Business taxes', body: 'Tax return for your business or LLC, handled separately from your personal taxes.', href: '/en/taxes/business-tax-return', image: { src: imgNegocio, alt: 'Customer paying by card at the counter of a small shop' } },
       { title: 'Personal taxes', body: 'For individuals and families: W-2, 1099 contractors or with an ITIN.', href: '/en/taxes/personal-tax-return', image: { src: imgPersonales, alt: 'Tax forms, calculator and a wine-colored folder on a wooden desk' } },
-      { title: 'Apply for your EIN', body: 'We help you prepare your EIN application for your business or LLC.', href: '/itin-ein/solicitar-ein', /* TODO EN: /en/itin-ein/ein-application */ image: { src: imgItin, alt: 'Person filling out a form next to a blue notebook, some keys and a wine-colored backpack' } },
+      { title: 'Apply for your EIN', body: 'We help you prepare your EIN application for your business or LLC.', href: '/en/itin-ein/ein-application', image: { src: imgItin, alt: 'Person filling out a form next to a blue notebook, some keys and a wine-colored backpack' } },
     ],
   },
   faq: {
