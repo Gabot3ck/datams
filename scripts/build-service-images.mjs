@@ -11,6 +11,8 @@ import { join, parse } from 'node:path';
 // Salida: src/assets/images/<grupo>/datamultiservices-<grupo>-<clave>-las-vegas.webp
 export const GROUPS = {
   taxes: ['todos-los-estados', 'extension', 'enmiendas', 'seguimiento-reembolso', 'formularios-1099'],
+  irs: ['auditorias', 'verificacion-identidad', 'acuerdos-pago', 'solucion-deudas', 'transcripciones'],
+  'itin-ein': ['renovar-itin', 'solicitar-ein'],
 };
 
 // Recorte previo (fracciones de la imagen fuente) si el sujeto sale chico o si
