@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-carta-poder-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Carta Poder",
     heading: "Carta Poder en Español",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos firmando un documento sobre una carpeta vino mientras otra persona sostiene la hoja, con un sello sobre el escritorio' },
+    image: { src: heroImg, alt: 'Mujer mostrando una carta poder firmada a un familiar en una videollamada' },
     paragraphs: [
       'Una carta poder es un documento en el que autorizas a otra persona a hacer un trámite por ti: cobrar algo, recoger un documento, representarte en una oficina. Sirve para trámites dentro y fuera de EE.UU., según lo que acepte cada oficina. Tú decides qué autorizas y a quién.',
       'La firmas ante notary public, en español, y te ayudamos a llenar el formato con los datos que tú decides. Si la vas a usar en otro país, pregunta allá qué piden; si piden apostilla, te ayudamos a tramitarla.',
@@ -152,7 +152,7 @@ const en: ServicePageContent = {
     eyebrow: "Letter of Attorney",
     heading: "Carta Poder (Letter of Attorney)",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Hands signing a document on a wine-colored folder while another person holds the page, with a stamp on the desk' },
+    image: { src: heroImg, alt: 'Woman showing a signed letter of attorney to a relative on a video call' },
     paragraphs: [
       'A carta poder, or letter of attorney, is a document in which you authorize another person to handle an errand for you: collect something, pick up a document, act for you at an office. It works for errands inside and outside the U.S., depending on what each office accepts. You decide what you authorize and to whom.',
       'You sign it before a notary public, in English or Spanish, and we help you fill out the form with the details you decide. If you will use it in another country, ask there what they require; if they ask for an apostille, we help you process it.',

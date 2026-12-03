@@ -361,22 +361,16 @@ Reglas propias de Notary Public (además de las generales):
 | `apostilla-carta-poder` | /notary-public/apostilla-carta-poder | Mostrador de una tienda de envíos | Altura de ojos | "El poder viaja a otro país" |
 | `apostilla-permiso-viaje-menores` | /notary-public/apostilla-permiso-viaje-menores | Cama, preparando el viaje | Cenital | "La carpeta de viaje de mi hijo" |
 
-**Estado (2026-12-02):** 10 de 12 en las páginas (en `src/data/notary-public/`,
+**Estado (2026-12-02):** las 12 en las páginas (en `src/data/notary-public/`,
 alts ES y EN).
-- Con franjas de relleno, resueltas con `CROPS`: `titulos-casas-moviles`,
-  `contrato-pago`, `apostilla-carta-poder` y `apostilla-permiso-viaje-menores`.
-- `testamentos`: los portarretratos salieron con caras nítidas; se desenfocan
-  con `BLURS` en el script.
-- **Pendiente `carta-poder`:** además de las franjas, la videollamada muestra
-  una cara nítida. La pantalla está en perspectiva y la tapa el documento, así
-  que no se puede desenfocar bien con el script: corregir en Higgsfield con
-  `Edit the base image. Keep everything exactly as it is. Change only: blur the
-  laptop screen heavily so the person on it is a soft shape with no recognizable
-  face.` El recorte de `CROPS` ya está listo para la versión corregida.
-- **Pendiente `apostillas-actas`:** no llegó (la imagen de la bebé).
-- Ojo con los nombres: `apostillas-actas.png` traía la biblioteca
-  (`correccion-nombre`) y `correccion-nombre.png` la llave
-  (`quit-claim-deed`). Se convirtieron desde copias con el nombre correcto.
+- Con franjas de relleno, resueltas con `CROPS`: `carta-poder`,
+  `titulos-casas-moviles`, `contrato-pago`, `apostilla-carta-poder` y
+  `apostilla-permiso-viaje-menores`.
+- Caras aprobadas por el usuario para la web: el señor en la videollamada de
+  `carta-poder` y los portarretratos de `testamentos` (no desenfocar).
+- Ojo con los nombres: llegaron cambiados (`apostillas-actas.png` traía la
+  biblioteca y `correccion-nombre.png` la llave). Se convirtieron desde copias
+  con el nombre correcto. Mirar cada imagen antes de convertir.
 - En los alts no usar "certificado" / "certificate": los tests de Notary lo
   prohíben (regla legal).
 

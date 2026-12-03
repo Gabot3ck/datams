@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
+import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostillas-actas-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Apostilla de actas",
     heading: "Apostilla de Acta de Nacimiento",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Documento oficial con sello dorado y cintas vino sobre un escritorio, con un globo terráqueo al fondo' },
+    image: { src: heroImg, alt: 'Mano de un bebé recién nacido tomando el dedo de su papá junto a un acta con sello dorado' },
     paragraphs: [
       'Una apostilla es el sello que certifica que el documento es oficial para usarlo en países del Convenio de La Haya; cada país decide qué más pide. En Nevada la emite la Secretaría de Estado, no un Notary Public. Nosotros te ayudamos a tramitarla, en español.',
       '¿Tu acta es de México? No se apostilla en Nevada: se apostilla en México. Esta página es para actas de nacimiento emitidas en Nevada.',
@@ -150,7 +150,7 @@ const en: ServicePageContent = {
     eyebrow: "Birth certificate apostille",
     heading: "Birth Certificate Apostille",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Official document with a gold seal and wine-colored ribbons on a desk, with a globe in the background' },
+    image: { src: heroImg, alt: "A newborn's hand holding its father's finger next to a record with a gold seal" },
     paragraphs: [
       "An apostille is the seal that confirms a document is official for use in Hague Convention countries; each country decides what else it requires. In Nevada it is issued by the Nevada Secretary of State, not by a Notary Public. We help you request it, in English or Spanish.",
       "Is your birth certificate from Mexico? It is not apostilled in Nevada: it is apostilled in Mexico. This page is for birth certificates issued in Nevada.",

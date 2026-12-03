@@ -39,12 +39,8 @@ const CROPS = {
 
 // Zonas a desenfocar (fracciones de la imagen fuente) cuando la imagen muestra
 // una cara reconocible que no se pidió: pantallas y portarretratos.
-const BLURS = {
-  'notary-public/testamentos': [
-    { left: 0.2, top: 0.18, width: 0.42, height: 0.21 }, // tres portarretratos a la izquierda
-    { left: 0.855, top: 0.26, width: 0.145, height: 0.13 }, // portarretrato a la derecha
-  ],
-};
+// (testamentos y carta-poder: el usuario aprobó las caras tal cual, 2026-12-02)
+const BLURS = {};
 
 async function blurred(file, id) {
   const zones = BLURS[id];
