@@ -15,7 +15,7 @@ describe('/notary-public/titulos-casas-moviles', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_NOTARY) expect(main).toContain(t);
-    expectProcessSteps(html, ['Ven con tus documentos', 'Revisamos qué piden', 'Cada persona firma ante notary public', 'Presentas el trámite']);
+    expectProcessSteps(html, ['Ven con tus documentos', 'Revisamos contigo la lista que te dio la oficina del estado', 'Cada persona firma ante notary public', 'Presentas el trámite']);
   });
   it('enlaza a las 3 tarjetas relacionadas', async () => {
     const main = mainOf(await render());

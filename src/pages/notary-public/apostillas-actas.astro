@@ -24,11 +24,11 @@ const description =
   "Te ayudamos a tramitar la apostilla de un acta de nacimiento de Nevada para países del Convenio de La Haya, en español. Las actas de México, no.";
 
 const heroParagraphs = [
-  'Una apostilla es el sello que permite que un documento de Nevada sea reconocido en otro país del Convenio de La Haya. En Nevada la emite la Secretaría de Estado, no un Notary Public. Nosotros te ayudamos a tramitarla, en español.',
+  'Una apostilla es el sello que certifica que el documento es oficial para usarlo en países del Convenio de La Haya; cada país decide qué más pide. En Nevada la emite la Secretaría de Estado, no un Notary Public. Nosotros te ayudamos a tramitarla, en español.',
   '¿Tu acta es de México? No se apostilla en Nevada: se apostilla en México. Esta página es para actas de nacimiento emitidas en Nevada.',
 ];
 
-const featuresIntro = 'Un acta mal apostillada o con el papel equivocado hace perder semanas. Revisamos contigo qué necesitas antes de empezar.';
+const featuresIntro = 'Un acta mal apostillada o con el papel equivocado hace perder tiempo. Revisamos contigo qué necesitas antes de empezar.';
 const features: { icon: IconName; title: string; body: string }[] = [
   { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué es la apostilla, quién la emite y qué documento llevar, sin tecnicismos.' },
   { icon: 'support', title: 'Te ayudamos a tramitarla', body: 'Revisamos contigo que tu acta sea la correcta para apostillar y qué falta para el trámite.' },
@@ -81,7 +81,7 @@ const groups: IncludesGroup[] = [
   {
     id: 'pais', nav: 'Según el país', title: 'Según el país de destino',
     items: [
-      { text: 'Países del Convenio de La Haya: basta la apostilla' },
+      { text: 'Países del Convenio de La Haya: la apostilla reemplaza la legalización del consulado; la oficina de destino decide qué más pide' },
       { text: 'Países fuera del Convenio: el estado emite una certificación y suele hacer falta además la legalización del consulado' },
       { text: 'El país o la institución puede pedir también traducción: pregúntalo antes' },
       { text: 'La apostilla certifica que el documento es oficial, no su contenido' },
@@ -114,7 +114,7 @@ const cards = [
 ];
 
 const faqs = [
-  { q: '¿Qué es una apostilla y quién la emite?', a: 'Es un sello que hace que un documento de Nevada sea reconocido en otros países del Convenio de La Haya. La emite la Secretaría de Estado de Nevada, no un Notary Public. Nosotros te ayudamos a tramitarla. La apostilla tiene un costo que fija la oficina.' },
+  { q: '¿Qué es una apostilla y quién la emite?', a: 'Es un sello que certifica que el documento es oficial para usarlo en países del Convenio de La Haya; cada país decide qué más pide. La emite la Secretaría de Estado de Nevada, no un Notary Public. Nosotros te ayudamos a tramitarla. La apostilla tiene un costo que fija la oficina.' },
   { q: '¿Puedo apostillar aquí el acta de nacimiento de México?', a: 'No. Un acta mexicana se apostilla en México, en la autoridad del estado que la emitió. Los consulados no apostillan. Aquí solo ayudamos con actas emitidas en Nevada.' },
   { q: '¿Qué acta necesito, una copia simple?', a: 'Necesitas una copia certificada emitida por la Office of Vital Records de Nevada. Si solo tienes una copia simple o una foto, no sirve para apostillar. Si no tienes la copia certificada, llámanos y te decimos dónde pedirla.' },
   { q: '¿Para qué países sirve la apostilla?', a: 'Para países del Convenio de La Haya, como México. Para países fuera del Convenio, el estado emite una certificación y suele hacer falta además la legalización del consulado. Tu destino te dice cuál aplica.' },

@@ -24,7 +24,7 @@ const description =
   "Te ayudamos a reunir lo necesario para corregir un error en un acta de nacimiento de Nevada, en español. Las actas de México se corrigen en México.";
 
 const heroParagraphs = [
-  '¿Tu acta de nacimiento de Nevada tiene un error en el nombre o en el apellido? Se corrige con un affidavit y documentos que prueben el dato correcto. La corrección la decide la Office of Vital Records de Nevada. Te ayudamos a reunir lo necesario y a firmar el affidavit ante notary public.',
+  '¿Tu acta de nacimiento de Nevada tiene un error en el nombre o en el apellido? Suele requerir un affidavit, según lo que pida la Office of Vital Records, y documentos que prueben el dato correcto. La corrección la decide esa oficina. Te ayudamos a reunir lo necesario y a firmar el affidavit ante notary public.',
   'Una corrección es arreglar un error. Cambiar tu nombre porque tú lo decides es otra cosa: eso lo decide una corte. ¿Tu acta es de México? Se corrige en México, y no lo tramitamos desde Las Vegas.',
 ];
 
@@ -76,8 +76,8 @@ const groups: IncludesGroup[] = [
     id: 'correccion-vs-cambio', nav: 'Corrección o cambio', title: 'Corrección de un error o cambio de nombre',
     items: [
       { text: 'Corrección: el acta dice algo distinto de lo que debería, por un error al escribirlo' },
-      { text: 'Cambio de nombre: tú decides usar otro nombre. Eso lo decide una corte, con un abogado' },
-      { text: 'Una corrección necesita pruebas de que el dato correcto siempre fue ese' },
+      { text: 'Cambio de nombre: tú decides usar otro nombre. Eso lo decide una corte, y un abogado de Nevada te puede orientar' },
+      { text: 'Para corregir, la oficina pide pruebas del dato correcto' },
       { text: 'No decidimos qué corrección procede ni si la Office of Vital Records la va a aprobar' },
       { text: 'Si dudas entre una cosa y la otra, consulta con un abogado de Nevada' },
     ],
@@ -106,9 +106,9 @@ const groups: IncludesGroup[] = [
 
 const steps = [
   { title: 'Ven con tu acta y tus documentos', body: 'Te atendemos sin cita, por orden de llegada. Trae tu acta con el error, tu ID vigente con foto y los documentos que prueban el dato correcto.' },
-  { title: 'Revisamos qué corregir y qué falta', body: 'Vemos cuál es el error y qué documentos lo respaldan. Si algo no alcanza, te decimos qué conseguir.' },
+  { title: 'Revisamos qué corregir y qué falta', body: 'Vemos contigo el error y los documentos que traes. Qué pruebas acepta lo decide la Office of Vital Records.' },
   { title: 'Confirmamos tu identidad', body: 'El Notary Public revisa tu ID y comprueba que firmas por voluntad propia.' },
-  { title: 'Firmas el affidavit ante notary public', body: 'Firmas delante del Notary Public y él certifica tu firma. Después presentas el paquete a la Office of Vital Records, que decide la corrección.' },
+  { title: 'Firmas el affidavit ante notary public', body: 'Firmas delante del Notary Public y el Notary Public certifica tu firma. Después presentas el paquete a la Office of Vital Records, que decide la corrección.' },
 ];
 
 const cards = [
@@ -118,7 +118,7 @@ const cards = [
 ];
 
 const faqs = [
-  { q: '¿Pueden cambiar mi nombre en el acta?', a: 'No. Cambiar tu nombre porque tú lo decides lo decide una corte, con un abogado. Esta página es para corregir un error, como una letra mal escrita o un dato incorrecto. La Office of Vital Records decide si aprueba la corrección.' },
+  { q: '¿Pueden cambiar mi nombre en el acta?', a: 'No. Cambiar tu nombre porque tú lo decides lo decide una corte, y un abogado de Nevada te puede orientar. Esta página es para corregir un error, como una letra mal escrita o un dato incorrecto. La Office of Vital Records decide si aprueba la corrección.' },
   { q: 'Mi acta es de México. ¿Me ayudan?', a: 'No desde Las Vegas. Un acta mexicana se corrige en el Registro Civil del estado de México donde te registraron. El consulado puede orientarte y ayudar con copias, pero la corrección se hace allá.' },
   { q: '¿Qué documentos prueban que el dato correcto es otro?', a: 'Depende del caso: por ejemplo registros de escuela, de hospital, de vacunas o identificaciones. La oficina decide qué le basta. Trae lo que tengas y lo revisamos contigo para ver qué falta.' },
   { q: '¿Me aprueban seguro la corrección?', a: 'No lo podemos prometer. La decide la Office of Vital Records de Nevada. Nosotros te ayudamos a reunir los documentos y a firmar el affidavit ante notary public, pero no decidimos el resultado ni cuánto tarda.' },
