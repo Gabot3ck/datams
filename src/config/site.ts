@@ -8,7 +8,11 @@ export const BUSINESS = {
   phone: '+17026400088',
   phoneDisplay: '(702) 640-0088',
   whatsapp: 'https://wa.me/17026400088',
-  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=235%20N%20Eastern%20Ave%20Suite%20130%2C%20Las%20Vegas%2C%20NV%2089101',
+  // Enlaces a la ficha de Google Maps (Place ID de maps.app.goo.gl/HxGVVHyvFmPQHJYS9).
+  // Sin el Place ID, Maps leía "Suite 130" y mostraba "130" como destino.
+  // El texto va sin "Suite": la ficha ya trae el #130.
+  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Datas%20Multiservices%2C%20235%20N%20Eastern%20Ave%2C%20Las%20Vegas%2C%20NV%2089101&destination_place_id=ChIJkwpvw-XDyIAR9eyFYmIs2qc',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Datas%20Multiservices%2C%20235%20N%20Eastern%20Ave%2C%20Las%20Vegas%2C%20NV%2089101&query_place_id=ChIJkwpvw-XDyIAR9eyFYmIs2qc',
   address: {
     street: '235 N Eastern Ave. Suite 130',
     city: 'Las Vegas',

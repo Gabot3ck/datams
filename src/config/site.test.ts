@@ -137,3 +137,24 @@ describe('buildHoursTable', () => {
     expect(t.closed).toEqual(['Closed January 1']);
   });
 });
+
+describe('enlaces a Google Maps', () => {
+  // Ficha del negocio en Google Maps (Place ID verificado 2026-12-03). Sin él,
+  // Maps interpretaba "Suite 130" y mostraba "130" como destino.
+  const PLACE_ID = 'ChIJkwpvw-XDyIAR9eyFYmIs2qc';
+
+  it('las rutas apuntan a la ficha del negocio, no a la dirección suelta', () => {
+    const url = new URL(BUSINESS.directionsUrl);
+    expect(url.pathname).toBe('/maps/dir/');
+    expect(url.searchParams.get('api')).toBe('1');
+    expect(url.searchParams.get('destination_place_id')).toBe(PLACE_ID);
+    expect(url.searchParams.get('destination')).not.toMatch(/suite/i);
+  });
+
+  it('el enlace de la dirección abre la ficha del negocio', () => {
+    const url = new URL(BUSINESS.mapsUrl);
+    expect(url.pathname).toBe('/maps/search/');
+    expect(url.searchParams.get('query_place_id')).toBe(PLACE_ID);
+    expect(url.searchParams.get('query')).not.toMatch(/suite/i);
+  });
+});
