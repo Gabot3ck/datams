@@ -1,5 +1,5 @@
 ---
-// Orquestador de Contacto (/contacto; /en/contact cuando se construya).
+// Orquestador de Contacto (/contacto y /en/contact).
 // Layout del proyecto Scanavini: formulario a la izquierda y oficina + mapa a la derecha
 // (en mobile: formulario arriba). Colores y clases de esta web (.card, .section-title, tokens fluidos).
 import Breadcrumb from '../Breadcrumb.astro';
@@ -22,8 +22,7 @@ const t = {
     crumb: 'Contact',
     heading: 'Contact us',
     intro: 'Leave us a message and we will reply in English or Spanish. You can also call us or walk in to our office.',
-    // /en/privacy-policy todavía no existe: se enlaza la versión en español.
-    privacyHref: '/politica-de-privacidad',
+    privacyHref: '/en/privacy-policy',
   },
 }[lang];
 ---

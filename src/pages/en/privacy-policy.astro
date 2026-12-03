@@ -1,0 +1,13 @@
+---
+// Privacy Policy (NRS 603A.340/345). Text in src/config/legal.ts (ES and EN).
+import BaseLayout from '@layouts/BaseLayout.astro';
+import LegalPage from '@components/LegalPage.astro';
+import { PRIVACY } from '@config/legal';
+
+const doc = PRIVACY.en;
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: doc.title, description: doc.description, inLanguage: 'en' };
+---
+
+<BaseLayout title={doc.title} description={doc.description} lang="en" {jsonLd}>
+  <LegalPage lang="en" doc={doc} />
+</BaseLayout>

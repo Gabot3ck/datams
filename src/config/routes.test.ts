@@ -4,8 +4,8 @@ import { SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
-    const alt = getAlternates('/contacto');
-    expect(alt.es).toBe(`${SITE_URL}/contacto`);
+    const alt = getAlternates('/bienes-raices/comprar-casa');
+    expect(alt.es).toBe(`${SITE_URL}/bienes-raices/comprar-casa`);
     expect(alt.en).toBeNull();
     expect(alt.xDefault).toBe(alt.es);
   });
@@ -50,7 +50,7 @@ describe('ROUTES', () => {
   });
   it('enBuilt=true solo en la home, Nosotros, Taxes, IRS, ITIN-EIN y Negocio', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
-      '/', '/nosotros',
+      '/', '/contacto', '/nosotros', '/politica-de-privacidad', '/aviso-legal',
       '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
       '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
