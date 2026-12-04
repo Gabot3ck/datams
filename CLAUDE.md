@@ -64,7 +64,6 @@ Al crear una página EN: crear el archivo + poner `enBuilt: true` en su entrada.
 | `/bienes-raices/*` | `/en/real-estate/*` |
 | `/itin-ein/*` | `/en/itin-ein/*` |
 | `/irs/*` | `/en/irs/*` |
-| `/negocio/*` | `/en/business/*` |
 | `/dmv/*` | `/en/dmv/*` |
 | `/corte/*` | `/en/court/*` |
 | `/otros/*` | `/en/other/*` |
@@ -112,7 +111,7 @@ src/
 ├── pages/
 │   ├── index.astro           # Home ES
 │   └── en/index.astro        # Home EN
-├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/, itin-ein/ y notary-public/<slug-es>.ts
+├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/, itin-ein/, notary-public/ y negocio/<slug-es>.ts
 ├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics (lang es|en), expectProcessSteps, NO_CUBRE_BASE(_EN)
 ├── styles/global.css         # @theme tokens, fuentes, .container-custom, .title, .subtitle
 public/
@@ -317,7 +316,7 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Revisar dudas de copy de las hijas de Taxes: `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`
 - [ ] Revisar dudas de copy de IRS/ITIN: `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`
 - [x] Notary Public ES: pilar `/notary-public/` y 15 hijas (2026-12-03, sin publicar; `noindex` propuesto en 4 páginas hasta resolver dudas, E11)
-- [x] Asesoría de impuestos para negocios ES/EN (2026-12-03): `/negocio/asesoria-impuestos-negocio` ↔ `/en/business/business-tax-advice`, texto en `src/data/negocio/`. Miga de pan bajo Taxes con `pillarPending` en `Breadcrumb.astro` hasta que exista el pilar `/negocio/` (al crearlo, quitar `pillarPending` y revisar `parent`). Dudas 1–15 en `docs/superpowers/copy/2026-12-03-asesoria-impuestos-negocio.md` (DECISIONES §7 n.º 56–57). Pendiente aprobar la descripción del menú "maximizar deducciones"
+- [x] Asesoría de impuestos para negocios ES/EN (2026-12-03): `/negocio/asesoria-impuestos-negocio` ↔ `/en/business/business-tax-advice`, texto en `src/data/negocio/`. Miga de pan propia: Inicio > Negocio (ya existe el pilar `/negocio/`; sin `pillarPending`). Dudas 1–15 en `docs/superpowers/copy/2026-12-03-asesoria-impuestos-negocio.md` (DECISIONES §7 n.º 56–57). Pendiente aprobar la descripción del menú "maximizar deducciones"
 - [ ] Revisar dudas de Notary Public: `docs/superpowers/plans/2026-12-03-notary-dudas.md` (preguntas al cliente 47 a 55 en DECISIONES §7; E10: textos del menú que contradicen las reglas)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
@@ -334,6 +333,7 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Al responder las dudas de Notary Public (C1–C13, E10, E11, N1–N2), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-03-notary-dudas.md` → "Versión en inglés de Notary Public"
 - [x] Inmigración ES + EN (2026-12-03): pilar y 15 hijas en `src/data/inmigracion/` (`/inmigracion/*` ↔ `/en/immigration/*`). Regla: preparadores de formularios, no asesores; bloque fijo `NO_CUBRE_INMIGRACION(_EN)`. `asilo` lleva `noindex: true` en `routes.ts`, que es la única fuente de la `<meta robots>` y de la exclusión del sitemap. El aviso de Social Security va en `hero.notice` (recuadro). **Bloquea publicar:** el menú (sección aprobada) dice "Renovamos tu permiso DACA a tiempo" y "Traducciones oficiales" (duda E1), y el registro NRS 240A sigue sin respuesta. Preguntas 58–70; dudas en `docs/superpowers/plans/2026-12-03-inmigracion-dudas.md`
 - [x] Real Estate ES + EN (2026-12-03): pilar + `comprar-casa` + `comprar-terreno` en `src/data/bienes-raices/` (`/bienes-raices/*` ↔ `/en/real-estate/*`). Brokerage y licencia salen de `REAL_ESTATE` en `site.ts` (hoy placeholder, en el recuadro `hero.notice`); mientras `REAL_ESTATE_PENDING`, las 3 rutas llevan `noindex` automático en `routes.ts` y quedan fuera del sitemap. JSON-LD `Service` sin `provider` (`service.provider: false`; el proveedor es el brokerage). Copy: "la agente" (no "asesora" ni "nosotros" para actos con licencia), sin venta ni "Realtor", Equal Housing Opportunity. **Bloquea publicar:** nombre del brokerage (pregunta 25); el menú de producción ya enlaza aquí. Preguntas 71–73; dudas R1–R13 en `docs/superpowers/copy/2026-12-03-real-estate.md`
+- [x] Negocio ES + EN (2026-12-03): pilar y 3 hijas en `src/data/negocio/` (`/negocio/*` ↔ `/en/business/*`: `creacion-licencia` ↔ `llc-formation`, `renovacion-licencia` ↔ `business-license-renewal`, `permisos-ciudad-condado` ↔ `business-permits`, más la asesoría de impuestos ya hecha). `creacion-licencia` lleva `noindex: true` en `routes.ts` (fuera del sitemap) hasta la pregunta 34; si dicen que no, se elimina y se restauran las frases "No creamos ni registramos tu LLC" de `taxes/declaracion-negocio.ts` y `itin-ein/solicitar-ein.ts` (hoy enlazan a la página). El breadcrumb de la asesoría ya cuelga de Negocio, no de Taxes. Bloque fijo `NO_CUBRE_NEGOCIO(_EN)`; sin precios ni montos de multa. **Bloquea publicar:** el menú (sección aprobada) dice "Constituimos tu negocio legalmente", que choca con las páginas (duda G6, pregunta 77), y el registro NRS 240A sigue sin respuesta; además, 4 páginas indexables (pilar, permisos, `taxes/declaracion-negocio` y `itin-ein/solicitar-ein`, estas dos ya en producción) anuncian la ayuda con el registro aunque la pregunta 34 siga abierta: confirmar con el usuario antes del merge a main. Preguntas 74–86 (más 34 y 35); dudas G1–G17 en `docs/superpowers/plans/2026-12-03-negocio-dudas.md`
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)
