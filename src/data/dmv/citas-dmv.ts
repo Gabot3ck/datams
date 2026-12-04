@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NOTICE, NO_CUBRE_DMV, NO_CUBRE_DMV_EN } from './shared';
 
-import imgAuto from '../../assets/images/megamenu/datamultiservices-dmv.webp';
-import imgFormulario from '../../assets/images/inmigracion/datamultiservices-inmigracion-formularios-inmigracion-las-vegas.webp';
-import imgAgenda from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
-import imgLaptop from '../../assets/images/megamenu/datamultiservices-otros.webp';
+import imgAuto from '../../assets/images/dmv/datamultiservices-dmv-registracion-vehiculo-las-vegas.webp';
+import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
+import imgAgenda from '../../assets/images/dmv/datamultiservices-dmv-permiso-conducir-las-vegas.webp';
+import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,8 @@ const es: ServicePageContent = {
     eyebrow: 'Servicios DMV',
     heading: 'Servicios para tu Cita del DMV',
     headingAccent: 'en Las Vegas',
-    image: { src: imgLaptop, alt: 'Hombre escribiendo en una laptop con un formulario en línea, junto a un currículum, una pluma, un café helado y un teléfono con un calendario' },
+    image: { src: imgLaptop, alt: 'Trabajadora sacando una cita en su celular durante su descanso' },
+    imagePosition: 'object-[50%_38%]',
     notice: NOTICE.es,
     paragraphs: [
       'La cita del DMV de Nevada es gratis y la saca cada persona, a su nombre, en el sitio oficial del DMV. Aquí te ayudamos a sacar tu cita y a preparar tus documentos, en español, para que tu visita al DMV no se complique por un papel que falta.',
@@ -109,9 +110,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Mujer resaltando con un marcador amarillo un renglón de un documento, junto a unas carpetas y una taza de té sobre una mesa de madera' } },
-      { title: 'Licencia y permiso de conducir', body: 'El DMV habilita la renovación 60 días antes. Ven con tiempo.', href: '/dmv/permiso-conducir', image: { src: imgAgenda, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' } },
-      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mano que apoya un sobre blanco con unas llaves de auto sobre el techo de un carro color arena, con montañas del desierto al fondo' } },
+      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Hombre mayor llenando un formulario en la mesa del patio, junto a sus documentos y lentes de lectura' } },
+      { title: 'Licencia y permiso de conducir', body: 'El DMV habilita la renovación 60 días antes. Ven con tiempo.', href: '/dmv/permiso-conducir', image: { src: imgAgenda, alt: 'Adolescente estudiando un folleto de manejo mientras su mamá le deja una carpeta en el escritorio' } },
+      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mujer con una carpeta de papeles y las llaves del carro sobre las cajas de mudanza en la cajuela' } },
     ],
   },
   faq: {
@@ -137,7 +138,8 @@ const en: ServicePageContent = {
     eyebrow: 'DMV Services',
     heading: 'Services for Your DMV Appointment',
     headingAccent: 'in Las Vegas',
-    image: { src: imgLaptop, alt: 'Man typing on a laptop with an online form, next to a resume, a pen, an iced coffee and a phone showing a calendar' },
+    image: { src: imgLaptop, alt: 'Worker booking an appointment on her phone during her break' },
+    imagePosition: 'object-[50%_38%]',
     notice: NOTICE.en,
     paragraphs: [
       'The Nevada DMV appointment is free, and each person gets their own, in their name, on the official DMV website. We help you get your appointment and prepare your documents, in English or Spanish, so your DMV visit does not get complicated by a missing paper.',
@@ -228,9 +230,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Woman highlighting a line of a document with a yellow marker, next to some folders and a cup of tea on a wooden table' } },
-      { title: "Driver's license and permit help", body: 'The DMV opens renewal 60 days before. Come in early.', href: '/en/dmv/drivers-permit', image: { src: imgAgenda, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' } },
-      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Hand resting a white envelope with car keys on the roof of a sand-colored car, with desert mountains in the background' } },
+      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Older man filling out a form at a patio table, next to his documents and reading glasses' } },
+      { title: "Driver's license and permit help", body: 'The DMV opens renewal 60 days before. Come in early.', href: '/en/dmv/drivers-permit', image: { src: imgAgenda, alt: 'Teenager studying a driving booklet while her mother leaves a folder on her desk' } },
+      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Woman holding a folder of papers and her car keys over the moving boxes in her trunk' } },
     ],
   },
   faq: {

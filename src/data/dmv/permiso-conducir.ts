@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NOTICE, NO_CUBRE_DMV, NO_CUBRE_DMV_EN } from './shared';
 
-import imgAgenda from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
-import imgLaptop from '../../assets/images/megamenu/datamultiservices-otros.webp';
-import imgTraduccion from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
-import imgFormulario from '../../assets/images/inmigracion/datamultiservices-inmigracion-formularios-inmigracion-las-vegas.webp';
+import imgAgenda from '../../assets/images/dmv/datamultiservices-dmv-permiso-conducir-las-vegas.webp';
+import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
+import imgTraduccion from '../../assets/images/dmv/datamultiservices-dmv-traducciones-dmv-las-vegas.webp';
+import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: 'Servicios DMV',
     heading: 'Licencia y Permiso de Conducir',
     headingAccent: 'en Las Vegas',
-    image: { src: imgAgenda, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' },
+    image: { src: imgAgenda, alt: 'Adolescente estudiando un folleto de manejo mientras su mamá le deja una carpeta en el escritorio' },
     notice: NOTICE.es,
     paragraphs: [
       'Aquí te ayudamos con los formularios, los documentos y la cita para sacar tu licencia de Nevada por primera vez, renovarla, sacar el permiso de aprendiz o la Driver Authorization Card, en español. El DMV habilita la renovación de la licencia 60 días antes de que venza.',
@@ -113,9 +113,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Hombre escribiendo en una laptop con un formulario en línea, junto a un currículum, una pluma, un café helado y un teléfono con un calendario' } },
-      { title: 'Servicios de traducción para el DMV', body: 'Qué pide el DMV cuando un documento está en otro idioma.', href: '/dmv/traducciones-dmv', image: { src: imgTraduccion, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' } },
-      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Mujer resaltando con un marcador amarillo un renglón de un documento, junto a unas carpetas y una taza de té sobre una mesa de madera' } },
+      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Trabajadora sacando una cita en su celular durante su descanso' } },
+      { title: 'Servicios de traducción para el DMV', body: 'Qué pide el DMV cuando un documento está en otro idioma.', href: '/dmv/traducciones-dmv', image: { src: imgTraduccion, alt: 'Mujer comparando un documento en español con su traducción al inglés en una cafetería' } },
+      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Hombre mayor llenando un formulario en la mesa del patio, junto a sus documentos y lentes de lectura' } },
     ],
   },
   faq: {
@@ -141,7 +141,7 @@ const en: ServicePageContent = {
     eyebrow: 'DMV Services',
     heading: "Driver's License and Permit Help",
     headingAccent: 'in Las Vegas',
-    image: { src: imgAgenda, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' },
+    image: { src: imgAgenda, alt: 'Teenager studying a driving booklet while her mother leaves a folder on her desk' },
     notice: NOTICE.en,
     paragraphs: [
       'We help with the forms, the documents and the appointment to get your Nevada license for the first time, renew it, get an instruction permit or a Driver Authorization Card, in English or Spanish. The DMV opens license renewal 60 days before it expires.',
@@ -236,9 +236,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Man typing on a laptop with an online form, next to a resume, a pen, an iced coffee and a phone showing a calendar' } },
-      { title: 'Translation services for the DMV', body: 'What the DMV asks for when a document is in another language.', href: '/en/dmv/dmv-translations', image: { src: imgTraduccion, alt: 'Hands on some documents on a table next to two closed passports, a dictionary and an open burgundy suitcase' } },
-      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Woman highlighting a line of a document with a yellow marker, next to some folders and a cup of tea on a wooden table' } },
+      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Worker booking an appointment on her phone during her break' } },
+      { title: 'Translation services for the DMV', body: 'What the DMV asks for when a document is in another language.', href: '/en/dmv/dmv-translations', image: { src: imgTraduccion, alt: 'Woman comparing a Spanish document with its English translation at a coffee shop' } },
+      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Older man filling out a form at a patio table, next to his documents and reading glasses' } },
     ],
   },
   faq: {

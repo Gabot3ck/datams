@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NOTICE, NO_CUBRE_DMV, NO_CUBRE_DMV_EN } from './shared';
 
-import imgAuto from '../../assets/images/megamenu/datamultiservices-dmv.webp';
-import imgCorralon from '../../assets/images/notary-public/datamultiservices-notary-public-autorizacion-vehiculo-corralon-las-vegas.webp';
-import imgFormulario from '../../assets/images/inmigracion/datamultiservices-inmigracion-formularios-inmigracion-las-vegas.webp';
-import imgLaptop from '../../assets/images/megamenu/datamultiservices-otros.webp';
+import imgAuto from '../../assets/images/dmv/datamultiservices-dmv-registracion-vehiculo-las-vegas.webp';
+import imgCorralon from '../../assets/images/dmv/datamultiservices-dmv-duplicado-titulo-las-vegas.webp';
+import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
+import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: 'Servicios DMV',
     heading: 'Duplicado de Título de Vehículo o Remolque',
     headingAccent: 'en Las Vegas',
-    image: { src: imgCorralon, alt: 'Manos sostienen una hoja firmada y unas llaves frente a una reja de malla, con carros y una grúa de plataforma estacionados al fondo' },
+    image: { src: imgCorralon, alt: 'Hombre buscando un papel en una carpeta apoyada en su remolque' },
     notice: NOTICE.es,
     paragraphs: [
       'Si perdiste, te robaron o se dañó el título de tu carro, tu camioneta o tu remolque, el DMV de Nevada puede emitir un duplicado. Aquí te ayudamos a preparar la solicitud (formulario VP 012), en español, con tus datos.',
@@ -113,9 +113,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mano que apoya un sobre blanco con unas llaves de auto sobre el techo de un carro color arena, con montañas del desierto al fondo' } },
-      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Mujer resaltando con un marcador amarillo un renglón de un documento, junto a unas carpetas y una taza de té sobre una mesa de madera' } },
-      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Hombre escribiendo en una laptop con un formulario en línea, junto a un currículum, una pluma, un café helado y un teléfono con un calendario' } },
+      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mujer con una carpeta de papeles y las llaves del carro sobre las cajas de mudanza en la cajuela' } },
+      { title: 'Servicios de formularios DMV', body: 'Preparamos tus formularios con tus datos, en español.', href: '/dmv/formularios-dmv', image: { src: imgFormulario, alt: 'Hombre mayor llenando un formulario en la mesa del patio, junto a sus documentos y lentes de lectura' } },
+      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Trabajadora sacando una cita en su celular durante su descanso' } },
     ],
   },
   faq: {
@@ -140,7 +140,7 @@ const en: ServicePageContent = {
     eyebrow: 'DMV Services',
     heading: 'Duplicate Title for a Vehicle or Trailer',
     headingAccent: 'in Las Vegas',
-    image: { src: imgCorralon, alt: 'Hands holding a signed sheet of paper and car keys in front of a chain-link fence, with parked cars and a flatbed tow truck in the background' },
+    image: { src: imgCorralon, alt: 'Man looking for a paper in a folder resting on his trailer' },
     notice: NOTICE.en,
     paragraphs: [
       'If the title to your car, truck or trailer was lost, stolen or damaged, the Nevada DMV can issue a duplicate. We help you prepare the application (form VP 012), in English or Spanish, with your information.',
@@ -235,9 +235,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Hand resting a white envelope with car keys on the roof of a sand-colored car, with desert mountains in the background' } },
-      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Woman highlighting a line of a document with a yellow marker, next to some folders and a cup of tea on a wooden table' } },
-      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Man typing on a laptop with an online form, next to a resume, a pen, an iced coffee and a phone showing a calendar' } },
+      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Woman holding a folder of papers and her car keys over the moving boxes in her trunk' } },
+      { title: 'DMV form preparation services', body: 'We prepare your forms with your information, in plain language.', href: '/en/dmv/dmv-forms', image: { src: imgFormulario, alt: 'Older man filling out a form at a patio table, next to his documents and reading glasses' } },
+      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Worker booking an appointment on her phone during her break' } },
     ],
   },
   faq: {

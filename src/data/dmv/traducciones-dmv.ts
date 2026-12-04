@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NOTICE, NO_CUBRE_DMV, NO_CUBRE_DMV_EN } from './shared';
 
-import imgAgenda from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
-import imgAuto from '../../assets/images/megamenu/datamultiservices-dmv.webp';
-import imgLaptop from '../../assets/images/megamenu/datamultiservices-otros.webp';
-import imgTraduccion from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import imgAgenda from '../../assets/images/dmv/datamultiservices-dmv-permiso-conducir-las-vegas.webp';
+import imgAuto from '../../assets/images/dmv/datamultiservices-dmv-registracion-vehiculo-las-vegas.webp';
+import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
+import imgTraduccion from '../../assets/images/dmv/datamultiservices-dmv-traducciones-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -19,7 +19,7 @@ const es: ServicePageContent = {
     eyebrow: 'Servicios DMV',
     heading: 'Servicios de Traducción para el DMV',
     headingAccent: 'en Las Vegas',
-    image: { src: imgTraduccion, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: imgTraduccion, alt: 'Mujer comparando un documento en español con su traducción al inglés en una cafetería' },
     notice: NOTICE.es,
     paragraphs: [
       'El DMV de Nevada solo recibe un documento en otro idioma si viene con una traducción completa al inglés, hecha por un traductor de la lista del DMV. La traducción lleva la fecha, el número de traductor del DMV, el nombre y la firma de quien traduce. Te explicamos ese requisito en español y te ayudamos a tener tu traducción lista.',
@@ -114,9 +114,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Licencia y permiso de conducir', body: 'Documentos, formularios y cita para sacar o renovar tu licencia.', href: '/dmv/permiso-conducir', image: { src: imgAgenda, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' } },
-      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mano que apoya un sobre blanco con unas llaves de auto sobre el techo de un carro color arena, con montañas del desierto al fondo' } },
-      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Hombre escribiendo en una laptop con un formulario en línea, junto a un currículum, una pluma, un café helado y un teléfono con un calendario' } },
+      { title: 'Licencia y permiso de conducir', body: 'Documentos, formularios y cita para sacar o renovar tu licencia.', href: '/dmv/permiso-conducir', image: { src: imgAgenda, alt: 'Adolescente estudiando un folleto de manejo mientras su mamá le deja una carpeta en el escritorio' } },
+      { title: 'Servicios de registración de vehículo', body: 'Te ayudamos a preparar tu registración con tus datos.', href: '/dmv/registracion-vehiculo', image: { src: imgAuto, alt: 'Mujer con una carpeta de papeles y las llaves del carro sobre las cajas de mudanza en la cajuela' } },
+      { title: 'Servicios para tu cita del DMV', body: 'Te ayudamos a sacar tu cita, que es gratis, y a preparar tus documentos.', href: '/dmv/citas-dmv', image: { src: imgLaptop, alt: 'Trabajadora sacando una cita en su celular durante su descanso' } },
     ],
   },
   faq: {
@@ -142,7 +142,7 @@ const en: ServicePageContent = {
     eyebrow: 'DMV Services',
     heading: 'Translation Services for the DMV',
     headingAccent: 'in Las Vegas',
-    image: { src: imgTraduccion, alt: 'Hands on some documents on a table next to two closed passports, a dictionary and an open burgundy suitcase' },
+    image: { src: imgTraduccion, alt: 'Woman comparing a Spanish document with its English translation at a coffee shop' },
     notice: NOTICE.en,
     paragraphs: [
       'The Nevada DMV only takes a document in another language if it comes with a complete English translation made by a translator on the DMV list. The translation carries the date, the DMV translator number, and the translator\'s name and signature. We explain that requirement in plain language and help you get your translation ready.',
@@ -237,9 +237,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: "Driver's license and permit help", body: 'Documents, forms and appointment to get or renew your license.', href: '/en/dmv/drivers-permit', image: { src: imgAgenda, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' } },
-      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Hand resting a white envelope with car keys on the roof of a sand-colored car, with desert mountains in the background' } },
-      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Man typing on a laptop with an online form, next to a resume, a pen, an iced coffee and a phone showing a calendar' } },
+      { title: "Driver's license and permit help", body: 'Documents, forms and appointment to get or renew your license.', href: '/en/dmv/drivers-permit', image: { src: imgAgenda, alt: 'Teenager studying a driving booklet while her mother leaves a folder on her desk' } },
+      { title: 'Vehicle registration services', body: 'We help you prepare your registration with your information.', href: '/en/dmv/vehicle-registration', image: { src: imgAuto, alt: 'Woman holding a folder of papers and her car keys over the moving boxes in her trunk' } },
+      { title: 'Services for your DMV appointment', body: 'We help you get your appointment, which is free, and prepare your documents.', href: '/en/dmv/dmv-appointments', image: { src: imgLaptop, alt: 'Worker booking an appointment on her phone during her break' } },
     ],
   },
   faq: {
