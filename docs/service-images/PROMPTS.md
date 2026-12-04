@@ -967,6 +967,292 @@ un letrero de "Land for sale".
 | `comprar-casa` | Pareja revisando una lista y midiendo una ventana en la sala vacía de una casa que visitan | Couple checking a list and measuring a window in the empty living room of a house they are visiting |
 | `comprar-terreno` | Mujer con el plano de un lote frente a una estaca de medición en un terreno del desierto, con montañas al fondo | Woman holding a lot map in front of a survey stake on a desert lot, with mountains in the background |
 
+## Escenas — DMV
+
+Decidido 2026-12-04: **7 heroes propios, pilar incluido** (como Inmigración).
+Hoy el pilar y `registracion-vehiculo` usan `dmv` del megamenú (sedán con
+llaves y sobre), y las otras 5 toman prestada la imagen de otra categoría
+(EIN, corralón, formularios de Inmigración, agenda, traducciones). La imagen
+`dmv` del megamenú se queda solo en el megamenú. Las 7 páginas siguen en
+`noindex` (pregunta 29), pero las imágenes no dependen de eso. Al poner los
+heroes, el megamenú los muestra solo al pasar el cursor.
+
+Reglas propias de DMV (además de las generales):
+
+- **Somos preparadores independientes, no el DMV** (NRS 482.160). Sin logos
+  ni letreros del DMV, sin escudo ni bandera de Nevada, sin edificios del DMV,
+  ventanillas, kioscos ni filas. Ninguna escena en una oficina.
+- **Nada que imite un documento oficial:** sin licencias de conducir ni
+  tarjetas de identificación, sin títulos con sello o marca de agua, sin
+  tarjetas de registración. Placas **fuera de cuadro** o lisas, sin letras ni
+  números. Formularios con líneas borrosas, sin número (nada de VP 222, VP 012
+  ni DMV 002 legibles).
+- **Citas (ley SB 169, duda D1):** nada que sugiera que vendemos o
+  adelantamos citas: sin tickets ni números de turno, sin relojes de urgencia.
+  La cita la saca la persona en **su propio** celular, sin logo del DMV en la
+  pantalla.
+- **Traducciones (duda D4):** sin sellos de "certified" ni sellos de notary
+  public en la traducción. Banderas de otros países tampoco.
+- **No damos clases de manejo:** sin instructor, conos ni autos de escuela de
+  manejo. Sin policías, patrullas ni multas.
+- Lugares nuevos: no repetir el estacionamiento con el sedán del megamenú, el
+  corralón, la casa móvil, la compuerta de la camioneta ni los lugares de
+  Inmigración y Negocio.
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `servicios-dmv` | /dmv/ (pilar) | Entrada de una casa, puerta del conductor abierta, mañana | Altura de cintura | "Voy al DMV con todo listo" |
+| `citas-dmv` | /dmv/citas-dmv | Comedor del personal de un hotel, en el descanso | Sobre el hombro | "Saco mi cita gratis, a mi nombre, en mi celular" |
+| `formularios-dmv` | /dmv/formularios-dmv | Mesa del patio trasero, junto a un limonero | Cenital 3/4 | "Lleno el formulario con mis datos, en español" |
+| `registracion-vehiculo` | /dmv/registracion-vehiculo | Cajuela abierta con cajas de mudanza frente a un edificio nuevo | Altura de cintura | "Me mudé a Nevada: registro mi carro" |
+| `duplicado-titulo` | /dmv/duplicado-titulo | Patio lateral con un remolque utilitario | Altura de ojos | "Perdí el título de mi remolque" |
+| `permiso-conducir` | /dmv/permiso-conducir | Escritorio de una adolescente en su cuarto, de tarde | Cenital 3/4 | "Estudio para mi permiso de aprendiz" |
+| `traducciones-dmv` | /dmv/traducciones-dmv | Mesa de una cafetería tranquila, temprano | Primer plano | "Mi documento en español necesita traducción" |
+
+**Manos** (distintas de las del megamenú y de las 43 heroes anteriores):
+
+| Clave | Manos |
+|---|---|
+| `servicios-dmv` | Hombre de unos 50, piel morena, camisa vaquera de manga larga, anillo de matrimonio grueso |
+| `citas-dmv` | Mujer de unos 35, piel morena, manga de uniforme gris de housekeeping sin logo, liga de pelo en la muñeca |
+| `formularios-dmv` | Hombre de unos 65, piel trigueña oscura, reloj dorado, manga de camisa a rayas finas |
+| `registracion-vehiculo` | Mujer de unos 30, piel oliva clara, reloj inteligente con correa rosa, sudadera gris arremangada |
+| `duplicado-titulo` | Hombre de unos 45, piel clara bronceada con vello en el antebrazo, camiseta henley verde |
+| `permiso-conducir` | Adolescente de unos 15, piel morena clara, pulseras de goma de colores, sudadera lila · madre de unos 45, piel morena, anillo de plata |
+| `traducciones-dmv` | Mujer de unos 60, piel trigueña, pulsera de plata, uñas cortas con barniz coral |
+
+### Prompts listos para pegar en Higgsfield
+
+Cada bloque ya trae la referencia y el estilo hero: se pega entero.
+Higgsfield → Image → **Nano Banana Pro**, proporción **4:5**, calidad máxima,
+4 variantes, y subir `taxes-personales.png` como imagen de referencia.
+
+**servicios-dmv** (pilar)
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Waist-height view from outside the open driver's door of a clean,
+mid-size car parked in the driveway of a single-story stucco house in Las
+Vegas, soft morning sun, a gravel yard with a small desert shrub softly out
+of focus: a man's hands (in his early 50s, medium-brown skin, a long-sleeve
+denim shirt, a thick wedding band) place a neat accordion folder with
+colored tabs on the passenger seat, a car key on a plain ring hanging from
+one finger. A pair of sunglasses and a water bottle sit in the cup holder.
+Calm, prepared "I'm going with everything ready" mood. No license plates, no
+DMV logos or signs, no Nevada seal, no ID cards, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no se vea una placa ni una tarjeta en la carpeta; que la llave
+no tenga logo de marca.
+
+**citas-dmv**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Over-the-shoulder view in a simple staff break room of a large hotel during
+a lunch break, warm light from a high window, lockers and a vending machine
+softly out of focus: a woman's hands (in her mid 30s, medium-brown skin, the
+sleeve of a plain gray housekeeping uniform with no logo, a hair tie on her
+wrist) hold her own phone showing a blurred calendar with one day selected
+and a simple confirmation check mark (no logos, no readable text). On the
+table, an open lunch container, a bottle of water and a small folder with a
+few papers with blurred lines. She is cropped at the shoulder. Relieved,
+"done in two minutes, in my own name" mood. No DMV logos, no hotel or casino
+logos, no tickets, no queue numbers, no clocks, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que la pantalla no muestre un logo ni la palabra "DMV"; que el
+uniforme no tenga logo de hotel o casino.
+
+**formularios-dmv**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a weathered wooden table on a shaded backyard
+patio in the morning, a potted lemon tree and a block wall softly out of
+focus: a man's hands (in his mid 60s, dark tan skin, a gold watch, the cuff
+of a thin-striped button-up shirt) fill in a printed form with a pen,
+checking a box; the form shows only boxes and blurred, unreadable lines.
+Beside it, a few original documents inside a clear plastic sleeve (blurred,
+no seals), a pair of reading glasses, a small bilingual dictionary with a
+plain cover and a cup of coffee. Patient, careful "I'm filling it out with my
+own information" mood. No form numbers, no DMV logos, no Nevada seal, no ID
+cards, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que el formulario no tenga un número ni un escudo arriba; que en la
+funda no se vea una licencia.
+
+**registracion-vehiculo**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Waist-height view at the open trunk of a compact SUV parked in front of a
+new apartment building in Las Vegas in the late afternoon, palm trees and
+the building softly out of focus: inside the trunk, taped moving boxes and a
+rolled rug. In the foreground, a woman's hands (in her early 30s, light olive
+skin, a smartwatch with a pink strap, a rolled-up gray sweatshirt sleeve)
+hold an open folder with a few papers with blurred lines on top of one box,
+a pen in one hand and car keys in the other. The rear license plate area is
+out of frame. Hopeful "I just moved to Nevada, now I register my car" mood.
+No license plates, no car brand logos, no DMV logos, no Nevada seal, no
+moving company logos, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no aparezca la placa ni el logo del auto; que las cajas no
+tengan marca de una empresa de mudanzas.
+
+**duplicado-titulo**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Eye-level view in the side yard of a house in Las Vegas in the afternoon,
+next to a small open utility trailer with a mesh gate, a wooden fence and a
+gravel path softly out of focus: a man's hands (in his mid 40s, fair tanned
+skin with hair on the forearms, a green henley shirt) go through an open
+expanding file folder resting on the trailer's fender, lifting a few papers
+with blurred lines as if looking for one that is missing. A pair of work
+gloves and a phone lie on the fender. The trailer has no license plate in
+view. Slightly worried but practical "I lost my trailer's title, let's sort
+it out" mood. No license plates, no titles with seals or watermarks, no DMV
+logos, no Nevada seal, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que ningún papel parezca un título con borde decorativo o sello;
+que el remolque no muestre placa.
+
+**permiso-conducir**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a teenager's desk in her bedroom in the late
+afternoon, warm light from a window, a corkboard and a small plant softly
+out of focus: a teenage girl's hands (about 15, light-brown skin, colorful
+rubber bracelets, a lilac hoodie sleeve) hold a highlighter over an open
+driver's study booklet with a plain cover and simple road-sign drawings
+(no readable text), next to handwritten flashcards held with a clip. From
+the edge of the frame, her mother's hand (in her mid 40s, medium-brown skin,
+a silver ring) places a thin folder with a few papers with blurred lines on
+the desk. Excited, supportive "I'm studying for my learner's permit" mood.
+No ID cards, no driver's licenses, no DMV logos, no Nevada seal, no driving
+school logos, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que el folleto no tenga escudo ni la palabra "DMV" en la tapa; que
+no aparezca ninguna tarjeta tipo licencia.
+
+**traducciones-dmv**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Close-up of a small wooden table in a quiet neighborhood coffee shop early in
+the morning, soft window light, the counter softly out of focus behind: a
+woman's hands (in her early 60s, light-brown skin, a silver bracelet, short
+coral nails) compare two pages laid side by side, one finger on a line of
+each: on the left, an original document printed in Spanish, and on the
+right, a typed English page with a blank signature line at the bottom (both
+with only blurred, unreadable text, no seals, no stamps, no emblems). A pair
+of reading glasses, a pen and a cup of coffee are beside them. Careful,
+reassured "every line has to match" mood. No flags, no stamps, no
+"certified" text, no DMV logos, no Nevada seal, no ID cards, no readable
+text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que ninguna hoja tenga sello, escudo o firma con nombre; que el
+documento original no parezca una licencia ni un acta con sello.
+
+**Alts propuestos** (ajustar a lo que salga; van en `src/data/dmv/<slug>.ts`, ES y EN; el pilar es `index.ts`):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `servicios-dmv` | Hombre dejando una carpeta con separadores en el asiento de su carro, listo para salir | Man placing a tabbed folder on his car's passenger seat, ready to go |
+| `citas-dmv` | Trabajadora sacando una cita en su celular durante su descanso | Worker booking an appointment on her phone during her break |
+| `formularios-dmv` | Hombre mayor llenando un formulario en la mesa del patio, junto a sus documentos y lentes de lectura | Older man filling out a form at a patio table, next to his documents and reading glasses |
+| `registracion-vehiculo` | Mujer con una carpeta de papeles sobre las cajas de mudanza en la cajuela de su carro | Woman holding a folder of papers on the moving boxes in her car's trunk |
+| `duplicado-titulo` | Hombre buscando un papel en una carpeta apoyada en su remolque | Man looking for a paper in a folder resting on his trailer |
+| `permiso-conducir` | Adolescente estudiando un folleto de manejo mientras su mamá le deja una carpeta en el escritorio | Teenager studying a driving booklet while her mother leaves a folder on her desk |
+| `traducciones-dmv` | Mujer comparando un documento en español con su traducción al inglés en una cafetería | Woman comparing a Spanish document with its English translation at a coffee shop |
+
+En los alts no usar "certificada", "oficial" ni "DMV autorizado"; tampoco
+nombrar licencias ni títulos como si se vieran.
+
 ## Alts propuestos (ES)
 
 Ajustar a lo que realmente salga en la imagen elegida (WCAG 1.1.1). Los de
@@ -996,7 +1282,7 @@ Taxes ya están en las páginas.
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`, `bienes-raices`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`, `bienes-raices`, `dmv`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).

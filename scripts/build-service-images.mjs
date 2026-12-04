@@ -17,6 +17,11 @@ export const GROUPS = {
   negocio: ['asesoria-impuestos-negocio', 'creacion-licencia', 'renovacion-licencia', 'permisos-ciudad-condado'],
   // El pilar /bienes-raices/ se queda con la imagen `bienes-raices` del megamenú.
   'bienes-raices': ['comprar-casa', 'comprar-terreno'],
+  // `servicios-dmv` = pilar /dmv/ (la imagen `dmv` del megamenú queda solo en el megamenú).
+  dmv: [
+    'servicios-dmv', 'citas-dmv', 'formularios-dmv', 'registracion-vehiculo',
+    'duplicado-titulo', 'permiso-conducir', 'traducciones-dmv',
+  ],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
@@ -57,6 +62,12 @@ const CROPS = {
   // Negocio: franjas de relleno (foto real entre los % indicados del alto)
   'negocio/creacion-licencia': { left: 0.25, top: 0.202, width: 0.575 }, // 20–78%
   'negocio/renovacion-licencia': { left: 0.15, top: 0.198, width: 0.6 }, // 19–81%
+  // DMV: franjas de relleno (foto real entre los % indicados del alto)
+  'dmv/formularios-dmv': { left: 0.36, top: 0.256, width: 0.5 }, // 25–77%
+  'dmv/registracion-vehiculo': { left: 0.2, top: 0.204, width: 0.59 }, // 20–80%
+  // DMV: caras que no se pidieron
+  'dmv/citas-dmv': { left: 0, bottom: 0, width: 0.8 }, // perfil de la trabajadora a la derecha
+  'dmv/servicios-dmv': { left: 0.18, top: 0.25, width: 0.74 }, // cabeza del hombre dentro del carro
   // Inmigración: caras parciales en el borde (el usuario pidió recortarlas, 2026-12-03)
   'inmigracion/tramites-en-espanol': { left: 0.13, bottom: 0, width: 0.87 }, // perfil a la izquierda
   'inmigracion/renovacion-residencia': { left: 0, bottom: 0, width: 0.9 }, // nariz y boca arriba a la derecha
@@ -66,7 +77,10 @@ const CROPS = {
 // Zonas a desenfocar (fracciones de la imagen fuente) cuando la imagen muestra
 // una cara reconocible que no se pidió: pantallas y portarretratos.
 // (testamentos y carta-poder: el usuario aprobó las caras tal cual, 2026-12-02)
-const BLURS = {};
+const BLURS = {
+  // Fotos con caras en el corcho, arriba a la izquierda (2026-12-04)
+  'dmv/permiso-conducir': [{ left: 0, top: 0, width: 0.45, height: 0.24 }],
+};
 
 async function blurred(file, id) {
   const zones = BLURS[id];
