@@ -27,7 +27,7 @@ const hrefsOf = (html: string) => [...html.matchAll(/href="([^"#]+)/g)].map((m) 
 export function describeEnServicePages(
   cases: EnServicePageCase[],
   pillarHref: string,
-  opts: { noCubreTexts?: readonly string[]; allowNotary?: boolean } = {},
+  opts: { noCubreTexts?: readonly string[]; allowNotary?: boolean; pillarNoCubreTitle?: string; pendingEnHrefs?: readonly string[] } = {},
 ): void {
   const noCubreTexts = opts.noCubreTexts ?? NO_CUBRE_BASE_EN;
   describe.each(cases)('$en', ({ es, en, page, esPage, content, pillar, allowCertified }) => {
@@ -38,7 +38,7 @@ export function describeEnServicePages(
         lang: 'en',
         h1: content.en.breadcrumbLabel,
         pillarHref,
-        noCubreTitle: pillar ? "What we don't do" : "What's not covered",
+        noCubreTitle: pillar ? (opts.pillarNoCubreTitle ?? "What we don't do") : "What's not covered",
         noCubreTexts,
         allowNotary: opts.allowNotary,
         allowCertified,
@@ -77,7 +77,7 @@ export function describeEnServicePages(
     it('no enlaza a la versión ES de una página que ya tiene gemela EN, y sus enlaces /en existen', async () => {
       const hrefs = hrefsOf(mainOf(await render()));
       expect(hrefs.filter((h) => builtEnEs.has(h.replace(/\/$/, '')) && h !== '/')).toEqual([]);
-      for (const h of hrefs.filter((h) => h.startsWith('/en/'))) expect(builtEn).toContain(h.replace(/\/$/, ''));
+      for (const h of hrefs.filter((h) => h.startsWith('/en/') && !opts.pendingEnHrefs?.includes(h))) expect(builtEn).toContain(h.replace(/\/$/, ''));
     });
 
     it('hreflang enlaza la gemela ES y la EN', async () => {

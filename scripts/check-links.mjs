@@ -4,7 +4,7 @@ import { join, extname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const DIST = 'dist';
-const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contacto', '/negocio', '/en/business'];
+const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contacto', '/negocio', '/en/business', '/dmv', '/en/dmv'];
 
 export const KNOWN_PENDING = new Set(/** @type {string[]} */ ([])); // pendientes de construir; se van quitando a medida
 const ASSET_EXT = /\.(css|js|mjs|svg|ico|png|jpg|jpeg|gif|webp|avif|woff|woff2|xml|txt|json|pdf)$/i;

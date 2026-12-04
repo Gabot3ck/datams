@@ -44,6 +44,8 @@ describe('getAlternates', () => {
   });
 });
 
+const DMV_ES = ['/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv'];
+
 describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
@@ -68,12 +70,22 @@ describe('ROUTES', () => {
       '/inmigracion/pasaporte-otros-paises', '/inmigracion/tarjeta-social-security', '/inmigracion/affidavit-of-support',
       '/inmigracion/cartas-buena-moral', '/inmigracion/traducciones-certificadas', '/inmigracion/formularios-inmigracion',
       '/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno',
+      '/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv',
     ]);
   });
 
   it('noindex: creación de licencia (pregunta 34), asilo y Real Estate mientras falte el brokerage', () => {
     const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : [])]);
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : []), ...DMV_ES]);
+  });
+
+  it('DMV: las 14 rutas (ES y EN) son noindex y quedan fuera del sitemap; Negocio no', () => {
+    const en = ['/en/dmv/', '/en/dmv/dmv-appointments', '/en/dmv/dmv-forms', '/en/dmv/vehicle-registration', '/en/dmv/title-duplicate', '/en/dmv/drivers-permit', '/en/dmv/dmv-translations'];
+    for (const path of [...DMV_ES, ...en]) {
+      expect(isNoindex(path), path).toBe(true);
+      expect(inSitemap(SITE_URL + path), path).toBe(false);
+    }
+    expect(isNoindex('/negocio/')).toBe(false);
   });
 });
 

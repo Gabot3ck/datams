@@ -19,7 +19,7 @@ describe('classifyLink', () => {
     expect(classifyLink('/')).toBe('gate');
   });
   it('marca como "warn" secciones aún no construidas', () => {
-    expect(classifyLink('/dmv/renovar-licencia')).toBe('warn');
+    expect(classifyLink('/otros/algo')).toBe('warn');
     expect(classifyLink('/nosotros')).toBe('warn');
     expect(classifyLink('/en/taxes')).toBe('warn');
   });
