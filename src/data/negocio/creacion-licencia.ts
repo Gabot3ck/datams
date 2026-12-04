@@ -1,12 +1,12 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/itin-ein/datamultiservices-itin-ein-solicitar-ein-las-vegas.webp';
+import heroImg from '../../assets/images/negocio/datamultiservices-negocio-creacion-licencia-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import imgDeclaracion from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
-import imgPermisos from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
+import imgPermisos from '../../assets/images/negocio/datamultiservices-negocio-permisos-ciudad-condado-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Crear LLC o Sole Proprietor en Nevada | Las Vegas',
@@ -17,7 +17,8 @@ const es: ServicePageContent = {
     eyebrow: 'Negocio',
     heading: 'Crear LLC o Sole Proprietor',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Persona firmando un contrato sobre una tablilla apoyada en un balde de pintura, con un celular y una carpeta en el piso' },
+    image: { src: heroImg, alt: 'Hombre llenando un formulario en línea en su laptop, en el garaje donde guarda los productos de su nuevo negocio de limpieza' },
+    imagePosition: 'object-[50%_72%]',
     paragraphs: [
       'Abrir un negocio en Nevada empieza con un registro ante el estado. Aquí te ayudamos a preparar y presentar ese registro, en español, con tus datos y tus decisiones. Tú nos dices cómo se va a llamar tu negocio y qué estructura elegiste. Nosotros llenamos los formularios contigo y revisamos que no falte nada.',
       'No somos abogados ni damos asesoría legal. No te decimos si te conviene una LLC o un Sole Proprietor: eso lo decides tú, con un abogado o con un CPA. Te atendemos por orden de llegada, sin cita.',
@@ -117,7 +118,7 @@ const es: ServicePageContent = {
     cards: [
       { title: 'Asesoría de impuestos para negocios', body: 'Te explicamos qué impuestos y fechas le tocan a tu negocio.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgAsesoria, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' } },
       { title: 'Declaración de negocio y LLC', body: 'Preparamos la declaración de impuestos de tu negocio, aparte de tus impuestos personales.', href: '/taxes/declaracion-negocio', image: { src: imgDeclaracion, alt: 'Manos con un recibo, una tableta con una gráfica de barras y una pila de papeles sobre un banco de taller' } },
-      { title: 'Permisos del condado y la ciudad', body: 'Te ayudamos a preparar tu solicitud de licencia o permiso local.', href: '/negocio/permisos-ciudad-condado', image: { src: imgPermisos, alt: 'Dos manos sostienen un documento mientras otra persona lo firma con una pluma sobre una mesa clara, con una caja de cartón al lado' } },
+      { title: 'Permisos del condado y la ciudad', body: 'Te ayudamos a preparar tu solicitud de licencia o permiso local.', href: '/negocio/permisos-ciudad-condado', image: { src: imgPermisos, alt: 'Hombre con un mapa en el celular y las llaves de un local vacío, frente a su puerta de vidrio' } },
     ],
   },
   faq: {
@@ -143,7 +144,8 @@ const en: ServicePageContent = {
     eyebrow: 'Business',
     heading: 'LLC and Sole Proprietor Registration',
     headingAccent: 'in Las Vegas',
-    image: { src: heroImg, alt: 'Person signing a contract on a clipboard resting on a paint bucket, with a phone and a folder on the floor' },
+    image: { src: heroImg, alt: 'Man filling out an online form on his laptop in the garage where he keeps the supplies for his new cleaning business' },
+    imagePosition: 'object-[50%_72%]',
     paragraphs: [
       'Opening a business in Nevada starts with a registration with the state. We help you prepare and file that registration, in English or Spanish, with your information and your decisions. You tell us what your business will be called and which structure you chose. We fill out the forms with you and check that nothing is missing.',
       'We are not attorneys and do not give legal advice. We do not tell you whether an LLC or a Sole Proprietor suits you: you decide that, with an attorney or a CPA. Walk-ins welcome, first come, first served.',
@@ -243,7 +245,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Small business tax advice', body: 'We explain which taxes and dates apply to your business.', href: '/en/business/business-tax-advice', image: { src: imgAsesoria, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' } },
       { title: 'Business and LLC tax return', body: 'We prepare the tax return for your business, separate from your personal taxes.', href: '/en/taxes/business-tax-return', image: { src: imgDeclaracion, alt: 'Hands holding a receipt, a tablet with a bar chart and a stack of papers on a workshop bench' } },
-      { title: 'County and city permits', body: 'We help you prepare your local license or permit application.', href: '/en/business/business-permits', image: { src: imgPermisos, alt: 'Two hands hold a document while another person signs it with a pen on a light table, with a cardboard box beside it' } },
+      { title: 'County and city permits', body: 'We help you prepare your local license or permit application.', href: '/en/business/business-permits', image: { src: imgPermisos, alt: 'Man holding a map on his phone and the keys to an empty storefront, in front of its glass door' } },
     ],
   },
   faq: {

@@ -1,10 +1,10 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS, REAL_ESTATE } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
+import heroImg from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-terreno-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import faqImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
-import imgCasa from '../../assets/images/megamenu/datamultiservices-bienes-raices.webp';
+import imgCasa from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-casa-las-vegas.webp';
 import imgItin from '../../assets/images/itin-ein/datamultiservices-itin-ein-renovar-itin-las-vegas.webp';
 import imgTaxes from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Real Estate',
     heading: 'Comprar Terreno',
     headingAccent: 'en Nevada',
-    image: { src: heroImg, alt: 'Manos llenando una solicitud sobre una mesa de madera, junto a una libreta azul, un celular, una mochila vino y llaves con llavero en forma de casa' },
+    image: { src: heroImg, alt: 'Mujer con el plano de un lote frente a una estaca de medición en un terreno del desierto, con montañas al fondo' },
     notice: `Servicio de bienes raíces ofrecido por una agente con licencia de Nevada que trabaja bajo ${REAL_ESTATE.brokerage}, licencia ${REAL_ESTATE.license}.`,
     paragraphs: [
       'Un terreno trae preguntas distintas a las de una vivienda ya construida: para qué lo quieres, qué se puede hacer en él y qué servicios tiene cerca. Aquí una agente de bienes raíces con licencia de Nevada te explica el proceso en español, te ayuda a buscar y te acompaña a visitar y a preparar tu oferta.',
@@ -130,7 +130,7 @@ const es: ServicePageContent = {
         title: 'Compra de casa',
         body: 'Te acompañamos en todo el proceso para comprar tu casa.',
         href: '/bienes-raices/comprar-casa',
-        image: { src: imgCasa, alt: 'Familia de espaldas, abrazada, frente a una casa de estuco con techo de tejas y jardín de grava y agave al atardecer' },
+        image: { src: imgCasa, alt: 'Pareja revisando una lista y midiendo una ventana en la sala vacía de una casa que visitan' },
       },
       {
         title: 'Solicitar tu ITIN Number',
@@ -183,7 +183,7 @@ const en: ServicePageContent = {
     eyebrow: 'Real Estate',
     heading: 'Buy Land',
     headingAccent: 'in Nevada',
-    image: { src: heroImg, alt: 'Hands filling out an application on a wooden table, next to a blue notebook, a phone, a wine-colored backpack and keys with a house-shaped keychain' },
+    image: { src: heroImg, alt: 'Woman holding a lot map in front of a survey stake on a desert lot, with mountains in the background' },
     notice: `Real estate services provided by a Nevada-licensed agent who works under ${REAL_ESTATE.brokerage}, license ${REAL_ESTATE.license}.`,
     paragraphs: [
       "Land raises different questions than a finished home: what you want it for, what can be done on it and which services are nearby. Here a Nevada-licensed real estate agent explains the process, helps you search and goes with you to visit and prepare your offer. Service in English and Spanish.",
@@ -296,7 +296,7 @@ const en: ServicePageContent = {
         title: 'Buying a home',
         body: 'We guide you through every step of buying your home.',
         href: '/en/real-estate/buy-a-home',
-        image: { src: imgCasa, alt: 'A family seen from behind, arms around each other, facing a stucco house with a tile roof and a gravel yard with agave plants at sunset' },
+        image: { src: imgCasa, alt: 'Couple checking a list and measuring a window in the empty living room of a house they are visiting' },
       },
       {
         title: 'Apply for your ITIN Number',

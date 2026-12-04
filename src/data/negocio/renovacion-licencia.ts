@@ -1,10 +1,10 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
+import heroImg from '../../assets/images/negocio/datamultiservices-negocio-renovacion-licencia-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
-import imgPermisos from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
+import imgPermisos from '../../assets/images/negocio/datamultiservices-negocio-permisos-ciudad-condado-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import imgDeclaracion from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 
@@ -17,7 +17,8 @@ const es: ServicePageContent = {
     eyebrow: 'Negocio',
     heading: 'Renovar Licencia de Negocio',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' },
+    image: { src: heroImg, alt: 'Dueña de una florería mirando un recordatorio en el celular mientras levanta la hoja de un calendario con una fecha marcada' },
+    imagePosition: 'object-[50%_15%]',
     paragraphs: [
       'La licencia estatal de tu negocio (State Business License) se renueva cada año ante la Secretaría de Estado de Nevada. Aquí te ayudamos a preparar tu renovación, en español, con tus datos. Nuestra recomendación: ven 1 mes antes de la fecha de vencimiento, para tener tiempo de reunir lo que haga falta.',
       'Si pagas después de la fecha de vencimiento, el estado cobra una multa. Por eso conviene no dejarlo para el último día. No somos abogados ni damos asesoría legal. Te atendemos por orden de llegada, sin cita.',
@@ -114,7 +115,7 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Permisos del condado y la ciudad', body: 'Las licencias locales tienen otras fechas. Te ayudamos a preparar tu solicitud.', href: '/negocio/permisos-ciudad-condado', image: { src: imgPermisos, alt: 'Dos manos sostienen un documento mientras otra persona lo firma con una pluma sobre una mesa clara, con una caja de cartón al lado' } },
+      { title: 'Permisos del condado y la ciudad', body: 'Las licencias locales tienen otras fechas. Te ayudamos a preparar tu solicitud.', href: '/negocio/permisos-ciudad-condado', image: { src: imgPermisos, alt: 'Hombre con un mapa en el celular y las llaves de un local vacío, frente a su puerta de vidrio' } },
       { title: 'Asesoría de impuestos para negocios', body: 'Te explicamos qué impuestos y fechas le tocan a tu negocio.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgAsesoria, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' } },
       { title: 'Declaración de negocio y LLC', body: 'Preparamos la declaración de impuestos de tu negocio, aparte de tus impuestos personales.', href: '/taxes/declaracion-negocio', image: { src: imgDeclaracion, alt: 'Manos con un recibo, una tableta con una gráfica de barras y una pila de papeles sobre un banco de taller' } },
     ],
@@ -142,7 +143,8 @@ const en: ServicePageContent = {
     eyebrow: 'Business',
     heading: 'Business License Renewal',
     headingAccent: 'in Las Vegas',
-    image: { src: heroImg, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' },
+    image: { src: heroImg, alt: 'Flower shop owner checking a reminder on her phone while lifting a calendar page with one date circled' },
+    imagePosition: 'object-[50%_15%]',
     paragraphs: [
       'Your State Business License is renewed every year with the Nevada Secretary of State. We help you prepare your renewal, in English or Spanish, with your information. Our recommendation: come in 1 month before the due date, so you have time to gather what you need.',
       'If you pay after the due date, the state charges a late fee. That is why it is best not to leave it for the last day. We are not attorneys and do not give legal advice. Walk-ins welcome, first come, first served.',
@@ -239,7 +241,7 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'County and city permits', body: 'Local licenses have other dates. We help you prepare your application.', href: '/en/business/business-permits', image: { src: imgPermisos, alt: 'Two hands hold a document while another person signs it with a pen on a light table, with a cardboard box beside it' } },
+      { title: 'County and city permits', body: 'Local licenses have other dates. We help you prepare your application.', href: '/en/business/business-permits', image: { src: imgPermisos, alt: 'Man holding a map on his phone and the keys to an empty storefront, in front of its glass door' } },
       { title: 'Small business tax advice', body: 'We explain which taxes and dates apply to your business.', href: '/en/business/business-tax-advice', image: { src: imgAsesoria, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' } },
       { title: 'Business and LLC tax return', body: 'We prepare the tax return for your business, separate from your personal taxes.', href: '/en/taxes/business-tax-return', image: { src: imgDeclaracion, alt: 'Hands holding a receipt, a tablet with a bar chart and a stack of papers on a workshop bench' } },
     ],

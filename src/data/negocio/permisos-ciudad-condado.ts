@@ -1,11 +1,11 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
+import heroImg from '../../assets/images/negocio/datamultiservices-negocio-permisos-ciudad-condado-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
-import imgRenovacion from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
-import imgCreacion from '../../assets/images/itin-ein/datamultiservices-itin-ein-solicitar-ein-las-vegas.webp';
+import imgRenovacion from '../../assets/images/negocio/datamultiservices-negocio-renovacion-licencia-las-vegas.webp';
+import imgCreacion from '../../assets/images/negocio/datamultiservices-negocio-creacion-licencia-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 
 const es: ServicePageContent = {
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Negocio',
     heading: 'Permisos y Licencias de Negocio',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Dos manos sostienen un documento mientras otra persona lo firma con una pluma sobre una mesa clara, con una caja de cartón al lado' },
+    image: { src: heroImg, alt: 'Hombre con un mapa en el celular y las llaves de un local vacío, frente a su puerta de vidrio' },
     paragraphs: [
       'Además de la licencia del estado, tu negocio puede necesitar una licencia o un permiso de la ciudad o del condado donde opera. Según la dirección de tu negocio, le toca a City of Las Vegas, a Clark County, a Henderson o a North Las Vegas. Aquí te ayudamos a preparar tu solicitud, en español, con tus datos.',
       'No somos abogados ni damos asesoría legal. Preparamos la solicitud con tu información: no prometemos que te la aprueben ni en cuánto tiempo, porque eso lo decide cada oficina. Te atendemos por orden de llegada, sin cita.',
@@ -116,8 +116,8 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Renovación de licencia de negocio', body: 'La licencia estatal tiene su propia fecha. Prepara tu renovación con tiempo.', href: '/negocio/renovacion-licencia', image: { src: imgRenovacion, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' } },
-      { title: 'Crear LLC o Sole Proprietor', body: 'Te ayudamos a preparar y presentar tu registro ante el estado.', href: '/negocio/creacion-licencia', image: { src: imgCreacion, alt: 'Persona firmando un contrato sobre una tablilla apoyada en un balde de pintura, con un celular y una carpeta en el piso' } },
+      { title: 'Renovación de licencia de negocio', body: 'La licencia estatal tiene su propia fecha. Prepara tu renovación con tiempo.', href: '/negocio/renovacion-licencia', image: { src: imgRenovacion, alt: 'Dueña de una florería mirando un recordatorio en el celular mientras levanta la hoja de un calendario con una fecha marcada' } },
+      { title: 'Crear LLC o Sole Proprietor', body: 'Te ayudamos a preparar y presentar tu registro ante el estado.', href: '/negocio/creacion-licencia', image: { src: imgCreacion, alt: 'Hombre llenando un formulario en línea en su laptop, en el garaje donde guarda los productos de su nuevo negocio de limpieza' } },
       { title: 'Asesoría de impuestos para negocios', body: 'Te explicamos qué impuestos y fechas le tocan a tu negocio.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgAsesoria, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' } },
     ],
   },
@@ -144,7 +144,7 @@ const en: ServicePageContent = {
     eyebrow: 'Business',
     heading: 'Business Permits and Licenses',
     headingAccent: 'in Las Vegas',
-    image: { src: heroImg, alt: 'Two hands hold a document while another person signs it with a pen on a light table, with a cardboard box beside it' },
+    image: { src: heroImg, alt: 'Man holding a map on his phone and the keys to an empty storefront, in front of its glass door' },
     paragraphs: [
       'On top of the state license, your business may need a license or permit from the city or county where it operates. Depending on your business address, that means the City of Las Vegas, Clark County, Henderson or North Las Vegas. We help you prepare your application, in English or Spanish, with your information.',
       'We are not attorneys and do not give legal advice. We prepare the application with your information: we do not promise it will be approved or how long it will take, because each office decides that. Walk-ins welcome, first come, first served.',
@@ -243,8 +243,8 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Business license renewal', body: 'The state license has its own date. Prepare your renewal in time.', href: '/en/business/business-license-renewal', image: { src: imgRenovacion, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' } },
-      { title: 'LLC and Sole Proprietor registration', body: 'We help you prepare and file your registration with the state.', href: '/en/business/llc-formation', image: { src: imgCreacion, alt: 'Person signing a contract on a clipboard resting on a paint bucket, with a phone and a folder on the floor' } },
+      { title: 'Business license renewal', body: 'The state license has its own date. Prepare your renewal in time.', href: '/en/business/business-license-renewal', image: { src: imgRenovacion, alt: 'Flower shop owner checking a reminder on her phone while lifting a calendar page with one date circled' } },
+      { title: 'LLC and Sole Proprietor registration', body: 'We help you prepare and file your registration with the state.', href: '/en/business/llc-formation', image: { src: imgCreacion, alt: 'Man filling out an online form on his laptop in the garage where he keeps the supplies for his new cleaning business' } },
       { title: 'Small business tax advice', body: 'We explain which taxes and dates apply to your business.', href: '/en/business/business-tax-advice', image: { src: imgAsesoria, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' } },
     ],
   },

@@ -5,7 +5,7 @@ import heroImg from '../../assets/images/megamenu/datamultiservices-negocio.webp
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
-import imgRenovacion from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
+import imgRenovacion from '../../assets/images/negocio/datamultiservices-negocio-renovacion-licencia-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 
 const es: ServicePageContent = {
@@ -110,7 +110,7 @@ const es: ServicePageContent = {
     headingAccent: 'más nos piden',
     cards: [
       { title: 'Asesoría de impuestos para negocios', body: 'Te explicamos qué impuestos y fechas le tocan a tu negocio.', href: '/negocio/asesoria-impuestos-negocio', image: { src: imgAsesoria, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' } },
-      { title: 'Renovación de licencia de negocio', body: 'Prepara con tiempo la renovación de tu licencia estatal.', href: '/negocio/renovacion-licencia', image: { src: imgRenovacion, alt: 'Mano con una pluma sobre una agenda con calendario, junto a una pila de sobres, una taza de café y un reloj de pared' } },
+      { title: 'Renovación de licencia de negocio', body: 'Prepara con tiempo la renovación de tu licencia estatal.', href: '/negocio/renovacion-licencia', image: { src: imgRenovacion, alt: 'Dueña de una florería mirando un recordatorio en el celular mientras levanta la hoja de un calendario con una fecha marcada' } },
       { title: 'Permisos del condado y la ciudad', body: 'Te ayudamos a preparar tu solicitud de licencia o permiso local.', href: '/negocio/permisos-ciudad-condado', image: { src: imgFachada, alt: "Fachada de la oficina de Data's Multiservices en Las Vegas, con el letrero Taxes & Notary en el vidrio" } },
     ],
   },
@@ -229,7 +229,7 @@ const en: ServicePageContent = {
     headingAccent: 'ask for most',
     cards: [
       { title: 'Small business tax advice', body: 'We explain which taxes and dates apply to your business.', href: '/en/business/business-tax-advice', image: { src: imgAsesoria, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' } },
-      { title: 'Business license renewal', body: 'Prepare your state license renewal in time.', href: '/en/business/business-license-renewal', image: { src: imgRenovacion, alt: 'Hand holding a pen over a planner with a calendar, next to a stack of envelopes, a coffee cup and a wall clock' } },
+      { title: 'Business license renewal', body: 'Prepare your state license renewal in time.', href: '/en/business/business-license-renewal', image: { src: imgRenovacion, alt: 'Flower shop owner checking a reminder on her phone while lifting a calendar page with one date circled' } },
       { title: 'County and city permits', body: 'We help you prepare your local license or permit application.', href: '/en/business/business-permits', image: { src: imgFachada, alt: "Storefront of the Data's Multiservices office in Las Vegas, with its sign on the glass" } },
     ],
   },
