@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { getAlternates, ROUTES } from './routes';
-import { SITE_URL } from './site';
+import { getAlternates, inSitemap, isNoindex, ROUTES, type RoutePair } from './routes';
+import { REAL_ESTATE_PENDING, SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
-    const alt = getAlternates('/bienes-raices/comprar-casa');
-    expect(alt.es).toBe(`${SITE_URL}/bienes-raices/comprar-casa`);
+    const alt = getAlternates('/corte/formularios');
+    expect(alt.es).toBe(`${SITE_URL}/corte/formularios`);
     expect(alt.en).toBeNull();
     expect(alt.xDefault).toBe(alt.es);
   });
@@ -48,7 +48,7 @@ describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
     expect(ROUTES.length).toBeGreaterThanOrEqual(18);
   });
-  it('enBuilt=true: páginas generales, menú Taxes (Taxes, IRS, ITIN-EIN), Notary Public y Negocio', () => {
+  it('enBuilt=true: páginas generales, menú Taxes (Taxes, IRS, ITIN-EIN), Notary Public, Negocio e Inmigración', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/contacto', '/nosotros', '/politica-de-privacidad', '/aviso-legal',
       '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
@@ -56,12 +56,70 @@ describe('ROUTES', () => {
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
       '/irs/transcripciones', '/irs/verificacion-identidad',
       '/itin-ein/', '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
-      '/negocio/asesoria-impuestos-negocio',
+      '/negocio/', '/negocio/asesoria-impuestos-negocio', '/negocio/creacion-licencia', '/negocio/renovacion-licencia', '/negocio/permisos-ciudad-condado',
       '/notary-public/', '/notary-public/power-of-attorney', '/notary-public/carta-poder', '/notary-public/permiso-salida-menores',
       '/notary-public/autorizacion-vehiculo-corralon', '/notary-public/titulos-casas-moviles', '/notary-public/affidavit',
       '/notary-public/contrato-renta', '/notary-public/contrato-pago', '/notary-public/testamentos', '/notary-public/quit-claim-deed',
       '/notary-public/correccion-nombre', '/notary-public/apostillas-actas', '/notary-public/apostilla-carta-poder',
       '/notary-public/apostilla-permiso-viaje-menores', '/notary-public/apostillas-documentos',
+      '/inmigracion/', '/inmigracion/peticiones-familiares', '/inmigracion/ciudadania-americana', '/inmigracion/renovacion-daca',
+      '/inmigracion/residencia-permanente', '/inmigracion/renovacion-residencia', '/inmigracion/permiso-trabajo',
+      '/inmigracion/renovacion-permiso-trabajo', '/inmigracion/asilo', '/inmigracion/pasaporte-americano',
+      '/inmigracion/pasaporte-otros-paises', '/inmigracion/tarjeta-social-security', '/inmigracion/affidavit-of-support',
+      '/inmigracion/cartas-buena-moral', '/inmigracion/traducciones-certificadas', '/inmigracion/formularios-inmigracion',
+      '/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno',
     ]);
+  });
+
+  it('noindex: creación de licencia (pregunta 34), asilo y Real Estate mientras falte el brokerage', () => {
+    const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : [])]);
+  });
+});
+
+describe('isNoindex (noindex desde ROUTES: una sola fuente para <meta robots> y sitemap)', () => {
+  const routes: RoutePair[] = [
+    { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true },
+    { es: '/inmigracion/', en: '/en/immigration/', enBuilt: true },
+  ];
+
+  it('marca la página ES y su gemela EN', () => {
+    expect(isNoindex('/inmigracion/asilo', routes)).toBe(true);
+    expect(isNoindex('/en/immigration/asylum', routes)).toBe(true);
+  });
+
+  it('tolera la barra final', () => {
+    expect(isNoindex('/inmigracion/asilo/', routes)).toBe(true);
+    expect(isNoindex('/en/immigration/asylum/', routes)).toBe(true);
+  });
+
+  it('las demás rutas (registradas o no) se indexan', () => {
+    expect(isNoindex('/inmigracion/', routes)).toBe(false);
+    expect(isNoindex('/en/immigration', routes)).toBe(false);
+    expect(isNoindex('/pagina-inexistente', routes)).toBe(false);
+  });
+});
+
+describe('inSitemap (filtro de @astrojs/sitemap)', () => {
+  const routes: RoutePair[] = [
+    { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true },
+    { es: '/inmigracion/', en: '/en/immigration/', enBuilt: true },
+    { es: '/bienes-raices/', en: '/en/real-estate/', enBuilt: false },
+  ];
+  const url = (p: string) => `${SITE_URL}${p}`;
+
+  it('incluye páginas ES y EN construidas', () => {
+    expect(inSitemap(url('/inmigracion/'), routes)).toBe(true);
+    expect(inSitemap(url('/en/immigration/'), routes)).toBe(true);
+    expect(inSitemap(url('/contacto/'), routes)).toBe(true);
+  });
+
+  it('excluye EN sin construir', () => {
+    expect(inSitemap(url('/en/real-estate/'), routes)).toBe(false);
+  });
+
+  it('excluye páginas noindex en ES y EN', () => {
+    expect(inSitemap(url('/inmigracion/asilo/'), routes)).toBe(false);
+    expect(inSitemap(url('/en/immigration/asylum/'), routes)).toBe(false);
   });
 });

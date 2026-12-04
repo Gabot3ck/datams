@@ -62,6 +62,54 @@ export const NO_CUBRE_NOTARY_EN: readonly string[] = [
   'We do not promise that an institution, consulate or country will accept your document.',
 ];
 
+/** Textos literales de "Lo que no hacemos / no cubre" de las 16 páginas de Inmigración (mapa §4). */
+export const NO_CUBRE_INMIGRACION: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No decidimos qué trámite o formulario te corresponde ni si calificas.',
+  'No hablamos con USCIS por ti ni te representamos ante USCIS, un consulado o una corte.',
+  'No prometemos resultados, tiempos ni que te aprueben el trámite.',
+];
+
+/** Versión EN de NO_CUBRE_INMIGRACION: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_INMIGRACION_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not decide which process or form is right for you, or whether you qualify.',
+  'We do not speak with USCIS for you or represent you before USCIS, a consulate or a court.',
+  'We do not promise results, timelines or that your application will be approved.',
+];
+
+/** Real Estate (DECISIONES §3.15): 4 filas fijas del bloque de exclusiones, iguales en las 3 páginas. */
+export const NO_CUBRE_REAL_ESTATE: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No revisamos contratos, títulos ni escrituras, ni damos asesoría fiscal: eso lo hace un abogado, una title o escrow company o un CPA.',
+  'No somos prestamistas ni aprobamos préstamos: lo decide tu prestamista.',
+  'No prometemos precios, tasas, plazos ni que te acepten una oferta.',
+];
+
+/** Negocio (DECISIONES §3.11, §3.13): 4 filas fijas del bloque de exclusiones, iguales en las 4 páginas. */
+export const NO_CUBRE_NEGOCIO: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No decidimos por ti qué estructura te conviene (LLC, Sole Proprietor u otra) ni si tu negocio la necesita.',
+  'No prometemos que el estado, la ciudad o el condado aprueben tu solicitud, ni en cuánto tiempo.',
+  'No actuamos como agente registrado ni representamos a tu negocio ante el estado, la ciudad o el condado.',
+];
+
+/** Versión EN de NO_CUBRE_NEGOCIO: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_NEGOCIO_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not decide for you which structure suits you (LLC, Sole Proprietor or another) or whether your business needs one.',
+  'We do not promise that the state, city or county will approve your application, or how long it will take.',
+  'We do not act as a registered agent or represent your business before the state, the city or the county.',
+];
+
+/** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not review contracts, titles or deeds, or give tax advice: an attorney, a title or escrow company or a CPA does that.',
+  'We are not lenders and do not approve loans: your lender decides.',
+  'We do not promise prices, rates, timelines or that an offer will be accepted.',
+];
+
 type Crumb = { name: string; item?: string };
 
 const breadcrumbItems = (html: string): Crumb[] => {
@@ -76,12 +124,34 @@ const breadcrumbItems = (html: string): Crumb[] => {
 const noTrailingSlash = (u: string): string => u.replace(/\/$/, '');
 
 /** Reglas de copy y legales (ES) que valen para el texto visible y para title, meta description y JSON-LD. */
-function expectLegalCopy(text: string): void {
+/**
+ * Quita URLs (href y las absolutas del JSON-LD): un slug como `traducciones-certificadas`
+ * o `/en/notary-public/` no es copy, y si no se quitara rompería las reglas de vocabulario.
+ */
+const withoutUrls = (text: string): string =>
+  text.replace(/\b(href|src|srcset)="[^"]*"/g, '').replace(/https?:\/\/[^\s"<]+/g, '');
+
+function expectLegalCopy(raw: string, allowCertified = false): void {
+  const text = withoutUrls(raw);
   expect(text).not.toMatch(/—/);
   expect(text).not.toMatch(/sin sorpresas/i);
   expect(text).not.toMatch(/agendar|cita previa/i);
-  // "Copia certificada" de un acta la emite el registro civil: es lo único permitido.
-  expect(text.replace(/copias? certificadas?/gi, '')).not.toMatch(/certificad/i);
+  // "Copia certificada" de un acta la emite el registro civil, y "traducción certificada" es la
+  // certificación que firma quien traduce (nombre del servicio): son lo único permitido. La página
+  // de traducciones (`allowCertified`) puede además usar la palabra suelta.
+  if (!allowCertified) {
+    expect(text.replace(/copias? certificadas?|traducci(ó|o)n(es)? certificadas?/gi, '')).not.toMatch(/certificad/i);
+  }
+  // Inmigración: solo llenamos formularios (8 CFR 292.1, NRS 240A).
+  expect(text).not.toMatch(/consultor|asesor(a|es)? (de|en) inmigraci/i);
+  // Prohibida la promesa ("te arreglamos los papeles", "te ayudamos a arreglar tus papeles"); se permite
+  // la negación ("No arreglamos…") y la pregunta de la FAQ del pilar ("¿Pueden arreglarme los papeles?").
+  expect(text).not.toMatch(/(?<!\bno )(?<!\bno te )(te |les )?arreglamos/i);
+  expect(text).not.toMatch(/(ayudamos|vamos) a arreglar/i);
+  expect(text).not.toMatch(/(?<!\bno )(te decimos si calificas|evaluamos tu caso|resolvemos tu caso)/i);
+  expect(text).not.toMatch(/agilizamos/i);
+  // Real Estate (DECISIONES §3.15): "Realtor" es marca de la NAR; nunca "Real State".
+  expect(text).not.toMatch(/realtor|real state/i);
   expect(text).not.toMatch(/notariz/i);
   expect(text).not.toMatch(/notari[oa]/i);
   expect(text).not.toMatch(/licenciad/i);
@@ -115,6 +185,8 @@ export function expectServicePageBasics(
     h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; lang?: 'es' | 'en';
     /** Solo EN: permite "notary"/"notarized" (páginas de Notary Public). */
     allowNotary?: boolean;
+    /** Permite "certificada"/"certified" (solo traducciones certificadas: la certificación es del traductor). */
+    allowCertified?: boolean;
   },
 ): void {
   if (opts.lang === 'en') return expectServicePageBasicsEn(html, opts);
@@ -134,9 +206,9 @@ export function expectServicePageBasics(
   const main = mainOf(html);
   expect(html.indexOf('<main')).toBeGreaterThan(-1);
   expect(main.length).toBeGreaterThan(0);
-  expectLegalCopy(main);
+  expectLegalCopy(main, opts.allowCertified);
   // Las mismas reglas valen para lo que ven Google y las redes: <title>, meta description y JSON-LD.
-  for (const t of seoTexts(html)) expectLegalCopy(t);
+  for (const t of seoTexts(html)) expectLegalCopy(t, opts.allowCertified);
   expect(main).toContain(opts.noCubreTitle ?? 'Lo que no cubre');
   expect(main).toContain('No somos abogados');
   if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
@@ -147,13 +219,25 @@ export function expectServicePageBasics(
  * `allowNotary`: en las páginas de Notary Public, "notary" y "notarize/notarized" son el término
  * correcto en inglés (NRS 240.085 prohíbe la traducción literal en otro idioma, no el inglés; duda E13).
  */
-function expectLegalCopyEn(text: string, allowNotary = false): void {
+function expectLegalCopyEn(raw: string, allowNotary = false, allowCertified = false): void {
+  const text = withoutUrls(raw);
   expect(text).not.toMatch(/—/);
   expect(text).not.toMatch(/no surprises/i);
   expect(text).not.toMatch(/(book|schedule|make) an? appointment/i);
   // "Birth/marriage certificate" (actas, también en el slug apostille-birth-certificate) y "certified copy"
   // (la emite el registro civil) son documentos, no credenciales.
-  expect(text.replace(/(birth|marriage)[- ]certificates?|certified cop(y|ies)/gi, '')).not.toMatch(/certifi/i);
+  if (!allowCertified) {
+    // "Certified translation" / "translator's certification": nombre del servicio de traducciones.
+    expect(
+      text.replace(/(birth|marriage)[- ]certificates?|certified cop(y|ies)|certified translations?|translator(&#39;|')s certification/gi, ''),
+    ).not.toMatch(/certifi/i);
+  }
+  // Inmigración: solo llenamos formularios (8 CFR 292.1, NRS 240A).
+  expect(text).not.toMatch(/immigration (consultant|specialist|advisor)/i);
+  expect(text).not.toMatch(/we handle your case|fix your (immigration )?(papers|status)/i);
+  expect(text).not.toMatch(/get (you )?(your |a )?green card|\bwe('ll| can| will)? (evaluate your case|tell you (if|whether) you qualify)/i);
+  expect(text).not.toMatch(/expedite/i);
+  expect(text).not.toMatch(/realtor|real state/i);
   if (!allowNotary) {
     expect(text).not.toMatch(/notariz/i);
     expect(text).not.toMatch(/\bnotary\b(?! public)/i);
@@ -166,7 +250,10 @@ function expectLegalCopyEn(text: string, allowNotary = false): void {
 /** Lo mismo que expectServicePageBasics, con las reglas de copy y legales en inglés. */
 function expectServicePageBasicsEn(
   html: string,
-  opts: { h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[]; allowNotary?: boolean },
+  opts: {
+    h1: string; pillarHref: string; noCubreTitle?: string; noCubreTexts?: readonly string[];
+    allowNotary?: boolean; allowCertified?: boolean;
+  },
 ): void {
   expect(html).toMatch(/<html[^>]*lang="en(-US)?"/);
   expect((html.match(/<h1/g) ?? []).length).toBe(1);
@@ -182,8 +269,8 @@ function expectServicePageBasicsEn(
   expect(crumbs.at(-1)?.name).toBe(opts.h1);
 
   const main = decodeEntities(mainOf(html));
-  expectLegalCopyEn(main, opts.allowNotary);
-  for (const t of seoTexts(html)) expectLegalCopyEn(t, opts.allowNotary);
+  expectLegalCopyEn(main, opts.allowNotary, opts.allowCertified);
+  for (const t of seoTexts(html)) expectLegalCopyEn(t, opts.allowNotary, opts.allowCertified);
   expect(main).toContain(opts.noCubreTitle ?? "What's not covered");
   expect(main).toContain('We are not attorneys');
   if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);

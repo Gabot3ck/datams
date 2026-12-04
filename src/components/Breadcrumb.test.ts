@@ -28,21 +28,30 @@ describe('Breadcrumb', () => {
     const en = await renderAt('/en/real-estate/buy-a-home', { lang: 'en', currentLabel: 'Buying a home' });
     expect(en).toContain('href="/en/real-estate/"');
   });
+  it.each([
+    ['/en/immigration/us-citizenship', '/en/immigration/', 'Immigration'],
+    ['/en/court/divorce', '/en/court/', 'Court Forms'],
+    ['/en/other/appointments', '/en/other/', 'Other Services'],
+  ])('EN: la clave de categoría es el segmento real de la URL (%s)', async (path, pillar, label) => {
+    const html = await renderAt(path, { lang: 'en', currentLabel: 'Page' });
+    expect(html).toContain(`href="${pillar}"`);
+    expect(html).toContain(label);
+  });
   it('JSON-LD BreadcrumbList con URLs absolutas', async () => {
     const html = await renderAt('/itin-ein/renovar-itin', { lang: 'es', currentLabel: 'Renovar ITIN' });
     expect(html).toContain('"@type":"BreadcrumbList"');
     expect(html).toContain(`${SITE_URL}/itin-ein/`);
   });
-  it('Negocio cuelga de Taxes mientras no exista su pilar (ES)', async () => {
+  it('Negocio tiene su propio pilar y no pasa por Taxes (ES)', async () => {
     const html = await renderAt('/negocio/asesoria-impuestos-negocio', { lang: 'es', currentLabel: 'Asesoría' });
-    expect(html).toContain('href="/taxes/"');
-    expect(html).not.toContain('/negocio/"');
-    expect(html).toContain(`${SITE_URL}/taxes/`);
+    expect(html).toContain('href="/negocio/"');
+    expect(html).not.toContain('href="/taxes/"');
+    expect(html).toContain(`${SITE_URL}/negocio/`);
   });
-  it('Business cuelga de Taxes mientras no exista su pilar (EN)', async () => {
+  it('Business tiene su propio pilar y no pasa por Taxes (EN)', async () => {
     const html = await renderAt('/en/business/business-tax-advice', { lang: 'en', currentLabel: 'Advice' });
-    expect(html).toContain('href="/en/taxes/"');
-    expect(html).not.toContain('/en/business/"');
-    expect(html).toContain(`${SITE_URL}/en/taxes/`);
+    expect(html).toContain('href="/en/business/"');
+    expect(html).not.toContain('href="/en/taxes/"');
+    expect(html).toContain(`${SITE_URL}/en/business/`);
   });
 });

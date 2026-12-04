@@ -64,7 +64,6 @@ Al crear una página EN: crear el archivo + poner `enBuilt: true` en su entrada.
 | `/bienes-raices/*` | `/en/real-estate/*` |
 | `/itin-ein/*` | `/en/itin-ein/*` |
 | `/irs/*` | `/en/irs/*` |
-| `/negocio/*` | `/en/business/*` |
 | `/dmv/*` | `/en/dmv/*` |
 | `/corte/*` | `/en/court/*` |
 | `/otros/*` | `/en/other/*` |
@@ -112,7 +111,7 @@ src/
 ├── pages/
 │   ├── index.astro           # Home ES
 │   └── en/index.astro        # Home EN
-├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/, itin-ein/ y notary-public/<slug-es>.ts
+├── data/                     # contenido ES+EN de páginas de servicio: service-page.ts (tipos) + taxes/, irs/, itin-ein/, notary-public/ y negocio/<slug-es>.ts
 ├── test/service-page.ts      # helper de pruebas de páginas de servicio: renderPage, expectServicePageBasics (lang es|en), expectProcessSteps, NO_CUBRE_BASE(_EN)
 ├── styles/global.css         # @theme tokens, fuentes, .container-custom, .title, .subtitle
 public/
@@ -133,8 +132,9 @@ vitest.config.ts              # tests con Vitest + Container API de Astro
 - Props: `lang`, `autoplay`, `interval`, `classSection`, `id`
 - Dos `<script>` blocks: `is:inline src="/scripts/hero-slider.js"` (lógica del slider) + GSAP (animaciones panel)
 - **IMPORTANTE**: `hero-slider.js` cargado con `<script is:inline src="/scripts/hero-slider.js">` — sin esto los botones no funcionan
-- `public/scripts/hero-slider.js` maneja: prev/next/dots/autoplay/keyboard/swipe/WeakMap state
-- GSAP anima title → subtitle → cta en secuencia via `MutationObserver` en `opacity-100`
+- `public/scripts/hero-slider.js` maneja: prev/next/dots/autoplay/keyboard/WeakMap state + sincronía con el scroll en <990px
+- **<990px (mobile y tablet): se desliza con el dedo** como el carrusel de reseñas. `[data-hero-track]` es una fila `scroll-snap` (sin loop: el último slide es el final; el autoplay vuelve al 1). Cada `[data-hero-slide]` lleva su imagen **y su panel de texto** (`max-lg:opacity-100!` pisa el fundido). Sin flechas (`max-lg:hidden`), solo puntos de 44px. El autoplay se pausa al tocar y sigue 8 s después. **≥990px:** fundido + flechas como antes. Test: `Hero.test.ts`
+- GSAP anima title → subtitle → cta en secuencia via `MutationObserver` en `opacity-100` (solo ≥990px; en <990px el texto se desliza con su slide)
 - Imágenes: los 4 slides tienen m/t/d propias (`datamultiservices-taxes-nevada-1{m,t,d}.webp`, `datamultiservices-ayuda-irs-nevada-2{m,t,d}.webp`, `datamultiservices-notary-public-las-vegas-3{m,t,d}.webp`, `datamultiservices-ayuda-itin-ein-las-vegas-4{m,t,d}.webp`). Specs de tamaño y encuadre en `README.md` → "Hero slider — imágenes"; prompts y proceso en `docs/hero-images/PROMPTS.md`. El dueño del slide 4 es generado con IA: no usarlo en Nosotros ni junto a reseñas
 - Encuadre por imagen: `mobilePosition` / `tabletPosition` / `desktopPosition` en `slideImages` (clase `object-[x%_y%]`, default `object-center`). El foco va en esa misma coordenada → queda fijo en pantalla aunque cambie el recorte
 - Altura: `min-h` 500/400/500 → `xl:70vh` → desde 1440px `aspect-[2.75/1]` (no volver a vh en pantallas grandes: quedaba muy alto)
@@ -231,7 +231,7 @@ interface NavItem {
 - Perfil en orden real del Strip: Luxor (haz amarillo claro) · Excalibur · NY-NY (Estatua + Empire + Chrysler) · Paris (Eiffel + globo) · High Roller · Wynn/Encore · Stratosphere · letrero "Welcome to Fabulous Las Vegas" (letras negras, sin estrella). Eiffel y Estatua = SVG de descarga libre en `src/assets/svg/` (importados `?raw`); el resto es dibujo propio
 - Animación GSAP + ScrollTrigger en el `<script>` de `Footer.astro`: parallax de 3 capas (`data-layer`), ventanas, haz, ampolletas del letrero, noria girando y entrada de columnas (`data-fx-col`). Respeta `prefers-reduced-motion`
 - 4 columnas: Nosotros (+ links "Política de Privacidad" y "Aviso Legal": blancos, subrayados, `brand-light` al pasar el mouse) · Contacto (dirección + teléfono, **sin WhatsApp**) · **Servicios** (9 links de categoría) · Horario (`buildHoursTable()` de `site.ts`, sale de `BUSINESS.seasons`) + "Cómo llegar"
-- Abajo, centrado: divisor con Instagram/Facebook · logo · aviso "No somos abogados" (NRS 240A.150) · copyright · autor. Instagram y Facebook con URLs reales; autor = `#` (pendiente)
+- Abajo, centrado: divisor con Instagram/Facebook · logo · aviso "No somos abogados" (NRS 240A.150) · copyright · autor. Instagram, Facebook y autor (LinkedIn, subrayado) con URLs reales
 - Los 9 links de categoría son el interlinking SEO principal — siempre visibles sin JS
 - Lang inferida desde `Astro.url.pathname`. Registrado en `BaseLayout.astro`
 
@@ -316,7 +316,7 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Revisar dudas de copy de las hijas de Taxes: `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md`
 - [ ] Revisar dudas de copy de IRS/ITIN: `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md`
 - [x] Notary Public ES: pilar `/notary-public/` y 15 hijas (2026-12-03, sin publicar; `noindex` propuesto en 4 páginas hasta resolver dudas, E11)
-- [x] Asesoría de impuestos para negocios ES/EN (2026-12-03): `/negocio/asesoria-impuestos-negocio` ↔ `/en/business/business-tax-advice`, texto en `src/data/negocio/`. Miga de pan bajo Taxes con `pillarPending` en `Breadcrumb.astro` hasta que exista el pilar `/negocio/` (al crearlo, quitar `pillarPending` y revisar `parent`). Dudas 1–15 en `docs/superpowers/copy/2026-12-03-asesoria-impuestos-negocio.md` (DECISIONES §7 n.º 56–57). Pendiente aprobar la descripción del menú "maximizar deducciones"
+- [x] Asesoría de impuestos para negocios ES/EN (2026-12-03): `/negocio/asesoria-impuestos-negocio` ↔ `/en/business/business-tax-advice`, texto en `src/data/negocio/`. Miga de pan propia: Inicio > Negocio (ya existe el pilar `/negocio/`; sin `pillarPending`). Dudas 1–15 en `docs/superpowers/copy/2026-12-03-asesoria-impuestos-negocio.md` (DECISIONES §7 n.º 56–57). Pendiente aprobar la descripción del menú "maximizar deducciones"
 - [ ] Revisar dudas de Notary Public: `docs/superpowers/plans/2026-12-03-notary-dudas.md` (preguntas al cliente 47 a 55 en DECISIONES §7; E10: textos del menú que contradicen las reglas)
 - [ ] Tests unitarios de helpers con Vitest (`site.ts` / `routes.ts`) para coverage — hoy solo smoke tests
 - [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
@@ -331,6 +331,9 @@ Todo centralizado en `src/config/site.ts`:
 - [x] `/en/contact`, `/en/privacy-policy` y `/en/legal-notice` (2026-12-03; textos de `src/config/legal.ts`; el Footer y el formulario EN ya enlazan a las versiones EN)
 - [x] Notary Public EN: las 16 páginas (2026-12-03) en `src/data/notary-public/`
 - [ ] Al responder las dudas de Notary Public (C1–C13, E10, E11, N1–N2), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-03-notary-dudas.md` → "Versión en inglés de Notary Public"
+- [x] Inmigración ES + EN (2026-12-03): pilar y 15 hijas en `src/data/inmigracion/` (`/inmigracion/*` ↔ `/en/immigration/*`). Regla: preparadores de formularios, no asesores; bloque fijo `NO_CUBRE_INMIGRACION(_EN)`. `asilo` lleva `noindex: true` en `routes.ts`, que es la única fuente de la `<meta robots>` y de la exclusión del sitemap. El aviso de Social Security va en `hero.notice` (recuadro). **Bloquea publicar:** el menú (sección aprobada) dice "Renovamos tu permiso DACA a tiempo" y "Traducciones oficiales" (duda E1), y el registro NRS 240A sigue sin respuesta. Preguntas 58–70; dudas en `docs/superpowers/plans/2026-12-03-inmigracion-dudas.md`
+- [x] Real Estate ES + EN (2026-12-03): pilar + `comprar-casa` + `comprar-terreno` en `src/data/bienes-raices/` (`/bienes-raices/*` ↔ `/en/real-estate/*`). Brokerage y licencia salen de `REAL_ESTATE` en `site.ts` (hoy placeholder, en el recuadro `hero.notice`); mientras `REAL_ESTATE_PENDING`, las 3 rutas llevan `noindex` automático en `routes.ts` y quedan fuera del sitemap. JSON-LD `Service` sin `provider` (`service.provider: false`; el proveedor es el brokerage). Copy: "la agente" (no "asesora" ni "nosotros" para actos con licencia), sin venta ni "Realtor", Equal Housing Opportunity. **Bloquea publicar:** nombre del brokerage (pregunta 25); el menú de producción ya enlaza aquí. Preguntas 71–73; dudas R1–R13 en `docs/superpowers/copy/2026-12-03-real-estate.md`
+- [x] Negocio ES + EN (2026-12-03): pilar y 3 hijas en `src/data/negocio/` (`/negocio/*` ↔ `/en/business/*`: `creacion-licencia` ↔ `llc-formation`, `renovacion-licencia` ↔ `business-license-renewal`, `permisos-ciudad-condado` ↔ `business-permits`, más la asesoría de impuestos ya hecha). `creacion-licencia` lleva `noindex: true` en `routes.ts` (fuera del sitemap) hasta la pregunta 34; si dicen que no, se elimina y se restauran las frases "No creamos ni registramos tu LLC" de `taxes/declaracion-negocio.ts` y `itin-ein/solicitar-ein.ts` (hoy enlazan a la página). El breadcrumb de la asesoría ya cuelga de Negocio, no de Taxes. Bloque fijo `NO_CUBRE_NEGOCIO(_EN)`; sin precios ni montos de multa. **Bloquea publicar:** el menú (sección aprobada) dice "Constituimos tu negocio legalmente", que choca con las páginas (duda G6, pregunta 77), y el registro NRS 240A sigue sin respuesta; además, 4 páginas indexables (pilar, permisos, `taxes/declaracion-negocio` y `itin-ein/solicitar-ein`, estas dos ya en producción) anuncian la ayuda con el registro aunque la pregunta 34 siga abierta: confirmar con el usuario antes del merge a main. Preguntas 74–86 (más 34 y 35); dudas G1–G17 en `docs/superpowers/plans/2026-12-03-negocio-dudas.md`
 - [x] Imagen OG real (`public/assets/og-image.webp`, 1200×675: logo con nombre sobre blanco)
 - [x] Imágenes hero responsive reales del slide 1 (mobile/tablet/desktop)
 - [x] Imágenes hero responsive reales del slide 2 (mobile con la escena bajo el 38% de la altura para no chocar con el texto)
@@ -346,7 +349,7 @@ Todo centralizado en `src/config/site.ts`:
 - [x] `Navbar.test.ts` tolera CRLF (regex `\r?\n`); suite completa en verde
 - [ ] Limitar el ancho de párrafos: `max-w-*` está redefinido en `@theme` (xs=425px, md=768px…), así que esas clases casi no limitan
 - [ ] Nosotros: nombres y cargos reales en `config/team.ts`, retrato de la 6ª persona y foto grupal original (pregunta 28); con nombres reales, sumar JSON-LD `Person`
-- [ ] Footer: link del autor sigue en `#` (Instagram y Facebook ya tienen URL real)
+- [x] Footer: link del autor a LinkedIn (2026-12-03)
 - [x] Title y meta del Home con "Taxes en Las Vegas" (628da2a)
 
 ## Comandos

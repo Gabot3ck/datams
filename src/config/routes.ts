@@ -1,9 +1,17 @@
-import { canonicalURL, stripTrailingSlash } from './site';
+import { canonicalURL, REAL_ESTATE_PENDING, stripTrailingSlash } from './site';
+
+/** Real Estate: noindex mientras falte el brokerage (NAC 645.610); se quita solo al cargar el dato en site.ts. */
+const RE_NOINDEX = REAL_ESTATE_PENDING ? ({ noindex: true } as const) : {};
 
 export interface RoutePair {
   es: string;
   en: string;
   enBuilt: boolean;
+  /**
+   * La página (ES y su gemela EN) lleva `<meta name="robots" content="noindex,follow">`
+   * y queda fuera del sitemap. Única fuente: lo leen BaseLayout e `inSitemap`.
+   */
+  noindex?: true;
 }
 
 export const ROUTES: RoutePair[] = [
@@ -35,7 +43,11 @@ export const ROUTES: RoutePair[] = [
   { es: '/itin-ein/renovar-itin',      en: '/en/itin-ein/itin-renewal',      enBuilt: true  },
   { es: '/itin-ein/solicitar-ein',     en: '/en/itin-ein/ein-application',   enBuilt: true  },
   // ── Negocio ────────────────────────────────────────────────────────
+  { es: '/negocio/', en: '/en/business/', enBuilt: true  },
   { es: '/negocio/asesoria-impuestos-negocio', en: '/en/business/business-tax-advice', enBuilt: true  },
+  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true, noindex: true }, // texto completo, noindex hasta que el cliente confirme si hace el trámite (pregunta 34)
+  { es: '/negocio/renovacion-licencia', en: '/en/business/business-license-renewal', enBuilt: true },
+  { es: '/negocio/permisos-ciudad-condado', en: '/en/business/business-permits', enBuilt: true },
   // ── Notary Public ──────────────────────────────────────────────────
   { es: '/notary-public/', en: '/en/notary-public/', enBuilt: true  },
   { es: '/notary-public/power-of-attorney', en: '/en/notary-public/power-of-attorney', enBuilt: true  },
@@ -53,11 +65,41 @@ export const ROUTES: RoutePair[] = [
   { es: '/notary-public/apostilla-carta-poder', en: '/en/notary-public/apostille-letter-of-attorney', enBuilt: true  },
   { es: '/notary-public/apostilla-permiso-viaje-menores', en: '/en/notary-public/apostille-minor-travel-permit', enBuilt: true  },
   { es: '/notary-public/apostillas-documentos', en: '/en/notary-public/apostille-documents', enBuilt: true  },
+  // ── Inmigración ────────────────────────────────────────────────────
+  { es: '/inmigracion/', en: '/en/immigration/', enBuilt: true },
+  { es: '/inmigracion/peticiones-familiares', en: '/en/immigration/family-petitions', enBuilt: true },
+  { es: '/inmigracion/ciudadania-americana', en: '/en/immigration/us-citizenship', enBuilt: true },
+  { es: '/inmigracion/renovacion-daca', en: '/en/immigration/daca-renewal', enBuilt: true },
+  { es: '/inmigracion/residencia-permanente', en: '/en/immigration/permanent-residency', enBuilt: true },
+  { es: '/inmigracion/renovacion-residencia', en: '/en/immigration/residency-renewal', enBuilt: true },
+  { es: '/inmigracion/permiso-trabajo', en: '/en/immigration/work-permit', enBuilt: true },
+  { es: '/inmigracion/renovacion-permiso-trabajo', en: '/en/immigration/work-permit-renewal', enBuilt: true },
+  { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true }, // texto mínimo hasta que el cliente confirme (duda C3)
+  { es: '/inmigracion/pasaporte-americano', en: '/en/immigration/us-passport', enBuilt: true },
+  { es: '/inmigracion/pasaporte-otros-paises', en: '/en/immigration/foreign-passport', enBuilt: true },
+  { es: '/inmigracion/tarjeta-social-security', en: '/en/immigration/social-security-card', enBuilt: true },
+  { es: '/inmigracion/affidavit-of-support', en: '/en/immigration/affidavit-of-support', enBuilt: true },
+  { es: '/inmigracion/cartas-buena-moral', en: '/en/immigration/good-moral-letter', enBuilt: true },
+  { es: '/inmigracion/traducciones-certificadas', en: '/en/immigration/certified-translations', enBuilt: true },
+  { es: '/inmigracion/formularios-inmigracion', en: '/en/immigration/immigration-forms', enBuilt: true },
   // ── Real Estate ────────────────────────────────────────────────────
-  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: false },
-  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: false },
-  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: false },
+  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: true, ...RE_NOINDEX },
+  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: true, ...RE_NOINDEX },
+  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: true, ...RE_NOINDEX },
 ];
+
+/** Entrada de ROUTES para un pathname ES o EN (con o sin barra final). */
+function findRoute(pathname: string, routes: RoutePair[] = ROUTES): RoutePair | undefined {
+  const isEn = pathname === '/en' || pathname.startsWith('/en/');
+  const esPathname = isEn ? (pathname === '/en' ? '/' : pathname.slice(3)) : pathname;
+  const key = stripTrailingSlash(esPathname);
+  // EN con slug traducido (/en/about ↔ /nosotros): buscar por la ruta EN registrada.
+  const enKey = stripTrailingSlash(pathname);
+  return (
+    (isEn && routes.find((r) => stripTrailingSlash(r.en) === enKey)) ||
+    routes.find((r) => stripTrailingSlash(r.es) === key)
+  );
+}
 
 /**
  * Resuelve las URLs alternas (hreflang) para un pathname dado.
@@ -77,15 +119,27 @@ export function getAlternates(pathname: string): {
 } {
   const isEn = pathname === '/en' || pathname.startsWith('/en/');
   const esPathname = isEn ? (pathname === '/en' ? '/' : pathname.slice(3)) : pathname;
-  const key = stripTrailingSlash(esPathname);
-
-  // EN con slug traducido (/en/about ↔ /nosotros): buscar por la ruta EN registrada.
-  const enKey = stripTrailingSlash(pathname);
-  const entry =
-    (isEn && ROUTES.find((r) => stripTrailingSlash(r.en) === enKey)) ||
-    ROUTES.find((r) => stripTrailingSlash(r.es) === key);
-  const es = canonicalURL(entry ? entry.es : key);
+  const entry = findRoute(pathname);
+  const es = canonicalURL(entry ? entry.es : stripTrailingSlash(esPathname));
   const en = entry && entry.enBuilt ? canonicalURL(entry.en) : null;
 
   return { es, en, xDefault: es };
+}
+
+/** true si la ruta (ES o EN) está marcada `noindex` en ROUTES. */
+export function isNoindex(pathname: string, routes: RoutePair[] = ROUTES): boolean {
+  return findRoute(pathname, routes)?.noindex === true;
+}
+
+/**
+ * Filtro de @astrojs/sitemap. Mantiene una página si:
+ * - no está marcada `noindex`, y
+ * - no está bajo /en/, o ROUTES tiene una entrada enBuilt cuya ruta EN coincide.
+ */
+export function inSitemap(page: string, routes: RoutePair[] = ROUTES): boolean {
+  const path = new URL(page).pathname;
+  if (isNoindex(path, routes)) return false;
+  const norm = stripTrailingSlash(path);
+  if (norm !== '/en' && !path.includes('/en/')) return true;
+  return routes.some((r) => r.enBuilt && stripTrailingSlash(r.en) === norm);
 }

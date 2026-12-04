@@ -1,5 +1,6 @@
 ---
 import { Picture } from 'astro:assets';
+import { BUSINESS } from '@config/site';
 // Cuadros del upscale del video de la oficina (fuera del tramo que se ve en el
 // video de la web). Patente del auto pixelada en la fachada. Proceso en
 // reference-data/videos/.
@@ -23,7 +24,7 @@ const t = {
     description:
       "Ven a nuestra oficina en Las Vegas y resuelve en una sola visita lo que normalmente te tomaría ir a tres lugares distintos.",
     cta: "Cómo llegar",
-    ctaHref: "https://www.google.com/maps/dir/?api=1&destination=235%20N%20Eastern%20Ave%20Suite%20130%2C%20Las%20Vegas%2C%20NV%2089101",
+    ctaHref: BUSINESS.directionsUrl,
     images: [
       { src: imgFachada, alt: "Fachada de Data's Multiservices en 235 N Eastern Ave, Las Vegas", position: "object-[50%_30%]" },
       { src: imgAsesora, alt: "Asesora de Data's Multiservices en su escritorio", position: "object-[60%_35%]" },
@@ -39,7 +40,7 @@ const t = {
     description:
       "Visit our Las Vegas office and handle in one trip what would normally mean three different stops.",
     cta: "Get Directions",
-    ctaHref: "https://www.google.com/maps/dir/?api=1&destination=235%20N%20Eastern%20Ave%20Suite%20130%2C%20Las%20Vegas%2C%20NV%2089101",
+    ctaHref: BUSINESS.directionsUrl,
     images: [
       { src: imgFachada, alt: "Data's Multiservices storefront at 235 N Eastern Ave, Las Vegas", position: "object-[50%_30%]" },
       { src: imgAsesora, alt: "Data's Multiservices advisor at her desk", position: "object-[60%_35%]" },

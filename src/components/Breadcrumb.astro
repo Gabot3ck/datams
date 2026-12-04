@@ -24,8 +24,7 @@ const categoryMap: Record<'es' | 'en', Record<string, CategoryEntry>> = {
     'notary-public': { label: 'Notary Public',       url: '/notary-public/' },
     inmigracion: { label: 'Inmigración',             url: '/inmigracion/' },
     'bienes-raices': { label: 'Real Estate',         url: '/bienes-raices/' },
-    // TODO: Al construir el pilar /negocio/: quitar pillarPending y revisar `parent` (en el menú Negocio cuelga de Más Servicios, no de Taxes). Decidir la miga de las demás páginas /negocio/* antes de crearlas.
-    negocio:     { label: 'Negocio',                 url: '/negocio/', parent: 'taxes', pillarPending: true },
+    negocio:     { label: 'Negocio',                 url: '/negocio/' },
     dmv:         { label: 'Servicios DMV',           url: '/dmv/' },
     corte:       { label: 'Formularios Corte',       url: '/corte/' },
     otros:       { label: 'Otros Servicios',         url: '/otros/' },
@@ -35,13 +34,12 @@ const categoryMap: Record<'es' | 'en', Record<string, CategoryEntry>> = {
     irs:         { label: 'IRS Help', url: '/en/irs/', parent: 'taxes' },
     'itin-ein':  { label: 'ITIN / EIN',           url: '/en/itin-ein/' },
     'notary-public': { label: 'Notary Public',    url: '/en/notary-public/' },
-    inmigracion: { label: 'Immigration',          url: '/en/immigration/' },
+    immigration: { label: 'Immigration',          url: '/en/immigration/' },
     'real-estate': { label: 'Real Estate',        url: '/en/real-estate/' },
-    // TODO: Al construir el pilar /en/business/: quitar pillarPending y revisar `parent` (en el menú Negocio cuelga de Más Servicios, no de Taxes). Decidir la miga de las demás páginas /en/business/* antes de crearlas.
-    business:    { label: 'Business',             url: '/en/business/', parent: 'taxes', pillarPending: true },
+    business:    { label: 'Business',             url: '/en/business/' },
     dmv:         { label: 'DMV Services',         url: '/en/dmv/' },
-    corte:       { label: 'Court Forms',          url: '/en/court/' },
-    otros:       { label: 'Other Services',       url: '/en/other/' },
+    court:       { label: 'Court Forms',          url: '/en/court/' },
+    other:       { label: 'Other Services',       url: '/en/other/' },
   },
 };
 

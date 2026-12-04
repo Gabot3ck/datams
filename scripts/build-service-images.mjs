@@ -19,6 +19,14 @@ export const GROUPS = {
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
     'apostillas-actas', 'apostilla-carta-poder', 'apostilla-permiso-viaje-menores',
   ],
+  // `tramites-en-espanol` = pilar /inmigracion/. peticiones-familiares y
+  // traducciones-certificadas se quedan con la imagen del megamenú.
+  inmigracion: [
+    'tramites-en-espanol', 'ciudadania-americana', 'renovacion-daca', 'residencia-permanente',
+    'renovacion-residencia', 'permiso-trabajo', 'renovacion-permiso-trabajo', 'asilo',
+    'pasaporte-americano', 'pasaporte-otros-paises', 'tarjeta-social-security',
+    'affidavit-of-support', 'cartas-buena-moral', 'formularios-inmigracion',
+  ],
 };
 
 // Recorte previo (fracciones de la imagen fuente) si el sujeto sale chico o si
@@ -36,6 +44,17 @@ const CROPS = {
   'notary-public/contrato-pago': { left: 0.2, top: 0.23, width: 0.54 }, // 22–78%
   'notary-public/apostilla-carta-poder': { left: 0.14, top: 0.16, width: 0.62 }, // 15–79%
   'notary-public/apostilla-permiso-viaje-menores': { left: 0.22, top: 0.24, width: 0.52 }, // 23–77%
+  // Inmigración: franjas de relleno (foto real entre los % indicados del alto)
+  'inmigracion/ciudadania-americana': { left: 0.32, top: 0.237, width: 0.53 }, // 23–77%
+  'inmigracion/renovacion-daca': { left: 0.14, top: 0.237, width: 0.52 }, // 24–76%
+  'inmigracion/renovacion-permiso-trabajo': { left: 0.2, top: 0.2, width: 0.555 }, // 20–76%; quita el mentón del borde
+  'inmigracion/asilo': { left: 0.38, top: 0.25, width: 0.48 }, // 25–74%
+  'inmigracion/tarjeta-social-security': { left: 0.25, top: 0.208, width: 0.57 }, // 21–78%
+  'inmigracion/formularios-inmigracion': { left: 0.3, top: 0.236, width: 0.535 }, // 23–78%
+  // Inmigración: caras parciales en el borde (el usuario pidió recortarlas, 2026-12-03)
+  'inmigracion/tramites-en-espanol': { left: 0.13, bottom: 0, width: 0.87 }, // perfil a la izquierda
+  'inmigracion/renovacion-residencia': { left: 0, bottom: 0, width: 0.9 }, // nariz y boca arriba a la derecha
+  'inmigracion/pasaporte-otros-paises': { left: 0, bottom: 0, width: 0.88 }, // mejilla a la derecha
 };
 
 // Zonas a desenfocar (fracciones de la imagen fuente) cuando la imagen muestra

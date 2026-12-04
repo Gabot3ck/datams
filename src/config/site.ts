@@ -4,11 +4,28 @@ export const SITE_NAME = "Data's & Multiservices";
 export const OG_IMAGE = `${SITE_URL}/assets/og-image.webp`; // ← PROD: crear imagen 1200×675
 export const GSC_VERIFICATION = ''; // ← PROD: código de Google Search Console
 
+/**
+ * Brokerage con el que trabaja la agente de Real Estate. NAC 645.610/645.613 exige su nombre
+ * con prominencia en todo anuncio (el sitio cuenta): sale en el aviso destacado de las 3 páginas
+ * /bienes-raices/*. ← PROD: NO publicar Real Estate hasta reemplazar ambos valores (pregunta 25).
+ */
+export const REAL_ESTATE = {
+  brokerage: '[PLACEHOLDER: nombre del brokerage]',
+  license: '[PLACEHOLDER: número de licencia]',
+} as const;
+
+/** true mientras falte el dato del brokerage: las páginas de Real Estate van noindex y fuera del sitemap. */
+export const REAL_ESTATE_PENDING = Object.values(REAL_ESTATE).some((v) => v.includes('PLACEHOLDER'));
+
 export const BUSINESS = {
   phone: '+17026400088',
   phoneDisplay: '(702) 640-0088',
   whatsapp: 'https://wa.me/17026400088',
-  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=235%20N%20Eastern%20Ave%20Suite%20130%2C%20Las%20Vegas%2C%20NV%2089101',
+  // Enlaces a la ficha de Google Maps (Place ID de maps.app.goo.gl/HxGVVHyvFmPQHJYS9).
+  // Sin el Place ID, Maps leía "Suite 130" y mostraba "130" como destino.
+  // El texto va sin "Suite": la ficha ya trae el #130.
+  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Datas%20Multiservices%2C%20235%20N%20Eastern%20Ave%2C%20Las%20Vegas%2C%20NV%2089101&destination_place_id=ChIJkwpvw-XDyIAR9eyFYmIs2qc',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Datas%20Multiservices%2C%20235%20N%20Eastern%20Ave%2C%20Las%20Vegas%2C%20NV%2089101&query_place_id=ChIJkwpvw-XDyIAR9eyFYmIs2qc',
   address: {
     street: '235 N Eastern Ave. Suite 130',
     city: 'Las Vegas',
@@ -61,7 +78,9 @@ export const TRUST_BAR_DEFAULT_ES = [
 
 const PILLAR_PATHS = new Set([
   '/taxes', '/irs', '/itin-ein', '/notary-public', '/inmigracion',
-  '/negocio', '/dmv', '/corte', '/otros',
+  '/negocio', '/dmv', '/corte', '/otros', '/bienes-raices',
+  // Pilares EN con slug traducido (se comparan sin el prefijo /en).
+  '/immigration', '/business', '/court', '/other', '/real-estate',
 ]);
 
 /** Quita barras finales, conservando '/' para la home.
@@ -189,8 +208,16 @@ export function buildLocalBusinessJsonLd(lang: 'es' | 'en') {
   };
 }
 
+/** Área de un Service en JSON-LD. Por defecto, la ciudad de Las Vegas. */
+export type AreaServed = { '@type': 'City' | 'State'; name: string };
+
+/**
+ * JSON-LD Service. `provider: false` lo omite: en Real Estate quien da el servicio es el
+ * brokerage de la agente, no Data's & Multiservices (NAC 645.610/645.613).
+ */
 export function buildServiceJsonLd(opts: {
   name: string; description: string; serviceType: string; url: string; lang: 'es' | 'en';
+  provider?: boolean; areaServed?: AreaServed;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -200,13 +227,17 @@ export function buildServiceJsonLd(opts: {
     serviceType: opts.serviceType,
     url: opts.url,
     inLanguage: opts.lang,
-    areaServed: { '@type': 'City', name: 'Las Vegas' },
-    provider: {
-      '@type': 'LocalBusiness',
-      name: SITE_NAME,
-      telephone: BUSINESS.phone,
-      address: addressNode(),
-      openingHoursSpecification: buildOpeningHoursSpecification(),
-    },
+    areaServed: opts.areaServed ?? { '@type': 'City', name: 'Las Vegas' },
+    ...(opts.provider === false
+      ? {}
+      : {
+          provider: {
+            '@type': 'LocalBusiness',
+            name: SITE_NAME,
+            telephone: BUSINESS.phone,
+            address: addressNode(),
+            openingHoursSpecification: buildOpeningHoursSpecification(),
+          },
+        }),
   };
 }

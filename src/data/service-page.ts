@@ -1,6 +1,7 @@
 import type { ImageMetadata } from 'astro';
 import type { IncludesGroup } from '@components/service/IncludesNav.astro';
 import type { IconName } from '@components/service/icons';
+import type { AreaServed } from '@config/site';
 
 /**
  * Contenido de una página de servicio (pilar o hija) en un idioma.
@@ -27,8 +28,15 @@ export interface ServicePageContent {
   description: string;
   /** H1 exacto (heading + headingAccent del hero). */
   breadcrumbLabel: string;
-  service: { name: string; serviceType: string };
-  hero: SectionHeading & { image: Img; imagePosition?: string; paragraphs: string[] };
+  /** `provider: false` omite el LocalBusiness del JSON-LD Service (Real Estate: el proveedor es el brokerage). */
+  service: { name: string; serviceType: string; provider?: false; areaServed?: AreaServed };
+  hero: SectionHeading & {
+    image: Img;
+    imagePosition?: string;
+    /** Aviso legal que debe verse destacado (recuadro) antes de los párrafos. Ej.: gratuidad del Social Security (DECISIONES §1.9). */
+    notice?: string;
+    paragraphs: string[];
+  };
   features: SectionHeading & {
     intro: string;
     image: Img;

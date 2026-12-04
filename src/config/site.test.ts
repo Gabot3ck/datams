@@ -11,6 +11,16 @@ describe('canonicalURL', () => {
   it('conserva la barra final de un pilar', () => {
     expect(canonicalURL('/taxes/')).toBe(`${SITE_URL}/taxes/`);
   });
+  it.each([
+    ['/en/immigration', '/en/immigration/'],
+    ['/en/business', '/en/business/'],
+    ['/en/court', '/en/court/'],
+    ['/en/other', '/en/other/'],
+    ['/bienes-raices', '/bienes-raices/'],
+    ['/en/real-estate', '/en/real-estate/'],
+  ])('reconoce el pilar EN de slug traducido y Real Estate: %s', (path, expected) => {
+    expect(canonicalURL(path)).toBe(`${SITE_URL}${expected}`);
+  });
   it('quita la barra final de una página hija', () => {
     expect(canonicalURL('/taxes/enmiendas/')).toBe(`${SITE_URL}/taxes/enmiendas`);
   });
@@ -68,6 +78,15 @@ describe('buildServiceJsonLd', () => {
     const area = jsonld.areaServed as Record<string, unknown>;
     expect(area.name).toBe('Las Vegas');
   });
+  it('sin provider y con otra área si se pide (Real Estate: el proveedor es el brokerage, NAC 645.610)', () => {
+    const re = buildServiceJsonLd({
+      name: 'Compra de terreno', description: 'x', serviceType: 'Land buyer assistance',
+      url: 'https://tudominio.com/bienes-raices/comprar-terreno', lang: 'es',
+      provider: false, areaServed: { '@type': 'State', name: 'Nevada' },
+    });
+    expect(re).not.toHaveProperty('provider');
+    expect(re.areaServed).toEqual({ '@type': 'State', name: 'Nevada' });
+  });
 });
 
 describe('buildLocalBusinessJsonLd', () => {
@@ -109,7 +128,7 @@ describe('buildOpeningHoursSpecification', () => {
   it('LocalBusiness y Service usan openingHoursSpecification', () => {
     expect(buildLocalBusinessJsonLd('es').openingHoursSpecification.length).toBeGreaterThan(0);
     const svc = buildServiceJsonLd({ name: 'x', description: 'x', serviceType: 'x', url: 'x', lang: 'es' });
-    expect(svc.provider.openingHoursSpecification.length).toBeGreaterThan(0);
+    expect(svc.provider?.openingHoursSpecification.length ?? 0).toBeGreaterThan(0);
   });
 });
 
@@ -135,5 +154,26 @@ describe('buildHoursTable', () => {
     expect(t.seasons[0]).toEqual({ label: 'Tax season', dates: 'January 2 – April 15', rows: [{ days: 'Mon – Sat', time: '9:00 AM – 10:00 PM' }] });
     expect(t.seasons[1].rows[1]).toEqual({ days: 'Saturday', time: '10:00 AM – 2:00 PM' });
     expect(t.closed).toEqual(['Closed January 1']);
+  });
+});
+
+describe('enlaces a Google Maps', () => {
+  // Ficha del negocio en Google Maps (Place ID verificado 2026-12-03). Sin él,
+  // Maps interpretaba "Suite 130" y mostraba "130" como destino.
+  const PLACE_ID = 'ChIJkwpvw-XDyIAR9eyFYmIs2qc';
+
+  it('las rutas apuntan a la ficha del negocio, no a la dirección suelta', () => {
+    const url = new URL(BUSINESS.directionsUrl);
+    expect(url.pathname).toBe('/maps/dir/');
+    expect(url.searchParams.get('api')).toBe('1');
+    expect(url.searchParams.get('destination_place_id')).toBe(PLACE_ID);
+    expect(url.searchParams.get('destination')).not.toMatch(/suite/i);
+  });
+
+  it('el enlace de la dirección abre la ficha del negocio', () => {
+    const url = new URL(BUSINESS.mapsUrl);
+    expect(url.pathname).toBe('/maps/search/');
+    expect(url.searchParams.get('query_place_id')).toBe(PLACE_ID);
+    expect(url.searchParams.get('query')).not.toMatch(/suite/i);
   });
 });

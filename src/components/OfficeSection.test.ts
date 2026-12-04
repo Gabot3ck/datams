@@ -65,7 +65,7 @@ describe('OfficeSection', () => {
     // Check the semantic intent instead: CTA points at the Las Vegas maps directions
     // URL, opens in a new tab, and carries a safe rel.
     expect(html).toContain('href="https://www.google.com/maps/dir/?api=1');
-    expect(html).toContain('destination=235%20N%20Eastern%20Ave%20Suite%20130%2C%20Las%20Vegas%2C%20NV%2089101');
+    expect(html).toContain('destination_place_id=ChIJkwpvw-XDyIAR9eyFYmIs2qc');
     expect(html).toContain('target="_blank"');
     expect(html).toMatch(/rel="noopener noreferrer"/);
   });

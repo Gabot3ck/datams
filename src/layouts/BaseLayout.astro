@@ -1,5 +1,5 @@
 ---
-import { getAlternates } from "@config/routes";
+import { getAlternates, isNoindex } from "@config/routes";
 import { SITE_NAME, OG_IMAGE, GSC_VERIFICATION, canonicalURL } from "@config/site";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
@@ -16,7 +16,10 @@ interface Props {
   image?: string;
 }
 
-const { title, description, robots, canonical, image, jsonLd } = Astro.props;
+const { title, description, canonical, image, jsonLd } = Astro.props;
+// Prop explícita o, si no viene, la marca `noindex` de la ruta en ROUTES.
+const robots =
+  Astro.props.robots ?? (isNoindex(Astro.url.pathname) ? "noindex,follow" : undefined);
 
 const lang =
   Astro.props.lang ?? (Astro.url.pathname.startsWith("/en") ? "en" : "es");
