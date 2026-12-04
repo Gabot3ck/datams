@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-ciudadania-americana-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Inmigración',
     heading: 'Solicitud de Ciudadanía Americana (N-400)',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Manos repasando tarjetas de estudio en una mesa de picnic del parque' },
     paragraphs: ['El N-400 es el formulario que usa USCIS para la naturalización, el trámite para hacerse ciudadano estadounidense. Si ya decidiste solicitarla, te ayudamos a llenarlo con tus datos, en español.', 'El N-400 pide historial de viajes, domicilios y empleos. Esa información la das tú y tú decides cada respuesta. No somos abogados: no te decimos si cumples los requisitos ni preparamos tu examen o tu entrevista.'],
   },
   features: {
@@ -183,7 +183,7 @@ const en: ServicePageContent = {
     eyebrow: 'Immigration',
     heading: 'U.S. Citizenship (N-400)',
     headingAccent: 'Form Help in Las Vegas',
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and wine-colored notebooks' },
+    image: { src: heroImg, alt: 'Hands going through study flashcards at a park picnic table' },
     paragraphs: ['Form N-400 is the form USCIS uses for naturalization, the process of becoming a U.S. citizen. If you have already decided to apply, we help you fill it out with your details. Service in English and Spanish.', 'The N-400 asks for your travel, address and employment history. You provide that information and you decide every answer. We are not attorneys: we do not tell you whether you meet the requirements, and we do not prepare you for the test or the interview.'],
   },
   features: {

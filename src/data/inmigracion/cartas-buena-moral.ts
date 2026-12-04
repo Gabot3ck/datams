@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-cartas-buena-moral-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Documentos y apoyo migratorio",
     heading: "Cartas de Buena Moral",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Entrenador escribiendo una carta a mano en las gradas de una cancha' },
     paragraphs: [
       'Una carta de buena moral es un testimonio: la escribe alguien que te conoce y cuenta lo que sabe de ti. Si te pidieron una para un trámite migratorio y no sabes cómo ordenarla, te damos un formato y revisamos que quede completa.',
       'Quien firma escribe con sus propias palabras: nosotros no escribimos la carta ni sugerimos qué decir. Atención por orden de llegada, en español.',
@@ -129,7 +129,7 @@ const en: ServicePageContent = {
     eyebrow: "Immigration documents and support",
     heading: "Good Moral Character Letters",
     headingAccent: "in Las Vegas",
-    image: { src: heroImg, alt: 'Hands resting on documents on a table next to two closed passports, a dictionary and an open wine-colored suitcase' },
+    image: { src: heroImg, alt: 'Coach handwriting a letter in the bleachers of a soccer field' },
     paragraphs: [
       'A good moral character letter is a personal statement: someone who knows you writes what they know about you. If you were asked for one for an immigration process and you do not know how to organize it, we give you a format and check that it is complete.',
       'The person who signs writes in their own words: we do not write the letter or suggest what to say. Service in English and Spanish. Walk-ins welcome.',

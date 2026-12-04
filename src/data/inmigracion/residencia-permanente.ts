@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-residencia-permanente-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Inmigración',
     heading: 'Solicitud de Residencia Permanente (Green Card)',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Pareja juntando documentos de su vida en común en el balcón' },
     paragraphs: ['El I-485 es el formulario que se usa para pedir la residencia permanente desde Estados Unidos, lo que USCIS llama ajuste de estatus. Si ya sabes que lo vas a presentar, te ayudamos a llenarlo con tus datos, en español.', 'Tú decides cada respuesta, revisas todo y firmas. No somos abogados: no elegimos tu vía migratoria ni te decimos si tienes derecho a la residencia.'],
   },
   features: {
@@ -185,7 +185,7 @@ const en: ServicePageContent = {
     eyebrow: 'Immigration',
     heading: 'Green Card Application',
     headingAccent: 'Form Help in Las Vegas',
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and wine-colored notebooks' },
+    image: { src: heroImg, alt: 'Couple putting together documents of their life together on a balcony' },
     paragraphs: ['Form I-485 is the form used to apply for permanent residency from inside the United States, which USCIS calls adjustment of status. If you already know you will file it, we help you fill it out with your details. Service in English and Spanish.', 'You decide every answer, review everything and sign. We are not attorneys: we do not choose your immigration path or tell you whether you are entitled to residency.'],
   },
   features: {

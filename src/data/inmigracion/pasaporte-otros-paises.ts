@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-pasaporte-otros-paises-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Pasaporte de otro país",
     heading: "Pasaporte de tu País de Origen",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Costurera con su pasaporte antiguo junto a la máquina de coser' },
     paragraphs: [
       'El pasaporte de tu país de origen lo emite tu consulado, no nosotros ni el gobierno de Estados Unidos. Te ayudamos a revisar los requisitos que publica tu consulado y a llenar los formularios que pide, con tus datos y en español.',
       'Cada consulado decide qué documentos pide, cuándo atiende y si acepta tu solicitud. Antes de venir, revisa el sitio de tu consulado. Si tienes dudas, llámanos.',
@@ -128,7 +128,7 @@ const en: ServicePageContent = {
     eyebrow: "Passport from another country",
     heading: "Foreign Passport",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands on some documents on a table next to two closed passports, a dictionary and an open burgundy suitcase' },
+    image: { src: heroImg, alt: 'Seamstress holding her old passport by her sewing machine' },
     paragraphs: [
       'The passport from your home country is issued by your consulate, not by us or by the U.S. government. We help you review the requirements your consulate publishes and fill out the forms it asks for, with your details. Service in English and Spanish.',
       'Each consulate decides which documents it asks for, when it serves the public and whether it accepts your application. Before you come, check your consulate\'s website. If you have questions, call us.',

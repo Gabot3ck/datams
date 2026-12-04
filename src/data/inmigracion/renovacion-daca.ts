@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-renovacion-daca-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Inmigración',
     heading: 'Renovación de DACA',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Joven con un recordatorio en el celular y una carpeta, en su universidad' },
     paragraphs: ['Si ya tienes una aprobación de DACA y quieres renovarla, te ayudamos a llenar los formularios de la renovación con tus datos, en español. Las instrucciones vigentes de USCIS dicen qué formularios van juntos.', 'Tú decides cada respuesta, revisas todo y firmas. USCIS decide cada caso y no podemos prometer un resultado. No somos abogados ni damos asesoría legal.'],
   },
   features: {
@@ -184,7 +184,7 @@ const en: ServicePageContent = {
     eyebrow: 'Immigration',
     heading: 'DACA Renewal',
     headingAccent: 'Form Help in Las Vegas',
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and wine-colored notebooks' },
+    image: { src: heroImg, alt: 'Young woman with a phone reminder and a folder on her college campus' },
     paragraphs: ['If you already have a DACA approval and want to renew it, we help you fill out the renewal forms with your details. The current USCIS instructions say which forms are filed together. Service in English and Spanish.', 'You decide every answer, review everything and sign. USCIS decides each case and we cannot promise a result. We are not attorneys and do not give legal advice.'],
   },
   features: {

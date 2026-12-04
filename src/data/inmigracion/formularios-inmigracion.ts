@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-formularios-inmigracion-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Documentos y apoyo migratorio",
     heading: "Formularios de Inmigración en Español",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Mano marcando con resaltador una hoja de instrucciones junto a una carpeta' },
     paragraphs: [
       'Si tienes un formulario de USCIS que no encaja en las otras páginas, te ayudamos a llenarlo con tus datos. Tú decides cada respuesta, revisas todo y firmas. Atención por orden de llegada, en español.',
       'Esta página no te dice qué formulario necesitas: eso lo define tu trámite, tu abogado o la carta que recibiste de USCIS. Si no estás seguro, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir).',
@@ -145,7 +145,7 @@ const en: ServicePageContent = {
     eyebrow: "Immigration documents and support",
     heading: "Other Immigration Forms",
     headingAccent: "Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands resting on documents on a table next to two closed passports, a dictionary and an open wine-colored suitcase' },
+    image: { src: heroImg, alt: 'Hand highlighting an instructions page next to a tabbed folder' },
     paragraphs: [
       'If you have a USCIS form that does not fit the other pages, we help you fill it out with your details. You decide every answer, review everything and sign. Service in English and Spanish. Walk-ins welcome.',
       'This page does not tell you which form you need: that is defined by your process, your attorney or the letter you received from USCIS. If you are not sure, speak first with an immigration attorney or a representative accredited by the Department of Justice (official list at justice.gov/eoir).',

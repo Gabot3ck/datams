@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-affidavit-of-support-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Documentos y apoyo migratorio",
     heading: "Affidavit of Support (I-864)",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Panadero ordenando sus talones de pago y su declaración de impuestos junto a una calculadora' },
     paragraphs: [
       'No es el affidavit común de Notary Public: el I-864 es un formulario de USCIS en el que el patrocinador se compromete a mantener económicamente a su familiar. Te ayudamos a llenar el I-864, y el I-864A si un familiar suma sus ingresos a los tuyos, con tus datos.',
       'Tú decides cada respuesta, revisas todo y firmas. Los límites de ingresos los publica USCIS en uscis.gov: no los calculamos ni decimos si calificas. Atención por orden de llegada, en español.',
@@ -135,7 +135,7 @@ const en: ServicePageContent = {
     eyebrow: "Immigration documents and support",
     heading: "Affidavit of Support (I-864)",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands resting on documents on a table next to two closed passports, a dictionary and an open wine-colored suitcase' },
+    image: { src: heroImg, alt: 'Baker arranging his pay stubs and tax return next to a calculator' },
     paragraphs: [
       'This is not the common affidavit signed before a notary public: Form I-864 is a USCIS form in which the sponsor agrees to financially support a relative. We help you fill out the I-864, and the I-864A if a relative adds their income to yours, with your details.',
       'You decide every answer, review everything and sign. USCIS publishes the income limits at uscis.gov: we do not calculate them or tell you whether you qualify. Service in English and Spanish. Walk-ins welcome.',

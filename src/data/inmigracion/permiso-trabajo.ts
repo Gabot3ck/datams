@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-permiso-trabajo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Formulario I-765",
     heading: "Solicitud de Permiso de Trabajo (I-765)",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Hombre con una carpeta y una carta en un vivero de plantas' },
     paragraphs: [
       'El I-765 es el formulario que USCIS usa para pedir un permiso de trabajo (EAD). Te ayudamos a llenarlo con la información y los documentos que tú nos das, en español. Tú decides cada respuesta, revisas todo y firmas.',
       'Esta página es para quien ya sabe que va a pedir su primer permiso de trabajo. No decidimos si tienes derecho a uno ni qué categoría te toca: eso lo indican tus documentos y las instrucciones de USCIS. Preparamos formularios; no somos abogados.',
@@ -135,7 +135,7 @@ const en: ServicePageContent = {
     eyebrow: "Form I-765",
     heading: "Work Permit (I-765)",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and burgundy notebooks' },
+    image: { src: heroImg, alt: 'Man holding a folder and a letter at a plant nursery' },
     paragraphs: [
       'Form I-765 is what USCIS uses to request a work permit (EAD). We help you fill it out with the information and documents you give us. You decide every answer, review everything and sign. Service in English and Spanish.',
       'This page is for people who already know they are applying for their first work permit. We do not decide whether you are entitled to one or which category applies: your documents and the USCIS instructions say that. We prepare forms; we are not attorneys.',

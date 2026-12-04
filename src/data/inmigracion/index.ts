@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-tramites-en-espanol-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Inmigración',
     heading: 'Trámites de Inmigración en Español',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Mujer revisando una carpeta de documentos en un paradero de bus de Las Vegas' },
     paragraphs: ['Aquí te ayudamos a llenar formularios de inmigración en español. Tú nos das la información, decides cada respuesta, revisas y firmas. Nosotros llenamos el formulario y revisamos que no falte ningún campo ni documento de la lista oficial.', 'No somos abogados ni damos asesoría legal: no decidimos qué trámite te toca ni representamos a nadie ante USCIS. Te atendemos por orden de llegada, sin cita.'],
   },
   features: {
@@ -195,7 +195,7 @@ const en: ServicePageContent = {
     eyebrow: 'Immigration',
     heading: 'Immigration Form Preparation',
     headingAccent: 'in Las Vegas',
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and wine-colored notebooks' },
+    image: { src: heroImg, alt: 'Woman going through a folder of documents at a Las Vegas bus stop' },
     paragraphs: ['We help you fill out immigration forms with the information you give us. You decide every answer, review and sign. We fill out the form and check that no field or document on the official list is missing. Service in English and Spanish.', 'We are not attorneys and do not give legal advice: we do not decide which process applies to you, and we do not represent anyone before USCIS. We see you first come, first served, with no appointment.'],
   },
   features: {

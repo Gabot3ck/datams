@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-tarjeta-social-security-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Documentos y apoyo migratorio",
     heading: "Tarjeta de Social Security",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Manos buscando en un cajón de la cocina junto a un formulario' },
     notice: 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo.',
     paragraphs: [
       'Te ayudamos a llenar el formulario SS-5 con tus datos y a reunir los documentos que pide el Social Security, ya sea para tu primera tarjeta, un duplicado o un cambio de nombre. Tú decides qué necesitas, revisas todo y firmas. No somos el Social Security ni parte del gobierno: ellos emiten la tarjeta.',
@@ -142,7 +142,7 @@ const en: ServicePageContent = {
     eyebrow: "Immigration documents and support",
     heading: "Social Security Card",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands resting on documents on a table next to two closed passports, a dictionary and an open wine-colored suitcase' },
+    image: { src: heroImg, alt: 'Hands searching a kitchen drawer next to a form' },
     notice: 'This service is free at Social Security. We charge for helping you prepare it.',
     paragraphs: [
       'We help you fill out Form SS-5 with your details and gather the documents Social Security asks for, whether it is your first card, a replacement or a name change. You decide what you need, review everything and sign. We are not Social Security or part of the government: they issue the card. Service in English and Spanish.',

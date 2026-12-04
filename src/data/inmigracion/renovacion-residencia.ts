@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-renovacion-residencia-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -17,7 +17,7 @@ const es: ServicePageContent = {
     eyebrow: 'Inmigración',
     heading: 'Renovación de Residencia Permanente (I-90)',
     headingAccent: 'en Las Vegas',
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Mujer con un recordatorio en el celular y una carpeta en una lavandería' },
     paragraphs: ['El I-90 es el formulario de USCIS para renovar o reemplazar tu tarjeta de residente permanente de 10 años: por vencer, vencida, perdida o dañada. Si ya decidiste presentarlo, te ayudamos a llenarlo con tus datos, en español.', 'Según el plazo oficial de USCIS, puedes renovarla desde 6 meses antes de que venza. Tú decides cada respuesta y firmas. No somos abogados ni damos asesoría legal.'],
   },
   features: {
@@ -179,7 +179,7 @@ const en: ServicePageContent = {
     eyebrow: 'Immigration',
     heading: 'Green Card Renewal (I-90)',
     headingAccent: 'Form Help in Las Vegas',
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and wine-colored notebooks' },
+    image: { src: heroImg, alt: 'Woman with a phone reminder and a folder at a laundromat' },
     paragraphs: ['Form I-90 is the USCIS form to renew or replace your 10-year permanent resident card: about to expire, expired, lost or damaged. If you have already decided to file it, we help you fill it out with your details. Service in English and Spanish.', 'Under the official USCIS window, you can renew starting 6 months before the card expires. You decide every answer and sign. We are not attorneys and do not give legal advice.'],
   },
   features: {

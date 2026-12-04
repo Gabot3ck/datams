@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-renovacion-permiso-trabajo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Formulario I-765",
     heading: "Renovación de Permiso de Trabajo (I-765)",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Trabajadora mirando el calendario en su celular junto a una carpeta, en el andén de una bodega' },
     paragraphs: [
       'Si tu permiso de trabajo (EAD) está por vencer, el I-765 es el formulario que USCIS usa para pedir uno nuevo. Te ayudamos a llenarlo con tus datos y los de tu permiso actual, en español. Tú decides cada respuesta, revisas todo y firmas.',
       'El plazo oficial de USCIS es pedirlo desde 6 meses antes de que venza. En la mayoría de los casos, USCIS dejó de extender automáticamente el permiso mientras esperas: no cuentes con eso y pídelo cuanto antes. Revisa la regla vigente en uscis.gov.',
@@ -134,7 +134,7 @@ const en: ServicePageContent = {
     eyebrow: "Form I-765",
     heading: "Work Permit Renewal (I-765)",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and burgundy notebooks' },
+    image: { src: heroImg, alt: 'Worker checking the calendar on her phone next to a folder on a warehouse loading dock' },
     paragraphs: [
       'If your work permit (EAD) is about to expire, Form I-765 is what USCIS uses to request a new one. We help you fill it out with your details and those on your current permit. You decide every answer, review everything and sign. Service in English and Spanish.',
       'USCIS says you can apply up to 6 months before your permit expires. In most cases, USCIS no longer automatically extends your permit while you wait: do not count on it, and apply as early as you can. Check the current rule on uscis.gov.',

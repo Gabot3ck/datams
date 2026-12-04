@@ -1,7 +1,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-pasaporte-americano-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: "Formularios DS-11 y DS-82",
     heading: "Pasaporte Americano",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: heroImg, alt: 'Adolescente con un formulario y un folleto de viaje escolar junto a su casillero' },
     paragraphs: [
       'El pasaporte americano lo emite el Departamento de Estado. Nosotros no somos parte del gobierno: te ayudamos a llenar el formulario DS-11 o DS-82 con tus datos, en español, y te decimos dónde presentarlo.',
       'Cuál de los dos formularios te toca lo indica el Departamento de Estado en travel.state.gov. El DS-11 se presenta en persona en una oficina autorizada y no se firma hasta estar frente al agente. No tomamos fotos de pasaporte ni recibimos tu solicitud.',
@@ -131,7 +131,7 @@ const en: ServicePageContent = {
     eyebrow: "Forms DS-11 and DS-82",
     heading: "U.S. Passport",
     headingAccent: "Application Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands on some documents on a table next to two closed passports, a dictionary and an open burgundy suitcase' },
+    image: { src: heroImg, alt: 'Teenager holding a form and a school trip flyer by her locker' },
     paragraphs: [
       'The U.S. passport is issued by the State Department. We are not part of the government: we help you fill out Form DS-11 or DS-82 with your details and tell you where to submit it. Service in English and Spanish.',
       'Which of the two forms applies to you is shown by the State Department at travel.state.gov. Form DS-11 is submitted in person at an authorized office and is not signed until you are in front of the agent. We do not take passport photos and we do not accept your application.',

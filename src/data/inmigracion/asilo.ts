@@ -2,7 +2,7 @@
 import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 
-import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
+import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-asilo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -19,7 +19,7 @@ const es: ServicePageContent = {
     eyebrow: "Formulario I-589",
     heading: "Solicitud de Asilo (I-589)",
     headingAccent: "en Las Vegas",
-    image: { src: heroImg, alt: 'Manos llenando un formulario sobre una mesa de madera con una carpeta de pestañas, pilas de documentos, un sobre manila y libretas vino' },
+    image: { src: heroImg, alt: 'Mano escribiendo en un cuaderno junto a una ventana' },
     paragraphs: [
       'Llenamos el formulario I-589 con la información que tú nos das. Tú escribes tu historia con tus palabras: no la redactamos ni la mejoramos.',
       'Te recomendamos fuertemente que hables con un abogado de inmigración o con un representante acreditado por el Departamento de Justicia antes de presentar tu solicitud. Un error en este trámite puede tener consecuencias graves. No somos abogados.',
@@ -114,7 +114,7 @@ const en: ServicePageContent = {
     eyebrow: "Form I-589",
     heading: "Asylum Application (I-589)",
     headingAccent: "Form Help in Las Vegas",
-    image: { src: heroImg, alt: 'Hands filling out a form on a wooden table with a tabbed folder, stacks of documents, a manila envelope and burgundy notebooks' },
+    image: { src: heroImg, alt: 'Hand writing in a notebook by a window' },
     paragraphs: [
       'We fill out Form I-589 with the information you give us. You write your story in your own words: we do not draft it or improve it. Service in English and Spanish.',
       'We strongly recommend that you talk with an immigration attorney or a Department of Justice accredited representative before you file your application. A mistake in this process can have serious consequences. We are not attorneys.',
