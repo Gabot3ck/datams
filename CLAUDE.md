@@ -212,7 +212,7 @@ interface NavItem {
 ### MegaMenuPanel.tsx
 - Tabs: `onMouseEnter` cambia tab activo
 - Columna izquierda: `flex flex-col min-h-[400px]` — grid de items arriba + footer con `mt-auto`
-- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris. En `Navbar.astro` cada subcategoría lleva `imageKey` (14 claves, iguales en ES/EN); `withMegaImages()` la convierte en URL optimizada (640px WebP) buscando `src/assets/images/megamenu/datamultiservices-<clave>.webp` con `import.meta.glob` — si el archivo no existe, no rompe el build
+- Imagen a la derecha: hover sobre item → muestra `item.image`, fallback → `subcategory.image`, si nada → div gris. `item.image` = hero de la página del servicio: `withMegaImages()` lo busca en `src/data/<cat>/<slug-es>.ts` por el `href` (EN → gemela ES con `ROUTES`); si la página aún no existe (Corte, Otros), queda la de la subcategoría. Al cambiar un hero, el menú se actualiza solo. En `Navbar.astro` cada subcategoría lleva `imageKey` (14 claves, iguales en ES/EN); `withMegaImages()` la convierte en URL optimizada (640px WebP) buscando `src/assets/images/megamenu/datamultiservices-<clave>.webp` con `import.meta.glob` — si el archivo no existe, no rompe el build
 - **Footer del panel** (siempre pegado al fondo, independiente del número de items):
   - Categorías con pilar (`pillarUrl`): text-link `"Ver todos los servicios de X →"` / `"See all services in X →"`
   - "Más Servicios": 4 mini-links separados por `·` (Negocio · DMV · Formularios Corte · Otros)
