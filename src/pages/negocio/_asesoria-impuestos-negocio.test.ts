@@ -16,7 +16,7 @@ describe('/negocio/asesoria-impuestos-negocio', () => {
   it('cumple lo básico de una página de servicio', async () => {
     expectServicePageBasics(await render(), {
       h1: 'Asesoría de Impuestos para Negocios en Las Vegas',
-      pillarHref: '/taxes/',
+      pillarHref: '/negocio/',
       noCubreTexts: NO_CUBRE_BASE,
     });
   });

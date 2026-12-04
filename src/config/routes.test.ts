@@ -56,7 +56,7 @@ describe('ROUTES', () => {
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
       '/irs/transcripciones', '/irs/verificacion-identidad',
       '/itin-ein/', '/itin-ein/solicitar-itin', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein',
-      '/negocio/asesoria-impuestos-negocio',
+      '/negocio/', '/negocio/asesoria-impuestos-negocio', '/negocio/creacion-licencia', '/negocio/renovacion-licencia', '/negocio/permisos-ciudad-condado',
       '/notary-public/', '/notary-public/power-of-attorney', '/notary-public/carta-poder', '/notary-public/permiso-salida-menores',
       '/notary-public/autorizacion-vehiculo-corralon', '/notary-public/titulos-casas-moviles', '/notary-public/affidavit',
       '/notary-public/contrato-renta', '/notary-public/contrato-pago', '/notary-public/testamentos', '/notary-public/quit-claim-deed',
@@ -71,9 +71,9 @@ describe('ROUTES', () => {
     ]);
   });
 
-  it('noindex: asilo (decisión del usuario 2026-12-03) y Real Estate mientras falte el brokerage', () => {
+  it('noindex: creación de licencia (pregunta 34), asilo y Real Estate mientras falte el brokerage', () => {
     const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : [])]);
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : [])]);
   });
 });
 

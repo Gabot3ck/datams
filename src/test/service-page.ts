@@ -86,6 +86,22 @@ export const NO_CUBRE_REAL_ESTATE: readonly string[] = [
   'No prometemos precios, tasas, plazos ni que te acepten una oferta.',
 ];
 
+/** Negocio (DECISIONES §3.11, §3.13): 4 filas fijas del bloque de exclusiones, iguales en las 4 páginas. */
+export const NO_CUBRE_NEGOCIO: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No decidimos por ti qué estructura te conviene (LLC, Sole Proprietor u otra) ni si tu negocio la necesita.',
+  'No prometemos que el estado, la ciudad o el condado aprueben tu solicitud, ni en cuánto tiempo.',
+  'No actuamos como agente registrado ni representamos a tu negocio ante el estado, la ciudad o el condado.',
+];
+
+/** Versión EN de NO_CUBRE_NEGOCIO: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_NEGOCIO_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not decide for you which structure suits you (LLC, Sole Proprietor or another) or whether your business needs one.',
+  'We do not promise that the state, city or county will approve your application, or how long it will take.',
+  'We do not act as a registered agent or represent your business before the state, the city or the county.',
+];
+
 /** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
 export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',

@@ -43,7 +43,11 @@ export const ROUTES: RoutePair[] = [
   { es: '/itin-ein/renovar-itin',      en: '/en/itin-ein/itin-renewal',      enBuilt: true  },
   { es: '/itin-ein/solicitar-ein',     en: '/en/itin-ein/ein-application',   enBuilt: true  },
   // ── Negocio ────────────────────────────────────────────────────────
+  { es: '/negocio/', en: '/en/business/', enBuilt: true  },
   { es: '/negocio/asesoria-impuestos-negocio', en: '/en/business/business-tax-advice', enBuilt: true  },
+  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true, noindex: true }, // texto completo, noindex hasta que el cliente confirme si hace el trámite (pregunta 34)
+  { es: '/negocio/renovacion-licencia', en: '/en/business/business-license-renewal', enBuilt: true },
+  { es: '/negocio/permisos-ciudad-condado', en: '/en/business/business-permits', enBuilt: true },
   // ── Notary Public ──────────────────────────────────────────────────
   { es: '/notary-public/', en: '/en/notary-public/', enBuilt: true  },
   { es: '/notary-public/power-of-attorney', en: '/en/notary-public/power-of-attorney', enBuilt: true  },
