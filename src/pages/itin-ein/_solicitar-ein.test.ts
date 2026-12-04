@@ -15,7 +15,7 @@ describe('/itin-ein/solicitar-ein', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expect(main).toContain('No creamos ni registramos tu LLC');
+    expect(main).toContain('No decidimos si te conviene una LLC');
     expectProcessSteps(html, ['Ven a la oficina', 'Trae los datos de tu negocio', 'Preparamos tu solicitud contigo', 'Te decimos qué esperar']);
   });
   it('menciona el Formulario SS-4', async () => {
