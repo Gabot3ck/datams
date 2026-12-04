@@ -355,6 +355,98 @@ text, no logos, no readable text, no faces.
 Revisar: que no se lea un menú ni un nombre en el food truck; que el
 calendario no tenga números legibles.
 
+### Hijas de Negocio (2026-12-04)
+
+Las 3 hijas hechas el 2026-12-03 tomaron prestado el hero de otra página
+(`solicitar-ein`, `extension`, `contrato-renta`): al navegar parecían la misma.
+El pilar `/negocio/` se queda con `negocio` del megamenú.
+
+Reglas propias (además de las generales):
+
+- **Preparadores, no abogados ni gestores del gobierno.** Nada de mazos,
+  balanzas, diplomas ni ventanillas de gobierno. Sin sellos, escudos, logos de
+  la Secretaría de Estado, SilverFlume, la ciudad o el condado.
+- **Ninguna licencia ni certificado visible** (enmarcado o en papel): se
+  confundiría con un documento oficial. Formularios solo con líneas borrosas.
+- **Sin promesas:** nada de "APPROVED", sellos de aprobado ni letreros de
+  "Grand Opening". El tono es "me organizo a tiempo".
+- Lugares nuevos en la serie: ninguno repite food truck, taller, tienda,
+  reparto, salón, casa vacía con pintura ni los de Inmigración.
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `creacion-licencia` | /negocio/creacion-licencia | Garaje de casa convertido en bodega de un negocio de limpieza que empieza | Cenital 3/4 | "Abro mi negocio: elijo el nombre y lo registro" |
+| `renovacion-licencia` | /negocio/renovacion-licencia | Trastienda de una florería pequeña, temprano | Altura de ojos | "Mi licencia vence el próximo mes: la renuevo con tiempo" |
+| `permisos-ciudad-condado` | /negocio/permisos-ciudad-condado | Puerta de vidrio de un local vacío en un strip mall | Sobre el hombro | "Abro en esta dirección: ¿me toca la ciudad o el condado?" |
+
+**Manos** (distintas de las del megamenú y de las 38 heroes anteriores):
+
+| Clave | Manos |
+|---|---|
+| `creacion-licencia` | Hombre de unos 35, piel morena clara, polo liso azul marino sin logo, reloj digital negro |
+| `renovacion-licencia` | Mujer de unos 55, piel clara, anillo de plata ancho, delantal de lona verde oliva |
+| `permisos-ciudad-condado` | Hombre de unos 45, piel morena oscura, reloj de acero, manga de guayabera blanca |
+
+**creacion-licencia**
+```
+Three-quarter top-down view inside a tidy home garage turned into the
+storeroom of a small cleaning business that is just starting, soft morning
+light from the open garage door: on a wooden workbench, a man's hands (in his
+mid 30s, light-brown skin, a plain navy polo sleeve with no logo, a black
+digital watch) rest on a laptop keyboard; the screen shows a blurred online
+form with empty fields. Next to the laptop, a small notepad with three short
+handwritten lines, one of them circled (blurred, unreadable), a pen and a
+phone. Behind, softly out of focus, metal shelves with new cleaning supply
+caddies, spray bottles and folded microfiber cloths. Hopeful "I'm starting my
+own business" mood. No brand names, no logos on bottles or clothes, no
+certificates, no readable text, no faces.
+```
+Revisar: que las botellas no tengan marcas; que la pantalla no muestre un
+logo ni un escudo; que el bloc no tenga un nombre legible.
+
+**renovacion-licencia**
+```
+Eye-level view in the small back room of a neighborhood flower shop early in
+the morning, soft daylight from a side window: a woman's hands (in her mid
+50s, fair skin, a wide silver ring, an olive canvas apron) hold a phone with a
+blurred calendar reminder on the screen while the other hand turns the page of
+a wall calendar hanging above a work table, one date circled in red pen (no
+readable numbers). On the table, an open folder with a few papers with
+blurred lines, a pen, flower shears and loose eucalyptus stems. Buckets of
+fresh flowers softly out of focus in the background. Calm, organized "I'm
+doing it on time" mood. No shop name, no logos, no certificates on the wall,
+no readable text, no faces.
+```
+Revisar: que en la pared no aparezca una licencia enmarcada; que el
+calendario no tenga números legibles (en `asesoria-impuestos-negocio` se
+aceptaron, preguntar si salen).
+
+**permisos-ciudad-condado**
+```
+Over-the-shoulder view in front of the glass door of an empty storefront in a
+low Las Vegas strip mall in the late afternoon, warm sun, palm trees and the
+parking lot softly out of focus reflected in the glass: a man's hands (in his
+mid 40s, deep brown skin, a steel watch, the short sleeve of a white
+guayabera shirt) hold a phone showing a blurred map with a single location
+pin and soft colored zones, and a set of new keys on a plain ring. A thin
+folder is tucked under his arm. Through the glass, a bright empty room with
+bare walls. He is cropped at the shoulder. Curious, determined "this is the
+place" mood. No signs, no "for lease" text, no street names, no store names,
+no government logos, no readable text, no faces.
+```
+Revisar: que el vidrio no tenga letreros ni números de local; que el mapa no
+muestre nombres de calles.
+
+**Alts propuestos** (ajustar a lo que salga; van en `src/data/negocio/<clave>.ts`, ES y EN):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `creacion-licencia` | Hombre llenando un formulario en línea en su laptop, en el garaje donde guarda los productos de su nuevo negocio de limpieza | Man filling out an online form on his laptop in the garage where he keeps the supplies for his new cleaning business |
+| `renovacion-licencia` | Dueña de una florería mirando un recordatorio en el celular junto a un calendario con una fecha marcada | Flower shop owner checking a phone reminder next to a calendar with one date circled |
+| `permisos-ciudad-condado` | Hombre con un mapa en el celular y las llaves de un local vacío frente a su puerta de vidrio | Man holding a map on his phone and the keys to an empty storefront in front of its glass door |
+
+En los alts no usar "licencia aprobada" ni nombrar oficinas del gobierno.
+
 ## Escenas — Notary Public
 
 Se quedan con la imagen del megamenú las páginas "dueñas" de cada
@@ -811,6 +903,70 @@ no readable text, no faces.
 En los alts no usar "asesor", "consultor" ni "notario"; tampoco nombrar
 tarjetas oficiales.
 
+## Escenas — Real Estate
+
+Decidido 2026-12-04. El pilar `/bienes-raices/` se queda con `bienes-raices`
+del megamenú (familia frente a la casa). Hoy `comprar-casa` repite esa misma
+foto y `comprar-terreno` usa la de ITIN-EIN: las dos llevan imagen propia. Las
+3 páginas siguen en `noindex` hasta tener el brokerage (pregunta 25), pero las
+imágenes no dependen de eso.
+
+Reglas propias (además de las generales):
+
+- **Sin marcas del rubro:** nada de letreros "SOLD", "FOR SALE", "OPEN HOUSE",
+  logos de brokerage, "Realtor" ni el logo de Equal Housing dibujado por la IA
+  (el aviso legal va en el texto, no en la foto).
+- **Sin promesas:** sin llaves con moño ni escenas de "¡ya es tuya!": la
+  página no promete que acepten la oferta. El tono es "lo estamos viendo con
+  calma".
+- **La agente no sale** (ni manos ni cara): la historia es del comprador.
+- Ningún contrato ni documento de cierre en primer plano.
+- Lugares nuevos: no repetir la cocina vacía de `contrato-renta`, la puerta de
+  `quit-claim-deed` ni la casa móvil.
+
+| Clave | Página | Lugar | Ángulo | Historia | Manos |
+|---|---|---|---|---|---|
+| `comprar-casa` | /bienes-raices/comprar-casa | Sala vacía de una casa en visita, ventana al patio de grava | Altura de pecho | "Visitamos la casa que podría ser nuestra" | Mujer de unos 40, piel morena, pulsera de cuentas de madera · hombre de unos 40, piel trigueña clara, camisa de lino arremangada |
+| `comprar-terreno` | /bienes-raices/comprar-terreno | Lote de desierto en las afueras, montañas al fondo | Sobre el hombro | "Caminamos el lote antes de ofertar" | Mujer de unos 35, piel oliva oscura, anillo de turquesa, camisa de manga larga con protección solar |
+
+**comprar-casa**
+```
+Chest-height view inside the empty living room of a single-story stucco house
+during a home visit, warm afternoon light through a large window that looks
+onto a backyard with gravel, an agave and a low block wall: in the
+foreground, a woman's hands (in her early 40s, medium-brown skin, a wooden
+bead bracelet) hold a clipboard with a printed checklist with a few items
+ticked (blurred, unreadable lines), while a man's hands (in his early 40s,
+light olive skin, a rolled-up linen shirt sleeve) pull a yellow tape measure
+across the window frame. Bare light walls, wood-look floor, no furniture.
+Hopeful, careful "could this be our home?" mood. No for-sale signs, no logos,
+no realtor signs, no keys with bows, no readable text, no faces.
+```
+Revisar: que por la ventana no se vea un letrero de venta; que la cinta no
+tenga marca legible.
+
+**comprar-terreno**
+```
+Over-the-shoulder view standing on an empty desert lot on the outskirts of Las
+Vegas in the golden hour, creosote bushes, gravel and distant mountains under
+a clear sky, a few houses tiny on the horizon: a woman's hands (in her mid
+30s, dark olive skin, a turquoise ring, the sleeve of a long-sleeve sun
+shirt) hold a printed parcel map with simple outlines and one lot shaded
+(lines only, no text), next to a wooden survey stake with orange flagging
+tape stuck in the ground in front of her. She is cropped at the shoulder.
+Thoughtful, patient "let's see it with our own eyes" mood. No for-sale signs,
+no logos, no street signs, no readable text, no faces.
+```
+Revisar: que el plano no tenga números ni nombres legibles; que no aparezca
+un letrero de "Land for sale".
+
+**Alts propuestos** (ajustar a lo que salga; van en `src/data/bienes-raices/<clave>.ts`, ES y EN):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `comprar-casa` | Pareja revisando una lista y midiendo una ventana en la sala vacía de una casa que visitan | Couple checking a list and measuring a window in the empty living room of a house they are visiting |
+| `comprar-terreno` | Mujer con el plano de un lote frente a una estaca de medición en un terreno del desierto, con montañas al fondo | Woman holding a lot map in front of a survey stake on a desert lot, with mountains in the background |
+
 ## Alts propuestos (ES)
 
 Ajustar a lo que realmente salga en la imagen elegida (WCAG 1.1.1). Los de
@@ -840,7 +996,7 @@ Taxes ya están en las páginas.
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`, `bienes-raices`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).

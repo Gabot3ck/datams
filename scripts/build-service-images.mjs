@@ -13,7 +13,10 @@ export const GROUPS = {
   taxes: ['todos-los-estados', 'extension', 'enmiendas', 'seguimiento-reembolso', 'formularios-1099'],
   irs: ['auditorias', 'verificacion-identidad', 'acuerdos-pago', 'solucion-deudas', 'transcripciones'],
   'itin-ein': ['renovar-itin', 'solicitar-ein'],
-  negocio: ['asesoria-impuestos-negocio'],
+  // El pilar /negocio/ se queda con la imagen `negocio` del megamenú.
+  negocio: ['asesoria-impuestos-negocio', 'creacion-licencia', 'renovacion-licencia', 'permisos-ciudad-condado'],
+  // El pilar /bienes-raices/ se queda con la imagen `bienes-raices` del megamenú.
+  'bienes-raices': ['comprar-casa', 'comprar-terreno'],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
@@ -51,6 +54,9 @@ const CROPS = {
   'inmigracion/asilo': { left: 0.38, top: 0.25, width: 0.48 }, // 25–74%
   'inmigracion/tarjeta-social-security': { left: 0.25, top: 0.208, width: 0.57 }, // 21–78%
   'inmigracion/formularios-inmigracion': { left: 0.3, top: 0.236, width: 0.535 }, // 23–78%
+  // Negocio: franjas de relleno (foto real entre los % indicados del alto)
+  'negocio/creacion-licencia': { left: 0.25, top: 0.202, width: 0.575 }, // 20–78%
+  'negocio/renovacion-licencia': { left: 0.15, top: 0.198, width: 0.6 }, // 19–81%
   // Inmigración: caras parciales en el borde (el usuario pidió recortarlas, 2026-12-03)
   'inmigracion/tramites-en-espanol': { left: 0.13, bottom: 0, width: 0.87 }, // perfil a la izquierda
   'inmigracion/renovacion-residencia': { left: 0, bottom: 0, width: 0.9 }, // nariz y boca arriba a la derecha
