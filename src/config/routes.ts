@@ -97,6 +97,21 @@ export const ROUTES: RoutePair[] = [
   { es: '/dmv/duplicado-titulo',        en: '/en/dmv/title-duplicate',        enBuilt: true, ...DMV_NOINDEX },
   { es: '/dmv/permiso-conducir',        en: '/en/dmv/drivers-permit',         enBuilt: true, ...DMV_NOINDEX },
   { es: '/dmv/traducciones-dmv',        en: '/en/dmv/dmv-translations',       enBuilt: true, ...DMV_NOINDEX },
+  // ── Formularios Corte ──────────────────────────────────────────────
+  { es: '/corte/',                      en: '/en/court/',                     enBuilt: true },
+  { es: '/corte/divorcios',             en: '/en/court/divorce',              enBuilt: true },
+  { es: '/corte/custodia-ninos',        en: '/en/court/child-custody',        enBuilt: true },
+  { es: '/corte/ordenes-proteccion',    en: '/en/court/restraining-orders',   enBuilt: true, noindex: true }, // víctimas de violencia doméstica: ayuda gratuita existe y el riesgo es alto (duda K4)
+  { es: '/corte/small-claims',          en: '/en/court/small-claims',         enBuilt: true },
+  { es: '/corte/traducciones-corte',    en: '/en/court/court-translations',   enBuilt: true, noindex: true }, // sin "traducción certificada/oficial" hasta que el cliente confirme (duda K6)
+  // ── Otros Servicios ────────────────────────────────────────────────
+  { es: '/otros/',                      en: '/en/other/',                     enBuilt: true  },
+  { es: '/otros/tickets-transito',      en: '/en/other/traffic-tickets',      enBuilt: true  },
+  { es: '/otros/aplicacion-empleo',     en: '/en/other/job-applications',     enBuilt: true },
+  { es: '/otros/desempleo',             en: '/en/other/unemployment',         enBuilt: true },
+  { es: '/otros/duplicado-actas',       en: '/en/other/birth-certificate-copy', enBuilt: true },
+  { es: '/otros/ayuda-citas',           en: '/en/other/appointment-help',     enBuilt: true, noindex: true }, // §3.11, SB 169 y consulado "sin intermediarios" (dudas O1 y O2)
+  { es: '/otros/copias-impresiones-fax', en: '/en/other/copies-printing-fax', enBuilt: true },
 ];
 
 /** Entrada de ROUTES para un pathname ES o EN (con o sin barra final). */

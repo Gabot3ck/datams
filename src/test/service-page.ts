@@ -297,3 +297,33 @@ function expectServicePageBasicsEn(
   expect(main).toContain('We are not attorneys');
   if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
 }
+
+/** Corte (DECISIONES §1.8, §1.10): 4 filas fijas del bloque de exclusiones, iguales en las 6 páginas. */
+export const NO_CUBRE_CORTE: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No representamos a nadie ante la corte: no vamos a la audiencia a hablar por ti.',
+  'No elegimos qué pedir ni cuál es tu estrategia: eso lo decides tú, o lo decides con un abogado.',
+  'No prometemos lo que decida el juez ni cuánto tarde la corte.',
+];
+
+/** Versión EN de NO_CUBRE_CORTE: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_CORTE_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not represent anyone in court and we do not speak for you at hearings.',
+  'We do not choose what you ask for or what your strategy is: that is up to you, or to you and an attorney.',
+  'We do not promise what the judge will decide, or how long the court will take.',
+];
+
+/** Otros Servicios (DECISIONES §1.8, §3.10, §3.11): 3 filas fijas del bloque de exclusiones, iguales en las 7 páginas. */
+export const NO_CUBRE_OTROS: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No somos una agencia del gobierno ni estamos afiliados a una: somos un negocio independiente que te ayuda con tu trámite.',
+  'No prometemos el resultado de tu trámite ni en cuánto tiempo se resuelve.',
+];
+
+/** Versión EN de NO_CUBRE_OTROS: mismos 3 textos, mismo orden. */
+export const NO_CUBRE_OTROS_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We are not a government agency and are not affiliated with one: we are an independent business that helps you with your paperwork.',
+  'We do not promise the outcome of your application or how long it will take.',
+];

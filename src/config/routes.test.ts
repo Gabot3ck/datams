@@ -4,8 +4,8 @@ import { REAL_ESTATE_PENDING, SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
-    const alt = getAlternates('/corte/formularios');
-    expect(alt.es).toBe(`${SITE_URL}/corte/formularios`);
+    const alt = getAlternates('/blog/algo');
+    expect(alt.es).toBe(`${SITE_URL}/blog/algo`);
     expect(alt.en).toBeNull();
     expect(alt.xDefault).toBe(alt.es);
   });
@@ -44,7 +44,12 @@ describe('getAlternates', () => {
   });
 });
 
+const CORTE_OTROS_ES = ['/corte/', '/corte/divorcios', '/corte/custodia-ninos', '/corte/ordenes-proteccion', '/corte/small-claims', '/corte/traducciones-corte', '/otros/', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/ayuda-citas', '/otros/copias-impresiones-fax'];
+const CORTE_OTROS_EN = ['/en/court/', '/en/court/divorce', '/en/court/child-custody', '/en/court/restraining-orders', '/en/court/small-claims', '/en/court/court-translations', '/en/other/', '/en/other/traffic-tickets', '/en/other/job-applications', '/en/other/unemployment', '/en/other/birth-certificate-copy', '/en/other/appointment-help', '/en/other/copies-printing-fax'];
+const CORTE_OTROS_NOINDEX = ['/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas', '/en/court/restraining-orders', '/en/court/court-translations', '/en/other/appointment-help'];
 const DMV_ES = ['/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv'];
+// Páginas de Corte/Otros construidas en EN.
+const CORTE_OTROS_BUILT = ['/corte/', '/corte/divorcios', '/corte/custodia-ninos', '/corte/ordenes-proteccion', '/corte/small-claims', '/corte/traducciones-corte', '/otros/', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/ayuda-citas', '/otros/copias-impresiones-fax'];
 
 describe('ROUTES', () => {
   it('incluye los 3 pilares y sus 14 hijas + home + contacto (18)', () => {
@@ -70,13 +75,13 @@ describe('ROUTES', () => {
       '/inmigracion/pasaporte-otros-paises', '/inmigracion/tarjeta-social-security', '/inmigracion/affidavit-of-support',
       '/inmigracion/cartas-buena-moral', '/inmigracion/traducciones-certificadas', '/inmigracion/formularios-inmigracion',
       '/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno',
-      '/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv',
+      '/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv', ...CORTE_OTROS_BUILT,
     ]);
   });
 
   it('noindex: creación de licencia (pregunta 34), asilo y Real Estate mientras falte el brokerage', () => {
     const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : []), ...DMV_ES]);
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : []), ...DMV_ES, '/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas']);
   });
 
   it('DMV: las 14 rutas (ES y EN) son noindex y quedan fuera del sitemap; Negocio no', () => {
@@ -86,6 +91,24 @@ describe('ROUTES', () => {
       expect(inSitemap(SITE_URL + path), path).toBe(false);
     }
     expect(isNoindex('/negocio/')).toBe(false);
+  });
+});
+
+describe('Corte y Otros (13 rutas, EN construido)', () => {
+  it('registra las 13 rutas ES con su gemela EN, enBuilt true', () => {
+    for (const [i, es] of CORTE_OTROS_ES.entries()) {
+      const r = ROUTES.find((x) => x.es === es);
+      expect(r, es).toBeDefined();
+      expect(r!.en).toBe(CORTE_OTROS_EN[i]);
+      expect(r!.enBuilt, es).toBe(CORTE_OTROS_BUILT.includes(es));
+    }
+  });
+  it('noindex en las 6 rutas marcadas (ES+EN) y fuera del sitemap; las otras 20 se indexan', () => {
+    for (const path of [...CORTE_OTROS_ES, ...CORTE_OTROS_EN]) {
+      const marked = CORTE_OTROS_NOINDEX.includes(path);
+      expect(isNoindex(path), path).toBe(marked);
+      if (marked) expect(inSitemap(SITE_URL + path), path).toBe(false);
+    }
   });
 });
 

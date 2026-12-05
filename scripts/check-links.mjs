@@ -4,9 +4,11 @@ import { join, extname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const DIST = 'dist';
-const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contacto', '/negocio', '/en/business', '/dmv', '/en/dmv'];
+const GATE_PREFIXES = ['/taxes', '/irs', '/itin-ein', '/notary-public', '/contacto', '/negocio', '/en/business', '/dmv', '/en/dmv', '/corte', '/en/court', '/otros', '/en/other'];
 
-export const KNOWN_PENDING = new Set(/** @type {string[]} */ ([])); // pendientes de construir; se van quitando a medida
+// Pendientes de construir; cada página de Corte/Otros se quita de aquí al crearse.
+export const KNOWN_PENDING = new Set(/** @type {string[]} */ ([
+]));
 const ASSET_EXT = /\.(css|js|mjs|svg|ico|png|jpg|jpeg|gif|webp|avif|woff|woff2|xml|txt|json|pdf)$/i;
 
 export function classifyLink(href) {

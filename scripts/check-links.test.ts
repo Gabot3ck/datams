@@ -19,7 +19,7 @@ describe('classifyLink', () => {
     expect(classifyLink('/')).toBe('gate');
   });
   it('marca como "warn" secciones aún no construidas', () => {
-    expect(classifyLink('/otros/algo')).toBe('warn');
+    expect(classifyLink('/blog/algo')).toBe('warn');
     expect(classifyLink('/nosotros')).toBe('warn');
     expect(classifyLink('/en/taxes')).toBe('warn');
   });
@@ -36,5 +36,8 @@ describe('KNOWN_PENDING', () => {
     expect(classifyLink('/notary-public/affidavit')).toBe('gate');
     expect(KNOWN_PENDING.has('/negocio/asesoria-impuestos-negocio')).toBe(false);
     expect(KNOWN_PENDING.has('/notary-public/apostillas-documentos')).toBe(false);
+    for (const path of KNOWN_PENDING) expect(path).toMatch(/^\/(corte|en\/court|otros|en\/other)(\/|$)/);
+    expect(classifyLink('/corte/')).toBe('gate');
+    expect(classifyLink('/en/other/')).toBe('gate');
   });
 });
