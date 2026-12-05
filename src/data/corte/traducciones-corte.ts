@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NO_CUBRE_CORTE, NO_CUBRE_CORTE_EN } from './shared';
 
-import imgDivorcio from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
-import imgCustodia from '../../assets/images/notary-public/datamultiservices-notary-public-permiso-salida-menores-las-vegas.webp';
-import imgReclamo from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-pago-las-vegas.webp';
-import imgTraduccion from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
+import imgDivorcio from '../../assets/images/corte/datamultiservices-corte-divorcios-las-vegas.webp';
+import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custodia-ninos-las-vegas.webp';
+import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
+import imgTraduccion from '../../assets/images/corte/datamultiservices-corte-traducciones-corte-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: 'Formularios Corte',
     heading: 'Traducción de Documentos para la Corte',
     headingAccent: 'en Las Vegas',
-    image: { src: imgTraduccion, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
+    image: { src: imgTraduccion, alt: 'Mujer revisando un documento con su traducción al inglés unida con un clip, en una mesa de madera de noche' },
     paragraphs: [
       'Si tu caso está en la corte y tus documentos están en español, como actas, contratos, recibos o mensajes, pueden necesitar una traducción al inglés para presentarlos. Aquí traducimos tus documentos completos al inglés, con la certificación firmada por quien traduce.',
       'La certificación es la firma de quien traduce, que dice que la traducción está completa y es exacta. No es un sello del gobierno ni de la corte, y la corte decide si la acepta. No ofrecemos intérpretes para audiencias. Te atendemos por orden de llegada.',
@@ -103,9 +103,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Una mano señala un acuerdo de pago mientras otra firma con una pluma, sobre la compuerta trasera de una camioneta' } },
-      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Una persona firma un documento sobre una mesa blanca mientras otra mano le señala dónde, con una caja de cartón y una planta al fondo' } },
-      { title: 'Formularios de custodia de niños', body: 'Tu solicitud de custodia, con lo que tú decidas pedir.', href: '/corte/custodia-ninos', image: { src: imgCustodia, alt: 'Mano de un adulto en la manija de una maleta y la mano de una niña con mochila de colores y un osito de peluche, en un aeropuerto' } },
+      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Pintor ordenando una factura, fotos de su trabajo y una carta sobre su mesa de trabajo' } },
+      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Hombre llenando un formulario en una mesa plegable, con cajas de mudanza en su departamento nuevo' } },
+      { title: 'Formularios de custodia de niños', body: 'Tu solicitud de custodia, con lo que tú decidas pedir.', href: '/corte/custodia-ninos', image: { src: imgCustodia, alt: 'Mano de una madre marcando con colores un calendario semanal en la mesa de la cocina, con dibujos de niños en el refrigerador' } },
     ],
   },
   faq: {
@@ -131,7 +131,7 @@ const en: ServicePageContent = {
     eyebrow: 'Court Forms',
     heading: 'Document Translation for Court',
     headingAccent: 'in Las Vegas',
-    image: { src: imgTraduccion, alt: 'Hands on some documents on a table next to two closed passports, a dictionary and an open burgundy suitcase' },
+    image: { src: imgTraduccion, alt: 'Woman reviewing a document with its English translation clipped to it, at a wooden table at night' },
     paragraphs: [
       "If your case is in court and your documents are in Spanish, such as certificates, contracts, receipts or messages, they may need an English translation to be filed. We translate your documents in full into English, with the translator's certification signed by whoever translates.",
       "The certification is the translator's signature, stating that the translation is complete and accurate. It is not a seal from the government or from the court, and the court decides whether to accept it. We do not offer interpreters for hearings. Our office is first come, first served.",
@@ -216,9 +216,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'One hand points to a payment agreement while another signs with a pen, on the tailgate of a pickup truck' } },
-      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'A person signs a document on a white table while another hand points to where, with a cardboard box and a plant in the background' } },
-      { title: 'Child custody forms', body: 'Your custody petition, with what you decide to ask for.', href: '/en/court/child-custody', image: { src: imgCustodia, alt: "An adult's hand on a suitcase handle and the hand of a girl with a colorful backpack and a teddy bear, in an airport" } },
+      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'House painter lining up an invoice, photos of his work and a letter on his workbench' } },
+      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'Man filling out a form at a folding table, with moving boxes in his new apartment' } },
+      { title: 'Child custody forms', body: 'Your custody petition, with what you decide to ask for.', href: '/en/court/child-custody', image: { src: imgCustodia, alt: "A mother's hand marking a weekly calendar with colored pens at the kitchen table, with children's drawings on the fridge" } },
     ],
   },
   faq: {

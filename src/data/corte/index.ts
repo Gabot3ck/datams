@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NO_CUBRE_CORTE, NO_CUBRE_CORTE_EN } from './shared';
 
-import imgCorte from '../../assets/images/megamenu/datamultiservices-corte.webp';
-import imgDivorcio from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
-import imgCustodia from '../../assets/images/notary-public/datamultiservices-notary-public-permiso-salida-menores-las-vegas.webp';
-import imgReclamo from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-pago-las-vegas.webp';
+import imgCorte from '../../assets/images/corte/datamultiservices-corte-formularios-corte-las-vegas.webp';
+import imgDivorcio from '../../assets/images/corte/datamultiservices-corte-divorcios-las-vegas.webp';
+import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custodia-ninos-las-vegas.webp';
+import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: 'Formularios Corte',
     heading: 'Formularios de Corte en Español',
     headingAccent: 'en Las Vegas',
-    image: { src: imgCorte, alt: 'Manos sobre una pila de formularios con marcadores amarillos, junto a una laptop con un formulario en pantalla, una taza de té y un dibujo de una familia en un tablero de corcho' },
+    image: { src: imgCorte, alt: 'Mujer revisando una pila de formularios con separadores de colores sobre la mesa de centro de su sala' },
     notice: 'La corte de Clark County tiene Self-Help Centers gratuitos con formularios e instrucciones. Si prefieres que te ayudemos en español en nuestra oficina, aquí estamos.',
     paragraphs: [
       'Los trámites de la corte piden formularios exactos, en inglés y con plazos. Aquí te ayudamos a llenar los formularios con tus datos y tus decisiones, en español: divorcios, custodia de niños, órdenes de protección, Small Claims y traducciones de tus documentos.',
@@ -107,9 +107,9 @@ const es: ServicePageContent = {
     heading: 'Los servicios que',
     headingAccent: 'más nos piden',
     cards: [
-      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Una persona firma un documento sobre una mesa blanca mientras otra mano le señala dónde, con una caja de cartón y una planta al fondo' } },
-      { title: 'Formularios de custodia de niños', body: 'Tu solicitud de custodia, con lo que tú decidas pedir.', href: '/corte/custodia-ninos', image: { src: imgCustodia, alt: 'Mano de un adulto en la manija de una maleta y la mano de una niña con mochila de colores y un osito de peluche, en un aeropuerto' } },
-      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Una mano señala un acuerdo de pago mientras otra firma con una pluma, sobre la compuerta trasera de una camioneta' } },
+      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Hombre llenando un formulario en una mesa plegable, con cajas de mudanza en su departamento nuevo' } },
+      { title: 'Formularios de custodia de niños', body: 'Tu solicitud de custodia, con lo que tú decidas pedir.', href: '/corte/custodia-ninos', image: { src: imgCustodia, alt: 'Mano de una madre marcando con colores un calendario semanal en la mesa de la cocina, con dibujos de niños en el refrigerador' } },
+      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Pintor ordenando una factura, fotos de su trabajo y una carta sobre su mesa de trabajo' } },
     ],
   },
   faq: {
@@ -135,7 +135,7 @@ const en: ServicePageContent = {
     eyebrow: 'Court Forms',
     heading: 'Court Forms Help',
     headingAccent: 'in Las Vegas',
-    image: { src: imgCorte, alt: 'Hands on a stack of forms with yellow tabs, next to a laptop showing a form, a cup of tea and a child\'s drawing of a family on a corkboard' },
+    image: { src: imgCorte, alt: 'Woman going through a stack of forms with colored tabs on her living room coffee table' },
     notice: 'The Clark County court has free Self-Help Centers with forms and instructions. If you would rather have help in English or Spanish at our office, we are here.',
     paragraphs: [
       'Court filings ask for exact forms, in English, with deadlines. We help you fill them out with your information and your decisions, in English or Spanish: divorce, child custody, protection orders, small claims and translations of your documents.',
@@ -224,9 +224,9 @@ const en: ServicePageContent = {
     heading: 'The services',
     headingAccent: 'people ask for most',
     cards: [
-      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'A person signs a document on a white table while another hand points to where, with a cardboard box and a plant in the background' } },
-      { title: 'Child custody forms', body: 'Your custody petition, with what you decide to ask for.', href: '/en/court/child-custody', image: { src: imgCustodia, alt: "An adult's hand on a suitcase handle and the hand of a girl with a colorful backpack and a teddy bear, in an airport" } },
-      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'One hand points to a payment agreement while another signs with a pen, on the tailgate of a pickup truck' } },
+      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'Man filling out a form at a folding table, with moving boxes in his new apartment' } },
+      { title: 'Child custody forms', body: 'Your custody petition, with what you decide to ask for.', href: '/en/court/child-custody', image: { src: imgCustodia, alt: "A mother's hand marking a weekly calendar with colored pens at the kitchen table, with children's drawings on the fridge" } },
+      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'House painter lining up an invoice, photos of his work and a letter on his workbench' } },
     ],
   },
   faq: {

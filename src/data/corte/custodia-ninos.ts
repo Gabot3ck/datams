@@ -2,10 +2,10 @@ import type { ServicePageContent, ServicePageI18n } from '../service-page';
 import { BUSINESS } from '@config/site';
 import { NO_CUBRE_CORTE, NO_CUBRE_CORTE_EN } from './shared';
 
-import imgDivorcio from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
-import imgCustodia from '../../assets/images/notary-public/datamultiservices-notary-public-permiso-salida-menores-las-vegas.webp';
-import imgOrden from '../../assets/images/notary-public/datamultiservices-notary-public-testamentos-las-vegas.webp';
-import imgReclamo from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-pago-las-vegas.webp';
+import imgDivorcio from '../../assets/images/corte/datamultiservices-corte-divorcios-las-vegas.webp';
+import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custodia-ninos-las-vegas.webp';
+import imgOrden from '../../assets/images/corte/datamultiservices-corte-ordenes-proteccion-las-vegas.webp';
+import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
 import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     eyebrow: 'Formularios Corte',
     heading: 'Formularios de Custodia de Niños',
     headingAccent: 'en Las Vegas',
-    image: { src: imgCustodia, alt: 'Mano de un adulto en la manija de una maleta y la mano de una niña con mochila de colores y un osito de peluche, en un aeropuerto' },
+    image: { src: imgCustodia, alt: 'Mano de una madre marcando con colores un calendario semanal en la mesa de la cocina, con dibujos de niños en el refrigerador' },
     notice: 'El Family Law Self-Help Center de Clark County ofrece gratis formularios de custodia e instrucciones. Si prefieres que te ayudemos en español a llenarlos, aquí estamos.',
     paragraphs: [
       'Para pedir la custodia de tus hijos ante la corte hay que llenar formularios en inglés con datos exactos de ti, del otro padre o madre y de los niños. Aquí te ayudamos a llenarlos en español, con tus datos y con lo que tú decidas pedir. Tú revisas cada respuesta y firmas.',
@@ -110,9 +110,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Una persona firma un documento sobre una mesa blanca mientras otra mano le señala dónde, con una caja de cartón y una planta al fondo' } },
-      { title: 'Formularios de orden de protección', body: 'La solicitud por violencia doméstica es gratis. Si estás en peligro, llama al 911.', href: '/corte/ordenes-proteccion', image: { src: imgOrden, alt: 'Dos manos mayores, una sobre la otra, sobre una hoja con una pluma en una mesita, con fotos familiares enmarcadas y una lámpara al fondo' } },
-      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Una mano señala un acuerdo de pago mientras otra firma con una pluma, sobre la compuerta trasera de una camioneta' } },
+      { title: 'Formularios de divorcio', body: 'Llenamos los formularios con tus datos, en español.', href: '/corte/divorcios', image: { src: imgDivorcio, alt: 'Hombre llenando un formulario en una mesa plegable, con cajas de mudanza en su departamento nuevo' } },
+      { title: 'Formularios de orden de protección', body: 'La solicitud por violencia doméstica es gratis. Si estás en peligro, llama al 911.', href: '/corte/ordenes-proteccion', image: { src: imgOrden, alt: 'Mano de una amiga apoyada en el brazo de una mujer que sostiene una taza de té y una carpeta en un jardín' } },
+      { title: 'Formularios de Small Claims', body: 'Para reclamos de dinero de hasta $10,000.', href: '/corte/small-claims', image: { src: imgReclamo, alt: 'Pintor ordenando una factura, fotos de su trabajo y una carta sobre su mesa de trabajo' } },
     ],
   },
   faq: {
@@ -138,7 +138,7 @@ const en: ServicePageContent = {
     eyebrow: 'Court Forms',
     heading: 'Child Custody Form Help',
     headingAccent: 'in Las Vegas',
-    image: { src: imgCustodia, alt: "An adult's hand on a suitcase handle and the hand of a girl with a colorful backpack and a teddy bear, in an airport" },
+    image: { src: imgCustodia, alt: "A mother's hand marking a weekly calendar with colored pens at the kitchen table, with children's drawings on the fridge" },
     notice: 'The Clark County Family Law Self-Help Center offers free custody forms and instructions. If you would rather have help filling them out in English or Spanish, we are here.',
     paragraphs: [
       'To ask the court for custody of your children you fill out forms, in English, with exact details about you, the other parent and the children. We help you fill them out in English or Spanish, with your information and what you decide to ask for. You review every answer and sign.',
@@ -230,9 +230,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'A person signs a document on a white table while another hand points to where, with a cardboard box and a plant in the background' } },
-      { title: 'Protection order forms', body: 'The domestic violence application is free. If you are in danger, call 911.', href: '/en/court/restraining-orders', image: { src: imgOrden, alt: 'Two older hands, one over the other, on a sheet of paper with a pen on a small table, with framed family photos and a lamp in the background' } },
-      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'One hand points to a payment agreement while another signs with a pen, on the tailgate of a pickup truck' } },
+      { title: 'Divorce forms', body: 'We fill out the forms with your information, in plain language.', href: '/en/court/divorce', image: { src: imgDivorcio, alt: 'Man filling out a form at a folding table, with moving boxes in his new apartment' } },
+      { title: 'Protection order forms', body: 'The domestic violence application is free. If you are in danger, call 911.', href: '/en/court/restraining-orders', image: { src: imgOrden, alt: "A friend's hand resting on the arm of a woman holding a cup of tea and a folder in a garden" } },
+      { title: 'Small claims forms', body: 'For money claims of up to $10,000.', href: '/en/court/small-claims', image: { src: imgReclamo, alt: 'House painter lining up an invoice, photos of his work and a letter on his workbench' } },
     ],
   },
   faq: {
