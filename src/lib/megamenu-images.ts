@@ -19,7 +19,11 @@ const files = import.meta.glob<{ default: ImageMetadata }>(
 
 type PageModule = { es: { hero: { image: { src: ImageMetadata } } } } | undefined;
 
-const pages = import.meta.glob<PageModule>("../data/*/*.ts", { eager: true, import: "content" });
+// shared.ts (textos fijos por categoría) no exporta `content`: queda fuera del glob.
+const pages = import.meta.glob<PageModule>(["../data/*/*.ts", "!../data/*/shared.ts"], {
+  eager: true,
+  import: "content",
+});
 
 /** Busca la imagen de una clave entre los módulos del glob. */
 export function findMegaImage(
