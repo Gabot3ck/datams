@@ -27,7 +27,7 @@ describe("findMegaImage", () => {
 });
 
 describe("findHeroImage", () => {
-  const page = (src: string) => ({ es: { hero: { image: { src: meta(src).default } } } });
+  const page = (src: string) => ({ es: { hero: { image: { src: meta(src).default, alt: "" } } } });
   const modules = {
     "../data/taxes/index.ts": page("/pilar.webp"),
     "../data/taxes/extension.ts": page("/ext.webp"),

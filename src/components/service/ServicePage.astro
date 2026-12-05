@@ -15,6 +15,7 @@ import IncludesNav from './IncludesNav.astro';
 import ProcessSteps from './ProcessSteps.astro';
 import FaqSection from '@components/FaqSection.astro';
 import { BUSINESS, SITE_URL } from '@config/site';
+import { heroFor } from '../../lib/page-heroes';
 import type { Lang, ServicePageContent } from '../../data/service-page';
 
 interface Props {
@@ -37,6 +38,10 @@ const itemList = isPillar
   : undefined;
 
 const cta = { label: c.process.ctaLabel, href: `tel:${BUSINESS.phone}` };
+
+// Cada tarjeta muestra el hero de la página a la que lleva (si existe), para que
+// la imagen coincida al hacer clic. La imagen escrita en el copy queda de respaldo.
+const relatedCards = c.related.cards.map((card) => ({ ...card, image: heroFor(card.href, lang) ?? card.image }));
 ---
 
 <ServiceLayout
@@ -82,7 +87,7 @@ const cta = { label: c.process.ctaLabel, href: `tel:${BUSINESS.phone}` };
       eyebrow={c.related.eyebrow}
       heading={c.related.heading}
       headingAccent={c.related.headingAccent}
-      items={c.related.cards}
+      items={relatedCards}
     />
   )}
 
@@ -108,7 +113,7 @@ const cta = { label: c.process.ctaLabel, href: `tel:${BUSINESS.phone}` };
       eyebrow={c.related.eyebrow}
       heading={c.related.heading}
       headingAccent={c.related.headingAccent}
-      items={c.related.cards}
+      items={relatedCards}
     />
   )}
 
