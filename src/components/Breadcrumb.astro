@@ -50,7 +50,7 @@ const segment = cleanPath.split('/').filter(Boolean)[0] ?? '';
 const map = categoryMap[lang];
 const category: CategoryEntry | undefined = map[segment];
 
-const homeUrl = lang === 'en' ? '/en' : '/';
+const homeUrl = lang === 'en' ? '/en/' : '/';
 const homeLabel = lang === 'en' ? 'Home' : 'Inicio';
 
 type Crumb = { label: string; url: string };

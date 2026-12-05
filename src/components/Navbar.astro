@@ -13,7 +13,7 @@ const currentPath = Astro.url.pathname;
 const alternates = getAlternates(currentPath);
 const altLangUrl =
   lang === "es"
-    ? alternates.en ? new URL(alternates.en).pathname : "/en"
+    ? alternates.en ? new URL(alternates.en).pathname : "/en/"
     : new URL(alternates.es).pathname;
 
 interface NavItem {
@@ -192,10 +192,10 @@ const data: Record<"es" | "en", NavData> = {
         label: "Más Servicios",
         href: "#",
         miniLinks: [
-          { label: "Negocio", href: "/negocio" },
-          { label: "Servicios DMV", href: "/dmv" },
-          { label: "Formularios Corte", href: "/corte" },
-          { label: "Otros Servicios", href: "/otros" },
+          { label: "Negocio", href: "/negocio/" },
+          { label: "Servicios DMV", href: "/dmv/" },
+          { label: "Formularios Corte", href: "/corte/" },
+          { label: "Otros Servicios", href: "/otros/" },
         ],
         megaMenu: [
           {
@@ -249,7 +249,7 @@ const data: Record<"es" | "en", NavData> = {
     ],
   },
   en: {
-    logoHref: "/en",
+    logoHref: "/en/",
     cta: `Call ${BUSINESS.phoneDisplay}`,
     mobileCta: "Get directions",
     currentLangLabel: "EN",
@@ -404,10 +404,10 @@ const data: Record<"es" | "en", NavData> = {
         label: "More Services",
         href: "#",
         miniLinks: [
-          { label: "Business", href: "/en/business" },
-          { label: "DMV Services", href: "/en/dmv" },
-          { label: "Court Forms", href: "/en/court" },
-          { label: "Other Services", href: "/en/other" },
+          { label: "Business", href: "/en/business/" },
+          { label: "DMV Services", href: "/en/dmv/" },
+          { label: "Court Forms", href: "/en/court/" },
+          { label: "Other Services", href: "/en/other/" },
         ],
         megaMenu: [
           {
