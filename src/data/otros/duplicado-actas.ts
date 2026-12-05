@@ -11,7 +11,7 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Duplicado de Actas de Nacimiento Americanas',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.acta, alt: ALT.acta.es },
+    image: { src: IMGS.actas, alt: ALT.actas.es },
     notice: 'La copia certificada la emite el gobierno, no nosotros. Te ayudamos a preparar tu solicitud; tú la firmas y la envías, y las tarifas del gobierno se pagan al gobierno.',
     paragraphs: [
       'La copia de tu acta de nacimiento americana, o la de tus hijos, la emite el registro civil del estado donde ocurrió el nacimiento. En Nevada, la emite el Office of Vital Records del estado y, para nacimientos en el condado de Clark desde 1973, el Southern Nevada Health District. Te ayudamos a reunir lo que piden y a llenar la solicitud, en español.',
@@ -106,9 +106,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.calendario, alt: ALT.calendario.es } },
-      { title: 'Copias, impresiones y fax', body: 'Copia o imprime tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.impresora, alt: ALT.impresora.es } },
-      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.celular, alt: ALT.celular.es } },
+      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
+      { title: 'Copias, impresiones y fax', body: 'Copia o imprime tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
+      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
     ],
   },
   faq: {
@@ -134,7 +134,7 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Birth Certificate Copy',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.acta, alt: ALT.acta.en },
+    image: { src: IMGS.actas, alt: ALT.actas.en },
     notice: 'The certified copy is issued by the government, not by us. We help you prepare your request; you sign and send it, and government fees are paid to the government.',
     paragraphs: [
       'A copy of your U.S. birth certificate, or your children\'s, is issued by the vital records office of the state where the birth took place. In Nevada, it is issued by the state Office of Vital Records and, for births in Clark County since 1973, by the Southern Nevada Health District. We help you gather what they ask for and fill out the request, in plain language.',
@@ -229,9 +229,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.calendario, alt: ALT.calendario.en } },
-      { title: 'Copies, printing and fax', body: 'Copy or print your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.impresora, alt: ALT.impresora.en } },
-      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.celular, alt: ALT.celular.en } },
+      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
+      { title: 'Copies, printing and fax', body: 'Copy or print your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
+      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
     ],
   },
   faq: {

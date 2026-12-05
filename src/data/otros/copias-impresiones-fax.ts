@@ -11,7 +11,7 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Copias, Impresiones y Fax',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.impresora, alt: ALT.impresora.es },
+    image: { src: IMGS.copias, alt: ALT.copias.es },
     paragraphs: [
       'Necesitas copiar un documento, imprimir un formulario o enviar un fax y no tienes dónde. Lo haces directo en nuestra oficina de Las Vegas, con ayuda en español.',
       'Es un servicio simple: sin cita, por orden de llegada. El horario cambia por temporada y los precios te los decimos en la oficina.',
@@ -94,9 +94,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.calendario, alt: ALT.calendario.es } },
-      { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.facturas, alt: ALT.facturas.es } },
-      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.laptop, alt: ALT.laptop.es } },
+      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
+      { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
+      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
     ],
   },
   faq: {
@@ -122,7 +122,7 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Copies, Printing and Fax',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.impresora, alt: ALT.impresora.en },
+    image: { src: IMGS.copias, alt: ALT.copias.en },
     paragraphs: [
       'You need to copy a document, print a form or send a fax and you have nowhere to do it. You do it right at our Las Vegas office, with help in English and Spanish.',
       'It is a simple service: no appointment, first come, first served. The hours change by season and we tell you the prices at the office.',
@@ -205,9 +205,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.calendario, alt: ALT.calendario.en } },
-      { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.facturas, alt: ALT.facturas.en } },
-      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.laptop, alt: ALT.laptop.en } },
+      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
+      { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
+      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
     ],
   },
   faq: {

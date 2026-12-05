@@ -11,7 +11,8 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Otros Servicios y Trámites',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.laptop, alt: ALT.laptop.es },
+    image: { src: IMGS.pilar, alt: ALT.pilar.es },
+    imagePosition: 'object-[50%_30%]',
     paragraphs: [
       'Un ticket de tránsito, la solicitud de desempleo, una copia del acta de nacimiento, una cita que no sabes cómo sacar o un fax urgente: son trámites sueltos que se enredan cuando no hablas el idioma. Aquí te los explicamos en español y te ayudamos a prepararlos con tus datos.',
       'No somos abogados ni una agencia del gobierno. Tú decides, tú revisas y tú presentas. Te atendemos por orden de llegada, sin cita.',
@@ -89,9 +90,9 @@ const es: ServicePageContent = {
     heading: 'Los servicios que',
     headingAccent: 'más nos piden',
     cards: [
-      { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.facturas, alt: ALT.facturas.es } },
-      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.celular, alt: ALT.celular.es } },
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.calendario, alt: ALT.calendario.es } },
+      { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
+      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
+      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
     ],
   },
   faq: {
@@ -117,7 +118,8 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Other Services and Paperwork',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.laptop, alt: ALT.laptop.en },
+    image: { src: IMGS.pilar, alt: ALT.pilar.en },
+    imagePosition: 'object-[50%_30%]',
     paragraphs: [
       'A traffic ticket, an unemployment application, a copy of a birth certificate, an appointment you do not know how to get or an urgent fax: these loose errands get tangled when you do not speak the language. We explain them in plain language and help you prepare them with your information.',
       'We are not attorneys or a government agency. You decide, you review and you file. Our office is first come, first served, no appointment needed.',
@@ -195,9 +197,9 @@ const en: ServicePageContent = {
     heading: 'The services',
     headingAccent: 'people ask for most',
     cards: [
-      { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.facturas, alt: ALT.facturas.en } },
-      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.celular, alt: ALT.celular.en } },
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.calendario, alt: ALT.calendario.en } },
+      { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
+      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
+      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
     ],
   },
   faq: {

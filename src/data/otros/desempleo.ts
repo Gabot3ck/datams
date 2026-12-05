@@ -11,7 +11,7 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Aplicación de Desempleo',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.celular, alt: ALT.celular.es },
+    image: { src: IMGS.desempleo, alt: ALT.desempleo.es },
     notice: 'Presentar la solicitud de desempleo en el DETR es gratis. Nosotros cobramos por ayudarte a prepararla y llenarla, no por la solicitud.',
     paragraphs: [
       'Si perdiste tu trabajo, puedes pedir los beneficios de desempleo de Nevada al DETR, el Department of Employment, Training and Rehabilitation. La solicitud se presenta en línea o por teléfono, y hay atención en español. Te ayudamos a reunir tus datos y a llenarla con calma.',
@@ -105,9 +105,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.laptop, alt: ALT.laptop.es } },
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.calendario, alt: ALT.calendario.es } },
-      { title: 'Copias, impresiones y fax', body: 'Imprime tu confirmación o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.impresora, alt: ALT.impresora.es } },
+      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
+      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
+      { title: 'Copias, impresiones y fax', body: 'Imprime tu confirmación o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
     ],
   },
   faq: {
@@ -133,7 +133,7 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Unemployment Application Help',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.celular, alt: ALT.celular.en },
+    image: { src: IMGS.desempleo, alt: ALT.desempleo.en },
     notice: 'Applying for unemployment at the DETR is free. We charge for helping you prepare and fill it out, not for the application.',
     paragraphs: [
       'If you lost your job, you can ask the Nevada DETR, the Department of Employment, Training and Rehabilitation, for unemployment benefits. You apply online or by phone, and there is help in Spanish. We help you gather your information and fill it out calmly.',
@@ -227,9 +227,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.laptop, alt: ALT.laptop.en } },
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.calendario, alt: ALT.calendario.en } },
-      { title: 'Copies, printing and fax', body: 'Print your confirmation or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.impresora, alt: ALT.impresora.en } },
+      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
+      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
+      { title: 'Copies, printing and fax', body: 'Print your confirmation or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
     ],
   },
   faq: {

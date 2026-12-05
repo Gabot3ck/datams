@@ -11,7 +11,7 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Ayuda para Aplicar a Empleos',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.laptop, alt: ALT.laptop.es },
+    image: { src: IMGS.empleo, alt: ALT.empleo.es },
     paragraphs: [
       'Muchas aplicaciones de empleo son en línea y en inglés, con campos que no siempre se entienden. Te ayudamos a completarlas con tus datos, en español, para que la solicitud llegue bien presentada.',
       'No somos una agencia de empleo ni te conseguimos el trabajo. Tú decides a qué puestos aplicar y qué información compartir. Te atendemos por orden de llegada.',
@@ -93,9 +93,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.celular, alt: ALT.celular.es } },
-      { title: 'Copias, impresiones y fax', body: 'Imprime tu currículum o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.impresora, alt: ALT.impresora.es } },
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.calendario, alt: ALT.calendario.es } },
+      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
+      { title: 'Copias, impresiones y fax', body: 'Imprime tu currículum o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
+      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
     ],
   },
   faq: {
@@ -121,7 +121,7 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Job Application Help',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.laptop, alt: ALT.laptop.en },
+    image: { src: IMGS.empleo, alt: ALT.empleo.en },
     paragraphs: [
       'Many job applications are online, with fields that are not always clear. We help you complete them with your information, in plain language, so the application arrives well presented.',
       'We are not an employment agency and we do not get you the job. You decide which positions to apply for and what information to share. Our office is first come, first served.',
@@ -203,9 +203,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.celular, alt: ALT.celular.en } },
-      { title: 'Copies, printing and fax', body: 'Print your resume or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.impresora, alt: ALT.impresora.en } },
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.calendario, alt: ALT.calendario.en } },
+      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
+      { title: 'Copies, printing and fax', body: 'Print your resume or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
+      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
     ],
   },
   faq: {

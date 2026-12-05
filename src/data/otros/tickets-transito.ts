@@ -11,7 +11,7 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Rompetiket: Revisa y Paga tus Tickets de Tránsito',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.facturas, alt: ALT.facturas.es },
+    image: { src: IMGS.tickets, alt: ALT.tickets.es },
     paragraphs: [
       'Un ticket de tránsito que no se atiende puede crecer. Según las cortes de Las Vegas, para las infracciones civiles tienes 90 días para pagar o pedir una audiencia, y si no lo haces la cuenta puede pasar a cobranza y tu licencia puede suspenderse. En Rompetiket revisamos si tienes tickets pendientes, cuánto debes y a qué corte pertenece cada uno, y te ayudamos a pagarlos.',
       'Rompetiket es nuestro servicio de revisión y pago de tickets: no somos una corte ni una agencia del gobierno. No discutimos tu ticket ante el juez ni prometemos un resultado distinto al que decida la corte.',
@@ -103,9 +103,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Copias, impresiones y fax', body: 'Imprime tu ticket o tu comprobante de pago directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.impresora, alt: ALT.impresora.es } },
-      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.celular, alt: ALT.celular.es } },
-      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.laptop, alt: ALT.laptop.es } },
+      { title: 'Copias, impresiones y fax', body: 'Imprime tu ticket o tu comprobante de pago directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
+      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
+      { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
     ],
   },
   faq: {
@@ -131,7 +131,7 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Rompetiket: Check and Pay Your Traffic Tickets',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.facturas, alt: ALT.facturas.en },
+    image: { src: IMGS.tickets, alt: ALT.tickets.en },
     paragraphs: [
       'A traffic ticket left alone can grow. According to the Las Vegas courts, for civil infractions you have 90 days to pay or ask for a hearing, and if you do not, the account can go to collections and your license can be suspended. At Rompetiket we check whether you have open tickets, how much you owe and which court each one belongs to, and we help you pay them.',
       'Rompetiket is our ticket review and payment service: we are not a court or a government agency. We do not argue your ticket before the judge, and we do not promise any result other than what the court decides.',
@@ -223,9 +223,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Copies, printing and fax', body: 'Print your ticket or your payment receipt right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.impresora, alt: ALT.impresora.en } },
-      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.celular, alt: ALT.celular.en } },
-      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.laptop, alt: ALT.laptop.en } },
+      { title: 'Copies, printing and fax', body: 'Print your ticket or your payment receipt right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
+      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
+      { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
     ],
   },
   faq: {

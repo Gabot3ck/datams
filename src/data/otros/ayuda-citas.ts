@@ -11,7 +11,8 @@ const es: ServicePageContent = {
     eyebrow: 'Otros Servicios',
     heading: 'Ayuda para Sacar Citas de Consulado',
     headingAccent: 'en Las Vegas',
-    image: { src: IMGS.calendario, alt: ALT.calendario.es },
+    image: { src: IMGS.citas, alt: ALT.citas.es },
+    imagePosition: 'object-[50%_35%]',
     notice: 'La cita en MiConsulado, la plataforma oficial de los consulados de México, es gratis. Nosotros cobramos por ayudarte con el proceso y tus documentos, no por la cita.',
     paragraphs: [
       'Sacar una cita en un consulado, un banco o una oficina de gobierno puede ser confuso: sitios en inglés, horarios que cambian, documentos que no sabes si llevar. Te acompañamos para que saques tu cita tú mismo, a tu nombre, y llegues con los documentos correctos.',
@@ -102,9 +103,9 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.acta, alt: ALT.acta.es } },
-      { title: 'Copias, impresiones y fax', body: 'Copia o imprime tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.impresora, alt: ALT.impresora.es } },
-      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.celular, alt: ALT.celular.es } },
+      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
+      { title: 'Copias, impresiones y fax', body: 'Copia o imprime tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
+      { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
     ],
   },
   faq: {
@@ -130,7 +131,8 @@ const en: ServicePageContent = {
     eyebrow: 'Other Services',
     heading: 'Consulate Appointment Help',
     headingAccent: 'in Las Vegas',
-    image: { src: IMGS.calendario, alt: ALT.calendario.en },
+    image: { src: IMGS.citas, alt: ALT.citas.en },
+    imagePosition: 'object-[50%_35%]',
     notice: 'An appointment on MiConsulado, the official platform of the Mexican consulates, is free. We charge for helping with the process and your documents, not for the appointment.',
     paragraphs: [
       'Getting an appointment at a consulate, a bank or a government office can be confusing: sites in another language, hours that change, documents you are not sure to bring. We guide you so you get your appointment yourself, in your name, and arrive with the right documents.',
@@ -221,9 +223,9 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Birth certificate copy', body: 'The certified copy is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.acta, alt: ALT.acta.en } },
-      { title: 'Copies, printing and fax', body: 'Copy or print your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.impresora, alt: ALT.impresora.en } },
-      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.celular, alt: ALT.celular.en } },
+      { title: 'Birth certificate copy', body: 'The certified copy is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
+      { title: 'Copies, printing and fax', body: 'Copy or print your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
+      { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
     ],
   },
   faq: {
