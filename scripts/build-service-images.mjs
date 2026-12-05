@@ -13,7 +13,21 @@ export const GROUPS = {
   taxes: ['todos-los-estados', 'extension', 'enmiendas', 'seguimiento-reembolso', 'formularios-1099'],
   irs: ['auditorias', 'verificacion-identidad', 'acuerdos-pago', 'solucion-deudas', 'transcripciones'],
   'itin-ein': ['renovar-itin', 'solicitar-ein'],
-  negocio: ['asesoria-impuestos-negocio'],
+  // El pilar /negocio/ se queda con la imagen `negocio` del megamenú.
+  negocio: ['asesoria-impuestos-negocio', 'creacion-licencia', 'renovacion-licencia', 'permisos-ciudad-condado'],
+  // El pilar /bienes-raices/ se queda con la imagen `bienes-raices` del megamenú.
+  'bienes-raices': ['comprar-casa', 'comprar-terreno'],
+  // `servicios-dmv` = pilar /dmv/ (la imagen `dmv` del megamenú queda solo en el megamenú).
+  dmv: [
+    'servicios-dmv', 'citas-dmv', 'formularios-dmv', 'registracion-vehiculo',
+    'duplicado-titulo', 'permiso-conducir', 'traducciones-dmv',
+  ],
+  // Pilares: `formularios-corte` = /corte/ y `otros-servicios` = /otros/.
+  corte: ['formularios-corte', 'divorcios', 'custodia-ninos', 'ordenes-proteccion', 'small-claims', 'traducciones-corte'],
+  otros: [
+    'otros-servicios', 'tickets-transito', 'aplicacion-empleo', 'desempleo',
+    'duplicado-actas', 'ayuda-citas', 'copias-impresiones-fax',
+  ],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
@@ -51,6 +65,20 @@ const CROPS = {
   'inmigracion/asilo': { left: 0.38, top: 0.25, width: 0.48 }, // 25–74%
   'inmigracion/tarjeta-social-security': { left: 0.25, top: 0.208, width: 0.57 }, // 21–78%
   'inmigracion/formularios-inmigracion': { left: 0.3, top: 0.236, width: 0.535 }, // 23–78%
+  // Negocio: franjas de relleno (foto real entre los % indicados del alto)
+  'negocio/creacion-licencia': { left: 0.25, top: 0.202, width: 0.575 }, // 20–78%
+  'negocio/renovacion-licencia': { left: 0.15, top: 0.198, width: 0.6 }, // 19–81%
+  // DMV: franjas de relleno (foto real entre los % indicados del alto)
+  'dmv/formularios-dmv': { left: 0.36, top: 0.256, width: 0.5 }, // 25–77%
+  'dmv/registracion-vehiculo': { left: 0.2, top: 0.204, width: 0.59 }, // 20–80%
+  // DMV: caras que no se pidieron
+  'dmv/citas-dmv': { left: 0, bottom: 0, width: 0.8 }, // perfil de la trabajadora a la derecha
+  'dmv/servicios-dmv': { left: 0.18, top: 0.25, width: 0.74 }, // cabeza del hombre dentro del carro
+  // Otros: franjas de relleno (foto real entre 20% y 80% del alto)
+  'otros/otros-servicios': { left: 0.22, top: 0.205, width: 0.57 },
+  // Otros: caras que no se pidieron
+  'otros/tickets-transito': { left: 0.17, bottom: 0, width: 0.83 }, // perfil del conductor a la izquierda
+  'otros/desempleo': { left: 0.05, bottom: 0, width: 0.9 }, // mentón en el borde superior
   // Inmigración: caras parciales en el borde (el usuario pidió recortarlas, 2026-12-03)
   'inmigracion/tramites-en-espanol': { left: 0.13, bottom: 0, width: 0.87 }, // perfil a la izquierda
   'inmigracion/renovacion-residencia': { left: 0, bottom: 0, width: 0.9 }, // nariz y boca arriba a la derecha
@@ -60,7 +88,16 @@ const CROPS = {
 // Zonas a desenfocar (fracciones de la imagen fuente) cuando la imagen muestra
 // una cara reconocible que no se pidió: pantallas y portarretratos.
 // (testamentos y carta-poder: el usuario aprobó las caras tal cual, 2026-12-02)
-const BLURS = {};
+const BLURS = {
+  // Fotos con caras en el corcho, arriba a la izquierda (2026-12-04)
+  'dmv/permiso-conducir': [{ left: 0, top: 0, width: 0.45, height: 0.24 }],
+  // Foto de la credencial sobre la mesa (2026-12-04)
+  'otros/duplicado-actas': [{ left: 0.39, top: 0.65, width: 0.12, height: 0.08, feather: 0.3 }],
+  // Frente del conductor en el retrovisor (2026-12-04)
+  'otros/tickets-transito': [{ left: 0.84, top: 0.13, width: 0.16, height: 0.14, feather: 0.15 }],
+  // Logo de una app de PDF en la pantalla del celular (2026-12-04)
+  'otros/copias-impresiones-fax': [{ left: 0.27, top: 0.745, width: 0.21, height: 0.115, feather: 0.25, sigma: 90 }],
+};
 
 async function blurred(file, id) {
   const zones = BLURS[id];
@@ -68,7 +105,18 @@ async function blurred(file, id) {
   const { width: W, height: H } = await sharp(file).metadata();
   const patches = await Promise.all(zones.map(async (z) => {
     const r = { left: Math.round(W * z.left), top: Math.round(H * z.top), width: Math.round(W * z.width), height: Math.round(H * z.height) };
-    const input = await sharp(file).extract(r).blur(40).toBuffer();
+    const patch = sharp(file).extract(r).blur(z.sigma ?? 40).removeAlpha();
+    if (!z.feather) return { input: await patch.toBuffer(), left: r.left, top: r.top };
+    // Borde suave: máscara blanca al centro que se desvanece hacia los bordes
+    // (`feather` = fracción del lado menor de la zona; `sigma` = fuerza del desenfoque, 40 por defecto).
+    const f = Math.round(Math.min(r.width, r.height) * z.feather);
+    const inner = await sharp({ create: { width: r.width - 2 * f, height: r.height - 2 * f, channels: 3, background: '#fff' } }).png().toBuffer();
+    // sharp aplica composite al final: primero se arma la máscara y después se desenfoca
+    const hard = await sharp({ create: { width: r.width, height: r.height, channels: 3, background: '#000' } })
+      .composite([{ input: inner, left: f, top: f }]).png().toBuffer();
+    const mask = await sharp(hard).blur(Math.max(0.3, f / 3)).extractChannel(0).png().toBuffer();
+    // joinChannel en un paso aparte: en el mismo pipeline, removeAlpha borraría la máscara
+    const input = await sharp(await patch.png().toBuffer()).joinChannel(mask).png().toBuffer();
     return { input, left: r.left, top: r.top };
   }));
   return sharp(file).composite(patches).png().toBuffer();

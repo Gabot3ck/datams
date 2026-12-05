@@ -102,6 +102,28 @@ export const NO_CUBRE_NEGOCIO_EN: readonly string[] = [
   'We do not act as a registered agent or represent your business before the state, the city or the county.',
 ];
 
+/** DMV (DECISIONES §1.8, §3.9): 4 filas fijas del bloque de exclusiones, iguales en las 7 páginas. */
+export const NO_CUBRE_DMV: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No somos el DMV ni estamos afiliados a él: somos un negocio independiente que te ayuda a preparar tus documentos.',
+  'No damos citas del DMV. La cita es gratis y la sacas tú, a tu nombre, en dmv.nv.gov. Venir con nosotros no te pasa antes que a otra persona.',
+  'No prometemos que el DMV apruebe tu trámite ni en cuánto tiempo.',
+];
+
+/** Versión EN de NO_CUBRE_DMV: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_DMV_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We are not the DMV and are not affiliated with it: we are an independent business that helps you prepare your documents.',
+  'We do not give out DMV appointments. The appointment is free and you book it yourself at dmv.nv.gov, in your name. Coming to us does not move you ahead of anyone else.',
+  'We do not promise that the DMV will approve your application, or how long it will take.',
+];
+
+/** Aviso NRS 482.160 (hero.notice de las 7 páginas DMV). */
+export const DMV_NOTICE =
+  'Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV).';
+export const DMV_NOTICE_EN =
+  'This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles (DMV).';
+
 /** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
 export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
@@ -275,3 +297,33 @@ function expectServicePageBasicsEn(
   expect(main).toContain('We are not attorneys');
   if (opts.noCubreTexts) expectInOrder(main, opts.noCubreTexts);
 }
+
+/** Corte (DECISIONES §1.8, §1.10): 4 filas fijas del bloque de exclusiones, iguales en las 6 páginas. */
+export const NO_CUBRE_CORTE: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No representamos a nadie ante la corte: no vamos a la audiencia a hablar por ti.',
+  'No elegimos qué pedir ni cuál es tu estrategia: eso lo decides tú, o lo decides con un abogado.',
+  'No prometemos lo que decida el juez ni cuánto tarde la corte.',
+];
+
+/** Versión EN de NO_CUBRE_CORTE: mismos 4 textos, mismo orden. */
+export const NO_CUBRE_CORTE_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We do not represent anyone in court and we do not speak for you at hearings.',
+  'We do not choose what you ask for or what your strategy is: that is up to you, or to you and an attorney.',
+  'We do not promise what the judge will decide, or how long the court will take.',
+];
+
+/** Otros Servicios (DECISIONES §1.8, §3.10, §3.11): 3 filas fijas del bloque de exclusiones, iguales en las 7 páginas. */
+export const NO_CUBRE_OTROS: readonly string[] = [
+  'No somos abogados ni damos asesoría legal.',
+  'No somos una agencia del gobierno ni estamos afiliados a una: somos un negocio independiente que te ayuda con tu trámite.',
+  'No prometemos el resultado de tu trámite ni en cuánto tiempo se resuelve.',
+];
+
+/** Versión EN de NO_CUBRE_OTROS: mismos 3 textos, mismo orden. */
+export const NO_CUBRE_OTROS_EN: readonly string[] = [
+  'We are not attorneys and do not give legal advice.',
+  'We are not a government agency and are not affiliated with one: we are an independent business that helps you with your paperwork.',
+  'We do not promise the outcome of your application or how long it will take.',
+];

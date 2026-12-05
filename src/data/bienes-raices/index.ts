@@ -4,8 +4,8 @@ import { BUSINESS, REAL_ESTATE } from '@config/site';
 import heroImg from '../../assets/images/megamenu/datamultiservices-bienes-raices.webp';
 import featureImg from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import faqImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
-import imgCasa from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
-import imgTerreno from '../../assets/images/itin-ein/datamultiservices-itin-ein-renovar-itin-las-vegas.webp';
+import imgCasa from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-casa-las-vegas.webp';
+import imgTerreno from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-terreno-las-vegas.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 
 const es: ServicePageContent = {
@@ -110,13 +110,13 @@ const es: ServicePageContent = {
         title: 'Compra de casa',
         body: 'Te acompañamos en todo el proceso para comprar tu casa.',
         href: '/bienes-raices/comprar-casa',
-        image: { src: imgCasa, alt: 'Manos llenando una solicitud sobre una mesa de madera, junto a una libreta azul, un celular, una mochila vino y llaves con llavero en forma de casa' },
+        image: { src: imgCasa, alt: 'Pareja revisando una lista y midiendo una ventana en la sala vacía de una casa que visitan' },
       },
       {
         title: 'Compra de terreno',
         body: 'Te ayudamos a encontrar y comprar tu terreno.',
         href: '/bienes-raices/comprar-terreno',
-        image: { src: imgTerreno, alt: 'Manos sosteniendo una carta antigua sobre una mesa de madera, junto a una pila de formularios, un sobre, una mochila infantil y un tazón de cereal' },
+        image: { src: imgTerreno, alt: 'Mujer con el plano de un lote frente a una estaca de medición en un terreno del desierto, con montañas al fondo' },
       },
       {
         title: 'Solicitar tu ITIN Number',
@@ -256,13 +256,13 @@ const en: ServicePageContent = {
         title: 'Buying a home',
         body: 'We guide you through every step of buying your home.',
         href: '/en/real-estate/buy-a-home',
-        image: { src: imgCasa, alt: 'Hands filling out an application on a wooden table, next to a blue notebook, a phone, a wine-colored backpack and keys with a house-shaped keychain' },
+        image: { src: imgCasa, alt: 'Couple checking a list and measuring a window in the empty living room of a house they are visiting' },
       },
       {
         title: 'Buying land',
         body: 'We help you find and buy your land.',
         href: '/en/real-estate/buy-land',
-        image: { src: imgTerreno, alt: 'Hands holding an old letter over a wooden table, next to a stack of forms, an envelope, a child\'s backpack and a bowl of cereal' },
+        image: { src: imgTerreno, alt: 'Woman holding a lot map in front of a survey stake on a desert lot, with mountains in the background' },
       },
       {
         title: 'Apply for your ITIN Number',
