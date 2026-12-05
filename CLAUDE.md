@@ -238,7 +238,7 @@ interface NavItem {
 - El array `faqs` se pasa a la vez a `<ServiceLayout>` (para JSON-LD FAQPage) y a `<FaqSection>` (para render).
 - Los componentes son "tontos": todo el contenido entra por props/slot; `lang` solo cambia strings fijos de UI.
 - Estilos: vienen de los componentes del layout estilo Auna (`ServiceHero`, `FeatureGrid`, `PhotoCards`, `ProcessSteps`, `IncludesNav`, `VisitCard`). No hardcodear hex — usar tokens.
-- URLs: pilares con barra final (`/taxes/`), hijas sin (`/taxes/enmiendas`). `canonicalURL()` lo normaliza.
+- URLs: pilares con barra final (`/taxes/`), hijas sin (`/taxes/enmiendas`). `canonicalURL()` lo normaliza. `build.format: 'preserve'` en `astro.config.mjs` hace que Cloudflare sirva cada forma sin redirigir (`index.astro` → carpeta, el resto → `.html`): no cambiarlo. Todo enlace interno a un pilar o a `/en/` lleva la barra final
 - Layout estilo Auna (`/taxes/` y `/taxes/declaracion-personal`). Pilar: `ServiceHero` (con `image`, `showCta={false}`) → `VisitCard` → `FeatureGrid` → `PhotoCards` → `IncludesNav` → `ProcessSteps layout="row"` con `cta` → `FaqSection` del Home. Hija: igual, pero `IncludesNav` va antes de `ProcessSteps` y `PhotoCards` después, con servicios relacionados.
 - Todas las secciones usan `bg-background-light` (tarjetas blancas con `.card`); sin `CtaBanner` ni sección de oficina. Sin "—" en el copy visible.
 - Ningún componente importa imágenes: entran por props `{ src: ImageMetadata; alt }`. Solo el hero es `eager`.

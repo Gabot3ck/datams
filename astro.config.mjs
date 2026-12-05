@@ -9,6 +9,7 @@ import { inSitemap } from './src/config/routes.ts';
 // https://astro.build/config
 export default defineConfig({
   site: SITE_URL,
+  build: { format: 'preserve' },
   integrations: [
     react(),
     sitemap({
