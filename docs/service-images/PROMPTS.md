@@ -1253,6 +1253,491 @@ documento original no parezca una licencia ni un acta con sello.
 En los alts no usar "certificada", "oficial" ni "DMV autorizado"; tampoco
 nombrar licencias ni títulos como si se vieran.
 
+## Escenas — Formularios Corte
+
+Decidido 2026-12-04: **6 heroes propios, pilar incluido** (como DMV). Hoy las
+páginas toman prestadas imágenes de Notary Public y el pilar usa `corte` del
+megamenú, que se queda solo en el megamenú. `ordenes-proteccion` y
+`traducciones-corte` siguen en `noindex`, pero llevan imagen igual. Prompts
+escritos mientras otra sesión construye las páginas: las claves son los slugs
+del spec (`docs/superpowers/specs/2026-12-04-corte-otros-design.md`).
+
+Reglas propias de Corte (además de las generales). **Junto con Inmigración, es
+la categoría de más riesgo** (NRS 240A, "notarios"):
+
+- **Preparadores de formularios, no abogados.** Sin mazos, balanzas, togas,
+  jueces, edificios de la corte, diplomas ni escritorios de abogado. Ninguna
+  escena en una oficina.
+- **Nada oficial:** sin sellos ni escudos de la corte o de Clark County, sin
+  banderas. Formularios con líneas borrosas, sin número.
+- **Familia con dignidad:** en divorcio y custodia, nada melodramático
+  (anillos sobre la mesa, fotos rotas, peleas). Sin caras de niños.
+- **Órdenes de protección:** ninguna señal de violencia, lesiones, miedo,
+  sombras de otra persona ni policías. Escena luminosa, segura y con apoyo.
+- **Traducciones:** sin sellos de "certified", sin firmas con nombre.
+- Lugares nuevos: no repetir los de las 50 heroes anteriores ni el comedor
+  nocturno del megamenú `corte`.
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `formularios-corte` | /corte/ (pilar) | Sala de una casa, mesa de centro baja, temprano en la mañana | Cenital 3/4 | "Lleno mis formularios en español, a mi ritmo" |
+| `divorcios` | /corte/divorcios | Mesa plegable en un departamento nuevo, pocas cosas aún | Altura de ojos | "Empiezo de nuevo y me organizo" |
+| `custodia-ninos` | /corte/custodia-ninos | Mesa de la cocina, de tarde, con dibujos de niños en el refrigerador | Cenital 3/4 | "Pongo por escrito el horario de mis hijos" |
+| `ordenes-proteccion` | /corte/ordenes-proteccion | Banca de un jardín tranquilo, a pleno día | Primer plano | "Estoy a salvo y doy el siguiente paso, con apoyo" |
+| `small-claims` | /corte/small-claims | Mesa de trabajo de un pintor de casas, en su garaje | Cenital 3/4 | "No me pagaron el trabajo: junto mis pruebas" |
+| `traducciones-corte` | /corte/traducciones-corte | Isla de una cocina, de noche, con luz cálida colgante | Cenital | "Mis pruebas en español necesitan traducción completa" |
+
+**Manos:**
+
+| Clave | Manos |
+|---|---|
+| `formularios-corte` | Mujer de unos 50, piel morena oscura, manga de cárdigan mostaza, anillo de plata con piedra verde |
+| `divorcios` | Hombre de unos 40, piel trigueña, sin anillo (marca clara en el dedo), suéter gris de cuello redondo |
+| `custodia-ninos` | Mujer de unos 35, piel clara, pulsera de cuentas hecha por un niño, manga de camisa de franela |
+| `ordenes-proteccion` | Mujer de unos 30, piel morena, manga de chaqueta de mezclilla clara · mano de una amiga de unos 50, piel clara, reloj sencillo |
+| `small-claims` | Hombre de unos 50, piel morena clara, manchas de pintura blanca en los nudillos, camiseta azul marino |
+| `traducciones-corte` | Mujer de unos 45, piel trigueña clara, manicure nude, manga de blusa de seda verde |
+
+### Prompts listos para pegar en Higgsfield (Corte)
+
+Cada bloque ya trae la referencia y el estilo hero: se pega entero.
+Higgsfield → Image → **Nano Banana Pro**, proporción **4:5**, calidad máxima,
+4 variantes, y subir `taxes-personales.png` como imagen de referencia.
+
+**formularios-corte** (pilar)
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a low wooden coffee table in a tidy living
+room early in the morning, soft light from a window with sheer curtains, a
+sofa and a plant softly out of focus: a woman's hands (in her early 50s, deep
+brown skin, a mustard cardigan sleeve, a silver ring with a small green
+stone) sort a thick stack of printed forms into three neat piles with
+colored paper clips, a pen resting on top. Beside them, a spiral notebook
+with a short handwritten checklist (blurred), a mug of coffee and a pair of
+reading glasses. Calm, organized "I'm doing this step by step, in my
+language" mood. No gavels, no scales of justice, no courthouse, no flags, no
+court seals, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no aparezca un mazo, una balanza ni un sello de la corte en los papeles.
+
+**divorcios**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Eye-level view at a simple folding table in a small, newly rented apartment
+with few belongings yet, afternoon light from a window, a couple of
+unopened moving boxes and a lamp on the floor softly out of focus: a man's
+hands (in his early 40s, light-brown skin, a faint pale line on the ring
+finger where a ring used to be, a gray crewneck sweater) fill in a long
+printed form with a pen, a few pages already completed and stacked to one
+side. A glass of water and a phone face down nearby. Serene, dignified "I'm
+starting over and getting organized" mood, not sad. No wedding rings on the
+table, no torn photos, no gavels, no court seals, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: nada melodramático (anillos sobre la mesa, fotos rotas); que el formulario no muestre un escudo.
+
+**custodia-ninos**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a kitchen table in the late afternoon, warm
+light, a refrigerator with children's crayon drawings softly out of focus
+in the background: a woman's hands (in her mid 30s, fair skin, a
+child-made beaded bracelet, a flannel shirt sleeve) write on a printed
+weekly calendar grid with colored pens, two colors filling different days
+(no readable words or numbers). Next to it, a folder with a few forms with
+blurred lines, a child's small backpack on the chair and a box of crayons.
+Caring, practical "I'm putting my kids' schedule in writing" mood. No
+children's faces, no family photos with faces, no gavels, no court seals,
+no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no salgan niños ni fotos con caras; que los dibujos no tengan letras.
+
+**ordenes-proteccion**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Close-up on a wooden bench in a calm, sunny garden in full daylight, green
+plants and flowers softly out of focus: a woman's hands (in her early 30s,
+medium-brown skin, a light denim jacket sleeve) rest on a closed plain
+folder on her lap, holding a warm cup of tea, while a friend's hand (in her
+50s, fair skin, a simple watch) rests gently on her forearm in support.
+Bright, safe, hopeful "I'm safe and taking the next step, with support"
+mood. No bruises, no injuries, no tears, no shadows of another person, no
+broken objects, no police, no gavels, no court seals, no readable text, no
+faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no haya ninguna señal de violencia, miedo ni lesiones; tono luminoso y sobrio.
+
+**small-claims**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a workbench in a home garage in the
+afternoon, paint cans and brushes softly out of focus: a man's hands (in his
+early 50s, light-brown skin, small dried white paint marks on the knuckles,
+a navy T-shirt sleeve) line up evidence in order: a printed invoice, a few
+printed photos of a freshly painted room, printed text messages and a
+calendar page, each with only blurred, unreadable text. A yellow highlighter
+and a phone lie beside them. Determined, organized "they didn't pay me, so I
+gather my proof" mood. No money, no gavels, no courthouse, no court seals,
+no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que la factura no tenga montos legibles; que no haya billetes.
+
+**traducciones-corte**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Top-down view of a kitchen island at night under a warm pendant light: a
+woman's hands (in her mid 40s, light olive-brown skin, nude manicure, a green
+silk blouse sleeve) clip together a set of pages: original documents in
+Spanish (a receipt, a short contract, printed phone messages) and, under each
+one, a typed English page of the same length with a blank signature line at
+the bottom, all with only blurred, unreadable text. A paper clip box, a pen
+and a cup of herbal tea are nearby. Careful, thorough "every page, complete"
+mood. No stamps, no seals, no "certified" text, no flags, no gavels, no
+readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: sin sellos ni firmas con nombre; que no se parezca a la de `traducciones-dmv` (cafetería, dos hojas).
+
+**Alts propuestos** (ajustar a lo que salga; van en `src/data/corte/<slug>.ts`, ES y EN; el pilar es `index.ts`):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `formularios-corte` | Mujer ordenando formularios en tres montones sobre la mesa de centro de su sala | Woman sorting forms into three piles on her living room coffee table |
+| `divorcios` | Hombre llenando un formulario largo en una mesa plegable de su departamento nuevo | Man filling out a long form at a folding table in his new apartment |
+| `custodia-ninos` | Mano de una madre marcando con colores un calendario semanal en la mesa de la cocina | A mother's hand marking a weekly calendar with colored pens at the kitchen table |
+| `ordenes-proteccion` | Mano de una amiga apoyada en el brazo de una mujer que sostiene una taza de té y una carpeta en un jardín | A friend's hand resting on the arm of a woman holding a cup of tea and a folder in a garden |
+| `small-claims` | Pintor ordenando una factura, fotos de su trabajo y mensajes impresos sobre su mesa de trabajo | House painter lining up an invoice, photos of his work and printed messages on his workbench |
+| `traducciones-corte` | Mujer uniendo con clips documentos en español y sus traducciones al inglés en la isla de la cocina | Woman clipping Spanish documents to their English translations on a kitchen island |
+
+## Escenas — Otros Servicios
+
+Decidido 2026-12-04: **7 heroes propios, pilar incluido.** La imagen `otros`
+del megamenú (laptop en cafetería) se queda solo en el megamenú; hoy DMV la
+usaba prestada y ya no.
+
+Reglas propias de Otros (además de las generales):
+
+- **No somos agencia del gobierno** (DETR, Vital Records, cortes,
+  consulados): sin logos, escudos, banderas ni edificios de gobierno. Sin
+  oficinas ni ventanillas.
+- **Tickets:** sin policías, patrullas, placas ni escudos en el ticket. Nada
+  de "pelear" el ticket: la historia es revisar y pagar.
+- **Desempleo:** tono sereno, sin angustia ni billetes.
+- **Actas:** ningún acta con sello o borde decorativo; la copia la emite el
+  gobierno.
+- **Citas (SB 169):** la cita la saca la persona, a su nombre; nosotros
+  acompañamos. Sin banderas ni águilas, pasaporte de tapa lisa.
+- **Copias y fax:** sin marca visible en la copiadora.
+
+| Clave | Página | Lugar | Ángulo | Historia |
+|---|---|---|---|---|
+| `otros-servicios` | /otros/ (pilar) | Organizador de pared en el pasillo de una casa | Altura de ojos | "Tengo varios pendientes sueltos y los resuelvo" |
+| `tickets-transito` | /otros/tickets-transito | Asiento del conductor de un carro estacionado, celular en el soporte | Sobre el hombro | "Reviso mi ticket y lo pago a tiempo" |
+| `aplicacion-empleo` | /otros/aplicacion-empleo | Mesa del comedor, camisa de trabajo planchada colgada atrás | Altura de ojos | "Aplico a mi nuevo trabajo" |
+| `desempleo` | /otros/desempleo | Sillón de la sala, de mañana, con una manta | Altura de pecho | "Perdí mi trabajo: pido mi beneficio con calma" |
+| `duplicado-actas` | /otros/duplicado-actas | Mesón de la cocina, temprano, con una lonchera escolar | Cenital 3/4 | "Necesito el acta de mi hija para la escuela" |
+| `ayuda-citas` | /otros/ayuda-citas | Mesa del comedor con mantel tejido, abuelo y nieta | Sobre el hombro | "Mi nieta me acompaña a sacar la cita, a mi nombre" |
+| `copias-impresiones-fax` | /otros/copias-impresiones-fax | Vidrio de una fotocopiadora grande, tapa abierta | Cenital 3/4 | "Copio y envío mis documentos al momento" |
+
+**Manos:**
+
+| Clave | Manos |
+|---|---|
+| `otros-servicios` | Hombre de unos 30, piel morena oscura, pulsera de cuero trenzado, manga de camisa de cuadros arremangada |
+| `tickets-transito` | Hombre de unos 25, piel trigueña, reloj deportivo negro, manga de sudadera verde olivo |
+| `aplicacion-empleo` | Mujer de unos 22, piel morena clara, uñas cortas lila, anillo fino dorado |
+| `desempleo` | Hombre de unos 55, piel clara bronceada, argolla de matrimonio, manga de camiseta de trabajo gris |
+| `duplicado-actas` | Padre de unos 35, piel morena, reloj de acero, manga de camisa de mezclilla oscura |
+| `ayuda-citas` | Abuelo de unos 75, piel trigueña con manchas de la edad, manga de suéter café · nieta de unos 18, piel trigueña clara, uñas sin pintar |
+| `copias-impresiones-fax` | Mujer de unos 40, piel oliva, manga de blazer azul, reloj dorado delgado |
+
+### Prompts listos para pegar en Higgsfield (Otros)
+
+Cada bloque ya trae la referencia y el estilo hero: se pega entero.
+Higgsfield → Image → **Nano Banana Pro**, proporción **4:5**, calidad máxima,
+4 variantes, y subir `taxes-personales.png` como imagen de referencia.
+
+**otros-servicios** (pilar)
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Eye-level view of a small wall organizer in the hallway of a home in the
+morning, soft light, a coat hook with a jacket and a key bowl softly out of
+focus: a man's hands (in his early 30s, deep brown skin, a braided leather
+bracelet, a rolled-up plaid shirt sleeve) pin a sticky note with a short
+handwritten list (blurred) next to clipped envelopes and a couple of papers
+with blurred lines in the organizer's pockets. Practical, upbeat "I have a
+few loose errands and I'm sorting them out" mood. No government logos, no
+seals, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que los sobres no tengan logos ni direcciones legibles.
+
+**tickets-transito**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Over-the-shoulder view from the driver's seat of a parked car in the
+afternoon, sunlight through the windshield, a quiet street softly out of
+focus: a man's hands (in his mid 20s, light-brown skin, a black sports watch,
+an olive green hoodie sleeve) hold a folded paper ticket with only blurred,
+unreadable print while the other hand taps a phone in a dashboard mount that
+shows a blurred payment screen with a simple check mark. He is cropped at the
+shoulder. Relieved, responsible "I check my ticket and pay it on time" mood.
+No police, no patrol cars, no badges, no court seals, no license plates, no
+car brand logos, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que el ticket no tenga escudo ni logo de policía; que no se vea una patrulla por el vidrio.
+
+**aplicacion-empleo**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Eye-level view at a dining table in the evening, warm lamp light, a freshly
+ironed white work shirt on a hanger hooked on a door frame softly out of
+focus behind: a young woman's hands (about 22, light-brown skin, short lilac
+nails, a thin gold ring) type on a laptop showing a blurred online job
+application with empty fields and a progress bar. Beside it, a printed
+one-page résumé with blurred lines, a pen and a glass of iced tea. Hopeful,
+motivated "I'm applying for my new job" mood. No company logos, no brand
+names on the shirt or laptop, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que la camisa y la laptop no tengan logos; que el currículum no tenga un nombre legible.
+
+**desempleo**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Chest-height view of a man sitting on a living room armchair in the
+morning, soft daylight, a knitted throw on the armrest and a window softly
+out of focus: his hands (in his mid 50s, fair tanned skin, a wedding band,
+the sleeve of a gray work T-shirt) hold a pen over a notebook on his knee
+with a short list of dates and employers (blurred), next to a phone on
+speaker resting on the armrest with a blurred call screen, and a few pay
+stubs held with a clip (blurred). Steady, composed "I lost my job, and I'm
+applying for my benefits calmly" mood, not desperate. No government logos,
+no money, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: tono sereno, sin angustia; los talones de pago sin montos legibles.
+
+**duplicado-actas**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of a kitchen counter early in the morning, warm
+light, a child's lunchbox and an apple beside a school enrollment folder:
+a father's hands (in his mid 30s, medium-brown skin, a steel watch, a dark
+denim shirt sleeve) fill in a one-page request form with a pen and a stamped
+envelope ready beside it (blurred address, no logos). A small plain photo
+ID card face down and a phone are nearby. Practical, caring "I need my
+daughter's birth certificate for school" mood. No birth certificates, no
+seals, no government logos, no children's faces, no readable text, no
+faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que no aparezca un acta con sello o borde decorativo; la tarjeta solo boca abajo.
+
+**ayuda-citas**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Over-the-shoulder view at a dining table with a crocheted tablecloth in
+the afternoon, warm window light: an older man's hands (in his mid 70s,
+light-brown skin with age spots, a brown sweater sleeve) rest on a laptop
+trackpad while a young woman's hand (about 18, light olive skin) points
+patiently at a blurred calendar on the screen. Next to the laptop, an open
+plain folder with a few documents (blurred), a passport with a plain dark
+cover and no emblem, and reading glasses. Patient, warm "my granddaughter
+helps me book my own appointment" mood. No flags, no eagles, no consulate or
+government logos, no emblem on the passport, no readable text, no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que el pasaporte no tenga escudo ni águila; que la pantalla no muestre un logo del consulado.
+
+**copias-impresiones-fax**
+```
+Use the reference image ONLY for lighting and color grading (warm tones,
+natural contrast). Do NOT copy its desk, lamp, mug, setting, camera angle,
+objects or composition. This must look like a different place.
+
+Three-quarter top-down view of the scanner glass of a large office copier
+with the lid open, the green scanning light glowing softly: a woman's hands
+(in her early 40s, olive skin, a navy blazer sleeve, a thin gold watch)
+place a document face down on the glass and line it up with the edge
+guides. On the side tray, a small stack of freshly printed copies and a
+phone showing a blurred PDF. Quick, efficient "I copy and send my documents
+right away" mood. No brand names or logos on the copier, no readable text,
+no faces.
+
+Style: photorealistic editorial photo, warm natural light with natural
+contrast and soft shadows, warm color grading, real-life and unstaged
+feeling. Warm color palette. Composition: keep the main action inside the
+central horizontal band, between 30% and 70% of the image height, and within
+the central 70% of the width. The top and bottom quarters must be calm,
+simple background that can be cropped. The photo must fill the whole 4:5
+frame: no borders, no blurred or extended bands, no second image. No faces.
+Papers and screens show only blurred, unreadable text: no logos, no seals,
+no emblems, no form numbers. No watermarks. Vertical 4:5, high resolution.
+```
+Revisar: que la copiadora no tenga marca visible (Canon, Xerox, HP).
+
+**Alts propuestos** (ajustar a lo que salga; van en `src/data/otros/<slug>.ts`, ES y EN; el pilar es `index.ts`):
+
+| Clave | Alt ES | Alt EN |
+|---|---|---|
+| `otros-servicios` | Hombre pegando una nota con su lista de pendientes en un organizador de pared con sobres | Man pinning a to-do note on a wall organizer full of envelopes |
+| `tickets-transito` | Conductor revisando un ticket de tránsito y pagándolo en su celular dentro del carro | Driver checking a traffic ticket and paying it on his phone inside his car |
+| `aplicacion-empleo` | Joven llenando una aplicación de empleo en su laptop, con su currículum impreso al lado | Young woman filling out a job application on her laptop, next to her printed résumé |
+| `desempleo` | Hombre tomando notas en un cuaderno durante una llamada, sentado en el sillón de su sala | Man taking notes in a notebook during a phone call, sitting in his living room armchair |
+| `duplicado-actas` | Padre llenando una solicitud junto a la lonchera y la carpeta escolar de su hija | Father filling out a request form next to his daughter's lunchbox and school folder |
+| `ayuda-citas` | Nieta ayudando a su abuelo a sacar una cita en la laptop, junto a una carpeta y su pasaporte | Granddaughter helping her grandfather request his own appointment on a laptop, next to a folder and his passport |
+| `copias-impresiones-fax` | Manos colocando un documento sobre el vidrio de una fotocopiadora con la luz de escaneo encendida | Hands placing a document on a copier's glass with the scanning light on |
+
 ## Alts propuestos (ES)
 
 Ajustar a lo que realmente salga en la imagen elegida (WCAG 1.1.1). Los de
@@ -1282,7 +1767,7 @@ Taxes ya están en las páginas.
 
 ## Después de generar
 
-1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`, `bienes-raices`, `dmv`) con el
+1. Guardar los PNG en `datams\servicios\<grupo>\` (`irs`, `itin-ein`, `notary-public`, `negocio`, `inmigracion`, `bienes-raices`, `dmv`, `corte`, `otros`) con el
    nombre de su clave. Revisar los bordes de arriba y abajo.
 2. `node scripts/build-service-images.mjs <grupo> ../datams/servicios/<grupo>`.
 3. Cambiar el `heroImg` de cada página y su alt (dos líneas por página).

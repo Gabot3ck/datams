@@ -22,6 +22,12 @@ export const GROUPS = {
     'servicios-dmv', 'citas-dmv', 'formularios-dmv', 'registracion-vehiculo',
     'duplicado-titulo', 'permiso-conducir', 'traducciones-dmv',
   ],
+  // Pilares: `formularios-corte` = /corte/ y `otros-servicios` = /otros/.
+  corte: ['formularios-corte', 'divorcios', 'custodia-ninos', 'ordenes-proteccion', 'small-claims', 'traducciones-corte'],
+  otros: [
+    'otros-servicios', 'tickets-transito', 'aplicacion-empleo', 'desempleo',
+    'duplicado-actas', 'ayuda-citas', 'copias-impresiones-fax',
+  ],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
     'contrato-renta', 'contrato-pago', 'testamentos', 'quit-claim-deed', 'correccion-nombre',
