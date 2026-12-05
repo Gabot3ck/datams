@@ -11,14 +11,14 @@ const render = async (path: string) =>
 describe('Footer', () => {
   it('enlaza las 9 categorías de servicio en ES (interlinking principal)', async () => {
     const html = await render('/');
-    for (const href of ['/taxes', '/itin-ein', '/notary-public', '/inmigracion', '/bienes-raices', '/negocio', '/dmv', '/corte', '/otros']) {
+    for (const href of ['/taxes/', '/itin-ein/', '/notary-public/', '/inmigracion/', '/bienes-raices/', '/negocio/', '/dmv/', '/corte/', '/otros/']) {
       expect(html).toContain(`href="${href}"`);
     }
   });
 
   it('enlaza las 9 categorías de servicio en EN', async () => {
     const html = await render('/en');
-    for (const href of ['/en/taxes', '/en/itin-ein', '/en/notary-public', '/en/immigration', '/en/real-estate', '/en/business', '/en/dmv', '/en/court', '/en/other']) {
+    for (const href of ['/en/taxes/', '/en/itin-ein/', '/en/notary-public/', '/en/immigration/', '/en/real-estate/', '/en/business/', '/en/dmv/', '/en/court/', '/en/other/']) {
       expect(html).toContain(`href="${href}"`);
     }
   });
@@ -48,10 +48,10 @@ describe('Footer', () => {
   it('aviso de NRS 482.160 (no afiliación al DMV) y "Servicios DMV", en ambos idiomas (§1.8)', async () => {
     const es = await render('/');
     expect(es).toContain('Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV).');
-    expect(es).toMatch(/href="\/dmv"[^>]*>(?:(?!<\/a>)[\s\S])*Servicios DMV\s*<\/a>/);
+    expect(es).toMatch(/href="\/dmv\/"[^>]*>(?:(?!<\/a>)[\s\S])*Servicios DMV\s*<\/a>/);
     const en = await render('/en');
     expect(en).toContain('This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles.');
-    expect(en).toMatch(/href="\/en\/dmv"[^>]*>(?:(?!<\/a>)[\s\S])*DMV Services\s*<\/a>/);
+    expect(en).toMatch(/href="\/en\/dmv\/"[^>]*>(?:(?!<\/a>)[\s\S])*DMV Services\s*<\/a>/);
   });
 
   it('muestra el horario por temporada desde BUSINESS.seasons', async () => {

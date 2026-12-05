@@ -133,6 +133,35 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* TRANSICIÓN ENTRE PÁGINAS — View Transitions nativas (Chrome/Edge, Safari 18.2+;
+   en Firefox la navegación queda normal). Fundido corto en vez del destello en
+   blanco. La foto de la tarjeta clicada crece hasta el hero de destino: el nombre
+   `service-hero` lo pone public/scripts/view-transitions.js solo a ese par. */
+@view-transition {
+  navigation: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+::view-transition-group(root) {
+  animation-duration: 0.25s;
+}
+::view-transition-group(service-hero) {
+  animation-duration: 0.45s;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  border-radius: 1rem;
+  overflow: clip;
+}
+/* Tarjeta y hero tienen proporciones distintas: recortar en vez de estirar. */
+::view-transition-old(service-hero),
+::view-transition-new(service-hero) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 /* BOTONES — esquinas de 8px (no píldora), semibold, área táctil 44px.
    En @layer components para que las utilidades del componente (tamaño de
    texto, padding, márgenes, color del outline de foco) puedan pisarlas.
