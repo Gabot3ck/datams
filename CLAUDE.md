@@ -243,6 +243,7 @@ interface NavItem {
 - Todas las secciones usan `bg-background-light` (tarjetas blancas con `.card`); sin `CtaBanner` ni sección de oficina. Sin "—" en el copy visible.
 - Ningún componente importa imágenes: entran por props `{ src: ImageMetadata; alt }`. Solo el hero es `eager`.
 - Tarjetas de servicios relacionados (`related.cards`): `ServicePage.astro` les pone el hero (imagen + alt del idioma) de la página a la que llevan, con `heroFor()` de `src/lib/page-heroes.ts` (el mismo buscador que usa el megamenú). La `image` escrita en el copy solo se usa si el destino no es una página de servicio (p. ej. `/contacto`). Al cambiar un hero no hay que tocar tarjetas.
+- Transición entre páginas: View Transitions nativas (`@view-transition` en `global.css`, sin `ClientRouter`: los scripts siguen corriendo una vez por carga). `public/scripts/view-transitions.js` (en `<head>` de `BaseLayout`) nombra `service-hero` solo a la tarjeta clicada (`a[data-vt-card]` de `PhotoCards`) y al hero de destino (`img[data-vt-hero]` de `ServiceHero`); al volver atrás, al revés. No poner `view-transition-name` fijos en tarjetas: las que existen en ambas páginas cruzarían la pantalla. Firefox y "reducir movimiento" = navegación normal.
 - `ServiceLayout` incluye el script de `data-reveal` (la página no necesita el suyo). El `FaqSection` del Home se usa con `emitSchema={false}`: el FAQPage lo emite `ServiceLayout` desde `faqs`.
 
 ## Sistema de diseño
