@@ -117,7 +117,7 @@ public/
 └── scripts/
     └── hero-slider.js        # Lógica real del slider (prev/next/dots/autoplay/keyboard/swipe)
 scripts/
-├── build-team-photos.mjs     # Fotos de Nosotros (sharp): recorte 3:4 y parche sobre la placa ajena del asesor 3
+├── build-team-photos.mjs     # Fotos de Nosotros (sharp): usa las retocadas con IA `asesor_N_retocado.png` (N = posición en la página; prompts en docs/team-photos/PROMPTS.md) con recorte 3:4 que iguala las caras; sin ellas, la original (+ parche sobre la placa ajena del retrato 3)
 ├── build-megamenu-images.mjs # Imágenes del megamenú (sharp): <clave>.png → src/assets/images/megamenu/datamultiservices-<clave>.webp 960×1200
 └── check-links.mjs           # verificador de enlaces internos post-build (+ check-links.test.ts)
 vitest.config.ts              # tests con Vitest + Container API de Astro
