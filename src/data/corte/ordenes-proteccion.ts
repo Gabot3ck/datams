@@ -7,7 +7,6 @@ import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custo
 import imgOrden from '../../assets/images/corte/datamultiservices-corte-ordenes-proteccion-las-vegas.webp';
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Orden de Protección en Español | Las Vegas',
@@ -116,7 +115,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuesta pedir una orden de protección?', a: 'La solicitud de orden de protección por violencia doméstica es gratis, y la corte y las organizaciones de apoyo a víctimas ayudan sin costo. No tienes que pagar a nadie para pedirla.' },
       { q: 'Estoy en peligro ahora, ¿qué hago?', a: 'Llama al 911. Para orientación, SafeNest atiende las 24 horas en el 702-646-4981 y la Línea Nacional de Violencia Doméstica en el 1-800-799-7233.' },
@@ -235,7 +233,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Does it cost anything to ask for a protection order?', a: 'The application for a domestic violence protection order is free, and the court and victim support organizations help at no cost. You do not have to pay anyone to ask for it.' },
       { q: 'I am in danger right now, what do I do?', a: 'Call 911. For guidance, SafeNest answers 24 hours a day at 702-646-4981 and the National Domestic Violence Hotline at 1-800-799-7233.' },

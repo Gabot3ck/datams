@@ -7,7 +7,6 @@ import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custo
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import imgTraduccion from '../../assets/images/corte/datamultiservices-corte-traducciones-corte-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Traducción de Documentos para la Corte | Las Vegas',
@@ -110,7 +109,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es la certificación del traductor?', a: 'Es una declaración firmada por quien traduce, que dice que la traducción está completa y es exacta. No es un sello del gobierno ni de la corte.' },
       { q: '¿La corte va a aceptar mi traducción?', a: 'Eso lo decide la corte. No prometemos que la acepte. Si tienes dudas sobre lo que pide, pregunta a la corte o a tu abogado.' },
@@ -223,7 +221,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: "What is the translator's certification?", a: 'It is a signed statement by whoever translates, stating that the translation is complete and accurate. It is not a seal from the government or from the court.' },
       { q: 'Will the court accept my translation?', a: 'The court decides that. We do not promise that it will accept it. If you have questions about what it asks for, ask the court or your attorney.' },

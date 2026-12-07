@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-quit-claim-deed-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgContacta from '../../assets/images/cta/contacta-datamultiservices.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -132,7 +131,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Pueden preparar mi quit claim deed?', a: 'No. Preparar una escritura es trabajo de un abogado o de una compañía de títulos. Nosotros hacemos la firma ante notary public de una escritura que ya está preparada.' },
       { q: '¿Ustedes la registran?', a: 'No. Después de firmar, la escritura se registra en el Clark County Recorder. Pregúntale a quien la preparó cómo y cuándo hacerlo.' },
@@ -267,7 +265,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Can you prepare my quitclaim deed?', a: 'No. Preparing a deed is the work of an attorney or a title company. We handle the signing before a Notary Public of a deed that is already prepared.' },
       { q: 'Do you record it?', a: 'No. After signing, the deed is recorded with the Clark County Recorder. Ask whoever prepared it how and when to do it.' },

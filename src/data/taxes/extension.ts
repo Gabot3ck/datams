@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/taxes/datamultiservices-taxes-extension-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
@@ -120,7 +119,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿La extensión me da más tiempo para pagar mis impuestos?', a: 'No. La extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, el pago vence en la fecha límite de abril. Pagar después genera intereses y una multa por pago tardío.' },
       { q: '¿Cuánto tiempo me da la extensión?', a: 'Seis meses más para presentar tu declaración, es decir, hasta mediados de octubre. Es tiempo para declarar, no para pagar.' },
@@ -242,7 +240,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Does a tax extension give me more time to pay my taxes?', a: 'No. The extension gives you more time to file, not more time to pay. If you owe taxes, payment is due on the April deadline. Paying later adds interest and a late payment penalty.' },
       { q: 'How long does a tax extension last?', a: 'Six more months to file your tax return, which means until mid-October. It is time to file, not time to pay.' },

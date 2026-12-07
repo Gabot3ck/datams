@@ -7,7 +7,6 @@ import imgCorralon from '../../assets/images/dmv/datamultiservices-dmv-duplicado
 import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
 import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Servicios de Formularios DMV en Español | Las Vegas',
@@ -119,7 +118,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué formularios del DMV pueden llenar?', a: 'Los más usados son la solicitud de licencia o identificación (DMV 002), la de registración (VP 222) y la de duplicado de título (VP 012). Si necesitas otro, ven y lo buscamos contigo en el sitio del DMV.' },
       { q: '¿Firman el formulario por mí?', a: 'No. Tú revisas cada respuesta y firmas. Algunos formularios, como el de duplicado de título, se firman ante un notary public o ante un representante autorizado del DMV.' },
@@ -240,7 +238,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Which DMV forms can you fill out?', a: 'The most used are the application for a license or ID (DMV 002), the registration application (VP 222) and the duplicate title application (VP 012). If you need another one, come in and we find it with you on the DMV site.' },
       { q: 'Do you sign the form for me?', a: 'No. You review every answer and sign. Some forms, such as the duplicate title application, are signed before a notary public or an authorized DMV representative.' },

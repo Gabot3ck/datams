@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-pasaporte-americano-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -110,7 +109,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿DS-11 o DS-82?', a: 'Lo indica el Departamento de Estado en travel.state.gov. En general, el DS-11 se presenta en persona y el DS-82 puede enviarse por correo o en línea si cumples los requisitos de ese sitio. No decidimos cuál te toca: te ayudamos a llenar el que el sitio oficial te indique.' },
       { q: '¿Dónde presento mi solicitud?', a: 'El DS-11 se presenta en persona en una oficina autorizada por el Departamento de Estado (passport acceptance facility). Nosotros no somos esa oficina y no recibimos tu solicitud. El DS-82, si te corresponde, se envía como indica el Departamento de Estado.' },
@@ -223,7 +221,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'DS-11 or DS-82?', a: 'The State Department says which one at travel.state.gov. In general, Form DS-11 is submitted in person and Form DS-82 can be sent by mail or online if you meet the requirements on that site. We do not decide which one applies to you: we help you fill out the one the official site indicates.' },
       { q: 'Where do I submit my application?', a: 'Form DS-11 is submitted in person at an office authorized by the State Department (a passport acceptance facility). We are not that office and we do not accept your application. Form DS-82, if it applies to you, is sent as the State Department directs.' },

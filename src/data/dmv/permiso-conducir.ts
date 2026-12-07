@@ -7,7 +7,6 @@ import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-l
 import imgTraduccion from '../../assets/images/dmv/datamultiservices-dmv-traducciones-dmv-las-vegas.webp';
 import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Licencia y Permiso de Conducir en Nevada | Las Vegas',
@@ -120,7 +119,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Con cuánta anticipación puedo renovar mi licencia?', a: 'El DMV habilita la renovación 60 días antes del vencimiento. Nuestra recomendación es venir 3 meses antes para revisar tus documentos y tu cita, sin esperar a la fecha límite. Ese consejo es de nuestra oficina, no una regla del DMV.' },
       { q: '¿Qué es la Driver Authorization Card?', a: 'Es una tarjeta del DMV de Nevada para quien no cumple los requisitos de identidad o de número de Social Security de una licencia estándar. Vale 4 años, no se acepta como identificación y se renueva solo en persona. El DMV explica que la información que das para obtenerla no se usa para determinar tu estatus migratorio.' },
@@ -243,7 +241,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'How early can I renew my license?', a: 'The DMV opens renewal 60 days before expiration. Our recommendation is to come in 3 months before to go over your documents and your appointment, without waiting for the deadline. That advice is from our office, not a DMV rule.' },
       { q: 'What is the Driver Authorization Card?', a: 'It is a Nevada DMV card for those who do not meet the identity or Social Security number requirements of a standard license. It is valid for 4 years, is not accepted as identification and is renewed only in person. The DMV explains that the information you give to get it is not used to determine your immigration status.' },

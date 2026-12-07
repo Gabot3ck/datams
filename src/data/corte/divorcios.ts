@@ -7,7 +7,6 @@ import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custo
 import imgOrden from '../../assets/images/corte/datamultiservices-corte-ordenes-proteccion-las-vegas.webp';
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Formularios de Divorcio en Español | Las Vegas',
@@ -117,7 +116,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Necesito un abogado para divorciarme?', a: 'Eso depende de tu caso y no podemos asesorarte. Si no están de acuerdo, hay violencia o hay bienes complejos, habla con un abogado. Nosotros solo te ayudamos a llenar los formularios con tus datos.' },
       { q: '¿Quién puede divorciarse en Nevada?', a: 'Según la corte de Clark County, el divorcio se concede solo a residentes del estado de Nevada. Para saber si cumples los requisitos de tu caso, habla con un abogado o con el Self-Help Center.' },
@@ -237,7 +235,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Do I need an attorney to get divorced?', a: 'That depends on your case and we cannot advise you. If you disagree, there is violence or there is complex property, talk to an attorney. We only help you fill out the forms with your information.' },
       { q: 'Who can get divorced in Nevada?', a: 'According to the Clark County court, a divorce is granted only to residents of the state of Nevada. To know whether you meet the requirements in your case, talk to an attorney or the Self-Help Center.' },

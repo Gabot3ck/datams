@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -114,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
     items: [
       { q: '¿Puedo declarar si trabajé en más de un estado este año?', a: 'Sí, preparamos declaraciones de todos los estados donde hayas trabajado, en una sola visita.' },
       { q: '¿Qué pasa si soy contratista independiente (1099) y no empleado?', a: 'También te ayudamos. La declaración de ingresos 1099 tiene reglas distintas a un W-2, y te explicamos qué te corresponde declarar.' },
@@ -235,7 +233,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: 'Advisor answering a client\'s questions at the office' },
     items: [
       { q: 'Can I file if I worked in more than one state this year?', a: 'Yes, we prepare returns for every state where you worked, in a single visit.' },
       { q: 'What if I am an independent contractor (1099) and not an employee?', a: 'We help you too. Reporting 1099 income has different rules than a W-2, and we explain what you need to report.' },

@@ -16,6 +16,7 @@ import ProcessSteps from './ProcessSteps.astro';
 import FaqSection from '@components/FaqSection.astro';
 import { BUSINESS, SITE_URL } from '@config/site';
 import { heroFor } from '../../lib/page-heroes';
+import { faqImageFor } from '../../lib/faq-images';
 import type { Lang, ServicePageContent } from '../../data/service-page';
 
 interface Props {
@@ -120,7 +121,7 @@ const relatedCards = c.related.cards.map((card) => ({ ...card, image: heroFor(ca
   <FaqSection
     {lang}
     faqs={c.faq.items}
-    image={c.faq.image}
+    image={faqImageFor(Astro.url.pathname, lang)}
     kicker={c.faq.kicker}
     emitSchema={false}
   />

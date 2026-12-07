@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-tarjeta-social-security-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
@@ -121,7 +120,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto cuesta este trámite?', a: 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo: llenamos el formulario SS-5 con tus datos y revisamos que lleves los documentos de la lista. Tú también puedes hacerlo por tu cuenta en el Social Security, sin pagarnos.' },
       { q: '¿Qué documentos piden?', a: 'Depende de si es tu primera tarjeta, un duplicado o un cambio de nombre. Casi siempre piden una identificación con foto y un documento que pruebe tu estatus migratorio. La lista oficial está en ssa.gov y te la revisamos contigo antes de que vayas.' },
@@ -245,7 +243,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'How much does this cost?', a: 'This service is free at Social Security. We charge for helping you prepare it: we fill out Form SS-5 with your details and check that you bring the documents on the list. You can also do it on your own at Social Security, without paying us.' },
       { q: 'Which documents do they ask for?', a: 'It depends on whether it is your first card, a replacement or a name change. They almost always ask for a photo ID and a document that proves your immigration status. The official list is at ssa.gov and we go over it with you before you go.' },

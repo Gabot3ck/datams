@@ -100,7 +100,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Me consiguen trabajo?', a: 'No. No somos una agencia de empleo. Te ayudamos a llenar las aplicaciones con tus datos. Tú decides a qué puestos aplicar y el empleador decide a quién contrata.' },
       { q: '¿Cuánto cuesta?', a: 'Depende de la aplicación. Te decimos el precio en la oficina antes de empezar.' },
@@ -210,7 +209,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'Can you get me a job?', a: 'No. We are not an employment agency. We help you fill out applications with your information. You decide which jobs to apply for, and the employer decides who to hire.' },
       { q: 'How much does it cost?', a: 'It depends on the application. We tell you the price at the office before we start.' },

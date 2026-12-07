@@ -49,7 +49,6 @@ export interface ServicePageContent {
   };
   faq: {
     kicker: string;
-    image: Img;
     items: { q: string; a: string; list?: { label: string; text: string }[] }[];
   };
 }

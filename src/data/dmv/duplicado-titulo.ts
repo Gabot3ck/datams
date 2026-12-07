@@ -7,7 +7,6 @@ import imgCorralon from '../../assets/images/dmv/datamultiservices-dmv-duplicado
 import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
 import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Duplicado de Título de Vehículo o Remolque | Las Vegas',
@@ -120,7 +119,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Quién puede pedir el duplicado del título?', a: 'El dueño legal que consta en el DMV. Si hay un préstamo, es el acreedor. Si es arrendado, es quien arrienda. Si no, es el dueño registrado. Te ayudamos a confirmarlo antes de llenar el formulario.' },
       { q: '¿Sirve para remolques?', a: 'Los remolques de carga y de viaje se registran y titulan como los vehículos. Antes de preparar tu solicitud confirmamos contigo que el remolque está titulado en Nevada.' },
@@ -242,7 +240,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Who can request the duplicate title?', a: 'The legal owner on file with the DMV. If there is a loan, that is the lienholder. If it is leased, it is the lessor. Otherwise, it is the registered owner. We help you confirm it before filling out the form.' },
       { q: 'Does it work for trailers?', a: 'Cargo and travel trailers are registered and titled like vehicles. Before preparing your application we confirm with you that the trailer is titled in Nevada.' },

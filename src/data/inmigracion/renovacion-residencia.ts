@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-renovacion-residencia-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgCta from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -150,7 +149,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuándo puedo renovar?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu tarjeta de 10 años. USCIS decide los tiempos: revisa las reglas vigentes en uscis.gov.' },
       {
@@ -309,7 +307,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'When can I renew?', a: 'The official USCIS window starts 6 months before your 10-year card expires. USCIS decides processing times: check the current rules at uscis.gov.' },
       {

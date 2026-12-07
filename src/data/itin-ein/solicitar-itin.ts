@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-negocio.webp';
@@ -130,7 +129,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué documentos necesito para solicitar el ITIN?', a: 'Un pasaporte vigente, que por sí solo prueba tu identidad y tu país de origen, o, si no lo tienes, una combinación de al menos dos documentos de una lista del IRS. Te decimos cuáles sirven según tu caso.' },
       { q: '¿Tengo que mandar mis documentos al IRS?', a: 'El IRS necesita ver tus documentos de identidad. Se pueden enviar por correo, y el IRS los devuelve, o llevar a una oficina del IRS. Te explicamos las dos opciones antes de que decidas.' },
@@ -264,7 +262,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What documents do I need to apply for an ITIN?', a: 'A valid passport, which on its own proves your identity and your country of origin, or, if you do not have one, a combination of at least two documents from an IRS list. We tell you which ones work in your case.' },
       { q: 'Do I have to mail my documents to the IRS?', a: 'The IRS needs to see your identity documents. They can be mailed, and the IRS sends them back, or taken to an IRS office. We explain both options before you decide.' },

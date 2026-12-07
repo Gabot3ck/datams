@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-renovacion-permiso-trabajo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
@@ -113,7 +112,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuándo debo pedir la renovación?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu permiso. Pídela cuanto antes: USCIS decide los tiempos y no podemos prometerlos.' },
       { q: '¿Sigo trabajando mientras USCIS responde?', a: 'No podemos responderte eso. USCIS dejó de extender automáticamente muchos permisos de trabajo cuando se pide la renovación, y la regla vigente está en uscis.gov. Habla con tu empleador y con un abogado de inmigración o un representante acreditado por el Departamento de Justicia.' },
@@ -229,7 +227,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'When should I apply to renew?', a: 'USCIS says you can apply up to 6 months before your permit expires. Apply as early as you can: USCIS decides the timing and we cannot promise it.' },
       { q: 'Can I keep working while USCIS reviews my application?', a: 'We cannot answer that. USCIS stopped automatically extending many work permits when a renewal is filed, and the current rule is on uscis.gov. Talk with your employer and with an immigration attorney or a Department of Justice accredited representative.' },

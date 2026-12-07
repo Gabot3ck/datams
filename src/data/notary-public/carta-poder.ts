@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-carta-poder-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -131,7 +130,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre carta poder y power of attorney?', a: 'La carta poder se usa para un trámite puntual, muchas veces en México u otro país. El power of attorney es el documento formal para que alguien actúe por ti en Estados Unidos, por ejemplo con un banco o una propiedad. Si no sabes cuál te piden, pregúntalo a quien te lo pidió.' },
       { q: '¿Sirve en México?', a: 'Depende de la oficina o institución donde la vayas a usar. Cada una decide qué pide: algunas piden su propio formato, apostilla o traducción. Pregunta allá antes de firmar. Si piden apostilla, te ayudamos a tramitarla.' },
@@ -265,7 +263,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is the difference between a carta poder and a power of attorney?', a: 'A carta poder is used for a one-time errand, often in Mexico or another country. A power of attorney is the formal document for someone to act for you in the United States, for example with a bank or a property. If you do not know which one you are being asked for, ask whoever requested it.' },
       { q: 'Does it work in Mexico?', a: 'It depends on the office or institution where you will use it. Each one decides what it requires: some ask for their own form, an apostille or a translation. Ask there before you sign. If they ask for an apostille, we help you process it.' },

@@ -7,7 +7,6 @@ import imgCorralon from '../../assets/images/dmv/datamultiservices-dmv-duplicado
 import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formularios-dmv-las-vegas.webp';
 import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Servicios de Registración de Vehículo en Nevada | Las Vegas',
@@ -121,7 +120,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto tiempo tengo para registrar mi vehículo en Nevada?', a: 'Según el DMV, 30 días desde que estableces tu residencia en Nevada o sacas tu licencia de Nevada, lo que ocurra primero.' },
       { q: '¿Sirve el seguro de otro estado?', a: 'No. El DMV pide un seguro de una aseguradora con licencia en Nevada, con vigencia a la fecha de registración y con los mismos nombres que el título.' },
@@ -245,7 +243,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'How long do I have to register my vehicle in Nevada?', a: 'According to the DMV, 30 days from establishing your Nevada residency or getting your Nevada license, whichever comes first.' },
       { q: 'Does out-of-state insurance work?', a: 'No. The DMV asks for insurance from a carrier licensed in Nevada, in effect on the registration date and with the same names as the title.' },

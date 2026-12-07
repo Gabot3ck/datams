@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/banners/datamultiservices-notary-public-las-vegas-3d.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
@@ -147,7 +146,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
       { q: '¿Necesito cita para firmar?', a: 'No. Te atendemos por orden de llegada. Si es urgente o tienes dudas sobre qué traer, llámanos antes de venir.' },
@@ -298,7 +296,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What does a Notary Public do here?', a: 'In many countries, the person who authenticates documents is an attorney. Not here: a Nevada Notary Public confirms your identity and notarizes your signature. They do not draft legal documents or give advice.' },
       { q: 'Do I need an appointment to sign?', a: 'No. We see you first come, first served. If it is urgent or you have questions about what to bring, call us before you come.' },

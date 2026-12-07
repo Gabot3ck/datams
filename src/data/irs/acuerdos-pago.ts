@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/irs/datamultiservices-irs-acuerdos-pago-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgAyudaIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre un acuerdo de corto y de largo plazo?', a: 'El de corto plazo te da hasta 180 días para pagar todo lo que debes. El de largo plazo, o Installment Agreement, te deja pagar una cuota mensual hasta saldar la deuda. Qué conviene depende de cuánto debes y de cuánto puedes pagar por mes.' },
       { q: '¿Con el acuerdo dejo de pagar intereses?', a: 'No. Los intereses siguen corriendo hasta que pagues el total, y parte de las multas también. Un acuerdo te da orden y te protege del cobro forzoso mientras lo cumples, pero la deuda se paga completa.' },
@@ -269,7 +267,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: "What's the difference between a short-term and a long-term payment plan?", a: 'A short-term plan gives you up to 180 days to pay everything you owe. A long-term plan, or installment agreement, lets you pay a monthly installment until the debt is paid off. Which one makes sense depends on how much you owe and how much you can pay per month.' },
       { q: 'Do I stop paying interest with an IRS payment plan?', a: 'No. Interest keeps running until you pay the total, and so do part of the penalties. A plan gives you order and protects you from forced collection while you keep to it, but the debt is paid in full.' },

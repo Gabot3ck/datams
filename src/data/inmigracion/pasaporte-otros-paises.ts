@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-pasaporte-otros-paises-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
@@ -107,7 +106,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Dónde se saca el pasaporte de mi país y quién pide la cita?', a: 'En el consulado de tu país. Nosotros no lo emitimos. La cita la pides tú en el consulado, y cada consulado publica sus propios requisitos y tiempos.' },
       { q: '¿Qué documentos suelen pedir?', a: 'Depende de tu país. Suelen pedir una identificación, tu acta de nacimiento y, en algunos casos, tu pasaporte anterior. La lista oficial la publica tu consulado.' },
@@ -217,7 +215,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Where do I get my home-country passport, and who requests the appointment?', a: 'At your country\'s consulate. We do not issue it. You request the appointment from the consulate, and each consulate publishes its own requirements and timelines.' },
       { q: 'What documents do they usually ask for?', a: 'It depends on your country. They usually ask for an ID, your birth certificate and, in some cases, your previous passport. Your consulate publishes the official list.' },

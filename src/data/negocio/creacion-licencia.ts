@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/negocio/datamultiservices-negocio-creacion-licencia-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import imgDeclaracion from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgPermisos from '../../assets/images/negocio/datamultiservices-negocio-permisos-ciudad-condado-las-vegas.webp';
@@ -123,7 +122,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Ustedes crean mi LLC?', a: 'Te ayudamos a preparar y presentar tu registro con tus datos y tus decisiones. Tú decides el nombre y la estructura, revisas todo y das el visto bueno. No somos abogados ni damos asesoría legal.' },
       { q: '¿Me conviene una LLC o un Sole Proprietor?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. No la tomamos por ti: habla antes con un abogado o con un CPA. Cuando ya decidiste, te ayudamos con el registro.' },
@@ -250,7 +248,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Do you set up my LLC for me?', a: 'We help you prepare and file your registration with your information and your decisions. You decide the name and the structure, review everything and give your approval. We are not attorneys and do not give legal advice.' },
       { q: 'Does an LLC or a Sole Proprietor suit me better?', a: 'It depends on your business, and it is a legal and tax decision. We do not make it for you: speak first with an attorney or a CPA. Once you have decided, we help you with the registration.' },

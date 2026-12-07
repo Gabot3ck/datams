@@ -110,7 +110,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Qué es Rompetiket?', a: 'Es el nombre de nuestro servicio de tickets de tránsito: revisamos si tienes tickets pendientes y cuánto debes, y te ayudamos a pagarlos. No somos una corte ni una agencia del gobierno.' },
       { q: '¿Cuánto cuesta?', a: 'La multa se paga a la corte, y es la que muestra la corte. Nosotros cobramos por la ayuda. Te decimos el precio en la oficina antes de empezar.' },
@@ -230,7 +229,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'What is Rompetiket?', a: 'It is the name of our traffic ticket service: we check whether you have open tickets and how much you owe, and we help you pay them. We are not a court or a government agency.' },
       { q: 'How much does it cost?', a: 'The fine is paid to the court, and it is the amount the court shows. We charge for the help. We tell you the price at the office before we start.' },

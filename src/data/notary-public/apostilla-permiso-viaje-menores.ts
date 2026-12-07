@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostilla-permiso-viaje-menores-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -130,7 +129,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿El permiso de viaje de mi hijo necesita apostilla?', a: 'No siempre. Depende del país, del consulado o de la aerolínea. Verifícalo con ellos antes de pagar este trámite. Si te la piden, aquí te ayudamos a tramitarla.' },
       { q: '¿Qué certifica la apostilla de un permiso de viaje?', a: 'Certifica la firma y el sello del Notary Public que firmó el permiso, no lo que dice el permiso. Por eso primero se firma ante notary public y después se apostilla.' },
@@ -263,7 +261,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: "Does my child's travel consent need an apostille?", a: 'Not always. It depends on the country, the consulate or the airline. Check with them before you pay for this process. If they ask for it, we help you request it here.' },
       { q: 'What does the apostille on a travel consent confirm?', a: 'It confirms the signature and seal of the Notary Public who signed the consent, not what the consent says. That is why it is first signed before a Notary Public and then apostilled.' },

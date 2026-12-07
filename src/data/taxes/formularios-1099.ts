@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/taxes/datamultiservices-taxes-formularios-1099-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-negocio.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre el 1099-NEC, el 1099-MISC y el 1099-K?', a: 'El 1099-NEC se usa para pagos a contratistas por su trabajo. El 1099-MISC es para otros tipos de pago, como rentas. El 1099-K lo emiten las plataformas de pago por las ventas o cobros que procesaron. Te ayudamos a saber cuál te toca.' },
       { q: '¿Cuándo vence el formulario 1099-NEC?', a: 'El 31 de enero del año siguiente al que pagaste. Tienes que enviar la copia al contratista y presentarla al IRS. Si esa fecha cae en fin de semana o feriado, se pasa al siguiente día hábil.' },
@@ -268,7 +266,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: "What's the difference between a 1099-NEC, a 1099-MISC and a 1099-K?", a: 'The 1099-NEC is used for payments to contractors for their work. The 1099-MISC is for other types of payments, such as rents. The 1099-K is issued by payment platforms for the sales or payments they processed. We help you know which one applies to you.' },
       { q: 'When is the 1099-NEC due?', a: 'January 31 of the year after the one in which you paid. You have to send the copy to the contractor and file it with the IRS. If that date falls on a weekend or holiday, it moves to the next business day.' },

@@ -97,7 +97,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Ustedes son una agencia del gobierno?', a: 'No. Somos un negocio independiente que te ayuda a preparar tu trámite. No estamos afiliados a ninguna corte, consulado ni agencia del gobierno. Ellos deciden el resultado.' },
       { q: '¿Cuáles de estos trámites son gratis en la oficina oficial?', a: 'Presentar la solicitud de desempleo en el DETR no cuesta. Nosotros cobramos por ayudarte a prepararla, no por el trámite. Las tarifas del gobierno se pagan al gobierno.' },
@@ -204,7 +203,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'Are you a government agency?', a: 'No. We are an independent business that helps you prepare your paperwork. We are not affiliated with any court, consulate or government agency. They decide the outcome.' },
       { q: 'Which of these are free at the official office?', a: 'Applying for unemployment at the DETR costs nothing. We charge for helping you prepare it, not for the filing. Government fees are paid to the government.' },

@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-permiso-trabajo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
@@ -114,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es el I-765 y para qué se usa?', a: 'Es el formulario que USCIS usa para pedir un permiso de trabajo, también llamado EAD (Employment Authorization Document). Te ayudamos a llenarlo con tu información. USCIS decide cada solicitud.' },
       { q: '¿Pueden decirme si tengo derecho a un permiso o qué categoría pongo?', a: 'No. El formulario pide un código de categoría y lo que te corresponde lo indican tus documentos y las instrucciones de USCIS. Nosotros no decidimos si calificas ni cuál categoría te toca. Si tienes dudas, habla con un abogado de inmigración o con un representante acreditado por el Departamento de Justicia.' },
@@ -231,7 +229,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'What is Form I-765 and what is it for?', a: 'It is the form USCIS uses to request a work permit, also called an EAD (Employment Authorization Document). We help you fill it out with your information. USCIS decides each application.' },
       { q: 'Can you tell me if I am entitled to a permit or which category to choose?', a: 'No. The form asks for a category code, and what applies to you is shown by your documents and the USCIS instructions. We do not decide whether you qualify or which category fits. If you have doubts, talk with an immigration attorney or a Department of Justice accredited representative.' },

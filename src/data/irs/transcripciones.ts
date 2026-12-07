@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/irs/datamultiservices-irs-transcripciones-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
@@ -134,7 +133,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre una transcripción y una copia de mi declaración?', a: 'La transcripción es un resumen de los datos que el IRS tiene. Es gratuita y se puede pedir en línea. La copia es la declaración completa tal como la presentaste, se pide con el Formulario 4506, tarda más y puede tener costo. Para un préstamo o un trámite casi siempre alcanza con la transcripción.' },
       { q: '¿Qué transcripción me pide el banco para un préstamo?', a: 'Por lo general, la Return Transcript (de declaración), de los años que te pidan. A veces piden también la de ingresos reportados. Pregúntale al banco cuál y de qué años, y te ayudamos a pedirla.' },
@@ -271,7 +269,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is the difference between an IRS transcript and a copy of my tax return?', a: 'A transcript is a summary of the data the IRS has. It is free and can be requested online. A copy is the complete tax return exactly as you filed it, it is requested with Form 4506, takes longer and may have a fee. For a loan or a process, the transcript is almost always enough.' },
       { q: 'Which IRS transcript does the bank need for a loan?', a: 'Usually the Return Transcript, for the years they ask for. Sometimes they also ask for the wage and income one. Ask the bank which one and for which years, and we help you request it.' },

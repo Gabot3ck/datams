@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostilla-carta-poder-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -130,7 +129,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué certifica la apostilla de una carta poder?', a: 'Certifica la firma y el sello del Notary Public que firmó tu carta, no lo que dice la carta. Por eso primero firmas la carta ante notary public y después se apostilla.' },
       { q: '¿Mi carta poder va a valer en México con la apostilla?', a: 'No lo podemos prometer. Cada oficina o institución en México decide qué pide, y algunas piden su propio formato o traducción. Pregunta allá antes de pagar este trámite.' },
@@ -263,7 +261,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What does the apostille on a letter of attorney confirm?', a: 'It confirms the signature and seal of the Notary Public who signed your letter, not what the letter says. That is why you first sign the letter before a Notary Public and then it is apostilled.' },
       { q: 'Will my letter of attorney be valid in Mexico with the apostille?', a: 'We cannot promise that. Each office or institution in Mexico decides what it requires, and some ask for their own format or a translation. Ask there before you pay for this process.' },

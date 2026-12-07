@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-formularios-inmigracion-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -124,7 +123,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué formularios llenan?', a: 'Los que tienen su propia página, que están en esta lista. Si el tuyo no aparece, llámanos antes de venir y te decimos si lo llenamos.' },
       { q: '¿Pueden decirme qué formulario necesito? ¿Necesito un abogado?', a: 'No. No decidimos qué formulario te corresponde ni si calificas. Si no sabes qué trámite te corresponde, si tienes antecedentes, una orden de deportación, una negativa anterior o dudas sobre tu estatus, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir).' },
@@ -251,7 +249,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Which forms do you fill out?', a: 'The ones with their own page, which are on this list. If yours is not listed, call us before you come and we will tell you whether we fill it out.' },
       { q: 'Can you tell me which form I need? Do I need an attorney?', a: 'No. We do not decide which form applies to you or whether you qualify. If you do not know which process applies to you, or you have a criminal record, a deportation order, a prior denial or questions about your status, speak first with an immigration attorney or a representative accredited by the Department of Justice (official list at justice.gov/eoir).' },

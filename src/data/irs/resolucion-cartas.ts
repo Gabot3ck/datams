@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
@@ -137,7 +136,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: 'Recibí una carta CP2000. ¿Significa que me van a hacer una auditoría?', a: 'No. El CP2000 dice que lo que reportaron terceros (por ejemplo tus empleadores) no coincide con tu declaración, y propone un ajuste. Puedes estar de acuerdo o no, y en los dos casos hay que responder dentro del plazo de la carta. Si no estás de acuerdo, se responde con documentos que lo respalden.' },
       { q: '¿Qué pasa si ignoro un aviso CP14?', a: 'El saldo no desaparece: siguen corriendo intereses y multas, y el IRS manda más avisos y puede pasar al cobro forzoso. Si no crees deber esa cantidad, o no puedes pagarla toda, lo importante es actuar a tiempo. Trae el aviso y revisamos tus opciones.' },
@@ -277,7 +275,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'I got a CP2000 letter. Does it mean I am being audited?', a: "No. The CP2000 says that what third parties reported (for example your employers) does not match your tax return, and it proposes an adjustment. You can agree or disagree, and in both cases you have to respond within the letter's deadline. If you disagree, you respond with documents that support your position." },
       { q: 'What happens if I ignore a CP14 notice?', a: 'The balance does not go away: interest and penalties keep growing, and the IRS sends more notices and may move to forced collection. If you do not think you owe that amount, or you cannot pay all of it, the important thing is to act on time. Bring the notice and we will go over your options.' },

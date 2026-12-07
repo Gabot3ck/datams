@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-pago-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgTaxes from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Es lo mismo que un acuerdo de pago con el IRS?', a: 'No. Esta página es para acuerdos entre dos personas, por ejemplo un préstamo entre familiares. Si debes impuestos y quieres pagar en partes al IRS, ese trámite está en la página de Acuerdos de pago con el IRS.' },
       { q: '¿Pueden redactar nuestro contrato?', a: 'No. El contrato lo redactan ustedes o su abogado. Nosotros hacemos la firma ante notary public de un contrato que ya tienen. Si necesitan ayuda para saber qué incluir, consulten con un abogado de Nevada.' },
@@ -269,7 +267,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Is this the same as a payment plan with the IRS?', a: 'No. This page is for agreements between two people, for example a loan between relatives. If you owe taxes and want to pay the IRS in installments, that process is on the IRS payment plans page.' },
       { q: 'Can you draft our contract?', a: 'No. You or your attorney draft the contract. We handle the signing before a Notary Public of a contract you already have. If you need help knowing what to include, consult a Nevada attorney.' },

@@ -7,7 +7,6 @@ import imgDivorcio from '../../assets/images/corte/datamultiservices-corte-divor
 import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custodia-ninos-las-vegas.webp';
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Formularios de Corte en Español | Las Vegas',
@@ -114,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Son abogados?', a: 'No. No somos abogados ni damos asesoría legal. Te ayudamos a llenar formularios con la información que tú nos das. Si tu caso es complejo, te recomendamos hablar con un abogado.' },
       { q: '¿Van conmigo a la audiencia?', a: 'No. No representamos a nadie ante la corte ni hablamos por ti. Te explicamos cómo llenar los formularios; la audiencia es tuya.' },
@@ -231,7 +229,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Are you attorneys?', a: 'No. We are not attorneys and do not give legal advice. We help you fill out forms with the information you give us. If your case is complex, we recommend talking to an attorney.' },
       { q: 'Will you come with me to the hearing?', a: 'No. We do not represent anyone in court and we do not speak for you. We explain how to fill out the forms; the hearing is yours.' },

@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/banners/datamultiservices-ayuda-itin-ein-las-vegas-4d.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-negocio.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
@@ -120,7 +119,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre un ITIN y un EIN?', a: 'El ITIN es el número de impuestos de una persona que no puede tener Social Security. El EIN es el número de identificación de un negocio. Se piden con formularios distintos (el W-7 y el SS-4) y sirven para cosas distintas.' },
       { q: '¿El ITIN me da permiso de trabajo o cambia mi estatus migratorio?', a: 'No. El ITIN sirve solo para declarar impuestos. No da permiso de trabajo, no cambia tu estatus migratorio y no da derecho a beneficios del Seguro Social.' },
@@ -244,7 +242,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: "What's the difference between an ITIN and an EIN?", a: "An ITIN is the tax number of a person who cannot get a Social Security number. An EIN is the identification number of a business. They are requested with different forms (Form W-7 and Form SS-4) and are used for different things." },
       { q: 'Does an ITIN give me work authorization or change my immigration status?', a: 'No. An ITIN is used only to file taxes. It does not give work authorization, does not change your immigration status and does not entitle you to Social Security benefits.' },

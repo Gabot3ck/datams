@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -135,7 +134,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
       { q: '¿Qué escribo en mi affidavit?', a: 'Eso lo decides tú. No decidimos el contenido ni te decimos qué declarar. Si la institución que te lo pidió te dio un texto o un formato, tráelo. Si tienes dudas sobre qué conviene declarar, consulta con un abogado de Nevada.' },
@@ -273,7 +271,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What does a Notary Public do here?', a: 'In many countries, the person who authenticates documents is often an attorney. Here that is not the case: a Nevada Notary Public confirms your identity and notarizes your signature. They do not draft legal documents or give advice.' },
       { q: 'What do I write in my affidavit?', a: 'That is up to you. We do not decide the content or tell you what to state. If the institution that asked for it gave you a text or a form, bring it. If you have questions about what is best to state, consult a Nevada attorney.' },

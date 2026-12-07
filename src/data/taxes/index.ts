@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/cta/contacta-datamultiservices.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -114,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: 'Asesora respondiendo preguntas de un cliente en la oficina' },
     items: [
       { q: '¿Necesito cita o puedo llegar directo a la oficina?',
         a: 'No necesitas cita: atendemos por orden de llegada. Ven el día que te quede mejor. En temporada de taxes (enero a abril) te recomendamos llegar temprano, porque puede haber espera.' },
@@ -236,7 +234,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: 'Advisor answering a client\'s questions at the office' },
     items: [
       { q: 'Do I need an appointment or can I walk straight into the office?',
         a: 'You do not need an appointment: we serve walk-ins first come, first served. Come the day that works best for you. During tax season (January to April) we recommend arriving early, because there may be a wait.' },

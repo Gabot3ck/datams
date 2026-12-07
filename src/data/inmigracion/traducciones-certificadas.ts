@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -109,7 +108,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es una traducción certificada para USCIS?', a: 'Es una traducción completa al inglés de todo el documento, acompañada de la certificación de quien tradujo: una declaración firmada de que la traducción está completa y es exacta, y de que esa persona puede traducir del idioma original al inglés. No es un sello del gobierno ni de USCIS.' },
       { q: '¿Debo traducir todo?', a: 'USCIS pide traducir lo que no esté en inglés. Revisa la lista de documentos de tu trámite o la carta que te enviaron, y trae lo que tengas que presentar. Nosotros traducimos el documento completo, sin dejar partes fuera.' },
@@ -221,7 +219,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'What is a certified translation for USCIS?', a: 'It is a complete English translation of the entire document, with the translator\'s certification: a signed statement that the translation is complete and accurate, and that the translator is competent to translate from the original language into English. It is not a seal from the government or from USCIS.' },
       { q: 'Do I have to translate everything?', a: 'USCIS asks for a translation of anything not in English. Check the document list for your process or the letter you received, and bring what you have to submit. We translate the whole document, without leaving parts out.' },

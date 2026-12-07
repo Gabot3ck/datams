@@ -112,7 +112,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Cuesta algo presentar la solicitud de desempleo?', a: 'No. Presentar la solicitud en el DETR es gratis. Nosotros cobramos por ayudarte a prepararla y llenarla, no por la solicitud.' },
       { q: '¿Voy a calificar para el desempleo?', a: 'No lo decidimos nosotros. Lo decide el DETR con la información de tu solicitud. Nosotros te ayudamos a presentarla completa y sin errores.' },
@@ -234,7 +233,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'Does it cost anything to apply for unemployment?', a: 'No. Applying at the DETR is free. We charge for helping you prepare and fill it out, not for the application.' },
       { q: 'Will I qualify for unemployment?', a: 'We do not decide that. The DETR decides with the information in your application. We help you file it complete and without mistakes.' },

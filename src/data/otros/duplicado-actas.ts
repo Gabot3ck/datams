@@ -113,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Ustedes emiten el acta?', a: 'No. La copia certificada la emite el gobierno, el registro civil del estado donde ocurrió el nacimiento. Nosotros te ayudamos a preparar la solicitud; tú la firmas y la envías.' },
       { q: '¿Cuánto cuesta?', a: 'Las tarifas del registro civil se pagan al gobierno. Nosotros cobramos por la ayuda con la solicitud. Te decimos el precio en la oficina antes de empezar.' },
@@ -236,7 +235,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'Do you issue the birth certificate?', a: 'No. The certified copy is issued by the government, the vital records office of the state where the birth took place. We help you prepare the request; you sign and send it.' },
       { q: 'How much does it cost?', a: 'The vital records fees are paid to the government. We charge for the help with the request. We tell you the price at the office before we start.' },

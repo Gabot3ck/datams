@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/irs/datamultiservices-irs-auditorias-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAyudaIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
@@ -134,7 +133,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Una auditoría significa que hice algo mal?', a: 'No. El IRS selecciona declaraciones por distintas razones: datos que no coinciden con lo que reportaron terceros, créditos que revisa con frecuencia o una selección al azar. Muchas se resuelven enviando los documentos que respaldan lo que declaraste.' },
       { q: '¿Me pueden representar ante el IRS en mi auditoría?', a: 'Si preparamos y firmamos tu declaración, sí: te representamos ante el IRS en la auditoría de esa declaración, con el Formulario 2848 firmado por ti. Si la preparó otra persona, no podemos representarte, pero te ayudamos a entender la carta y a ordenar tus documentos.' },
@@ -271,7 +269,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Does an IRS audit mean I did something wrong?', a: "No. The IRS selects tax returns for different reasons: data that doesn't match what third parties reported, credits it reviews often or a random selection. Many are resolved by sending the documents that support what you reported." },
       { q: 'Can you represent me before the IRS in my audit?', a: "If we prepared and signed your tax return, yes: we represent you before the IRS in the audit of that return, with Form 2848 signed by you. If someone else prepared it, we cannot represent you, but we help you understand the letter and organize your documents." },

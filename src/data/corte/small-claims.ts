@@ -7,7 +7,6 @@ import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custo
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import imgTraduccion from '../../assets/images/corte/datamultiservices-corte-traducciones-corte-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Formularios de Small Claims | Las Vegas',
@@ -115,7 +114,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto dinero se puede reclamar en Small Claims?', a: 'Hasta $10,000 (NRS 73.010), según la Las Vegas Justice Court. Si tu reclamo es mayor, habla con un abogado para saber qué te conviene.' },
       { q: '¿Necesito un abogado?', a: 'En Small Claims no hace falta, según la corte. Puedes llevar uno si quieres. Nosotros no somos abogados y no vamos a la audiencia contigo.' },
@@ -233,7 +231,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'How much money can I claim in small claims?', a: 'Up to $10,000 (NRS 73.010), according to the Las Vegas Justice Court. If your claim is larger, talk to an attorney to learn what is best for you.' },
       { q: 'Do I need an attorney?', a: 'Not in small claims, according to the court. You may bring one if you want. We are not attorneys and we do not go to the hearing with you.' },

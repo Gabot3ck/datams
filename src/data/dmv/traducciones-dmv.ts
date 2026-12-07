@@ -7,7 +7,6 @@ import imgAuto from '../../assets/images/dmv/datamultiservices-dmv-registracion-
 import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import imgTraduccion from '../../assets/images/dmv/datamultiservices-dmv-traducciones-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 // Aviso NRS 482.160 en hero.notice. Sin precios propios.
 const es: ServicePageContent = {
@@ -121,7 +120,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿El DMV recibe cualquier traducción?', a: 'No. El DMV pide una traducción completa al inglés hecha por un traductor de su lista, con su número de traductor, la fecha, su nombre y su firma. Sin ese número, la rechaza en la ventanilla.' },
       { q: '¿Ustedes traducen mi documento?', a: 'Antes de empezar te decimos con claridad quién traduce y si tiene número de traductor del DMV. Así sabes si la traducción te sirve para el DMV antes de pagar.' },
@@ -244,7 +242,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Does the DMV take any translation?', a: 'No. The DMV asks for a complete English translation made by a translator on its list, with their translator number, the date, their name and their signature. Without that number, it rejects it at the counter.' },
       { q: 'Do you translate my document?', a: 'Before we start we tell you clearly who translates and whether they have a DMV translator number. That way you know whether the translation works for the DMV before you pay.' },

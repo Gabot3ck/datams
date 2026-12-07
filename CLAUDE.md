@@ -117,7 +117,7 @@ public/
 └── scripts/
     └── hero-slider.js        # Lógica real del slider (prev/next/dots/autoplay/keyboard/swipe)
 scripts/
-├── build-team-photos.mjs     # Fotos de Nosotros (sharp): recorte 3:4 y parche sobre la placa ajena del asesor 3
+├── build-team-photos.mjs     # Fotos de Nosotros (sharp): usa las retocadas con IA `asesor_N_retocado.png` (N = posición en la página; prompts en docs/team-photos/PROMPTS.md) con recorte 3:4 que iguala las caras; sin ellas, la original (+ parche sobre la placa ajena del retrato 3)
 ├── build-megamenu-images.mjs # Imágenes del megamenú (sharp): <clave>.png → src/assets/images/megamenu/datamultiservices-<clave>.webp 960×1200
 └── check-links.mjs           # verificador de enlaces internos post-build (+ check-links.test.ts)
 vitest.config.ts              # tests con Vitest + Container API de Astro
@@ -243,6 +243,7 @@ interface NavItem {
 - Todas las secciones usan `bg-background-light` (tarjetas blancas con `.card`); sin `CtaBanner` ni sección de oficina. Sin "—" en el copy visible.
 - Ningún componente importa imágenes: entran por props `{ src: ImageMetadata; alt }`. Solo el hero es `eager`.
 - Tarjetas de servicios relacionados (`related.cards`): `ServicePage.astro` les pone el hero (imagen + alt del idioma) de la página a la que llevan, con `heroFor()` de `src/lib/page-heroes.ts` (el mismo buscador que usa el megamenú). La `image` escrita en el copy solo se usa si el destino no es una página de servicio (p. ej. `/contacto`). Al cambiar un hero no hay que tocar tarjetas.
+- Foto del FAQ: la elige `faqImageFor()` de `src/lib/faq-images.ts` por categoría (`FAQ_BY_CATEGORY`), no el copy (`faq` ya no lleva `image`). Hoy: asesora actual (Taxes, IRS, ITIN-EIN, Negocio y el Home), `asesor` (foto por elegir: el retrato 2 retocado fue a Nosotros; Notary, Inmigración, DMV, Corte, Otros; mientras falte el archivo cae en la actual) y documentos sin personas en Real Estate (ahí no se dice "asesor"). Prompts y script: `docs/faq-images/PROMPTS.md`, `scripts/build-faq-images.mjs`
 - Transición entre páginas: View Transitions nativas (`@view-transition` en `global.css`, sin `ClientRouter`: los scripts siguen corriendo una vez por carga). `public/scripts/view-transitions.js` (en `<head>` de `BaseLayout`) nombra `service-hero` solo a la tarjeta clicada (`a[data-vt-card]` de `PhotoCards`) y al hero de destino (`img[data-vt-hero]` de `ServiceHero`); al volver atrás, al revés. No poner `view-transition-name` fijos en tarjetas: las que existen en ambas páginas cruzarían la pantalla. Firefox y "reducir movimiento" = navegación normal.
 - `ServiceLayout` incluye el script de `data-reveal` (la página no necesita el suyo). El `FaqSection` del Home se usa con `emitSchema={false}`: el FAQPage lo emite `ServiceLayout` desde `faqs`.
 
