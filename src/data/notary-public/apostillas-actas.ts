@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-apostillas-actas-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -129,7 +128,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es una apostilla y quién la emite?', a: 'Es un sello que certifica que el documento es oficial para usarlo en países del Convenio de La Haya; cada país decide qué más pide. La emite la Secretaría de Estado de Nevada, no un Notary Public. Nosotros te ayudamos a tramitarla. La apostilla tiene un costo que fija la oficina.' },
       { q: '¿Puedo apostillar aquí el acta de nacimiento de México?', a: 'No. Un acta mexicana se apostilla en México, en la autoridad del estado que la emitió. Los consulados no apostillan. Aquí solo ayudamos con actas emitidas en Nevada.' },
@@ -261,7 +259,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is an apostille and who issues it?', a: 'It is a seal that confirms a document is official for use in Hague Convention countries; each country decides what else it requires. It is issued by the Nevada Secretary of State, not by a Notary Public. We help you request it. The apostille has a fee set by the issuing office.' },
       { q: 'Can I get a Mexican birth certificate apostilled here?', a: 'No. A Mexican birth certificate is apostilled in Mexico, at the authority of the state that issued it. Consulates do not issue apostilles. Here we only help with birth certificates issued in Nevada.' },

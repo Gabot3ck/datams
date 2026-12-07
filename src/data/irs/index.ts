@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/banners/datamultiservices-ayuda-irs-nevada-2d.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
@@ -127,7 +126,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: 'Recibí una carta del IRS. ¿Qué hago primero?', a: 'No la ignores y no pagues ni contestes sin entenderla. Busca el código arriba a la derecha (por ejemplo CP2000 o CP14) y la fecha límite impresa. Con eso sabes de qué se trata y cuánto tiempo tienes. Trae la carta completa y la revisamos contigo.' },
       { q: '¿Pueden hablar con el IRS por mí?', a: 'Solo en auditorías de declaraciones que preparamos nosotros y con tu autorización por escrito. En deudas, acuerdos de pago, Offer in Compromise y apelaciones no te representamos: te explicamos tus opciones y te ayudamos a preparar tus documentos, y la gestión ante el IRS la haces tú.' },
@@ -257,7 +255,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'I got a letter from the IRS. What do I do first?', a: "Don't ignore it, and don't pay or reply before you understand it. Look for the code at the top right (for example CP2000 or CP14) and the deadline printed on it. That tells you what it is about and how much time you have. Bring the complete letter and we will review it with you." },
       { q: 'Can you talk to the IRS for me?', a: 'Only in audits of returns we prepared, and with your written authorization. For tax debts, payment plans, Offer in Compromise and appeals we do not represent you: we explain your options and help you prepare your documents, and you handle the IRS yourself.' },

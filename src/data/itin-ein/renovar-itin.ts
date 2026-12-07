@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/itin-ein/datamultiservices-itin-ein-renovar-itin-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
@@ -123,7 +122,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuándo vence un ITIN?', a: 'Vence si no lo usas en una declaración de impuestos federal durante 3 años seguidos. El IRS también ha vencido ITIN según los dígitos del medio del número. Si no sabes si el tuyo sigue vigente, lo revisamos.' },
       { q: '¿Qué pasa si declaro con un ITIN vencido?', a: 'El IRS procesa tu declaración, pero puede retrasar tu reembolso y negar ciertos créditos hasta que renueves. Por eso conviene renovar antes de declarar o junto con tu declaración.' },
@@ -250,7 +248,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'When does an ITIN expire?', a: 'It expires if you do not use it on a federal tax return for 3 years in a row. The IRS has also expired ITINs based on the middle digits of the number. If you are not sure whether yours is still valid, we check it.' },
       { q: 'What happens if I file with an expired ITIN?', a: 'The IRS processes your return, but it may delay your refund and deny certain credits until you renew. That is why it is best to renew before you file or together with your return.' },

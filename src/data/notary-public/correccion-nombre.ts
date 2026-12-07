@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-correccion-nombre-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -132,7 +131,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Pueden cambiar mi nombre en el acta?', a: 'No. Cambiar tu nombre porque tú lo decides lo decide una corte, y un abogado de Nevada te puede orientar. Esta página es para corregir un error, como una letra mal escrita o un dato incorrecto. La Office of Vital Records decide si aprueba la corrección.' },
       { q: 'Mi acta es de México. ¿Me ayudan?', a: 'No desde Las Vegas. Un acta mexicana se corrige en el Registro Civil del estado de México donde te registraron. El consulado puede orientarte y ayudar con copias, pero la corrección se hace allá.' },
@@ -267,7 +265,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Can you change my name on the birth certificate?', a: 'No. Changing your name because you choose to is decided by a court, and a Nevada attorney can guide you. This page is for correcting an error, such as a misspelled letter or an incorrect detail. The Office of Vital Records decides whether it approves the correction.' },
       { q: 'My birth certificate is from Mexico. Can you help?', a: 'Not from Las Vegas. A Mexican birth certificate is corrected at the Civil Registry of the Mexican state where you were registered. The consulate can guide you and help with copies, but the correction is done there.' },

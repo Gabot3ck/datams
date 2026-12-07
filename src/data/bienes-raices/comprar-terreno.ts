@@ -3,7 +3,6 @@ import { BUSINESS, REAL_ESTATE } from '@config/site';
 
 import heroImg from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-terreno-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
-import faqImg from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgCasa from '../../assets/images/bienes-raices/datamultiservices-bienes-raices-comprar-casa-las-vegas.webp';
 import imgItin from '../../assets/images/itin-ein/datamultiservices-itin-ein-renovar-itin-las-vegas.webp';
 import imgTaxes from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
@@ -148,7 +147,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: 'Pila de documentos con un clip y una pluma sobre un escritorio negro, junto a una caja de archivo vino' },
     items: [
       {
         q: '¿Puedo construir en cualquier terreno?',
@@ -314,7 +312,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: 'A stack of clipped documents and a pen on a black desk, next to a wine-colored file box' },
     items: [
       {
         q: 'Can I build on any piece of land?',

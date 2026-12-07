@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDeclaracion from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import img1099 from '../../assets/images/taxes/datamultiservices-taxes-formularios-1099-las-vegas.webp';
 import imgEin from '../../assets/images/itin-ein/datamultiservices-itin-ein-solicitar-ein-las-vegas.webp';
@@ -139,7 +138,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿La asesoría de impuestos de negocio es asesoría legal?', a: 'No. Es orientación de impuestos: te explicamos qué obligaciones tiene tu negocio y cómo organizarte. No somos abogados, así que no damos asesoría legal ni decidimos por ti temas como el tipo de entidad.' },
       { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
@@ -281,7 +279,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Is business tax advice the same as legal advice?', a: 'No. It is tax guidance: we explain what obligations your business has and how to organize. We are not attorneys, so we do not give legal advice or decide for you matters such as the type of entity.' },
       { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal and tax decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },

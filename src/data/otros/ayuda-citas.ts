@@ -110,7 +110,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Cuánto cuesta la cita del consulado?', a: 'Nada. La cita en MiConsulado no tiene costo. Nosotros cobramos por ayudarte con el proceso y tus documentos, no por la cita. Los trámites del consulado sí pueden tener tarifas, que se pagan al consulado.' },
       { q: '¿Me consiguen una cita más rápido?', a: 'No. Las citas las da cada oficina. Venir con nosotros no te pasa antes que a otra persona.' },
@@ -230,7 +229,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'How much does the consulate appointment cost?', a: 'Nothing. An appointment on MiConsulado costs nothing. We charge for helping with the process and your documents, not for the appointment. Consulate errands can have fees, which are paid to the consulate.' },
       { q: 'Can you get me an appointment sooner?', a: 'No. Each office gives out its own appointments. Coming to us does not move you ahead of anyone else.' },

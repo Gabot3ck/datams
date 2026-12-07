@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/taxes/datamultiservices-taxes-seguimiento-reembolso-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -145,7 +144,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto tarda normalmente un reembolso de taxes?', a: 'Si presentaste en línea, el IRS suele emitirlo en menos de 21 días. Si fue en papel, calcula unas 6 semanas o más. Son tiempos generales, no una promesa, y el IRS puede tardar más en algunos casos.' },
       { q: '¿Por qué mi reembolso sigue retenido?', a: 'Las causas más comunes son una revisión del IRS, la PATH Act (que retiene los reembolsos con Earned Income Credit o Additional Child Tax Credit hasta mediados de febrero), una compensación por otra deuda o una verificación de identidad.' },
@@ -292,7 +290,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'How long does a tax refund normally take?', a: 'If you filed online, the IRS usually issues it in less than 21 days. If it was on paper, expect about 6 weeks or more. These are general timeframes, not a promise, and the IRS can take longer in some cases.' },
       { q: 'Why is my refund still on hold?', a: 'The most common causes are an IRS review, the PATH Act (which holds refunds with the Earned Income Credit or Additional Child Tax Credit until mid-February), an offset for another debt or an identity verification.' },

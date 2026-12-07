@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-cartas-buena-moral-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
@@ -108,7 +107,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Quién escribe la carta?', a: 'La escribe una persona que te conoce, como un amigo, un empleador o un líder de tu comunidad, con sus propias palabras. Nosotros te damos un formato y revisamos la forma. No escribimos la carta ni sugerimos qué decir.' },
       { q: '¿Cuántas cartas necesito y son obligatorias? ¿Necesito un abogado?', a: 'No lo decidimos nosotros. Pregúntale a quien te pidió la carta o a tu abogado. Si no sabes qué trámite te corresponde, si tienes antecedentes, una orden de deportación, una negativa anterior o dudas sobre tu estatus, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir).' },
@@ -219,7 +217,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Who writes the letter?', a: 'Someone who knows you, such as a friend, an employer or a community leader, writes it in their own words. We give you a format and review the form. We do not write the letter or suggest what to say.' },
       { q: 'How many letters do I need, and are they required? Do I need an attorney?', a: 'We do not decide that. Ask whoever requested the letter or your attorney. If you do not know which process applies to you, or you have a criminal record, a deportation order, a prior denial or questions about your status, speak first with an immigration attorney or a representative accredited by the Department of Justice (official list at justice.gov/eoir).' },

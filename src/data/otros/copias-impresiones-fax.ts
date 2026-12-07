@@ -101,7 +101,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: IMGS.faq, alt: ALT.faq.es },
     items: [
       { q: '¿Necesito cita para sacar copias o enviar un fax?', a: 'No. Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
       { q: '¿Cuánto cuesta?', a: 'Depende de lo que necesites. Te decimos el precio en la oficina antes de empezar.' },
@@ -212,7 +211,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: IMGS.faq, alt: ALT.faq.en },
     items: [
       { q: 'Do I need an appointment to make copies or send a fax?', a: 'No. We see you first come, first served. If it is urgent, call us before you come.' },
       { q: 'How much does it cost?', a: 'It depends on what you need. We tell you the price at the office before we start.' },

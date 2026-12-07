@@ -7,7 +7,6 @@ import imgCustodia from '../../assets/images/corte/datamultiservices-corte-custo
 import imgOrden from '../../assets/images/corte/datamultiservices-corte-ordenes-proteccion-las-vegas.webp';
 import imgReclamo from '../../assets/images/corte/datamultiservices-corte-small-claims-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Formularios de Custodia de Niños | Las Vegas',
@@ -117,7 +116,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué custodia debo pedir?', a: 'No podemos decírtelo: eso es asesoría legal. Lo decides tú, o lo decides con un abogado. Nosotros escribimos en el formulario lo que tú decidas.' },
       { q: '¿Quién decide la custodia?', a: 'El juez. No prometemos lo que decida la corte ni cuánto tarde.' },
@@ -237,7 +235,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Which custody should I ask for?', a: 'We cannot tell you: that is legal advice. You decide, or you decide with an attorney. We write on the form what you decide.' },
       { q: 'Who decides custody?', a: 'The judge. We do not promise what the court will decide or how long it will take.' },

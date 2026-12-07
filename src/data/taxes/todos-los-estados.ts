@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/taxes/datamultiservices-taxes-todos-los-estados-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -125,7 +124,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Nevada tiene impuesto estatal sobre el ingreso?', a: 'No. Si todo tu ingreso viene de trabajar en Nevada, no hay declaración estatal. Si trabajaste en otro estado, ese estado sí puede pedirte una declaración.' },
       { q: '¿Tengo que declarar en el estado donde trabajo si vivo en otro?', a: 'Por lo general sí, como no residente, aunque hay estados con acuerdos de reciprocidad que lo evitan. Revisamos tu caso para saber dónde te toca declarar y dónde no.' },
@@ -252,7 +250,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Does Nevada have a state income tax?', a: 'No. If all your income comes from working in Nevada, there is no state return. If you worked in another state, that state may require you to file a return.' },
       { q: 'Do I have to file in the state where I work if I live in another?', a: 'Generally yes, as a nonresident, although some states have reciprocity agreements that avoid it. We review your case to know where you need to file and where you do not.' },

@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -131,7 +130,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre un power of attorney y una carta poder?', a: 'El power of attorney es el documento formal para que alguien actúe por ti en Estados Unidos, por ejemplo con tu banco o una propiedad. La carta poder se usa más para un trámite puntual, muchas veces en México u otro país. Si no sabes cuál te piden, pregúntalo a la institución antes de firmar.' },
       { q: '¿Qué tipo de poder me conviene?', a: 'Eso no te lo podemos decir: no somos abogados ni damos asesoría. Qué poderes das y a quién los das lo decides tú. Si tienes dudas sobre qué te conviene, consulta a un abogado de Nevada.' },
@@ -265,7 +263,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is the difference between a power of attorney and a carta poder?', a: 'A power of attorney is the formal document for someone to act for you in the United States, for example with your bank or a property. A carta poder (letter of attorney) is used more for a one-time errand, often in Mexico or another country. If you do not know which one you are being asked for, ask the institution before signing.' },
       { q: 'What type of power is right for me?', a: 'We cannot tell you that: we are not attorneys and do not give advice. Which powers you give and to whom is your decision. If you have doubts about what is right for you, consult a Nevada attorney.' },

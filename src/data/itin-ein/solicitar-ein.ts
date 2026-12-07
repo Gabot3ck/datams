@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/itin-ein/datamultiservices-itin-ein-solicitar-ein-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTaxesNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto cuesta un EIN?', a: 'El IRS no cobra por dar un EIN. Nuestro servicio tiene un precio fijo según tu situación, y te lo decimos antes de empezar. Desconfía de sitios que cobran como si fueran el IRS.' },
       { q: '¿Puedo pedir un EIN si no tengo Social Security ni ITIN?', a: 'Sí. En ese caso no se puede pedir en línea: se envía el Formulario SS-4 por fax o por correo, y tarda más. Te ayudamos a prepararlo y te explicamos cómo se llena la parte del número de identificación.' },
@@ -270,7 +268,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'How much does an EIN cost?', a: 'The IRS does not charge for an EIN. Our service has a fixed price based on your situation, and we tell you before we start. Be wary of sites that charge as if they were the IRS.' },
       { q: "Can I get an EIN if I don't have a Social Security number or ITIN?", a: 'Yes. In that case it cannot be requested online: Form SS-4 is sent by fax or by mail, and it takes longer. We help you prepare it and explain how to fill in the identification number section.' },

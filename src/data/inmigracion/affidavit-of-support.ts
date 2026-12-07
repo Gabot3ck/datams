@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-affidavit-of-support-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgTramites from '../../assets/images/megamenu/datamultiservices-inmigracion-tramites.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNotaryDocs from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
@@ -114,7 +113,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es el I-864 y qué es el I-864A?', a: 'El I-864 es un formulario de USCIS en el que el patrocinador se compromete a mantener económicamente a su familiar. El I-864A es el contrato de un familiar que suma sus ingresos a los del patrocinador. Te ayudamos a llenar los dos con tus datos.' },
       { q: '¿Qué documentos pide?', a: 'Pide datos de las personas que participan y pruebas de ingresos, como talones de pago o una carta de tu empleador, además de tu declaración de impuestos más reciente. La lista oficial está en las instrucciones del I-864 en uscis.gov y la revisamos contigo.' },
@@ -231,7 +229,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'What are the I-864 and the I-864A?', a: 'The I-864 is a USCIS form in which the sponsor agrees to financially support a relative. The I-864A is the contract for a relative who adds their income to the sponsor\'s. We help you fill out both with your details.' },
       { q: 'Which documents does it ask for?', a: 'It asks for details of the people involved and proof of income, such as pay stubs or a letter from your employer, plus your most recent tax return. The official list is in the I-864 instructions at uscis.gov and we go over it with you.' },

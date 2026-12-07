@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-testamentos-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
@@ -131,7 +130,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Pueden redactar mi testamento?', a: 'No. Redactar un testamento es trabajo de un abogado de Nevada. Nosotros hacemos la firma ante notary public de un testamento que ya está redactado.' },
       { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
@@ -265,7 +263,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Can you draft my will?', a: 'No. Drafting a will is the work of a Nevada attorney. We handle the signing before a Notary Public of a will that is already drafted.' },
       { q: 'What does a Notary Public do here?', a: 'In many countries, documents are authenticated by an attorney. Here that is not the case: a Nevada Notary Public confirms your identity and notarizes your signature. They do not draft legal documents or give advice.' },

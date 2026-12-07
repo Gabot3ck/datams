@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-permiso-salida-menores-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgApostillas from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Necesito un permiso para viajar con mi hijo?', a: 'Depende del país, de la aerolínea y de quién viaje con el menor. Cuando viaja con uno solo de sus padres, depende del país y de la aerolínea: algunos lo piden y otros no. Pregunta antes. Si viaja con otra persona o solo, es común que pidan una autorización firmada. Verifícalo con la aerolínea y el consulado antes de viajar.' },
       { q: '¿Quién tiene que firmar el permiso?', a: 'Firma quien autoriza el viaje, y viene a la oficina con su identificación vigente con foto. Quién debe autorizar según tu caso no lo decidimos nosotros: pregúntalo en el consulado o consulta a un abogado de Nevada.' },
@@ -269,7 +267,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Do I need consent to travel with my child?', a: 'It depends on the country, the airline and who travels with the minor. When traveling with only one parent, it depends on the country and the airline: some ask for it and others do not. Ask first. If the minor travels with another person or alone, it is common to be asked for a signed authorization. Verify with the airline and the consulate before you travel.' },
       { q: 'Who has to sign the consent?', a: 'The person authorizing the trip signs, and comes to the office with a valid photo ID. Who must authorize in your case is not for us to decide: ask the consulate or consult a Nevada attorney.' },

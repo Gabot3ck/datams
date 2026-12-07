@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-negocio.webp';
@@ -124,7 +123,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué diferencia hay entre declarar como Sole Proprietor, LLC o S-Corp?', a: 'Un Sole Proprietor y una LLC de un solo dueño reportan las ganancias del negocio en su declaración personal con el Schedule C. Una S-Corp y una LLC con socios presentan su propia declaración de negocio, además de la personal de cada dueño. Te explicamos cuál aplica a tu caso.' },
       { q: '¿Cuándo vence la declaración de mi negocio?', a: 'Para S-Corp y sociedades la fecha límite es el 15 de marzo. Para Sole Proprietor y LLC de un solo dueño es la misma de tu declaración personal, en abril. Si necesitas más tiempo, se puede pedir una extensión, que alarga el plazo para declarar pero no para pagar.' },
@@ -252,7 +250,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'What is the difference between filing as a Sole Proprietor, LLC or S-Corp?', a: 'A Sole Proprietor and a single-owner LLC report the business profit on their personal return with Schedule C. An S-Corp and a multi-member LLC file their own business return, in addition to each owner\'s personal return. We explain which one applies to your case.' },
       { q: 'When is my business tax return due?', a: 'For S-Corps and partnerships the deadline is March 15. For Sole Proprietors and single-owner LLCs it is the same as your personal return, in April. If you need more time, you can request an extension, which extends the time to file but not to pay.' },

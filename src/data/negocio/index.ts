@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-negocio.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
 import imgRenovacion from '../../assets/images/negocio/datamultiservices-negocio-renovacion-licencia-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -116,7 +115,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuál es la diferencia entre la licencia del estado y la de la ciudad o el condado?', a: 'La licencia estatal (State Business License) la pide la Secretaría de Estado de Nevada. Además, la ciudad o el condado donde opera tu negocio pueden pedir su propia licencia, con sus propias fechas. Son trámites distintos y se hacen en oficinas distintas.' },
       { q: '¿Me dicen si me conviene una LLC o un Sole Proprietor?', a: 'No. Esa es una decisión legal y de impuestos, y no damos asesoría legal. Habla antes con un abogado o con un CPA. Cuando ya decidiste, te ayudamos a preparar el registro.' },
@@ -235,7 +233,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'What is the difference between the state license and the city or county license?', a: 'The state license (State Business License) is required by the Nevada Secretary of State. In addition, the city or county where your business operates may require its own license, with its own dates. They are separate processes handled at separate offices.' },
       { q: 'Can you tell me whether an LLC or a Sole Proprietor suits me?', a: 'No. That is a legal and tax decision, and we do not give legal advice. Speak first with an attorney or a CPA. Once you have decided, we help you prepare the registration.' },

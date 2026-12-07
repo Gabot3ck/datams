@@ -7,7 +7,6 @@ import actas from '../../assets/images/otros/datamultiservices-otros-duplicado-a
 import citas from '../../assets/images/otros/datamultiservices-otros-ayuda-citas-las-vegas.webp';
 import copias from '../../assets/images/otros/datamultiservices-otros-copias-impresiones-fax-las-vegas.webp';
 import asesora from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faq from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 /** Otros Servicios (DECISIONES §1.8, §3.10, §3.11): 3 filas fijas del bloque de exclusiones, iguales en las 7 páginas. */
 export const NO_CUBRE_OTROS: readonly string[] = [
@@ -23,8 +22,8 @@ export const NO_CUBRE_OTROS_EN: readonly string[] = [
   'We do not promise the outcome of your application or how long it will take.',
 ];
 
-export const IMGS: Record<'pilar' | 'tickets' | 'empleo' | 'desempleo' | 'actas' | 'citas' | 'copias' | 'asesora' | 'faq', ImageMetadata> = {
-  pilar, tickets, empleo, desempleo, actas, citas, copias, asesora, faq,
+export const IMGS: Record<'pilar' | 'tickets' | 'empleo' | 'desempleo' | 'actas' | 'citas' | 'copias' | 'asesora', ImageMetadata> = {
+  pilar, tickets, empleo, desempleo, actas, citas, copias, asesora,
 };
 
 export const ALT: Record<keyof typeof IMGS, { es: string; en: string }> = {
@@ -36,5 +35,4 @@ export const ALT: Record<keyof typeof IMGS, { es: string; en: string }> = {
   citas: { es: 'Nieta ayudando a su abuelo a sacar una cita en la laptop, junto a una carpeta y su pasaporte', en: 'Granddaughter helping her grandfather request his own appointment on a laptop, next to a folder and his passport' },
   copias: { es: 'Manos colocando un documento sobre el vidrio de una fotocopiadora con la luz de escaneo encendida', en: "Hands placing a document on a copier's glass with the scanning light on" },
   asesora: { es: 'Asesora de Data\'s & Multiservices sonriendo en su escritorio de la oficina', en: 'Data\'s & Multiservices advisor smiling at her desk in the office' },
-  faq: { es: 'Asesora de Data\'s & Multiservices con una tableta, hablando sobre fondo vino', en: 'Data\'s & Multiservices advisor with a tablet, talking against a burgundy background' },
 };

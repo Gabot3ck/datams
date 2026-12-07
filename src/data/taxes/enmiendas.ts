@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/taxes/datamultiservices-taxes-enmiendas-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -123,7 +122,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Cuánto tiempo tengo para enmendar mi declaración y pedir un reembolso?', a: 'Para reclamar un reembolso tienes 3 años desde que presentaste tu declaración original, o 2 años desde que pagaste el impuesto, lo que sea más largo. Pasado ese plazo, el IRS ya no devuelve el dinero.' },
       { q: '¿Cuánto tarda el IRS en procesar una enmienda?', a: 'Por lo general, hasta unas 16 semanas, y a veces más. Es mucho más lento que una declaración normal, así que conviene tener paciencia y no enviar una segunda enmienda por lo mismo.' },
@@ -248,7 +246,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'How long do I have to amend my tax return and claim a refund?', a: 'To claim a refund you have 3 years from when you filed your original tax return, or 2 years from when you paid the tax, whichever is later. After that, the IRS no longer returns the money.' },
       { q: 'How long does the IRS take to process an amended return?', a: 'Generally up to about 16 weeks, and sometimes more. It is much slower than a regular tax return, so it pays to be patient and not send a second amended return for the same thing.' },

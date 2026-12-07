@@ -4,7 +4,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/inmigracion/datamultiservices-inmigracion-asilo-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-inmigracion-documentos.webp';
 import imgAsesor from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
 import imgContacta from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -95,7 +94,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Necesito un abogado?', a: 'Te lo recomendamos fuertemente. Si no sabes qué trámite te corresponde, si tienes antecedentes, una orden de deportación, una negativa anterior o dudas sobre tu estatus, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir). Nosotros solo llenamos el formulario con la información que tú nos das.' },
       { q: '¿Pueden escribir mi historia?', a: 'No. No escribimos, mejoramos ni sugerimos nada de tu declaración. Tú la cuentas con tus palabras, y un abogado o un representante acreditado puede orientarte sobre ella.' },
@@ -190,7 +188,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Do I need an attorney?', a: 'We strongly recommend one. If you are not sure which process applies to you, or you have a criminal record, a removal order, a prior denial or questions about your status, talk first with an immigration attorney or a Department of Justice accredited representative (official list at justice.gov/eoir). We only fill out the form with the information you give us.' },
       { q: 'Can you write my story?', a: 'No. We do not write, improve or suggest anything for your statement. You tell it in your own words, and an attorney or an accredited representative can advise you on it.' },

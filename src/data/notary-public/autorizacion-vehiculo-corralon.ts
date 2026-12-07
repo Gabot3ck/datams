@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-autorizacion-vehiculo-corralon-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -131,7 +130,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es la carta de autorización para el corralón?', a: 'Es una carta firmada por el dueño del vehículo que autoriza a otra persona a retirarlo. Tú la firmas ante notary public y la persona autorizada la lleva al corralón.' },
       { q: '¿El corralón va a aceptar la carta?', a: 'No lo podemos prometer. Cada corralón decide qué pide. Llámalos antes para saber qué documentos necesita la persona que va a retirar el carro.' },
@@ -265,7 +263,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is the tow yard authorization letter?', a: "It is a letter signed by the vehicle's owner that authorizes another person to pick it up. You sign it before a notary public and the authorized person takes it to the tow yard." },
       { q: 'Will the tow yard accept the letter?', a: 'We cannot promise that. Each tow yard decides what it requires. Call them first to find out which documents the person picking up the car needs.' },

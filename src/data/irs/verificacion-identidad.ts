@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/irs/datamultiservices-irs-verificacion-identidad-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgAyudaIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 import imgPersonales from '../../assets/images/megamenu/datamultiservices-taxes-personales.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -136,7 +135,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Por qué el IRS me pide verificar mi identidad?', a: 'Porque algo en tu declaración activó una revisión de seguridad: una declaración duplicada, un dato que no coincide o la sospecha de que alguien usó tu número. Hasta que te verifiques, el IRS no procesa tu declaración ni envía tu reembolso.' },
       { q: '¿Pueden verificar mi identidad por mí?', a: 'No. La verificación la haces tú, en línea, por teléfono o en una oficina del IRS, porque es tu identidad. Nosotros te guiamos paso a paso, en español, para que sepas qué reunir y qué esperar.' },
@@ -275,7 +273,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Why is the IRS asking me to verify my identity?', a: 'Because something in your tax return triggered a security review: a duplicate tax return, data that does not match or a suspicion that someone used your number. Until you verify, the IRS does not process your tax return or send your refund.' },
       { q: 'Can you verify my identity for me?', a: 'No. You do the verification yourself, online, by phone or at an IRS office, because it is your identity. We guide you step by step, in English or Spanish, so you know what to gather and what to expect.' },

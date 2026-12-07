@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-contrato-renta-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -133,7 +132,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Pueden redactar mi contrato de renta?', a: 'No. El contrato lo redactan las partes, su abogado o la inmobiliaria. Nosotros hacemos la firma ante notary public de un contrato que ya tienen. Si necesitan un formato, consulten con un abogado de Nevada o con la inmobiliaria.' },
       { q: '¿Tienen que venir los dos, propietario e inquilino?', a: 'Sí. Todos los que firman deben estar presentes, cada uno con su ID vigente con foto. No firmamos por otra persona ni un contrato que ya venga firmado.' },
@@ -269,7 +267,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Can you draft my rental agreement?', a: 'No. The agreement is drafted by the parties, their attorney or the property manager. We handle the signing before a notary public of an agreement you already have. If you need a form, consult a Nevada attorney or the property manager.' },
       { q: 'Do both the landlord and the tenant have to come?', a: 'Yes. Everyone who signs must be present, each with a valid photo ID. We do not sign for someone else or accept an agreement that arrives already signed.' },

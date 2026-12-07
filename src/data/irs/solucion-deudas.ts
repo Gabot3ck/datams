@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/irs/datamultiservices-irs-solucion-deudas-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-negocio.webp';
 import imgAyudaIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
@@ -125,7 +124,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Pueden reducir lo que debo al IRS?', a: 'No lo prometemos. Existe el Offer in Compromise, con el que el IRS puede aceptar menos de lo que debes, pero solo si calificas según tus ingresos, gastos y bienes, y no todas las solicitudes se aceptan. Revisamos tu deuda y te explicamos con honestidad si tiene sentido pedirlo.' },
       { q: '¿Qué pasa si no puedo pagar nada ahora?', a: 'Existe una opción llamada Currently Not Collectible: si pagar te dejaría sin cubrir tus gastos básicos, el IRS puede suspender el cobro por un tiempo. La deuda sigue existiendo, los intereses siguen corriendo y el IRS puede volver a revisar tu situación.' },
@@ -253,7 +251,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Can you reduce what I owe the IRS?', a: "We don't promise that. There is the Offer in Compromise, where the IRS may accept less than you owe, but only if you qualify based on your income, expenses and assets, and not all requests are accepted. We review your debt and honestly explain whether it makes sense to ask for it." },
       { q: "What happens if I can't pay anything right now?", a: 'There is an option called Currently Not Collectible: if paying would leave you unable to cover your basic expenses, the IRS may suspend collection for a time. The debt still exists, interest keeps running and the IRS may review your situation again.' },

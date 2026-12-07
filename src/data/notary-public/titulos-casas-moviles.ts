@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/notary-public/datamultiservices-notary-public-titulos-casas-moviles-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
 import imgAsesor from '../../assets/images/cta/contacta-datamultiservices.webp';
@@ -130,7 +129,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué es una traila o mobile home?', a: 'Es una vivienda móvil. Su título en Nevada lo maneja la Nevada Housing Division. Si tu trailer es un remolque de carga, de viaje o de botes, ese título se maneja en el DMV.' },
       { q: '¿Quién emite el título?', a: 'El estado, no nosotros. Nosotros te ayudamos a reunir lo que piden y las firmas se hacen ante notary public. La oficina del estado decide si aprueba el trámite.' },
@@ -263,7 +261,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "Frequently asked questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'What is a mobile home?', a: 'It is a movable dwelling. Its title in Nevada is handled by the Nevada Housing Division. If your trailer is a cargo, travel or boat trailer, that title is handled at the DMV.' },
       { q: 'Who issues the title?', a: 'The state, not us. We help you gather what they ask for, and the signatures are made before a notary public. The state office decides whether to approve the process.' },

@@ -7,7 +7,6 @@ import imgFormulario from '../../assets/images/dmv/datamultiservices-dmv-formula
 import imgAgenda from '../../assets/images/dmv/datamultiservices-dmv-permiso-conducir-las-vegas.webp';
 import imgLaptop from '../../assets/images/dmv/datamultiservices-dmv-citas-dmv-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 
 const es: ServicePageContent = {
   title: 'Servicios DMV en Español | Las Vegas',
@@ -104,7 +103,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Ustedes son el DMV?', a: 'No. Somos un negocio independiente que te ayuda a preparar tus documentos. No estamos afiliados al DMV de Nevada ni a ninguna otra agencia del gobierno. El DMV decide si aprueba tu trámite.' },
       { q: '¿Cuesta algo la cita del DMV?', a: 'No. El DMV no cobra por las citas. Nosotros cobramos por ayudarte a preparar tus documentos, no por la cita. Las tarifas del DMV se pagan al DMV.' },
@@ -211,7 +209,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Are you the DMV?', a: 'No. We are an independent business that helps you prepare your documents. We are not affiliated with the Nevada DMV or any other government agency. The DMV decides whether to approve your transaction.' },
       { q: 'Does the DMV appointment cost anything?', a: 'No. The DMV does not charge for appointments. We charge for helping you prepare your documents, not for the appointment. DMV fees are paid to the DMV.' },

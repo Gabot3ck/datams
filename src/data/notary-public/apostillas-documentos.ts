@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/megamenu/datamultiservices-notary-apostillas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesora-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgDocumentos from '../../assets/images/megamenu/datamultiservices-notary-documentos.webp';
 import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-poderes.webp';
 import imgFachada from '../../assets/images/office/datamultiservices-fachada-las-vegas.webp';
@@ -128,7 +127,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: "Resolvemos tus dudas",
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Qué documentos de Nevada se pueden apostillar?', a: 'Actas de matrimonio, sentencias y otros documentos oficiales emitidos en Nevada, en copia certificada de la oficina o el tribunal que los expidió. No cualquier documento puede apostillarse. Tráenos el tuyo y te decimos si califica.' },
       { q: '¿Necesito una copia certificada?', a: 'Para actas y sentencias, sí: se apostillan sobre copias certificadas de la oficina o el tribunal que las emitió. Una copia simple o una foto no sirve. Si no la tienes, llámanos y te decimos dónde pedirla.' },
@@ -259,7 +257,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: "We answer your questions",
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, speaking against a wine-colored background" },
     items: [
       { q: 'Which Nevada documents can be apostilled?', a: 'Marriage records, court judgments and other official documents issued in Nevada, as certified copies from the office or court that issued them. Not every document can be apostilled. Bring us yours and we tell you whether it qualifies.' },
       { q: 'Do I need a certified copy?', a: 'For vital records and court judgments, yes: they are apostilled on certified copies from the office or court that issued them. A plain copy or a photo will not work. If you do not have one, call us and we tell you where to request it.' },

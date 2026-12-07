@@ -3,7 +3,6 @@ import { BUSINESS } from '@config/site';
 
 import heroImg from '../../assets/images/negocio/datamultiservices-negocio-permisos-ciudad-condado-las-vegas.webp';
 import featureImg from '../../assets/images/office/datamultiservices-asesor-oficina.webp';
-import faqImg from '../../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import imgRenovacion from '../../assets/images/negocio/datamultiservices-negocio-renovacion-licencia-las-vegas.webp';
 import imgCreacion from '../../assets/images/negocio/datamultiservices-negocio-creacion-licencia-las-vegas.webp';
 import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-asesoria-impuestos-negocio-las-vegas.webp';
@@ -123,7 +122,6 @@ const es: ServicePageContent = {
   },
   faq: {
     kicker: 'Resolvemos tus dudas',
-    image: { src: faqImg, alt: "Asesora de Data's & Multiservices con una tableta, hablando sobre fondo vino" },
     items: [
       { q: '¿Necesito una licencia de la ciudad o del condado si ya tengo la del estado?', a: 'Por lo general sí: la licencia del estado y la local son trámites distintos. Cuál te toca depende de la dirección y de la actividad de tu negocio. Te ayudamos a ubicar tu jurisdicción y a preparar la solicitud.' },
       { q: '¿Mi negocio es de City of Las Vegas o de Clark County?', a: 'Depende de la dirección. Muchas direcciones que dicen "Las Vegas" están en zonas no incorporadas de Clark County y no dentro de la ciudad. Lo revisamos contigo con el localizador oficial de jurisdicciones del condado.' },
@@ -250,7 +248,6 @@ const en: ServicePageContent = {
   },
   faq: {
     kicker: 'We answer your questions',
-    image: { src: faqImg, alt: "Data's & Multiservices advisor with a tablet, talking against a burgundy background" },
     items: [
       { q: 'Do I need a city or county license if I already have the state one?', a: 'Generally yes: the state license and the local one are separate processes. Which one applies depends on your business address and activity. We help you find your jurisdiction and prepare the application.' },
       { q: 'Is my business in the City of Las Vegas or in Clark County?', a: 'It depends on the address. Many addresses that say "Las Vegas" are in unincorporated areas of Clark County and not inside the city. We check it with you using the county\'s official jurisdiction locator.' },
