@@ -124,6 +124,39 @@ describe('ValuesSection', () => {
   });
 });
 
+describe('aparición al hacer scroll (data-reveal, mismo observer que el CTA)', () => {
+  const delays = (html: string) => [...html.matchAll(/data-reveal-delay="(\d)"/g)].map((m) => Number(m[1]));
+
+  it('hero: el texto aparece escalonado; la foto (LCP) no se oculta', async () => {
+    const html = await render(AboutHero, 'es');
+    expect(count(html, /data-reveal(?!-)/g)).toBe(3);
+    expect(delays(html)).toEqual([1, 2]);
+    expect(html).not.toMatch(/<img[^>]*data-reveal/);
+    expect(html).not.toMatch(/data-reveal[^>]*>\s*<picture/);
+  });
+
+  it('equipo: título y cada tarjeta aparecen, con retraso escalonado (máx. 4)', async () => {
+    const html = await render(TeamGrid, 'es');
+    expect(html).toMatch(/<h2[^>]*data-reveal/);
+    expect(count(html, /<li[^>]*data-reveal/g)).toBe(5);
+    expect(Math.max(...delays(html))).toBeLessThanOrEqual(4);
+  });
+
+  it('valores: título y 4 ítems escalonados; los íconos se dibujan (pathLength="1")', async () => {
+    const html = await render(ValuesSection, 'es');
+    expect(html).toMatch(/<h2[^>]*data-reveal/);
+    expect(count(html, /<li[^>]*data-reveal/g)).toBe(4);
+    expect(delays(html)).toEqual([1, 2, 3, 4]);
+    const icons = [...html.matchAll(/<svg[^>]*values-icon[^>]*>([\s\S]*?)<\/svg>/g)].map((m) => m[1]);
+    expect(icons).toHaveLength(4);
+    for (const svg of icons) {
+      const shapes = count(svg, /<(path|circle|rect)\b/g);
+      expect(shapes).toBeGreaterThan(0);
+      expect(count(svg, /<(path|circle|rect) pathLength="1"/g)).toBe(shapes);
+    }
+  });
+});
+
 describe('cumplimiento legal (Nevada / IRS)', () => {
   it('ninguna sección usa términos prohibidos', async () => {
     for (const C of [AboutHero, TeamGrid, ValuesSection]) {

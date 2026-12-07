@@ -35,6 +35,9 @@ const icons = {
     <path d="m17.5 21.5 6.5-5.5 6.5 5.5"/><path d="M19.5 20v8h9v-8"/><path d="M22.5 28v-3.5h3V28"/>`,
 };
 
+// pathLength="1" en cada trazo: permite "dibujar" el ícono con stroke-dashoffset al aparecer.
+const drawable = (svg: string) => svg.replace(/<(path|circle|rect)\b/g, '<$1 pathLength="1"');
+
 type Link = { label: string; href: string; external?: boolean };
 type Item = { icon: string; title: string; text: string; link?: Link };
 
@@ -105,12 +108,18 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
     <h2
       id="values-heading"
       class="section-title text-center mb-fluid-lg"
+      data-reveal
     >
       {t.heading.pre}{' '}<em>{t.heading.accent}</em>
     </h2>
     <ul class="grid gap-x-fluid-lg gap-y-fluid-lg sm:grid-cols-2 lg:grid-cols-4 mt-fluid-3xl" role="list">
-      {t.items.map((item) => (
-        <li class="min-w-0 text-center flex flex-col items-center">
+      {t.items.map((item, i) => (
+        <li
+          class="min-w-0 text-center flex flex-col items-center"
+          data-reveal
+          data-reveal-delay={String(i + 1)}
+          style={`--draw-delay: ${0.35 + i * 0.1}s`}
+        >
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 48 48"
@@ -121,7 +130,7 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
             stroke-linejoin="round"
             class="values-icon size-fluid-2xl text-brand mb-fluid-md"
             aria-hidden="true"
-            set:html={item.icon}
+            set:html={drawable(item.icon)}
           />
           <h3 class="card-title text-balance max-w-[18rem] mb-fluid-xs">
             {item.title}
@@ -150,5 +159,22 @@ const t: { heading: { pre: string; accent: string }; newTab: string; items: Item
   /* Círculos que tapan trazos de fondo (check sobre el documento, lupa sobre la lista). */
   .values-icon :global([data-fill]) {
     fill: var(--color-background-light);
+  }
+
+  /* Los íconos se dibujan en línea al aparecer el ítem (como el perfil de Las Vegas del footer).
+     Se apunta a los hijos y no a [pathLength]: Chrome no recalcula ese selector al cambiar la clase. */
+  .values-icon > :global(*) {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1.4s cubic-bezier(0.65, 0, 0.35, 1) var(--draw-delay, 0.35s);
+  }
+  .is-visible .values-icon > :global(*) {
+    stroke-dashoffset: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .values-icon > :global(*) {
+      stroke-dashoffset: 0;
+      transition: none;
+    }
   }
 </style>

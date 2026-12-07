@@ -1,6 +1,7 @@
 ---
 // Hero de Nosotros: texto + foto grupal contenida (1024px máx., es una foto de WhatsApp).
 // Mobile: foto arriba. Desde lg (990px): texto | foto.
+// El texto aparece escalonado (data-reveal); la foto no, porque es el LCP.
 import { Picture } from 'astro:assets';
 import { TEAM_GROUP_PHOTO } from '../../config/team';
 
@@ -28,14 +29,16 @@ const t = {
 <section aria-labelledby="about-heading" class="bg-background-light">
   <div class="container-custom py-fluid-xl lg:py-section grid gap-fluid-lg lg:grid-cols-[1fr_1.1fr] lg:items-center">
     <div class="order-2 lg:order-1 min-w-0">
-      <p class="eyebrow mb-fluid-md">{t.eyebrow}</p>
+      <p class="eyebrow mb-fluid-md" data-reveal>{t.eyebrow}</p>
       <h1
         id="about-heading"
+        data-reveal
+        data-reveal-delay="1"
         class="font-display text-fluid-3xl md:text-fluid-4xl lg:text-fluid-5xl font-bold text-neutral-dark leading-[1.1] mb-fluid-md"
       >
         {t.heading}
       </h1>
-      <p class="text-fluid-body text-neutral-grey leading-relaxed max-w-[520px]">{t.body}</p>
+      <p class="text-fluid-body text-neutral-grey leading-relaxed max-w-[520px]" data-reveal data-reveal-delay="2">{t.body}</p>
     </div>
 
     <div class="order-1 lg:order-2 min-w-0">
