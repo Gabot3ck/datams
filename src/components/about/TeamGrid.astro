@@ -27,15 +27,17 @@ const t = {
     <h2
       id="team-heading"
       class="section-title text-center"
+      data-reveal
     >
       {t.heading}
     </h2>
-    <p class="text-fluid-body text-neutral-grey leading-relaxed text-center mt-fluid-sm mb-fluid-lg">{t.sub}</p>
+    <p class="text-fluid-body text-neutral-grey leading-relaxed text-center mt-fluid-sm mb-fluid-lg" data-reveal data-reveal-delay="1">{t.sub}</p>
 
     <!-- Desde lg: columnas de ancho fijo repartidas con justify-between (las cards no crecen, crece el espacio). -->
     <ul class="grid grid-cols-2 lg:grid-cols-[repeat(3,16.5rem)] lg:justify-between gap-x-fluid-sm gap-y-fluid-md sm:gap-fluid-lg max-w-[60rem] mx-auto" role="list">
-      {members.map((member) => (
-        <li class="min-w-0">
+      {/* Aparición escalonada por columna (3 desde lg): cada fila entra de izquierda a derecha. */}
+      {members.map((member, i) => (
+        <li class="min-w-0" data-reveal data-reveal-delay={i % 3 ? String(i % 3) : undefined}>
           <TeamCard member={member} lang={lang} />
         </li>
       ))}
