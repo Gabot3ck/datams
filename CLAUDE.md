@@ -95,7 +95,7 @@ src/
 │                              # VisitCard, FeatureGrid, PhotoCards, IncludesNav, icons.ts (íconos y paths compartidos)
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
-│   ├── team.ts               # Equipo de Nosotros: TEAM (David Takamura, Karol Bello + "Asesor 3…5" provisorios, cargo Tax Preparer) y foto grupal. Sin JSON-LD Person hasta tener nombres reales (pregunta 28)
+│   ├── team.ts               # Equipo de Nosotros: TEAM con nombre y cargo reales (David Takamura · Manager, Karol Bello · Realtor, Toshiro Takamura y Anarella Montero · Tax Preparer, Sara Luna · Notary Public; 2026-12-14) y foto grupal. Sin JSON-LD Person hasta confirmar la grilla y el retrato de la 6ª persona (preguntas 28 y 124)
 │   ├── contact.ts            # Formulario: 9 asuntos (sin "consulta legal"; "Servicios DMV"), teléfono +1/+52 con formato y validación, validateContact() — lo comparten el navegador y la función de Cloudflare
 │   ├── legal.ts              # Textos ES/EN de /politica-de-privacidad (NRS 603A) y /aviso-legal (NRS 240A.150, 482.160, AFSP). Los renderiza components/LegalPage.astro
 │   └── routes.ts             # registro ES↔EN + getAlternates() para hreflang/sitemap/switch de idioma
@@ -351,7 +351,7 @@ Todo centralizado en `src/config/site.ts`:
 - [ ] Confirmar con el cliente si la consulta es gratis (pregunta 5 de `DECISIONES-NEGOCIO.md`); si lo es, puede volver a los CTA
 - [x] `Navbar.test.ts` tolera CRLF (regex `\r?\n`); suite completa en verde
 - [ ] Limitar el ancho de párrafos: `max-w-*` está redefinido en `@theme` (xs=425px, md=768px…), así que esas clases casi no limitan
-- [ ] Nosotros: nombres y cargos reales en `config/team.ts`, retrato de la 6ª persona y foto grupal original (pregunta 28); con nombres reales, sumar JSON-LD `Person`
+- [ ] Nosotros: nombres y cargos reales ya cargados (2026-12-14); falta que el cliente confirme la grilla (pregunta 124), el retrato de la 6ª persona y la foto grupal original (pregunta 28); después, sumar JSON-LD `Person`
 - [x] Footer: link del autor a LinkedIn (2026-12-03)
 - [x] Title y meta del Home con "Taxes en Las Vegas" (628da2a)
 
