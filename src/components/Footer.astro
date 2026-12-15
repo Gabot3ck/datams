@@ -1,5 +1,5 @@
 ---
-import { BUSINESS, buildHoursTable } from '@config/site';
+import { BUSINESS, SOCIAL, buildHoursTable } from '@config/site';
 import FooterSkyline from './FooterSkyline.astro';
 
 const lang = Astro.url.pathname.startsWith('/en') ? 'en' : 'es';
@@ -9,10 +9,6 @@ const hours = buildHoursTable(lang);
 // Enlace a la ficha en Google Maps (dirección de la oficina).
 const MAPS_URL = BUSINESS.mapsUrl;
 
-const SOCIAL = {
-  instagram: 'https://www.instagram.com/datasmultiservices/',
-  facebook: 'https://www.facebook.com/david.data.s.2025',
-};
 // Autor del sitio (LinkedIn).
 const DEV_URL = 'https://www.linkedin.com/in/jgabriel-castillo/';
 
@@ -30,7 +26,6 @@ const t = {
         { label: 'ITIN / EIN', href: '/itin-ein/' },
         { label: 'Notary Public', href: '/notary-public/' },
         { label: 'Inmigración', href: '/inmigracion/' },
-        { label: 'Real Estate', href: '/bienes-raices/' },
         { label: 'Negocio', href: '/negocio/' },
         { label: 'Servicios DMV', href: '/dmv/' },
         { label: 'Formularios Corte', href: '/corte/' },
@@ -64,7 +59,6 @@ const t = {
         { label: 'ITIN / EIN', href: '/en/itin-ein/' },
         { label: 'Notary Public', href: '/en/notary-public/' },
         { label: 'Immigration', href: '/en/immigration/' },
-        { label: 'Real Estate', href: '/en/real-estate/' },
         { label: 'Business', href: '/en/business/' },
         { label: 'DMV Services', href: '/en/dmv/' },
         { label: 'Court Forms', href: '/en/court/' },

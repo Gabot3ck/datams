@@ -34,7 +34,7 @@ const es: ServicePageContent = {
       { icon: 'price', title: 'Precio claro antes de empezar', body: 'Te decimos cuánto cuesta antes de empezar. No cobramos por hora ni vamos sumando según avance.' },
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos cada formulario y cada documento, sin tecnicismos.' },
       { icon: 'idcard', title: 'Te ayudamos con el ITIN', body: 'Te ayudamos a completar el W-7 y a reunir tus documentos, junto con tu declaración de impuestos.' },
-      { icon: 'support', title: 'Te ayudamos con el EIN', body: 'Preparamos tu solicitud de EIN con los datos de tu negocio, con o sin Social Security.' },
+      { icon: 'support', title: 'Te ayudamos con el EIN', body: 'Preparamos tu solicitud de EIN con los datos de tu negocio, con tu Social Security o ITIN.' },
       { icon: 'clock', title: 'Te decimos qué esperar', body: 'Te contamos cuánto suele tardar cada trámite, sin prometer plazos que decide el IRS.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven sin cita y te atendemos por orden de llegada, también en la tarde y los sábados.' },
     ],
@@ -50,7 +50,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Solicitar tu ITIN Number', href: '/itin-ein/solicitar-itin', description: 'Si no tienes Social Security y necesitas declarar impuestos, te ayudamos a completar el Formulario W-7 y a reunir tus documentos.' },
           { text: 'Renovar tu ITIN Number', href: '/itin-ein/renovar-itin', description: 'Si tu ITIN venció o va a vencer, te ayudamos a renovarlo para que no se retrasen tus reembolsos.' },
-          { text: 'Solicitar un EIN para tu negocio', href: '/itin-ein/solicitar-ein', description: 'Si tienes o vas a abrir un negocio, te ayudamos a preparar tu solicitud del Formulario SS-4, con o sin Social Security.' },
+          { text: 'Solicitar un EIN para tu negocio', href: '/itin-ein/solicitar-ein', description: 'Si tienes o vas a abrir un negocio, te ayudamos a preparar tu solicitud del Formulario SS-4, con tu Social Security o ITIN.' },
         ],
       },
       {
@@ -78,7 +78,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Personas que trabajan en Estados Unidos y deben declarar impuestos pero no tienen Social Security' },
           { text: 'Quienes tienen un ITIN vencido o que va a vencer' },
-          { text: 'Dueños de negocios, con o sin ITIN o Social Security' },
+          { text: 'Dueños de negocios con Social Security o ITIN' },
           { text: 'Quienes abren una LLC y necesitan su EIN' },
           { text: 'Familias que necesitan un ITIN para su cónyuge o sus hijos' },
         ],
@@ -88,7 +88,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'El ITIN no es un trámite de inmigración: no te da estatus ni permiso de trabajo, y no tramitamos Social Security.' },
@@ -157,7 +157,7 @@ const en: ServicePageContent = {
       { icon: 'price', title: 'Clear price before we start', body: "We tell you the cost before we start. We don't charge by the hour or keep adding fees as we go." },
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain every form and every document, without jargon.' },
       { icon: 'idcard', title: 'We help you with the ITIN', body: 'We help you complete Form W-7 and gather your documents, along with your tax return.' },
-      { icon: 'support', title: 'We help you with the EIN', body: 'We prepare your EIN application with your business information, with or without a Social Security number.' },
+      { icon: 'support', title: 'We help you with the EIN', body: 'We prepare your EIN application with your business information, with your Social Security number or ITIN.' },
       { icon: 'clock', title: 'We tell you what to expect', body: 'We tell you how long each process usually takes, without promising timelines that the IRS decides.' },
       { icon: 'office', title: 'Physical office in Las Vegas', body: 'Walk-ins welcome, first come, first served, including evenings and Saturdays.' },
     ],
@@ -173,7 +173,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Apply for your ITIN number', href: '/en/itin-ein/itin-application', description: "If you don't have a Social Security number and need to file taxes, we help you complete Form W-7 and gather your documents." },
           { text: 'Renew your ITIN number', href: '/en/itin-ein/itin-renewal', description: 'If your ITIN has expired or is about to, we help you renew it so your refunds are not delayed.' },
-          { text: 'Apply for an EIN for your business', href: '/en/itin-ein/ein-application', description: 'If you have or are about to open a business, we help you prepare your Form SS-4 application, with or without a Social Security number.' },
+          { text: 'Apply for an EIN for your business', href: '/en/itin-ein/ein-application', description: 'If you have or are about to open a business, we help you prepare your Form SS-4 application, with your Social Security number or ITIN.' },
         ],
       },
       {
@@ -201,7 +201,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'People who work in the United States and must file taxes but do not have a Social Security number' },
           { text: 'People with an expired ITIN or one that is about to expire' },
-          { text: 'Business owners, with or without an ITIN or Social Security number' },
+          { text: 'Business owners with a Social Security number or ITIN' },
           { text: 'People opening an LLC who need their EIN' },
           { text: 'Families who need an ITIN for their spouse or children' },
         ],
@@ -211,7 +211,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'An ITIN is not an immigration process: it does not give you status or work authorization, and we do not handle Social Security.' },

@@ -14,8 +14,8 @@ describe('WhyUsSection', () => {
   });
 
   it('la imagen usa el alt correcto por idioma', async () => {
-    expect(await render('es')).toContain('alt="David Takamura, Notary Public"');
-    expect(await render('en')).toContain('alt="David Takamura, notary public"');
+    expect(await render('es')).toContain('alt="David Takamura, Manager"');
+    expect(await render('en')).toContain('alt="David Takamura, Manager"');
   });
 
   it('renderiza una lista de 4 items', async () => {
@@ -30,6 +30,15 @@ describe('WhyUsSection', () => {
     // Circular 230 §10.30: los EA no pueden describirse como "certificados"
     expect(html).not.toContain('certificados por el IRS');
     expect(await render('en')).not.toContain('IRS-certified');
+  });
+
+  it('sin representación en auditorías (pregunta 42) y "Reembolso justo" sin garantías (pregunta 4)', async () => {
+    const es = await render('es');
+    const en = await render('en');
+    expect(es).not.toMatch(/te representamos|garantizamos/i);
+    expect(en).not.toMatch(/we represent you|guarantee/i);
+    expect(es).toContain('Reembolso justo: buscamos todas las deducciones y créditos que te corresponden, sin inflar nada.');
+    expect(en).toContain('A fair refund: we look for every deduction and credit you qualify for, without inflating anything.');
   });
 
   it('renderiza el heading accent en inglés', async () => {

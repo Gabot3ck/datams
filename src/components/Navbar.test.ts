@@ -24,6 +24,10 @@ describe('Navbar — hrefs alineados al CONTENT-STRATEGY', () => {
       expect(src).toContain(f);
     });
   }
+  it('Negocio: descripciones del menú aprobadas por el cliente (preguntas 56 y 77)', () => {
+    for (const k of ['Te ayudamos a preparar tu registro de negocio', 'We help you prepare your business registration', 'Orientación sin costo para los impuestos de tu negocio', 'Free guidance on your business taxes']) expect(src).toContain(k);
+    expect(src).not.toMatch(/Constituimos|form your business legally|maximiz/i);
+  });
   it('pillarUrls con barra final', () => {
     expect(src).toMatch(/label:\s*"Taxes",\s*\n\s*href:\s*"\/taxes\/"/);
   });
@@ -65,6 +69,8 @@ describe('Navbar — pestaña IRS (decisiones 2026-10-10, ver DECISIONES-NEGOCIO
   const prohibidos = [
     'Representación profesional', 'Negociamos tu deuda',
     'Professional representation', 'We negotiate your tax debt',
+    // Pregunta 42 (2026-12-14): tampoco en auditorías
+    'Te acompañamos en tu auditoría', 'We guide you through your IRS audit',
   ];
   for (const p of prohibidos) {
     it(`no promete "${p}"`, () => {
@@ -106,9 +112,9 @@ describe('Navbar — Notary Public: 3 pestañas y título de trailer en Poderes 
     }
     expect(src).not.toContain('groups:');
   });
-  it('"Trámites de título de trailer" va en Poderes y Autorizaciones, conservando la URL', () => {
-    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trámites de título de trailer", href: "\/notary-public\/titulos-casas-moviles"/);
-    expect(src).toMatch(/label: "Powers & Authorizations",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trailer title services", href: "\/en\/notary-public\/mobile-home-titles"/);
+  it('"Trámites de título de traila (Mobile Home)" va en Poderes y Autorizaciones, conservando la URL (pregunta 21)', () => {
+    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trámites de título de traila \(Mobile Home\)", href: "\/notary-public\/titulos-casas-moviles"/);
+    expect(src).toMatch(/label: "Powers & Authorizations",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Mobile home title services", href: "\/en\/notary-public\/mobile-home-titles"/);
   });
 });
 
@@ -173,15 +179,15 @@ describe('Navbar — Inmigración: Tarjeta de Social Security y Affidavit of Sup
   });
 });
 
-describe('Navbar — Inmigración: renovaciones con el plazo de 6 meses de USCIS (decisión 2026-11-22)', () => {
-  it('residencia y permiso de trabajo llevan el plazo oficial (6 meses), ES y EN', () => {
-    expect(src).toContain('href: "/inmigracion/renovacion-residencia", description: "Renuévala desde 6 meses antes de que venza"');
-    expect(src).toContain('href: "/inmigracion/renovacion-permiso-trabajo", description: "Renuévalo desde 6 meses antes de que venza"');
-    expect(src).toContain('href: "/en/immigration/residency-renewal", description: "Renew it up to 6 months before it expires"');
-    expect(src).toContain('href: "/en/immigration/work-permit-renewal", description: "Renew it up to 6 months before it expires"');
+describe('Navbar — Inmigración: renovaciones "Ven 5 meses antes" (pregunta 22, 2026-12-15)', () => {
+  it('residencia y permiso de trabajo llevan la recomendación de la oficina (5 meses), ES y EN', () => {
+    expect(src).toContain('href: "/inmigracion/renovacion-residencia", description: "Ven 5 meses antes para renovar a tiempo"');
+    expect(src).toContain('href: "/inmigracion/renovacion-permiso-trabajo", description: "Ven 5 meses antes para renovar a tiempo"');
+    expect(src).toContain('href: "/en/immigration/residency-renewal", description: "Come in 5 months before it expires"');
+    expect(src).toContain('href: "/en/immigration/work-permit-renewal", description: "Come in 5 months before it expires"');
   });
-  it('no presenta "5 meses" como plazo', () => {
-    expect(src).not.toMatch(/5 meses|5 months/);
+  it('no reemplaza el plazo oficial: no dice "desde 5 meses"', () => {
+    expect(src).not.toMatch(/desde 5 meses|up to 5 months/);
   });
 });
 
@@ -203,25 +209,31 @@ describe('Navbar — DMV: permisos de conducir con aviso de 3 meses para la cita
   });
 });
 
-describe('Navbar — categoría Real Estate entre Inmigración y Más Servicios (decisión 2026-11-22)', () => {
+describe('Navbar — Real Estate: solo "Karol Bello Realtor" al Instagram (pregunta 25, 2026-12-08)', () => {
+  const RE_ITEM = '{ label: "Real Estate", href: "#", dropdown: [{ label: "Karol Bello Realtor", href: SOCIAL.instagram }] }';
   it('va después de Inmigración y antes de Más Servicios, en ES y EN', () => {
-    const es = [src.indexOf('label: "Inmigración"'), src.indexOf('href: "/bienes-raices/"'), src.indexOf('label: "Más Servicios"')];
-    const en = [src.indexOf('label: "Immigration"'), src.indexOf('href: "/en/real-estate/"'), src.indexOf('label: "More Services"')];
+    const at = [src.indexOf(RE_ITEM), src.lastIndexOf(RE_ITEM)];
+    const es = [src.indexOf('label: "Inmigración"'), at[0], src.indexOf('label: "Más Servicios"')];
+    const en = [src.indexOf('label: "Immigration"'), at[1], src.indexOf('label: "More Services"')];
+    expect(at[1]).toBeGreaterThan(at[0]);
     for (const [a, b, c] of [es, en]) {
       expect(a).toBeGreaterThan(-1);
       expect(b).toBeGreaterThan(a);
       expect(c).toBeGreaterThan(b);
     }
   });
-  it('dos ítems de compra (casa y terreno), ES y EN', () => {
-    expect(src).toContain('{ label: "Compra de casa", href: "/bienes-raices/comprar-casa"');
-    expect(src).toContain('{ label: "Compra de terreno", href: "/bienes-raices/comprar-terreno"');
-    expect(src).toContain('{ label: "Buying a home", href: "/en/real-estate/buy-a-home"');
-    expect(src).toContain('{ label: "Buying land", href: "/en/real-estate/buy-land"');
+  it('ya no enlaza a las páginas borradas', () => {
+    expect(src).not.toMatch(/bienes-raices|\/en\/real-estate/);
   });
-  it('se escribe "Real Estate" (no "Real State") y no usa "Realtor"', () => {
+  it('la lista simple abre el enlace externo en otra pestaña, en desktop y mobile', () => {
+    expect(src.match(/data-dropdown-link[\s\S]{0,200}target="_blank"\s+rel="noopener noreferrer"/g)).toHaveLength(2);
+  });
+  it('desktop: botón con aria-expanded y aria-controls; se cierra con Esc y al hacer clic fuera', () => {
+    expect(src).toMatch(/data-dropdown-btn[\s\S]{0,200}aria-expanded="false"[\s\S]{0,80}aria-controls=/);
+    expect(src).toContain('closeDropdowns');
+  });
+  it('se escribe "Real Estate" (no "Real State")', () => {
     expect(src).not.toMatch(/Real State/i);
-    expect(src).not.toMatch(/Realtor/i);
   });
 });
 
@@ -230,9 +242,9 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
   const tabEs = src.slice(src.search(/label: "Otros Servicios",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "Nosotros"'));
   const tabEn = src.slice(src.search(/label: "Other Services",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "About Us"'));
 
-  it('la pestaña queda con 6 ítems en ES y EN', () => {
-    expect(tabEs.match(/\{ label: /g)).toHaveLength(6);
-    expect(tabEn.match(/\{ label: /g)).toHaveLength(6);
+  it('la pestaña queda con 5 ítems en ES y EN (citas se borró 2026-12-15)', () => {
+    expect(tabEs.match(/\{ label: /g)).toHaveLength(5);
+    expect(tabEn.match(/\{ label: /g)).toHaveLength(5);
   });
   it('Rompetiket une revisión y pago de tickets en un solo ítem', () => {
     expect(src).toContain('{ label: "Rompetiket", href: "/otros/tickets-transito", description: "Revisamos tus multas de tránsito y te ayudamos a pagarlas" }');
@@ -244,9 +256,8 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
     expect(src).not.toMatch(/ticket dismissal/i);
     expect(src).not.toContain('pelear multas');
   });
-  it('"Ayuda para sacar citas" reemplaza a "Citas de consulado", sin "Agendamiento"', () => {
-    expect(src).toContain('{ label: "Ayuda para sacar citas", href: "/otros/ayuda-citas", description: "Consulados, bancos, oficinas de gobierno y más" }');
-    expect(src).toContain('{ label: "Appointment help", href: "/en/other/appointment-help", description: "Consulates, banks, government offices and more" }');
+  it('sin la página de citas (borrada 2026-12-15, pregunta 108) ni "Agendamiento"', () => {
+    expect(src).not.toMatch(/ayuda-citas|appointment-help|Ayuda para sacar citas/);
     expect(src).not.toContain('Citas de consulado');
     expect(src).not.toMatch(/Agendamiento/);
   });

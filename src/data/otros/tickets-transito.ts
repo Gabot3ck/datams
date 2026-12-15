@@ -43,6 +43,7 @@ const es: ServicePageContent = {
         title: 'Qué incluye este servicio',
         items: [
           { text: 'Revisamos si tienes tickets pendientes con tu licencia o identificación' },
+          { text: 'Revisamos tickets de las cortes de Las Vegas, Henderson, North Las Vegas y de otros estados' },
           { text: 'Te decimos cuánto debes y a qué corte pertenece cada ticket' },
           { text: 'Te explicamos las opciones de pago que da la corte' },
           { text: 'Te ayudamos a hacer el pago a la corte' },
@@ -116,6 +117,7 @@ const es: ServicePageContent = {
       { q: '¿Pueden reducir lo que debo o cancelar el ticket?', a: 'No. Revisamos lo que debes y te ayudamos a pagarlo. Si quieres discutir el ticket, es un trámite ante la corte y conviene hablar con un abogado.' },
       { q: '¿Qué pasa si no pago mi ticket?', a: 'Según las cortes, para las infracciones civiles tienes 90 días para pagar o pedir una audiencia. Después la cuenta puede pasar a cobranza y tu licencia puede suspenderse. Para saber el plazo de tu ticket, revísalo con nosotros.' },
       { q: '¿Cómo sé si tengo tickets pendientes?', a: 'Trae tu licencia o identificación y los revisamos contigo. Un ticket nuevo puede tardar unos días en aparecer en el sistema de la corte.' },
+      { q: '¿Atienden tickets de otras ciudades o de otros estados?', a: 'Sí. Revisamos tickets de Las Vegas, Henderson, North Las Vegas y de otros estados. El pago siempre lo haces tú, a la corte que dio el ticket.' },
       { q: '¿Necesito cita para venir con ustedes?', a: 'No. Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
     ],
   },
@@ -162,6 +164,7 @@ const en: ServicePageContent = {
         title: 'What this service includes',
         items: [
           { text: 'We check whether you have open tickets with your license or ID' },
+          { text: 'We check tickets from the courts of Las Vegas, Henderson, North Las Vegas and other states' },
           { text: 'We tell you how much you owe and which court each ticket belongs to' },
           { text: 'We explain the payment options the court gives' },
           { text: 'We help you make the payment to the court' },
@@ -235,6 +238,7 @@ const en: ServicePageContent = {
       { q: 'Can you lower what I owe or cancel the ticket?', a: 'No. We check what you owe and help you pay it. If you want to contest the ticket, that is a process before the court and it is wise to talk to an attorney.' },
       { q: 'What happens if I do not pay my ticket?', a: 'According to the courts, for civil infractions you have 90 days to pay or ask for a hearing. After that the account can go to collections and your license can be suspended. To know the deadline for your ticket, check it with us.' },
       { q: 'How do I know if I have open tickets?', a: 'Bring your license or ID and we check with you. A new ticket can take a few days to show up in the court system.' },
+      { q: 'Do you handle tickets from other cities or other states?', a: 'Yes. We check tickets from Las Vegas, Henderson, North Las Vegas and other states. You always make the payment yourself, to the court that issued the ticket.' },
       { q: 'Do I need an appointment to see you?', a: 'No. We see you first come, first served. If it is urgent, call us before you come.' },
     ],
   },

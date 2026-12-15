@@ -77,6 +77,7 @@ const es: ServicePageContent = {
         id: 'redactado', nav: 'Dónde conseguir tu testamento', title: 'Si todavía no tienes tu testamento redactado',
         items: [
           { text: 'Redactar un testamento es trabajo de un abogado de Nevada' },
+          { text: 'Si no tienes abogado, te pasamos el contacto de un abogado de confianza' },
           { text: 'Un abogado te puede explicar qué incluir, a quién dejar qué y qué otras opciones existen, como un living trust' },
           { text: 'Cuando tu abogado te entregue el testamento, ven y firmas ante notary public' },
           { text: 'Lo que pida el estado para la firma, como testigos, lo confirma tu abogado' },
@@ -101,6 +102,7 @@ const es: ServicePageContent = {
           { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
           { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
           { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+          { text: 'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.' },
           { text: 'No redactamos testamentos ni trusts.' },
         ],
       },
@@ -131,7 +133,7 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Pueden redactar mi testamento?', a: 'No. Redactar un testamento es trabajo de un abogado de Nevada. Nosotros hacemos la firma ante notary public de un testamento que ya está redactado.' },
+      { q: '¿Pueden redactar mi testamento?', a: 'No. Redactar un testamento es trabajo de un abogado de Nevada. Nosotros hacemos la firma ante notary public de un testamento que ya está redactado. Si no tienes abogado, te pasamos el contacto de uno de confianza.' },
       { q: '¿Qué hace un Notary Public aquí?', a: 'En tu país de origen, quien autentica documentos suele ser un abogado. Aquí no: un Notary Public de Nevada confirma tu identidad y certifica tu firma. No redacta documentos legales ni da asesoría.' },
       { q: '¿Necesito testigos para firmar?', a: 'Eso depende de lo que pida el estado y de lo que te indique tu abogado, y puede cambiar. Pregúntale a quien redactó tu testamento qué necesitas, y si te pide testigos, tráelos en persona y con su ID.' },
       { q: '¿Mi testamento será válido si lo firmo aquí?', a: 'No lo podemos asegurar. El Notary Public certifica tu firma, pero no verifica el contenido ni decide si el testamento es válido o qué efecto tendrá. Eso es una pregunta para tu abogado.' },
@@ -210,6 +212,7 @@ const en: ServicePageContent = {
         id: 'redactado', nav: 'Where to get your will', title: 'If you do not have your will drafted yet',
         items: [
           { text: 'Drafting a will is the work of a Nevada attorney' },
+          { text: 'If you do not have an attorney, we can give you the contact of one we trust' },
           { text: 'An attorney can explain what to include, who to leave what to and what other options exist, such as a living trust' },
           { text: 'When your attorney gives you the will, come in and sign before a Notary Public' },
           { text: 'What the state requires for signing, such as witnesses, is confirmed by your attorney' },
@@ -234,6 +237,7 @@ const en: ServicePageContent = {
           { text: 'We do not decide what your document should say or whether you should sign it.' },
           { text: 'We do not issue apostilles or vital records: government offices issue them.' },
           { text: 'We do not promise that an institution, consulate or country will accept your document.' },
+          { text: 'We do not notarize any signature without the signer present and a current ID.' },
           { text: 'We do not draft wills or trusts.' },
         ],
       },
@@ -264,7 +268,7 @@ const en: ServicePageContent = {
   faq: {
     kicker: "Frequently asked questions",
     items: [
-      { q: 'Can you draft my will?', a: 'No. Drafting a will is the work of a Nevada attorney. We handle the signing before a Notary Public of a will that is already drafted.' },
+      { q: 'Can you draft my will?', a: 'No. Drafting a will is the work of a Nevada attorney. We handle the signing before a Notary Public of a will that is already drafted. If you do not have an attorney, we can give you the contact of one we trust.' },
       { q: 'What does a Notary Public do here?', a: 'In many countries, documents are authenticated by an attorney. Here that is not the case: a Nevada Notary Public confirms your identity and notarizes your signature. They do not draft legal documents or give advice.' },
       { q: 'Do I need witnesses to sign?', a: 'That depends on what the state requires and on what your attorney tells you, and it can change. Ask whoever drafted your will what you need, and if they ask for witnesses, bring them in person and with their ID.' },
       { q: 'Will my will be valid if I sign it here?', a: 'We cannot assure that. The Notary Public notarizes your signature, but does not verify the content or decide whether the will is valid or what effect it will have. That is a question for your attorney.' },

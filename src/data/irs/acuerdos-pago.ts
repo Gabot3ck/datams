@@ -100,7 +100,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'No prometemos que el IRS apruebe tu acuerdo ni la cuota que te dé: lo decide el IRS.' },
@@ -137,7 +137,7 @@ const es: ServicePageContent = {
       { q: '¿Con el acuerdo dejo de pagar intereses?', a: 'No. Los intereses siguen corriendo hasta que pagues el total, y parte de las multas también. Un acuerdo te da orden y te protege del cobro forzoso mientras lo cumples, pero la deuda se paga completa.' },
       { q: '¿Qué pasa si me atraso en una cuota?', a: 'El IRS puede avisarte que va a cancelar el acuerdo y retomar el cobro. Si ves que no vas a poder pagar, avisa antes: ajustar un acuerdo es más fácil que recuperar uno cancelado.' },
       { q: '¿Qué es el débito directo y conviene?', a: 'Es una cuota que se descuenta sola de tu cuenta bancaria cada mes. Evita olvidos y atrasos, y por lo general es la opción con menor costo de configuración. Necesitas una cuenta con fondos suficientes cada mes.' },
-      { q: '¿Me pueden representar ante el IRS para pedir el acuerdo?', a: 'No. En planes de pago no te representamos. Te ayudamos a preparar tu solicitud, y la presentas tú. Si prefieres que alguien te represente, hay que acudir a un abogado de impuestos o a un Enrolled Agent.' },
+      { q: '¿Me pueden representar ante el IRS para pedir el acuerdo?', a: 'No. En planes de pago no te representamos. Te ayudamos a preparar tu solicitud, y la presentas tú. Si prefieres que alguien te represente, hay que acudir a un abogado de impuestos, a un CPA o a un Enrolled Agent.' },
     ],
   },
 };
@@ -235,7 +235,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'We do not promise that the IRS will approve your plan or the payment it gives you: the IRS decides.' },
@@ -272,7 +272,7 @@ const en: ServicePageContent = {
       { q: 'Do I stop paying interest with an IRS payment plan?', a: 'No. Interest keeps running until you pay the total, and so do part of the penalties. A plan gives you order and protects you from forced collection while you keep to it, but the debt is paid in full.' },
       { q: 'What happens if I miss an installment on my IRS payment plan?', a: "The IRS may notify you that it will cancel the plan and resume collection. If you see you won't be able to pay, say so before it happens: adjusting a plan is easier than recovering a canceled one." },
       { q: 'What is direct debit and is it worth it?', a: "It is an installment taken automatically from your bank account each month. It avoids forgetting and falling behind, and it is generally the option with the lowest setup cost. You need an account with enough funds every month." },
-      { q: 'Can you represent me before the IRS to ask for a payment plan?', a: "No. For payment plans we do not represent you. We help you prepare your request, and you submit it yourself. If you prefer someone to represent you, you will need to go to a tax attorney or an Enrolled Agent." },
+      { q: 'Can you represent me before the IRS to ask for a payment plan?', a: "No. For payment plans we do not represent you. We help you prepare your request, and you submit it yourself. If you prefer someone to represent you, you will need to go to a tax attorney, a CPA or an Enrolled Agent." },
     ],
   },
 };

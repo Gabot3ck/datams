@@ -46,7 +46,7 @@ describe('/en/about', () => {
     expect(html).toMatch(/<html[^>]*lang="en(-US)?"/);
     expect(count(html, /<h1[\s>]/g)).toBe(1);
     expect(html).toContain('David Takamura');
-    expect(html).toContain('Advisor 3');
+    expect(html).toContain('Toshiro Takamura');
   });
 
   it('hreflang ES apunta a /nosotros', async () => {

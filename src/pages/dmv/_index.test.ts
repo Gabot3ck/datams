@@ -8,7 +8,6 @@ const HIJAS = [
   '/dmv/registracion-vehiculo',
   '/dmv/duplicado-titulo',
   '/dmv/permiso-conducir',
-  '/dmv/traducciones-dmv',
 ];
 
 describe('/dmv/ (pilar)', () => {
@@ -24,10 +23,10 @@ describe('/dmv/ (pilar)', () => {
   it('muestra los 3 pasos del proceso', async () => {
     expectProcessSteps(await render(), ['Ven a la oficina', 'Confirmamos tu trámite y tus documentos', 'Preparamos contigo y vas al DMV con todo listo']);
   });
-  it('lleva el aviso NRS 482.160 y noindex', async () => {
+  it('lleva el aviso NRS 482.160 y se indexa (preguntas 29, 87 y 89)', async () => {
     const html = await render();
     expect(html).toContain(DMV_NOTICE);
-    expect(html).toContain('<meta name="robots" content="noindex,follow">');
+    expect(html).not.toContain('noindex');
   });
   it('no sugiere acceso especial al DMV', async () => {
     expect(mainOf(await render())).not.toMatch(/agendamos|damos (la|tu) cita|acceso especial|prioridad|convenio/i);

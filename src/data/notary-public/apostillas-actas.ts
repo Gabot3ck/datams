@@ -80,6 +80,7 @@ const es: ServicePageContent = {
           { text: 'Los consulados no apostillan' },
           { text: 'Un acta de otro estado de EE.UU. se apostilla en ese estado' },
           { text: 'La Secretaría de Estado de Nevada solo apostilla documentos de Nevada' },
+          { text: 'Con un acta mexicana no tramitamos la apostilla: lo que sí hacemos es traducirla al inglés' },
         ],
       },
       {
@@ -87,7 +88,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Países del Convenio de La Haya: la apostilla reemplaza la legalización del consulado; la oficina de destino decide qué más pide' },
           { text: 'Países fuera del Convenio: el estado emite una certificación y suele hacer falta además la legalización del consulado' },
-          { text: 'El país o la institución puede pedir también traducción: pregúntalo antes' },
+          { text: 'El país o la institución puede pedir también traducción: pregúntalo antes. Si te la piden, te ayudamos con la traducción al español' },
           { text: 'La apostilla certifica que el documento es oficial, no su contenido' },
         ],
       },
@@ -99,6 +100,7 @@ const es: ServicePageContent = {
           { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
           { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
           { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+          { text: 'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.' },
           { text: 'Las actas de México y de otros estados no se apostillan aquí: se tramitan donde las emitieron.' },
         ],
       },
@@ -130,7 +132,7 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿Qué es una apostilla y quién la emite?', a: 'Es un sello que certifica que el documento es oficial para usarlo en países del Convenio de La Haya; cada país decide qué más pide. La emite la Secretaría de Estado de Nevada, no un Notary Public. Nosotros te ayudamos a tramitarla. La apostilla tiene un costo que fija la oficina.' },
-      { q: '¿Puedo apostillar aquí el acta de nacimiento de México?', a: 'No. Un acta mexicana se apostilla en México, en la autoridad del estado que la emitió. Los consulados no apostillan. Aquí solo ayudamos con actas emitidas en Nevada.' },
+      { q: '¿Puedo apostillar aquí el acta de nacimiento de México?', a: 'No. Un acta mexicana se apostilla en México, en la autoridad del estado que la emitió. Los consulados no apostillan. Aquí solo ayudamos con actas emitidas en Nevada. Lo que sí hacemos con un acta mexicana es la traducción al inglés.' },
       { q: '¿Qué acta necesito, una copia simple?', a: 'Necesitas una copia certificada emitida por la Office of Vital Records de Nevada. Si solo tienes una copia simple o una foto, no sirve para apostillar. Si no tienes la copia certificada, llámanos y te decimos dónde pedirla.' },
       { q: '¿Para qué países sirve la apostilla?', a: 'Para países del Convenio de La Haya, como México. Para países fuera del Convenio, el estado emite una certificación y suele hacer falta además la legalización del consulado. Tu destino te dice cuál aplica.' },
       { q: '¿Con la apostilla me aceptan el acta en otro país?', a: 'No. La apostilla certifica que el documento es oficial, pero cada país o institución decide qué más pide, como traducción. Pregunta antes de viajar o de presentar el acta.' },
@@ -211,6 +213,7 @@ const en: ServicePageContent = {
           { text: 'Consulates do not issue apostilles' },
           { text: 'A birth certificate from another U.S. state is apostilled in that state' },
           { text: 'The Nevada Secretary of State only apostilles Nevada documents' },
+          { text: 'For a Mexican birth certificate we do not handle the apostille: what we do is translate it into English' },
         ],
       },
       {
@@ -218,7 +221,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Hague Convention countries: the apostille replaces consular legalization; the destination office decides what else it requires' },
           { text: 'Countries outside the Convention: the state issues an authentication instead, and consular legalization is usually needed as well' },
-          { text: 'The country or institution may also ask for a translation: ask before you start' },
+          { text: 'The country or institution may also ask for a translation: ask before you start. If they do, we help you with the Spanish translation' },
           { text: 'The apostille confirms that the document is official, not what it says' },
         ],
       },
@@ -230,6 +233,7 @@ const en: ServicePageContent = {
           { text: 'We do not decide what your document should say or whether you should sign it.' },
           { text: 'We do not issue apostilles or vital records: government offices issue them.' },
           { text: 'We do not promise that an institution, consulate or country will accept your document.' },
+          { text: 'We do not notarize any signature without the signer present and a current ID.' },
           { text: 'Birth certificates from Mexico and other states are not apostilled here: they are handled where they were issued.' },
         ],
       },
@@ -261,7 +265,7 @@ const en: ServicePageContent = {
     kicker: "We answer your questions",
     items: [
       { q: 'What is an apostille and who issues it?', a: 'It is a seal that confirms a document is official for use in Hague Convention countries; each country decides what else it requires. It is issued by the Nevada Secretary of State, not by a Notary Public. We help you request it. The apostille has a fee set by the issuing office.' },
-      { q: 'Can I get a Mexican birth certificate apostilled here?', a: 'No. A Mexican birth certificate is apostilled in Mexico, at the authority of the state that issued it. Consulates do not issue apostilles. Here we only help with birth certificates issued in Nevada.' },
+      { q: 'Can I get a Mexican birth certificate apostilled here?', a: 'No. A Mexican birth certificate is apostilled in Mexico, at the authority of the state that issued it. Consulates do not issue apostilles. Here we only help with birth certificates issued in Nevada. What we do offer for a Mexican birth certificate is the English translation.' },
       { q: 'Which birth certificate do I need, a plain copy?', a: 'You need a certified copy issued by the Nevada Office of Vital Records. A plain copy or a photo cannot be apostilled. If you do not have the certified copy, call us and we tell you where to request it.' },
       { q: 'Which countries accept the apostille?', a: 'Hague Convention countries, such as Mexico. For countries outside the Convention, the state issues an authentication instead, and consular legalization is usually needed as well. Your destination tells you which applies.' },
       { q: 'Will another country accept my birth certificate with the apostille?', a: 'We cannot promise that. The apostille confirms that the document is official, but each country or institution decides what else it requires, such as a translation. Ask before you travel or submit the document.' },

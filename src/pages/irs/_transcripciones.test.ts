@@ -15,7 +15,7 @@ describe('/irs/transcripciones', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expectProcessSteps(html, ['Ven a la oficina', 'Cuéntanos para qué la necesitas', 'La pedimos contigo', 'Te explicamos qué dice']);
+    expectProcessSteps(html, ['Ven a la oficina', 'Cuéntanos para qué la necesitas', 'La pides tú, te guiamos', 'Te explicamos qué dice']);
   });
   it('explica los tipos de transcripción', async () => {
     const main = mainOf(await render());

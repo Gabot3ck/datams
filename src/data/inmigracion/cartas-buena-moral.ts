@@ -10,16 +10,16 @@ import imgPoderes from '../../assets/images/megamenu/datamultiservices-notary-po
 const es: ServicePageContent = {
   title: "Cartas de Buena Moral en Español | Las Vegas",
   description:
-    "Te damos un formato para la carta de buena moral y la revisamos contigo. Quien la firma escribe lo que sabe de ti. En español, en Las Vegas. No somos abogados.",
+    "Trae tu carta de buena moral ya escrita: revisamos la forma y quien la escribió la firma ante notary public. En español, en Las Vegas. No somos abogados.",
   breadcrumbLabel: "Cartas de Buena Moral en Las Vegas",
-  service: { name: 'Cartas de buena moral', serviceType: 'Good moral character letter format and review' },
+  service: { name: 'Cartas de buena moral', serviceType: 'Good moral character letter review and notary public signing' },
   hero: {
     eyebrow: "Documentos y apoyo migratorio",
     heading: "Cartas de Buena Moral",
     headingAccent: "en Las Vegas",
     image: { src: heroImg, alt: 'Entrenador escribiendo una carta a mano en las gradas de una cancha' },
     paragraphs: [
-      'Una carta de buena moral es un testimonio: la escribe alguien que te conoce y cuenta lo que sabe de ti. Si te pidieron una para un trámite migratorio y no sabes cómo ordenarla, te damos un formato y revisamos que quede completa.',
+      'Una carta de buena moral es un testimonio: la escribe alguien que te conoce y cuenta lo que sabe de ti. Si te pidieron una para un trámite migratorio, tráela ya escrita: revisamos que esté completa y quien la escribió la firma ante notary public en nuestra oficina.',
       'Quien firma escribe con sus propias palabras: nosotros no escribimos la carta ni sugerimos qué decir. Atención por orden de llegada, en español.',
     ],
   },
@@ -27,11 +27,11 @@ const es: ServicePageContent = {
     eyebrow: "Por qué elegirnos",
     heading: "Por qué elegirnos para tu",
     headingAccent: "carta de buena moral",
-    intro: 'Una carta bien ordenada se lee mejor. Te ayudamos con el formato y con los detalles de forma, y el contenido lo pone quien te conoce.',
+    intro: 'Una carta completa se lee mejor. Revisamos los detalles de forma, y el contenido lo pone quien te conoce.',
     image: { src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
     items: [
       { icon: 'language', title: 'Atención en español', body: 'Te explicamos cómo se ordena la carta con palabras claras, a ti y a quien la va a firmar.' },
-      { icon: 'support', title: 'Un formato claro', body: 'Encabezado, fecha, datos de quien escribe, espacio para lo que quiera contar, firma y contacto.' },
+      { icon: 'support', title: 'Firma ante notary public', body: 'Quien escribió la carta la firma ante notary public en nuestra oficina, en persona y con su identificación vigente.' },
       { icon: 'idcard', title: 'Revisamos la forma, no el contenido', body: 'Vemos que tenga fecha, firma, nombre completo y contacto, y que se lea bien. Lo que dice la carta lo decide quien la escribe.' },
       { icon: 'clock', title: 'Por orden de llegada', body: 'Te atendemos por orden de llegada, sin cita, también en la tarde y los sábados.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con quien va a firmar. Si tienes dudas antes de venir, llámanos.' },
@@ -46,9 +46,9 @@ const es: ServicePageContent = {
       {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
-          { text: 'Un formato de carta: encabezado, fecha, datos de quien escribe y su relación contigo, espacio para lo que quiera contar, firma y datos de contacto' },
+          { text: 'Recibimos la carta ya escrita por quien te conoce: no entregamos un formato ni escribimos el texto' },
           { text: 'Revisión de la forma: que tenga fecha, firma, nombre completo y contacto, y que esté legible. No revisamos ni cambiamos lo que dice' },
-          { text: 'Si quien firma lo quiere, o si se lo piden, puede firmar ante notary public en nuestra oficina', href: '/notary-public/', description: 'Quien firma viene en persona con su identificación vigente.' },
+          { text: 'Quien escribió la carta la firma ante notary public en nuestra oficina', href: '/notary-public/', description: 'Quien firma viene en persona con su identificación vigente.' },
           { text: 'Traducción de la carta al inglés, si la escribieron en español', href: '/inmigracion/traducciones-certificadas', description: 'Traducción completa de documentos al inglés para trámites migratorios.' },
         ],
       },
@@ -58,14 +58,14 @@ const es: ServicePageContent = {
         items: [
           { text: 'La identificación vigente con foto de quien firma la carta, si va a firmar ante notary public' },
           { text: 'Los datos de quien necesita la carta: nombre completo y para qué trámite la pidieron' },
-          { text: 'La carta o el borrador, si la persona ya empezó a escribirla' },
+          { text: 'La carta ya escrita por quien te conoce, sin firmar' },
           { text: 'La indicación de quien te pidió la carta, si te dio una por escrito' },
         ],
       },
       {
         id: 'quien', nav: 'Para quién es', title: 'Quién puede usar este servicio',
         items: [
-          { text: 'Quien ya tiene quién le escriba la carta y no sabe cómo ordenarla' },
+          { text: 'Quien ya tiene su carta escrita por alguien que lo conoce' },
           { text: 'La persona que va a firmar: puede venir contigo o por su cuenta' },
           { text: 'No decimos si la carta es necesaria para tu trámite ni cuántas necesitas: pregúntale a quien te la pidió' },
         ],
@@ -89,8 +89,8 @@ const es: ServicePageContent = {
     headingAccent: "funciona?",
     steps: [
       { title: 'Llega con los datos', body: 'Te atendemos por orden de llegada. Ven con quien va a firmar, o con sus datos y los tuyos.' },
-      { title: 'Te damos el formato', body: 'Le explicamos a quien escribe cómo se ordena la carta. Lo que cuenta de ti lo decide esa persona.' },
-      { title: 'Quien te conoce escribe y firma', body: 'La persona escribe con sus palabras. Revisamos la forma: fecha, firma, nombre completo y contacto. Si quiere, firma ante notary public aquí.' },
+      { title: 'Revisamos la forma', body: 'Vemos que la carta tenga fecha, nombre completo y contacto, y que se lea bien. Lo que cuenta de ti lo decide quien la escribió.' },
+      { title: 'Quien te conoce firma ante notary public', body: 'La persona que escribió la carta con sus palabras viene con su identificación vigente y la firma ante notary public aquí.' },
       { title: 'Tú la usas en tu trámite', body: 'Tú presentas la carta donde te la pidieron. Si hace falta traducirla, te ayudamos con eso.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
@@ -108,11 +108,11 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Quién escribe la carta?', a: 'La escribe una persona que te conoce, como un amigo, un empleador o un líder de tu comunidad, con sus propias palabras. Nosotros te damos un formato y revisamos la forma. No escribimos la carta ni sugerimos qué decir.' },
+      { q: '¿Quién escribe la carta?', a: 'La escribe una persona que te conoce, como un amigo, un empleador o un líder de tu comunidad, con sus propias palabras. Nosotros revisamos la forma y hacemos la firma ante notary public. No escribimos la carta ni sugerimos qué decir.' },
       { q: '¿Cuántas cartas necesito y son obligatorias? ¿Necesito un abogado?', a: 'No lo decidimos nosotros. Pregúntale a quien te pidió la carta o a tu abogado. Si no sabes qué trámite te corresponde, si tienes antecedentes, una orden de deportación, una negativa anterior o dudas sobre tu estatus, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir).' },
       { q: '¿Debe firmarse ante notary public?', a: 'Depende de quien pide la carta. Pregúntale a esa persona o institución si lo exige. Si quien firma lo quiere o se lo piden, puede hacerlo ante notary public en nuestra oficina, en persona y con su identificación vigente.' },
       { q: '¿Se puede escribir en español?', a: 'Sí se puede escribir en español. Si la vas a presentar ante USCIS, los documentos en otro idioma necesitan traducción al inglés: revisa lo que te pidieron. Te ayudamos con la traducción en otra página de este sitio.' },
-      { q: '¿Pueden escribir la carta por mí?', a: 'No. La carta es un testimonio de quien te conoce y debe salir de esa persona. Nosotros no la escribimos ni le damos el texto. Sí te damos el formato y revisamos que esté completa.' },
+      { q: '¿Pueden escribir la carta por mí?', a: 'No. La carta es un testimonio de quien te conoce y debe salir de esa persona. Nosotros no la escribimos ni le damos el texto o un formato. Revisamos que esté completa y hacemos la firma ante notary public.' },
     ],
   },
 };
@@ -120,16 +120,16 @@ const es: ServicePageContent = {
 const en: ServicePageContent = {
   title: "Good Moral Character Letters | Las Vegas",
   description:
-    "We give you a format for a good moral character letter and review it with you. The writer says what they know of you. Las Vegas. We are not attorneys.",
+    "Bring your good moral character letter already written: we review the form and the writer signs it before a notary public. Las Vegas. Not attorneys.",
   breadcrumbLabel: "Good Moral Character Letters in Las Vegas",
-  service: { name: 'Good moral character letters', serviceType: 'Good moral character letter format and review' },
+  service: { name: 'Good moral character letters', serviceType: 'Good moral character letter review and notary public signing' },
   hero: {
     eyebrow: "Immigration documents and support",
     heading: "Good Moral Character Letters",
     headingAccent: "in Las Vegas",
     image: { src: heroImg, alt: 'Coach handwriting a letter in the bleachers of a soccer field' },
     paragraphs: [
-      'A good moral character letter is a personal statement: someone who knows you writes what they know about you. If you were asked for one for an immigration process and you do not know how to organize it, we give you a format and check that it is complete.',
+      'A good moral character letter is a personal statement: someone who knows you writes what they know about you. If you were asked for one for an immigration process, bring it already written: we check that it is complete, and the writer signs it before a notary public at our office.',
       'The person who signs writes in their own words: we do not write the letter or suggest what to say. Service in English and Spanish. Walk-ins welcome.',
     ],
   },
@@ -137,11 +137,11 @@ const en: ServicePageContent = {
     eyebrow: "Why choose us",
     heading: "Why choose us for your",
     headingAccent: "character letter",
-    intro: 'A well-organized letter reads better. We help with the format and the details of form, and the content comes from the person who knows you.',
+    intro: 'A complete letter reads better. We review the details of form, and the content comes from the person who knows you.',
     image: { src: featureImg, alt: "Data's & Multiservices advisor smiling at her desk in the office" },
     items: [
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain how the letter is organized in plain language, to you and to the person who will sign it.' },
-      { icon: 'support', title: 'A clear format', body: 'Heading, date, the writer\'s details, space for whatever they want to share, signature and contact information.' },
+      { icon: 'support', title: 'Signed before a notary public', body: 'The person who wrote the letter signs it before a notary public at our office, in person and with a valid ID.' },
       { icon: 'idcard', title: 'We review the form, not the content', body: 'We check that it has a date, signature, full name and contact information, and that it is legible. What the letter says is up to the writer.' },
       { icon: 'clock', title: 'First come, first served', body: 'Walk-ins welcome, including evenings and Saturdays.' },
       { icon: 'office', title: 'Office in Las Vegas', body: 'Come to the office with the person who will sign. If you have questions before coming, call us.' },
@@ -156,9 +156,9 @@ const en: ServicePageContent = {
       {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
-          { text: "A letter format: heading, date, the writer's details and relationship to you, space for whatever they want to share, signature and contact information" },
+          { text: 'We receive the letter already written by someone who knows you: we do not hand out a format or write the text' },
           { text: 'A review of the form: that it has a date, signature, full name and contact information, and that it is legible. We do not review or change what it says' },
-          { text: 'If the writer wants to, or is asked to, they can sign before a notary public at our office', href: '/en/notary-public/', description: 'The signer comes in person with a valid ID.' },
+          { text: 'The person who wrote the letter signs it before a notary public at our office', href: '/en/notary-public/', description: 'The signer comes in person with a valid ID.' },
           { text: 'Translation of the letter into English, if it was written in Spanish', href: '/en/immigration/certified-translations', description: 'Complete English translation of documents for immigration processes.' },
         ],
       },
@@ -168,14 +168,14 @@ const en: ServicePageContent = {
         items: [
           { text: "The signer's valid photo ID, if they will sign before a notary public" },
           { text: 'The details of the person who needs the letter: full name and the process it was requested for' },
-          { text: 'The letter or a draft, if the writer has already started' },
+          { text: 'The letter already written by someone who knows you, unsigned' },
           { text: 'The instructions from whoever asked you for the letter, if you have them in writing' },
         ],
       },
       {
         id: 'quien', nav: "Who it's for", title: 'Who can use this service',
         items: [
-          { text: 'People who already have someone to write the letter and do not know how to organize it' },
+          { text: 'People whose letter has already been written by someone who knows them' },
           { text: 'The person who will sign: they can come with you or on their own' },
           { text: 'We do not say whether the letter is needed for your process or how many you need: ask whoever requested it' },
         ],
@@ -199,8 +199,8 @@ const en: ServicePageContent = {
     headingAccent: "work?",
     steps: [
       { title: 'Bring the details', body: 'Walk-ins welcome, first come, first served. Come with the person who will sign, or with their details and yours.' },
-      { title: 'We give you the format', body: 'We explain to the writer how the letter is organized. What they say about you is up to them.' },
-      { title: 'Someone who knows you writes and signs', body: 'They write in their own words. We review the form: date, signature, full name and contact information. If they want, they sign before a notary public here.' },
+      { title: 'We review the form', body: 'We check that the letter has a date, full name and contact information, and that it is legible. What it says about you is up to the writer.' },
+      { title: 'Someone who knows you signs before a notary public', body: 'The person who wrote the letter in their own words comes with a valid ID and signs it before a notary public here.' },
       { title: 'You use it in your process', body: 'You submit the letter where it was requested. If it needs translating, we help with that.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
@@ -218,11 +218,11 @@ const en: ServicePageContent = {
   faq: {
     kicker: "We answer your questions",
     items: [
-      { q: 'Who writes the letter?', a: 'Someone who knows you, such as a friend, an employer or a community leader, writes it in their own words. We give you a format and review the form. We do not write the letter or suggest what to say.' },
+      { q: 'Who writes the letter?', a: 'Someone who knows you, such as a friend, an employer or a community leader, writes it in their own words. We review the form and handle the signing before a notary public. We do not write the letter or suggest what to say.' },
       { q: 'How many letters do I need, and are they required? Do I need an attorney?', a: 'We do not decide that. Ask whoever requested the letter or your attorney. If you do not know which process applies to you, or you have a criminal record, a deportation order, a prior denial or questions about your status, speak first with an immigration attorney or a representative accredited by the Department of Justice (official list at justice.gov/eoir).' },
       { q: 'Does it have to be signed before a notary public?', a: 'It depends on who is asking for the letter. Ask that person or institution whether they require it. If the signer wants to, or is asked to, they can sign before a notary public at our office, in person and with a valid ID.' },
       { q: 'Can it be written in Spanish?', a: 'Yes. If you will submit it to USCIS, documents in another language need an English translation: check what you were asked for. We can help with the translation on another page of this site.' },
-      { q: 'Can you write the letter for me?', a: 'No. The letter is a statement from someone who knows you and has to come from that person. We do not write it or give them the text. We do give you the format and check that it is complete.' },
+      { q: 'Can you write the letter for me?', a: 'No. The letter is a statement from someone who knows you and has to come from that person. We do not write it or give them the text or a format. We check that it is complete and handle the signing before a notary public.' },
     ],
   },
 };

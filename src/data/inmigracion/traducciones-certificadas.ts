@@ -19,7 +19,7 @@ const es: ServicePageContent = {
     headingAccent: "en Las Vegas",
     image: { src: heroImg, alt: 'Manos sobre unos documentos en una mesa junto a dos pasaportes cerrados, un diccionario y una maleta vino abierta' },
     paragraphs: [
-      'USCIS pide que todo documento en otro idioma se presente con una traducción completa al inglés y con la certificación de quien tradujo. Nosotros traducimos tus documentos al inglés, completos, y quien traduce firma esa certificación.',
+      'USCIS pide que todo documento en otro idioma se presente con una traducción completa al inglés y con la certificación de quien tradujo. Nosotros traducimos tus documentos al inglés, completos: la traducción la hace alguien de nuestra oficina, que firma esa certificación.',
       'La certificación es la firma del traductor, que dice que la traducción está completa y es exacta. No es un sello del gobierno ni de USCIS, y USCIS decide si la acepta. Actas de nacimiento y de matrimonio, antecedentes y otros documentos. Atención por orden de llegada, en español.',
     ],
   },
@@ -32,7 +32,7 @@ const es: ServicePageContent = {
     items: [
       { icon: 'language', title: 'Atención en español', body: 'Nos traes tu documento en español y te explicamos cómo queda la traducción, sin tecnicismos.' },
       { icon: 'support', title: 'Traducción completa', body: 'Traducimos todo lo que dice el documento, incluidos sellos, notas al margen y datos al reverso.' },
-      { icon: 'idcard', title: 'Certificación firmada', body: 'Quien traduce firma la certificación de que la traducción está completa y es exacta.' },
+      { icon: 'idcard', title: 'Traducción hecha en la oficina', body: 'Traduce alguien de nuestra oficina, que firma la certificación de que la traducción está completa y es exacta.' },
       { icon: 'clock', title: 'Por orden de llegada', body: 'Te atendemos por orden de llegada, sin cita, también en la tarde y los sábados.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con una copia de tu documento. Si tienes dudas antes de venir, llámanos.' },
       { icon: 'pin', title: 'Fácil de ubicar', body: 'Usa "Cómo llegar" para ver la ruta desde donde estés.' },
@@ -90,7 +90,7 @@ const es: ServicePageContent = {
     headingAccent: "funciona?",
     steps: [
       { title: 'Llega con tu documento', body: 'Te atendemos por orden de llegada. Trae una copia legible de cada documento que quieras traducir.' },
-      { title: 'Traducimos tu documento', body: 'Lo traducimos completo al inglés, con sellos y notas. Quien traduce firma la certificación.' },
+      { title: 'Traducimos tu documento', body: 'Alguien de nuestra oficina lo traduce completo al inglés, con sellos y notas, y firma la certificación.' },
       { title: 'Revisas la traducción', body: 'Lees que tus nombres, fechas y números estén bien escritos. Si algo no coincide, lo corregimos.' },
       { title: 'Presentas tú tus documentos', body: 'Tú presentas el documento y su traducción donde te lo pidieron. USCIS decide si los acepta.' },
     ],
@@ -130,7 +130,7 @@ const en: ServicePageContent = {
     headingAccent: "in Las Vegas",
     image: { src: heroImg, alt: 'Hands resting on documents on a table next to two closed passports, a dictionary and an open wine-colored suitcase' },
     paragraphs: [
-      'USCIS asks that any document in another language be submitted with a complete English translation and the translator\'s certification. We translate your documents into English, in full, and the person who translates signs that certification.',
+      'USCIS asks that any document in another language be submitted with a complete English translation and the translator\'s certification. We translate your documents into English, in full: someone from our office does the translation and signs that certification.',
       'The certification is the translator\'s signature, stating that the translation is complete and accurate. It is not a seal from the government or from USCIS, and USCIS decides whether to accept it. Birth and marriage certificates, background records and other documents. Service in English and Spanish. Walk-ins welcome.',
     ],
   },
@@ -143,7 +143,7 @@ const en: ServicePageContent = {
     items: [
       { icon: 'language', title: 'Service in English and Spanish', body: 'Bring us your document and we explain how the translation looks, in plain language.' },
       { icon: 'support', title: 'Complete translation', body: 'We translate everything the document says, including stamps, margin notes and details on the back.' },
-      { icon: 'idcard', title: 'Signed certification', body: 'The translator signs the certification that the translation is complete and accurate.' },
+      { icon: 'idcard', title: 'Translated in our office', body: 'Someone from our office translates it and signs the certification that the translation is complete and accurate.' },
       { icon: 'clock', title: 'First come, first served', body: 'Walk-ins welcome, including evenings and Saturdays.' },
       { icon: 'office', title: 'Office in Las Vegas', body: 'Come to the office with a copy of your document. If you have questions before coming, call us.' },
       { icon: 'pin', title: 'Easy to find', body: 'Use "Get directions" to see the route from where you are.' },
@@ -201,7 +201,7 @@ const en: ServicePageContent = {
     headingAccent: "work?",
     steps: [
       { title: 'Bring your document', body: 'Walk-ins welcome, first come, first served. Bring a legible copy of each document you want translated.' },
-      { title: 'We translate your document', body: 'We translate it in full into English, with stamps and notes. The translator signs the certification.' },
+      { title: 'We translate your document', body: 'Someone from our office translates it in full into English, with stamps and notes, and signs the certification.' },
       { title: 'You review the translation', body: 'You check that your names, dates and numbers are spelled correctly. If something does not match, we fix it.' },
       { title: 'You submit your documents', body: 'You submit the document and its translation where they were requested. USCIS decides whether to accept them.' },
     ],

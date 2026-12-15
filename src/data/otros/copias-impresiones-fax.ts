@@ -42,9 +42,10 @@ const es: ServicePageContent = {
         nav: 'Qué hacemos',
         title: 'Qué puedes hacer aquí',
         items: [
-          { text: 'Sacar copias de tus documentos' },
-          { text: 'Imprimir formularios, confirmaciones de citas, comprobantes y otros documentos' },
-          { text: 'Enviar un fax' },
+          { text: 'Sacar copias de tus documentos, en blanco y negro o a color' },
+          { text: 'Escanear tus documentos' },
+          { text: 'Imprimir desde tu teléfono, tu correo o una memoria USB: formularios, confirmaciones de citas, comprobantes y otros documentos' },
+          { text: 'Enviar y recibir fax, también internacional' },
         ],
       },
       {
@@ -52,7 +53,7 @@ const es: ServicePageContent = {
         nav: 'Cuándo te sirve',
         title: 'Cuándo te sirve',
         items: [
-          { text: 'Para imprimir tu confirmación de cita', href: '/otros/ayuda-citas', description: 'Te acompañamos a sacarla.' },
+          { text: 'Para imprimir confirmaciones de citas, comprobantes y formularios' },
           { text: 'Para imprimir tu comprobante de pago de un ticket', href: '/otros/tickets-transito', description: 'Revisamos y te ayudamos a pagar.' },
           { text: 'Para imprimir tu aplicación de empleo o tu currículum', href: '/otros/aplicacion-empleo', description: 'Te ayudamos a completarla.' },
           { text: 'Para ver el horario de la temporada', href: '/contacto', description: 'Dirección, teléfono y horario.' },
@@ -64,7 +65,7 @@ const es: ServicePageContent = {
         title: 'Qué traer a tu visita',
         intro: 'Dinos qué necesitas copiar, imprimir o enviar.',
         items: [
-          { text: 'El documento que quieres copiar, o el archivo que quieres imprimir' },
+          { text: 'El documento que quieres copiar o escanear, o el archivo que quieres imprimir, en tu teléfono, tu correo o una memoria USB' },
           { text: 'Para un fax, la hoja y el número al que lo envías' },
         ],
       },
@@ -94,7 +95,7 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
+      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
       { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
       { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
     ],
@@ -152,9 +153,10 @@ const en: ServicePageContent = {
         nav: 'What we do',
         title: 'What you can do here',
         items: [
-          { text: 'Make copies of your documents' },
-          { text: 'Print forms, appointment confirmations, receipts and other documents' },
-          { text: 'Send a fax' },
+          { text: 'Make copies of your documents, in black and white or in color' },
+          { text: 'Scan your documents' },
+          { text: 'Print from your phone, your email or a USB drive: forms, appointment confirmations, receipts and other documents' },
+          { text: 'Send and receive faxes, including international' },
         ],
       },
       {
@@ -162,7 +164,7 @@ const en: ServicePageContent = {
         nav: 'When it helps',
         title: 'When it helps',
         items: [
-          { text: 'To print your appointment confirmation', href: '/en/other/appointment-help', description: 'We guide you while you get it.' },
+          { text: 'To print appointment confirmations, receipts and forms' },
           { text: 'To print your ticket payment receipt', href: '/en/other/traffic-tickets', description: 'We check and help you pay.' },
           { text: 'To print your job application or your resume', href: '/en/other/job-applications', description: 'We help you complete it.' },
           { text: 'To see the hours for the season', href: '/en/contact', description: 'Address, phone and hours.' },
@@ -174,7 +176,7 @@ const en: ServicePageContent = {
         title: 'What to bring to your visit',
         intro: 'Tell us what you need to copy, print or send.',
         items: [
-          { text: 'The document you want to copy, or the file you want to print' },
+          { text: 'The document you want to copy or scan, or the file you want to print, on your phone, your email or a USB drive' },
           { text: 'For a fax, the sheet and the number you are sending it to' },
         ],
       },
@@ -204,7 +206,7 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
+      { title: 'Birth certificate copy', body: 'The certified copy of a Nevada birth certificate is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
       { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
       { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
     ],

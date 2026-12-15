@@ -13,12 +13,12 @@ describe('/dmv/citas-dmv', () => {
     });
   });
   it('muestra los pasos del proceso', async () => {
-    expectProcessSteps(await render(), ['Ven a la oficina', 'Revisamos tu trámite y tus documentos', 'Sacas tu cita en el sitio del DMV', 'Llevas todo listo a tu cita']);
+    expectProcessSteps(await render(), ['Ven a la oficina', 'Revisamos tu trámite y tus documentos', 'Sacamos tu cita contigo en el sitio del DMV', 'Llevas todo listo a tu cita']);
   });
-  it('lleva el aviso NRS 482.160 y noindex', async () => {
+  it('lleva el aviso NRS 482.160 y se indexa (preguntas 29, 87 y 89)', async () => {
     const html = await render();
     expect(html).toContain(DMV_NOTICE);
-    expect(html).toContain('<meta name="robots" content="noindex,follow">');
+    expect(html).not.toContain('noindex');
   });
   it('no sugiere acceso especial al DMV', async () => {
     expect(mainOf(await render())).not.toMatch(/agendamos|damos (la|tu) cita|acceso especial|prioridad|convenio/i);
@@ -28,8 +28,8 @@ describe('/dmv/citas-dmv', () => {
     expect(main).toContain('gratis');
     expect(main).toContain('cobramos por');
   });
-  it('enlaza a formularios, traducciones, permisos y registración dentro de <main>', async () => {
+  it('enlaza a formularios, permisos y registración dentro de <main>', async () => {
     const main = mainOf(await render());
-    for (const p of ['/dmv/formularios-dmv', '/dmv/traducciones-dmv', '/dmv/permiso-conducir', '/dmv/registracion-vehiculo']) expect(main).toContain(`href="${p}"`);
+    for (const p of ['/dmv/formularios-dmv', '/dmv/permiso-conducir', '/dmv/registracion-vehiculo']) expect(main).toContain(`href="${p}"`);
   });
 });

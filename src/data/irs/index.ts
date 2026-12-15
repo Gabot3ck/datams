@@ -50,7 +50,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Resolución de cartas del IRS', href: '/irs/resolucion-cartas', description: 'Te explicamos qué dice tu carta (CP2000, CP14, LT11, CP49 y otras), qué plazo tienes y qué opciones hay.' },
           { text: 'Verificación de identidad del IRS', href: '/irs/verificacion-identidad', description: 'Si te llegó una carta 5071C, 4883C o 5747C, o crees que alguien usó tu número, te guiamos paso a paso.' },
-          { text: 'Auditorías con el IRS', href: '/irs/auditorias', description: 'Si preparamos tu declaración, te representamos ante el IRS en la auditoría. Si no, te ayudamos a entender la carta y a ordenar tus documentos.' },
+          { text: 'Auditorías con el IRS', href: '/irs/auditorias', description: 'Te ayudamos a entender la carta y a ordenar tus documentos.' },
           { text: 'Solución de deudas con el IRS', href: '/irs/solucion-deudas', description: 'Revisamos tu deuda y te explicamos tus opciones: plan de pago, Offer in Compromise o cobro suspendido.' },
           { text: 'Acuerdos de pago con el IRS', href: '/irs/acuerdos-pago', description: 'Si no puedes pagar todo de una vez, te explicamos cómo funciona un acuerdo y te ayudamos a preparar tu solicitud.' },
           { text: 'Seguimiento de tu reembolso', href: '/taxes/seguimiento-reembolso', description: 'Si ya declaraste y tu reembolso no llega, te ayudamos a rastrearlo con el IRS.' },
@@ -95,7 +95,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'No prometemos resultados: lo que acepte o resuelva el IRS, y cuándo, lo decide el IRS.' },
@@ -120,7 +120,7 @@ const es: ServicePageContent = {
     headingAccent: "más nos consultan",
     cards: [
       { title: 'Resolución de cartas del IRS', body: 'Te explicamos qué dice tu carta y qué hacer, paso a paso.', href: '/irs/resolucion-cartas', image: { src: imgIrs, alt: 'Manos sosteniendo una carta, con otros sobres, unos lentes y una taza vino sobre el mesón de una cocina' } },
-      { title: 'Auditorías con el IRS', body: 'Si preparamos tu declaración, te representamos. Si no, te ayudamos a ordenar tus documentos.', href: '/irs/auditorias', image: { src: imgAsesor, alt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" } },
+      { title: 'Auditorías con el IRS', body: 'Te explicamos qué pide el IRS y te ayudamos a ordenar tus documentos.', href: '/irs/auditorias', image: { src: imgAsesor, alt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" } },
       { title: 'Solución de deudas con el IRS', body: 'Revisamos tu deuda y te explicamos tus opciones.', href: '/irs/solucion-deudas', image: { src: imgPersonales, alt: 'Formularios de impuestos, calculadora y carpeta vino sobre un escritorio de madera' } },
     ],
   },
@@ -128,7 +128,7 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: 'Recibí una carta del IRS. ¿Qué hago primero?', a: 'No la ignores y no pagues ni contestes sin entenderla. Busca el código arriba a la derecha (por ejemplo CP2000 o CP14) y la fecha límite impresa. Con eso sabes de qué se trata y cuánto tiempo tienes. Trae la carta completa y la revisamos contigo.' },
-      { q: '¿Pueden hablar con el IRS por mí?', a: 'Solo en auditorías de declaraciones que preparamos nosotros y con tu autorización por escrito. En deudas, acuerdos de pago, Offer in Compromise y apelaciones no te representamos: te explicamos tus opciones y te ayudamos a preparar tus documentos, y la gestión ante el IRS la haces tú.' },
+      { q: '¿Pueden hablar con el IRS por mí?', a: 'No. No te representamos ante el IRS: ni en auditorías, ni en deudas, acuerdos de pago, Offer in Compromise o apelaciones. Te explicamos tus opciones y te ayudamos a preparar tus documentos, y la gestión ante el IRS la haces tú. Si necesitas que alguien te represente, hay que acudir a un abogado de impuestos, a un CPA o a un Enrolled Agent.' },
       { q: '¿Cómo sé si una carta del IRS es verdadera?', a: 'El IRS casi siempre inicia el contacto por carta, no por mensaje de texto, correo ni redes sociales. Si te piden pagar con tarjetas de regalo o por transferencia a una persona, es una estafa. Trae la carta y te ayudamos a confirmar que es real antes de que des cualquier dato.' },
       { q: '¿Cuánto tiempo tengo para responder?', a: 'Depende del tipo de carta. La fecha límite está impresa en la propia carta, y casi siempre son semanas, no meses. Si necesitas más tiempo, a veces se puede pedir, pero hay que hacerlo antes de que venza el plazo.' },
       { q: '¿Cuánto cuesta la ayuda?', a: 'Depende de tu caso. Te decimos el precio antes de empezar, según lo que haya que hacer.' },
@@ -179,7 +179,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'IRS letter help', href: '/en/irs/irs-letters', description: 'We explain what your letter says (CP2000, CP14, LT11, CP49 and others), what deadline you have and what options there are.' },
           { text: 'IRS identity verification', href: '/en/irs/identity-verification', description: 'If you got a 5071C, 4883C or 5747C letter, or you think someone used your number, we guide you step by step.' },
-          { text: 'IRS audits', href: '/en/irs/audits', description: 'If we prepared your return, we represent you before the IRS in the audit. If not, we help you understand the letter and organize your documents.' },
+          { text: 'IRS audits', href: '/en/irs/audits', description: 'We help you understand the letter and organize your documents.' },
           { text: 'IRS tax debt help', href: '/en/irs/tax-debt-resolution', description: 'We review your debt and explain your options: payment plan, Offer in Compromise or collection suspended.' },
           { text: 'IRS payment plans', href: '/en/irs/payment-plans', description: "If you can't pay everything at once, we explain how a payment plan works and help you prepare your request." },
           { text: 'Refund tracking', href: '/en/taxes/refund-tracking', description: "If you already filed and your refund hasn't arrived, we help you track it with the IRS." },
@@ -224,7 +224,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'We do not promise results: what the IRS accepts or resolves, and when, is up to the IRS.' },
@@ -249,7 +249,7 @@ const en: ServicePageContent = {
     headingAccent: "ask us about most",
     cards: [
       { title: 'IRS letter help', body: 'We explain what your letter says and what to do, step by step.', href: '/en/irs/irs-letters', image: { src: imgIrs, alt: 'Hands holding a letter, with other envelopes, glasses and a wine-colored mug on a kitchen counter' } },
-      { title: 'IRS audits', body: 'If we prepared your return, we represent you. If not, we help you organize your documents.', href: '/en/irs/audits', image: { src: imgAsesor, alt: "Data's & Multiservices advisor in a dark blazer, smiling in the office" } },
+      { title: 'IRS audits', body: 'We explain what the IRS is asking for and help you organize your documents.', href: '/en/irs/audits', image: { src: imgAsesor, alt: "Data's & Multiservices advisor in a dark blazer, smiling in the office" } },
       { title: 'IRS tax debt help', body: 'We review your debt and explain your options.', href: '/en/irs/tax-debt-resolution', image: { src: imgPersonales, alt: 'Tax forms, calculator and a wine-colored folder on a wooden desk' } },
     ],
   },
@@ -257,7 +257,7 @@ const en: ServicePageContent = {
     kicker: "We answer your questions",
     items: [
       { q: 'I got a letter from the IRS. What do I do first?', a: "Don't ignore it, and don't pay or reply before you understand it. Look for the code at the top right (for example CP2000 or CP14) and the deadline printed on it. That tells you what it is about and how much time you have. Bring the complete letter and we will review it with you." },
-      { q: 'Can you talk to the IRS for me?', a: 'Only in audits of returns we prepared, and with your written authorization. For tax debts, payment plans, Offer in Compromise and appeals we do not represent you: we explain your options and help you prepare your documents, and you handle the IRS yourself.' },
+      { q: 'Can you talk to the IRS for me?', a: 'No. We do not represent you before the IRS: not in audits, tax debts, payment plans, Offer in Compromise or appeals. We explain your options and help you prepare your documents, and you handle the IRS yourself. If you need someone to represent you, you will need to go to a tax attorney, a CPA or an Enrolled Agent.' },
       { q: 'How do I know if an IRS letter is real?', a: 'The IRS almost always starts contact by mail, not by text message, email or social media. If someone asks you to pay with gift cards or by transfer to a person, it is a scam. Bring the letter and we will help you confirm it is real before you share any information.' },
       { q: 'How long do I have to respond to an IRS letter?', a: 'It depends on the type of letter. The deadline is printed on the letter itself, and it is almost always weeks, not months. If you need more time, sometimes you can ask for it, but you have to do it before the deadline passes.' },
       { q: 'How much does IRS help cost?', a: 'It depends on your case. We tell you the price before we start, based on what needs to be done.' },

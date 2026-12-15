@@ -16,9 +16,7 @@ describe('canonicalURL', () => {
     ['/en/business', '/en/business/'],
     ['/en/court', '/en/court/'],
     ['/en/other', '/en/other/'],
-    ['/bienes-raices', '/bienes-raices/'],
-    ['/en/real-estate', '/en/real-estate/'],
-  ])('reconoce el pilar EN de slug traducido y Real Estate: %s', (path, expected) => {
+  ])('reconoce el pilar EN de slug traducido: %s', (path, expected) => {
     expect(canonicalURL(path)).toBe(`${SITE_URL}${expected}`);
   });
   it('quita la barra final de una página hija', () => {
@@ -78,10 +76,10 @@ describe('buildServiceJsonLd', () => {
     const area = jsonld.areaServed as Record<string, unknown>;
     expect(area.name).toBe('Las Vegas');
   });
-  it('sin provider y con otra área si se pide (Real Estate: el proveedor es el brokerage, NAC 645.610)', () => {
+  it('sin provider y con otra área si se pide (servicio que presta un tercero)', () => {
     const re = buildServiceJsonLd({
-      name: 'Compra de terreno', description: 'x', serviceType: 'Land buyer assistance',
-      url: 'https://tudominio.com/bienes-raices/comprar-terreno', lang: 'es',
+      name: 'Servicio', description: 'x', serviceType: 'Third-party service',
+      url: 'https://tudominio.com/otros/servicio', lang: 'es',
       provider: false, areaServed: { '@type': 'State', name: 'Nevada' },
     });
     expect(re).not.toHaveProperty('provider');

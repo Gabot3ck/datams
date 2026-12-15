@@ -19,7 +19,7 @@ const es: ServicePageContent = {
     headingAccent: 'en Las Vegas',
     image: { src: imgTraduccion, alt: 'Mujer revisando un documento con su traducción al inglés unida con un clip, en una mesa de madera de noche' },
     paragraphs: [
-      'Si tu caso está en la corte y tus documentos están en español, como actas, contratos, recibos o mensajes, pueden necesitar una traducción al inglés para presentarlos. Aquí traducimos tus documentos completos al inglés, con la certificación firmada por quien traduce.',
+      'Si tu caso está en la corte y tus documentos están en español, pueden necesitar una traducción al inglés para presentarlos. Aquí traducimos al inglés documentos que vas a presentar como evidencia ante una corte, como actas, contratos, recibos o mensajes, completos y con la certificación firmada por quien traduce.',
       'La certificación es la firma de quien traduce, que dice que la traducción está completa y es exacta. No es un sello del gobierno ni de la corte, y la corte decide si la acepta. No ofrecemos intérpretes para audiencias. Te atendemos por orden de llegada.',
     ],
   },
@@ -48,7 +48,7 @@ const es: ServicePageContent = {
         nav: 'Qué incluye',
         title: 'Qué incluye este servicio',
         items: [
-          { text: 'Traducción completa al inglés de actas, contratos, recibos, mensajes y otros documentos de tu caso' },
+          { text: 'Traducción completa al inglés de los documentos que vas a presentar como evidencia ante una corte: actas, contratos, recibos, mensajes y otros' },
           { text: 'Certificación firmada por quien traduce, que dice que la traducción está completa y es exacta' },
           { text: 'Una copia de la traducción lista para entregar' },
           { text: 'Traducimos los documentos que tú decidas, según lo que te pidió la corte o tu abogado' },
@@ -81,7 +81,7 @@ const es: ServicePageContent = {
         title: 'Lo que no cubre',
         tone: 'exclude',
         intro: 'Preferimos que lo sepas desde el inicio.',
-        items: NO_CUBRE_CORTE.map((text) => ({ text })),
+        items: [...NO_CUBRE_CORTE.map((text) => ({ text })), { text: 'No traducimos documentos que no son para una corte.' }],
       },
     ],
   },
@@ -131,7 +131,7 @@ const en: ServicePageContent = {
     headingAccent: 'in Las Vegas',
     image: { src: imgTraduccion, alt: 'Woman reviewing a document with its English translation clipped to it, at a wooden table at night' },
     paragraphs: [
-      "If your case is in court and your documents are in Spanish, such as certificates, contracts, receipts or messages, they may need an English translation to be filed. We translate your documents in full into English, with the translator's certification signed by whoever translates.",
+      "If your case is in court and your documents are in Spanish, they may need an English translation to be filed. We translate into English the documents you will present as evidence before a court, such as certificates, contracts, receipts or messages, in full and with the translator's certification signed by whoever translates.",
       "The certification is the translator's signature, stating that the translation is complete and accurate. It is not a seal from the government or from the court, and the court decides whether to accept it. We do not offer interpreters for hearings. Our office is first come, first served.",
     ],
   },
@@ -160,7 +160,7 @@ const en: ServicePageContent = {
         nav: "What's included",
         title: 'What this service includes',
         items: [
-          { text: 'Complete English translation of certificates, contracts, receipts, messages and other documents for your case' },
+          { text: 'Complete English translation of the documents you will present as evidence before a court: certificates, contracts, receipts, messages and others' },
           { text: "The translator's certification, signed by whoever translates, stating that the translation is complete and accurate" },
           { text: 'A copy of the translation ready to hand in' },
           { text: 'We translate the documents you choose, based on what the court or your attorney asked for' },
@@ -193,7 +193,7 @@ const en: ServicePageContent = {
         title: "What's not covered",
         tone: 'exclude',
         intro: 'We would rather you know from the start.',
-        items: NO_CUBRE_CORTE_EN.map((text) => ({ text })),
+        items: [...NO_CUBRE_CORTE_EN.map((text) => ({ text })), { text: 'We do not translate documents that are not for a court.' }],
       },
     ],
   },

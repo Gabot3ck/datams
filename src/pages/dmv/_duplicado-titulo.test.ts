@@ -15,10 +15,10 @@ describe('/dmv/duplicado-titulo', () => {
   it('muestra los pasos del proceso', async () => {
     expectProcessSteps(await render(), ['Ven con tus datos', 'Confirmamos quién firma', 'Preparamos la solicitud', 'Firmas y presentas']);
   });
-  it('lleva el aviso NRS 482.160 y noindex', async () => {
+  it('lleva el aviso NRS 482.160 y se indexa (preguntas 29, 87 y 89)', async () => {
     const html = await render();
     expect(html).toContain(DMV_NOTICE);
-    expect(html).toContain('<meta name="robots" content="noindex,follow">');
+    expect(html).not.toContain('noindex');
   });
   it('no sugiere acceso especial al DMV', async () => {
     expect(mainOf(await render())).not.toMatch(/agendamos|damos (la|tu) cita|acceso especial|prioridad|convenio/i);

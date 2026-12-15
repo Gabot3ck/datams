@@ -1,10 +1,4 @@
-import { canonicalURL, REAL_ESTATE_PENDING, stripTrailingSlash } from './site';
-
-/** Real Estate: noindex mientras falte el brokerage (NAC 645.610); se quita solo al cargar el dato en site.ts. */
-const RE_NOINDEX = REAL_ESTATE_PENDING ? ({ noindex: true } as const) : {};
-
-/** Servicios DMV: noindex hasta que el cliente confirme el registro NRS 240A (pregunta 29). Quitar cuando lo confirme. */
-const DMV_NOINDEX = { noindex: true } as const;
+import { canonicalURL, stripTrailingSlash } from './site';
 
 export interface RoutePair {
   es: string;
@@ -48,7 +42,7 @@ export const ROUTES: RoutePair[] = [
   // ── Negocio ────────────────────────────────────────────────────────
   { es: '/negocio/', en: '/en/business/', enBuilt: true  },
   { es: '/negocio/asesoria-impuestos-negocio', en: '/en/business/business-tax-advice', enBuilt: true  },
-  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true, noindex: true }, // texto completo, noindex hasta que el cliente confirme si hace el trámite (pregunta 34)
+  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true }, // indexable desde 2026-12-15: el cliente confirmó que hace el registro (pregunta 34)
   { es: '/negocio/renovacion-licencia', en: '/en/business/business-license-renewal', enBuilt: true },
   { es: '/negocio/permisos-ciudad-condado', en: '/en/business/business-permits', enBuilt: true },
   // ── Notary Public ──────────────────────────────────────────────────
@@ -85,18 +79,15 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/cartas-buena-moral', en: '/en/immigration/good-moral-letter', enBuilt: true },
   { es: '/inmigracion/traducciones-certificadas', en: '/en/immigration/certified-translations', enBuilt: true },
   { es: '/inmigracion/formularios-inmigracion', en: '/en/immigration/immigration-forms', enBuilt: true },
-  // ── Real Estate ────────────────────────────────────────────────────
-  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: true, ...RE_NOINDEX },
-  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: true, ...RE_NOINDEX },
-  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: true, ...RE_NOINDEX },
+  // Real Estate: sin páginas desde 2026-12-08 (el menú lleva al Instagram; /bienes-raices/* redirige en public/_redirects).
   // ── Servicios DMV ──────────────────────────────────────────────────
-  { es: '/dmv/',                        en: '/en/dmv/',                       enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/citas-dmv',               en: '/en/dmv/dmv-appointments',       enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/formularios-dmv',         en: '/en/dmv/dmv-forms',              enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/registracion-vehiculo',   en: '/en/dmv/vehicle-registration',   enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/duplicado-titulo',        en: '/en/dmv/title-duplicate',        enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/permiso-conducir',        en: '/en/dmv/drivers-permit',         enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/traducciones-dmv',        en: '/en/dmv/dmv-translations',       enBuilt: true, ...DMV_NOINDEX },
+  // Indexables desde 2026-12-15 (preguntas 29, 87 y 89). Traducciones DMV se borró (pregunta 89): /dmv/traducciones-dmv redirige en public/_redirects.
+  { es: '/dmv/',                        en: '/en/dmv/',                       enBuilt: true },
+  { es: '/dmv/citas-dmv',               en: '/en/dmv/dmv-appointments',       enBuilt: true },
+  { es: '/dmv/formularios-dmv',         en: '/en/dmv/dmv-forms',              enBuilt: true },
+  { es: '/dmv/registracion-vehiculo',   en: '/en/dmv/vehicle-registration',   enBuilt: true },
+  { es: '/dmv/duplicado-titulo',        en: '/en/dmv/title-duplicate',        enBuilt: true },
+  { es: '/dmv/permiso-conducir',        en: '/en/dmv/drivers-permit',         enBuilt: true },
   // ── Formularios Corte ──────────────────────────────────────────────
   { es: '/corte/',                      en: '/en/court/',                     enBuilt: true },
   { es: '/corte/divorcios',             en: '/en/court/divorce',              enBuilt: true },
@@ -110,7 +101,6 @@ export const ROUTES: RoutePair[] = [
   { es: '/otros/aplicacion-empleo',     en: '/en/other/job-applications',     enBuilt: true },
   { es: '/otros/desempleo',             en: '/en/other/unemployment',         enBuilt: true },
   { es: '/otros/duplicado-actas',       en: '/en/other/birth-certificate-copy', enBuilt: true },
-  { es: '/otros/ayuda-citas',           en: '/en/other/appointment-help',     enBuilt: true, noindex: true }, // §3.11, SB 169 y consulado "sin intermediarios" (dudas O1 y O2)
   { es: '/otros/copias-impresiones-fax', en: '/en/other/copies-printing-fax', enBuilt: true },
 ];
 

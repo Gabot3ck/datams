@@ -84,7 +84,9 @@ describe('/aviso-legal', () => {
   it('regla AFSP: sin "certificado" y sin afirmar ni negar EA/CPA', async () => {
     const text = mainText(await render(Legal, '/aviso-legal'));
     expect(text).toContain('Annual Filing Season Program del IRS');
-    expect(text).toContain('solo en una auditoría de una declaración que nosotros preparamos');
+    // Pregunta 42 (2026-12-14): no representan ante el IRS, tampoco en auditorías.
+    expect(text).toContain('No te representamos ante el IRS: ni en auditorías');
+    expect(text).not.toMatch(/podemos representarte/i);
     expect(text).not.toMatch(/enrolled agent|\bCPA\b/i);
   });
 });

@@ -21,8 +21,8 @@ describe('/otros/copias-impresiones-fax', () => {
   it('no muestra precios en dólares', async () => {
     expect(mainOf(await render())).not.toContain('$');
   });
-  it('enlaza a citas, tickets, empleo y contacto dentro de <main>', async () => {
+  it('enlaza a actas, tickets, empleo y contacto dentro de <main>', async () => {
     const main = mainOf(await render());
-    for (const p of ['/otros/ayuda-citas', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/contacto']) expect(main).toContain(`href="${p}"`);
+    for (const p of ['/otros/duplicado-actas', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/contacto']) expect(main).toContain(`href="${p}"`);
   });
 });

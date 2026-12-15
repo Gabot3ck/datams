@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { NO_CUBRE_OTROS, expectProcessSteps, expectServicePageBasics, mainOf, renderPage } from '../../test/service-page';
 import Pillar from './index.astro';
 
-const HIJAS = ['/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/ayuda-citas', '/otros/copias-impresiones-fax'];
+const HIJAS = ['/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/copias-impresiones-fax'];
 
 describe('/otros/ (pilar)', () => {
   const render = () => renderPage(Pillar, '/otros/');
@@ -20,7 +20,7 @@ describe('/otros/ (pilar)', () => {
   it('es indexable', async () => {
     expect(await render()).not.toMatch(/noindex/);
   });
-  it('emite ItemList y enlaza a las 6 hijas dentro de <main>', async () => {
+  it('emite ItemList y enlaza a las 5 hijas dentro de <main>', async () => {
     const html = await render();
     expect(html).toContain('"@type":"ItemList"');
     const main = mainOf(html);

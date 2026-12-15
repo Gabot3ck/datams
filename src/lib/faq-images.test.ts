@@ -48,11 +48,10 @@ describe('faqImageFor', () => {
     expect(faqImageFor('/', 'es', both).src).toEqual(img('asesora'));
   });
 
-  it('el reparto cubre las 10 categorías; Real Estate usa la imagen sin personas', () => {
+  it('el reparto cubre las 9 categorías con páginas', () => {
     expect(Object.keys(FAQ_BY_CATEGORY).sort()).toEqual(
-      ['bienes-raices', 'corte', 'dmv', 'inmigracion', 'irs', 'itin-ein', 'negocio', 'notary-public', 'otros', 'taxes'],
+      ['corte', 'dmv', 'inmigracion', 'irs', 'itin-ein', 'negocio', 'notary-public', 'otros', 'taxes'],
     );
-    expect(new Set(Object.values(FAQ_BY_CATEGORY))).toEqual(new Set(['asesora', 'asesor', 'documentos']));
-    expect(FAQ_BY_CATEGORY['bienes-raices']).toBe('documentos');
+    expect(new Set(Object.values(FAQ_BY_CATEGORY))).toEqual(new Set(['asesora', 'asesor']));
   });
 });

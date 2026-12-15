@@ -33,7 +33,7 @@ const es: ServicePageContent = {
       { icon: 'language', title: 'Todo en español', body: 'Te leemos cada pregunta del formulario en español y revisamos que estén los documentos de la lista oficial.' },
       { icon: 'support', title: 'Copiamos los datos de tu permiso', body: 'Tomamos del permiso que ya tienes lo que ahí aparece. Tú revisas todo antes de firmar.' },
       { icon: 'idcard', title: 'Revisamos que no falte nada', body: 'Repasamos los campos y los documentos de la lista oficial antes de que firmes.' },
-      { icon: 'clock', title: 'Con tiempo', body: 'El plazo oficial es desde 6 meses antes de que venza. Si ya estás dentro de ese plazo, ven cuanto antes.' },
+      { icon: 'clock', title: 'Ven 5 meses antes', body: 'El plazo oficial es desde 6 meses antes de que venza. Te recomendamos venir 5 meses antes; si ya estás dentro del plazo, ven cuanto antes.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven con tu permiso y tus documentos. Te atendemos por orden de llegada.' },
       { icon: 'pin', title: 'Información oficial a la mano', body: 'Te mostramos dónde están las instrucciones y las tarifas vigentes del formulario en uscis.gov.' },
     ],
@@ -96,7 +96,7 @@ const es: ServicePageContent = {
       { title: 'Llega con tu permiso actual', body: 'Te atendemos por orden de llegada. Trae tu permiso, tu identificación y tus documentos migratorios.' },
       { title: 'Llenamos el formulario con tus datos', body: 'Escribimos en el I-765 lo que tú nos dictas y lo que aparece en tu permiso actual. Tú decides cada respuesta.' },
       { title: 'Revisas y firmas', body: 'Lees el formulario completo con calma. Si algo no es correcto, se cambia. Tú firmas; nosotros firmamos solo la sección de quien prepara el formulario.' },
-      { title: 'Presentas tú, con tiempo', body: 'Tú presentas tu solicitud a USCIS, como indican sus instrucciones. Los tiempos y las tarifas los publica USCIS en uscis.gov.' },
+      { title: 'Lo enviamos a USCIS, con tiempo', body: 'Enviamos tu solicitud a USCIS por correo, como indican sus instrucciones, y te damos una copia y el comprobante. La tarifa de USCIS la pagas tú; los tiempos y las tarifas los publica USCIS en uscis.gov.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -113,7 +113,7 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Cuándo debo pedir la renovación?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu permiso. Pídela cuanto antes: USCIS decide los tiempos y no podemos prometerlos.' },
+      { q: '¿Cuándo debo pedir la renovación?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu permiso. Te recomendamos venir 5 meses antes. Pídela cuanto antes: USCIS decide los tiempos y no podemos prometerlos.' },
       { q: '¿Sigo trabajando mientras USCIS responde?', a: 'No podemos responderte eso. USCIS dejó de extender automáticamente muchos permisos de trabajo cuando se pide la renovación, y la regla vigente está en uscis.gov. Habla con tu empleador y con un abogado de inmigración o un representante acreditado por el Departamento de Justicia.' },
       { q: '¿Qué datos copian de mi permiso actual?', a: 'Tu nombre, tu número de USCIS (A-Number) y la categoría que aparece en la tarjeta, entre otros. Los copiamos tal como están en tu permiso y tú los revisas antes de firmar. No decidimos si esa categoría sigue siendo la que te corresponde.' },
       { q: '¿Qué pasa si mi permiso ya se venció?', a: 'USCIS tiene reglas distintas para esos casos y no podemos decirte qué hacer. Habla cuanto antes con un abogado de inmigración o con un representante acreditado por el Departamento de Justicia.' },
@@ -148,7 +148,7 @@ const en: ServicePageContent = {
       { icon: 'language', title: 'Service in English and Spanish', body: 'We go through each question on the form with you and check that the documents on the official list are there.' },
       { icon: 'support', title: 'We copy the details from your permit', body: 'We take what already appears on the permit you have. You review everything before you sign.' },
       { icon: 'idcard', title: 'We check nothing is missing', body: 'We go over the fields and the documents on the official list before you sign.' },
-      { icon: 'clock', title: 'Apply early', body: 'The official window opens 6 months before your permit expires. If you are already inside it, come in as soon as you can.' },
+      { icon: 'clock', title: 'Come in 5 months before', body: 'The official window opens 6 months before your permit expires. We recommend coming in 5 months before; if you are already inside the window, come in as soon as you can.' },
       { icon: 'office', title: 'A real office in Las Vegas', body: 'Come in with your permit and your documents. Walk-ins welcome, first come, first served.' },
       { icon: 'pin', title: 'Official information at hand', body: 'We show you where the current form instructions and fees are on uscis.gov.' },
     ],
@@ -211,7 +211,7 @@ const en: ServicePageContent = {
       { title: 'Come in with your current permit', body: 'Walk-ins welcome, first come, first served. Bring your permit, your ID and your immigration documents.' },
       { title: 'We fill out the form with your details', body: 'We write on the I-765 what you tell us and what appears on your current permit. You decide every answer.' },
       { title: 'You review and sign', body: 'You read the whole form without rushing. If something is wrong, we change it. You sign; we sign only the preparer section.' },
-      { title: 'You file it, early', body: 'You submit your application to USCIS as its instructions say. USCIS publishes the processing times and fees on uscis.gov.' },
+      { title: 'We mail it to USCIS, early', body: 'We mail your application to USCIS as its instructions say, and give you a copy and the receipt. You pay the USCIS fee; USCIS publishes the processing times and fees on uscis.gov.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
@@ -228,7 +228,7 @@ const en: ServicePageContent = {
   faq: {
     kicker: "We answer your questions",
     items: [
-      { q: 'When should I apply to renew?', a: 'USCIS says you can apply up to 6 months before your permit expires. Apply as early as you can: USCIS decides the timing and we cannot promise it.' },
+      { q: 'When should I apply to renew?', a: 'USCIS says you can apply up to 6 months before your permit expires. We recommend coming in 5 months before. Apply as early as you can: USCIS decides the timing and we cannot promise it.' },
       { q: 'Can I keep working while USCIS reviews my application?', a: 'We cannot answer that. USCIS stopped automatically extending many work permits when a renewal is filed, and the current rule is on uscis.gov. Talk with your employer and with an immigration attorney or a Department of Justice accredited representative.' },
       { q: 'What details do you copy from my current permit?', a: 'Your name, your USCIS number (A-Number) and the category printed on the card, among others. We copy them as they appear on your permit and you review them before you sign. We do not decide whether that category is still the one that applies to you.' },
       { q: 'What if my permit has already expired?', a: 'USCIS has different rules for those cases and we cannot tell you what to do. Talk as soon as you can with an immigration attorney or a Department of Justice accredited representative.' },

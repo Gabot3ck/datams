@@ -2,7 +2,7 @@
 import MegaMenu from "./MegaMenu.tsx";
 import type { MegaMiniLink } from "./MegaMenu.tsx";
 import { withMegaImages, type SubcategoryWithKey } from "../lib/megamenu-images";
-import { BUSINESS } from "../config/site";
+import { BUSINESS, SOCIAL } from "../config/site";
 import { getAlternates } from "../config/routes";
 
 const lang = Astro.url.pathname.startsWith("/en") ? "en" : "es";
@@ -21,6 +21,8 @@ interface NavItem {
   href: string;
   megaMenu?: SubcategoryWithKey[]; // imageKey → imagen del panel (docs/megamenu-images/PROMPTS.md)
   miniLinks?: MegaMiniLink[];
+  /** Lista simple (sin panel): enlaces externos que se abren en otra pestaña. Hoy solo Real Estate. */
+  dropdown?: { label: string; href: string }[];
 }
 interface NavData {
   items: NavItem[];
@@ -65,7 +67,7 @@ const data: Record<"es" | "en", NavData> = {
             imageKey: "taxes-negocio",
             items: [
               { label: "Declaración de impuestos de negocio", href: "/taxes/declaracion-negocio", description: "Para LLC, Sole Proprietor y corporaciones" },
-              { label: "Asesoría de impuestos de negocio", href: "/negocio/asesoria-impuestos-negocio", description: "Planificación fiscal para maximizar deducciones" },
+              { label: "Asesoría de impuestos de negocio", href: "/negocio/asesoria-impuestos-negocio", description: "Orientación sin costo para los impuestos de tu negocio" },
               { label: "Formularios 1099-NEC", href: "/taxes/formularios-1099", description: "Formularios para contratistas independientes" },
             ],
           },
@@ -76,7 +78,7 @@ const data: Record<"es" | "en", NavData> = {
             items: [
               { label: "Resolución de cartas del IRS", href: "/irs/resolucion-cartas", description: "Te explicamos qué dice tu carta y qué hacer" },
               { label: "Verificación de identidad del IRS", href: "/irs/verificacion-identidad", description: "Carta 5071C, ID.me o robo de identidad: te guiamos paso a paso" },
-              { label: "Auditorías con el IRS", href: "/irs/auditorias", description: "Te acompañamos en tu auditoría con el IRS" },
+              { label: "Auditorías con el IRS", href: "/irs/auditorias", description: "Te explicamos qué pide el IRS en tu auditoría" },
               { label: "Solución de deudas con el IRS", href: "/irs/solucion-deudas", description: "Revisamos tu deuda y te explicamos tus opciones" },
               { label: "Acuerdos de pago con el IRS", href: "/irs/acuerdos-pago", description: "Te explicamos cómo funciona y cómo solicitarlo" },
               { label: "Seguimiento de reembolso", href: "/taxes/seguimiento-reembolso", description: "Pendiente, atrasado o no cobrado: lo rastreamos con el IRS" },
@@ -112,7 +114,7 @@ const data: Record<"es" | "en", NavData> = {
               { label: "Carta poder", href: "/notary-public/carta-poder", description: "Para trámites dentro y fuera de EE.UU." },
               { label: "Permiso de salida para menores", href: "/notary-public/permiso-salida-menores", description: "Autorización para viajar con menores de edad" },
               { label: "Autorización retiro de vehículo", href: "/notary-public/autorizacion-vehiculo-corralon", description: "Carta para retirar vehículo en corralón" },
-              { label: "Trámites de título de trailer", href: "/notary-public/titulos-casas-moviles", description: "Traspaso o duplicado del título" },
+              { label: "Trámites de título de traila (Mobile Home)", href: "/notary-public/titulos-casas-moviles", description: "Traspaso o duplicado del título" },
             ],
           },
           {
@@ -151,9 +153,9 @@ const data: Record<"es" | "en", NavData> = {
               { label: "Ciudadanía americana", href: "/inmigracion/ciudadania-americana", description: "Proceso de naturalización paso a paso" },
               { label: "Renovación de DACA", href: "/inmigracion/renovacion-daca", description: "Renovamos tu permiso DACA a tiempo" },
               { label: "Solicitud de residencia permanente", href: "/inmigracion/residencia-permanente", description: "Green Card — solicitud inicial" },
-              { label: "Renovación de residencia permanente", href: "/inmigracion/renovacion-residencia", description: "Renuévala desde 6 meses antes de que venza" },
+              { label: "Renovación de residencia permanente", href: "/inmigracion/renovacion-residencia", description: "Ven 5 meses antes para renovar a tiempo" },
               { label: "Solicitud de permiso de trabajo", href: "/inmigracion/permiso-trabajo", description: "Employment Authorization Document (EAD)" },
-              { label: "Renovación de permiso de trabajo", href: "/inmigracion/renovacion-permiso-trabajo", description: "Renuévalo desde 6 meses antes de que venza" },
+              { label: "Renovación de permiso de trabajo", href: "/inmigracion/renovacion-permiso-trabajo", description: "Ven 5 meses antes para renovar a tiempo" },
               { label: "Solicitud de asilo", href: "/inmigracion/asilo", description: "Asistencia en solicitudes de asilo político" },
             ],
           },
@@ -172,22 +174,9 @@ const data: Record<"es" | "en", NavData> = {
           },
         ],
       },
-      {
-        // [PLACEHOLDER: brokerage y número de licencia de la asesora] — NAC 645.610 exige el nombre
-        // del brokerage con prominencia en todo anuncio. Ver DECISIONES-NEGOCIO.md §3.15
-        label: "Real Estate",
-        href: "/bienes-raices/",
-        megaMenu: [
-          {
-            label: "Bienes Raíces",
-            imageKey: "bienes-raices",
-            items: [
-              { label: "Compra de casa", href: "/bienes-raices/comprar-casa", description: "Te acompañamos en todo el proceso para comprar tu casa" },
-              { label: "Compra de terreno", href: "/bienes-raices/comprar-terreno", description: "Te ayudamos a encontrar y comprar tu terreno" },
-            ],
-          },
-        ],
-      },
+      // Real Estate (pregunta 25, 2026-12-08): sin páginas propias; un solo enlace al Instagram del
+      // negocio. "Realtor" y la falta del brokerage (NAC 645.610) los asumió el cliente: DECISIONES §3.15.
+      { label: "Real Estate", href: "#", dropdown: [{ label: "Karol Bello Realtor", href: SOCIAL.instagram }] },
       {
         label: "Más Servicios",
         href: "#",
@@ -202,7 +191,7 @@ const data: Record<"es" | "en", NavData> = {
             label: "Business Services",
             imageKey: "negocio",
             items: [
-              { label: "Creación de licencia LLC / Sole Proprietor", href: "/negocio/creacion-licencia", description: "Constituimos tu negocio legalmente" },
+              { label: "Creación de licencia LLC / Sole Proprietor", href: "/negocio/creacion-licencia", description: "Te ayudamos a preparar tu registro de negocio" },
               { label: "Renovación de licencia de negocio", href: "/negocio/renovacion-licencia", description: "Ven 1 mes antes y evita la multa por renovar tarde" },
               { label: "Permisos del condado y la ciudad", href: "/negocio/permisos-ciudad-condado", description: "Licencias y permisos locales para operar tu negocio" },
             ],
@@ -213,21 +202,20 @@ const data: Record<"es" | "en", NavData> = {
             items: [
               { label: "Servicios para tu cita del DMV", href: "/dmv/citas-dmv", description: "Te ayudamos a sacar tu cita y a preparar tus documentos" },
               { label: "Formularios DMV", href: "/dmv/formularios-dmv" },
-              { label: "Registración de vehículo", href: "/dmv/registracion-vehiculo", description: "Registramos tu vehículo ante el DMV" },
+              { label: "Registración de vehículo", href: "/dmv/registracion-vehiculo", description: "Te ayudamos a preparar tu registración" },
               { label: "Duplicado de título", href: "/dmv/duplicado-titulo", description: "Para vehículos particulares y remolques" },
               { label: "Permisos de conducir", href: "/dmv/permiso-conducir", description: "¿Se vence tu licencia? Ven 3 meses antes a sacar tu cita" },
-              { label: "Traducciones para DMV", href: "/dmv/traducciones-dmv", description: "Traducciones certificadas de documentos para el DMV" },
             ],
           },
           {
             label: "Formularios para la Corte",
             imageKey: "corte",
             items: [
-              { label: "Divorcios", href: "/corte/divorcios", description: "Llenado de formularios de divorcio" },
-              { label: "Custodia de niños", href: "/corte/custodia-ninos", description: "Solicitud de custodia y acuerdos parentales" },
-              { label: "Órdenes de protección", href: "/corte/ordenes-proteccion" },
+              { label: "Divorcios", href: "/corte/divorcios", description: "Divorcio de mutuo acuerdo: llenado de formularios" },
+              { label: "Custodia de niños", href: "/corte/custodia-ninos", description: "Llenado de formularios de custodia" },
+              { label: "Órdenes de protección", href: "/corte/ordenes-proteccion", description: "Solicitud gratis. Te ayudamos con el llenado" },
               { label: "Small Claims", href: "/corte/small-claims", description: "Formularios para la corte de reclamos menores" },
-              { label: "Traducciones para la corte", href: "/corte/traducciones-corte", description: "Traducciones certificadas para procesos judiciales" },
+              { label: "Traducciones para la corte", href: "/corte/traducciones-corte", description: "Traducción de documentos de evidencia para la corte" },
             ],
           },
           {
@@ -237,8 +225,7 @@ const data: Record<"es" | "en", NavData> = {
               { label: "Rompetiket", href: "/otros/tickets-transito", description: "Revisamos tus multas de tránsito y te ayudamos a pagarlas" },
               { label: "Aplicaciones de empleo", href: "/otros/aplicacion-empleo", description: "Ayudamos a completar solicitudes de trabajo" },
               { label: "Aplicación de desempleo", href: "/otros/desempleo", description: "Solicitud de beneficios de desempleo" },
-              { label: "Duplicado de actas americanas", href: "/otros/duplicado-actas" },
-              { label: "Ayuda para sacar citas", href: "/otros/ayuda-citas", description: "Consulados, bancos, oficinas de gobierno y más" },
+              { label: "Duplicado de actas de nacimiento americanas", href: "/otros/duplicado-actas", description: "Solo actas de Nevada" },
               { label: "Copias, impresiones y fax", href: "/otros/copias-impresiones-fax", description: "Directo en nuestra oficina" },
             ],
           },
@@ -278,7 +265,7 @@ const data: Record<"es" | "en", NavData> = {
             imageKey: "taxes-negocio",
             items: [
               { label: "Business tax return", href: "/en/taxes/business-tax-return", description: "Returns for LLCs, Sole Proprietors and corporations" },
-              { label: "Business tax advisory", href: "/en/business/business-tax-advice", description: "Tax planning to maximize your business deductions" },
+              { label: "Business tax advisory", href: "/en/business/business-tax-advice", description: "Free guidance on your business taxes" },
               { label: "1099-NEC forms", href: "/en/taxes/1099-forms", description: "1099-NEC forms for your independent contractors" },
             ],
           },
@@ -289,7 +276,7 @@ const data: Record<"es" | "en", NavData> = {
             items: [
               { label: "IRS letter help", href: "/en/irs/irs-letters", description: "We explain what your letter means and what to do next" },
               { label: "IRS identity verification", href: "/en/irs/identity-verification", description: "Letter 5071C, ID.me or identity theft: we guide you step by step" },
-              { label: "IRS audit help", href: "/en/irs/audits", description: "We guide you through your IRS audit" },
+              { label: "IRS audit help", href: "/en/irs/audits", description: "We explain what the IRS is asking for in your audit" },
               { label: "Tax debt help", href: "/en/irs/tax-debt-resolution", description: "We review your tax debt and explain your options" },
               { label: "IRS payment plans", href: "/en/irs/payment-plans", description: "We explain how it works and how to apply" },
               { label: "Refund tracking", href: "/en/taxes/refund-tracking", description: "Pending, delayed or uncashed: we track it with the IRS" },
@@ -325,7 +312,7 @@ const data: Record<"es" | "en", NavData> = {
               { label: "Letter of attorney", href: "/en/notary-public/letter-of-attorney", description: "For transactions inside and outside the U.S." },
               { label: "Minor travel permit", href: "/en/notary-public/minor-travel-permit", description: "Notarized authorization for minors to travel" },
               { label: "Vehicle release authorization", href: "/en/notary-public/vehicle-release-authorization", description: "Authorization to retrieve a vehicle from impound" },
-              { label: "Trailer title services", href: "/en/notary-public/mobile-home-titles", description: "Title transfers and duplicates" },
+              { label: "Mobile home title services", href: "/en/notary-public/mobile-home-titles", description: "Title transfers and duplicates" },
             ],
           },
           {
@@ -364,9 +351,9 @@ const data: Record<"es" | "en", NavData> = {
               { label: "U.S. citizenship", href: "/en/immigration/us-citizenship", description: "Naturalization process step by step" },
               { label: "DACA renewal", href: "/en/immigration/daca-renewal", description: "We renew your DACA permit on time" },
               { label: "Permanent residency", href: "/en/immigration/permanent-residency", description: "Green Card — initial application" },
-              { label: "Residency renewal", href: "/en/immigration/residency-renewal", description: "Renew it up to 6 months before it expires" },
+              { label: "Residency renewal", href: "/en/immigration/residency-renewal", description: "Come in 5 months before it expires" },
               { label: "Work permit application", href: "/en/immigration/work-permit", description: "Employment Authorization Document (EAD)" },
-              { label: "Work permit renewal", href: "/en/immigration/work-permit-renewal", description: "Renew it up to 6 months before it expires" },
+              { label: "Work permit renewal", href: "/en/immigration/work-permit-renewal", description: "Come in 5 months before it expires" },
               { label: "Asylum application", href: "/en/immigration/asylum", description: "Assistance with political asylum applications" },
             ],
           },
@@ -385,21 +372,8 @@ const data: Record<"es" | "en", NavData> = {
           },
         ],
       },
-      {
-        // [PLACEHOLDER: brokerage and license number] — see DECISIONES-NEGOCIO.md §3.15
-        label: "Real Estate",
-        href: "/en/real-estate/",
-        megaMenu: [
-          {
-            label: "Real Estate",
-            imageKey: "bienes-raices",
-            items: [
-              { label: "Buying a home", href: "/en/real-estate/buy-a-home", description: "We guide you through every step of buying your home" },
-              { label: "Buying land", href: "/en/real-estate/buy-land", description: "We help you find and buy your land" },
-            ],
-          },
-        ],
-      },
+      // Real Estate: ver el comentario de la versión ES.
+      { label: "Real Estate", href: "#", dropdown: [{ label: "Karol Bello Realtor", href: SOCIAL.instagram }] },
       {
         label: "More Services",
         href: "#",
@@ -414,7 +388,7 @@ const data: Record<"es" | "en", NavData> = {
             label: "Business Services",
             imageKey: "negocio",
             items: [
-              { label: "LLC / Sole Proprietor formation", href: "/en/business/llc-formation", description: "We form your business legally" },
+              { label: "LLC / Sole Proprietor formation", href: "/en/business/llc-formation", description: "We help you prepare your business registration" },
               { label: "Business license renewal", href: "/en/business/business-license-renewal", description: "Come in 1 month early and avoid the late fee" },
               { label: "County & city permits", href: "/en/business/business-permits", description: "Local licenses and permits to operate your business" },
             ],
@@ -425,21 +399,20 @@ const data: Record<"es" | "en", NavData> = {
             items: [
               { label: "Services for your DMV appointment", href: "/en/dmv/dmv-appointments", description: "We help you book your appointment and get your documents ready" },
               { label: "DMV forms", href: "/en/dmv/dmv-forms" },
-              { label: "Vehicle registration", href: "/en/dmv/vehicle-registration", description: "We register your vehicle with the DMV" },
+              { label: "Vehicle registration", href: "/en/dmv/vehicle-registration", description: "We help you prepare your registration" },
               { label: "Title duplicate", href: "/en/dmv/title-duplicate", description: "For personal vehicles and trailers" },
               { label: "Driver's permit", href: "/en/dmv/drivers-permit", description: "License expiring? Come in 3 months early to book your appointment" },
-              { label: "DMV certified translations", href: "/en/dmv/dmv-translations", description: "Certified document translations for the DMV" },
             ],
           },
           {
             label: "Court Forms",
             imageKey: "corte",
             items: [
-              { label: "Divorce", href: "/en/court/divorce", description: "Divorce form preparation" },
-              { label: "Child custody", href: "/en/court/child-custody", description: "Custody petitions and parenting agreements" },
-              { label: "Restraining orders", href: "/en/court/restraining-orders" },
+              { label: "Divorce", href: "/en/court/divorce", description: "Uncontested divorce: form preparation" },
+              { label: "Child custody", href: "/en/court/child-custody", description: "Custody form preparation" },
+              { label: "Restraining orders", href: "/en/court/restraining-orders", description: "Free petition. We help you fill it out" },
               { label: "Small Claims", href: "/en/court/small-claims", description: "Forms for small claims court" },
-              { label: "Court certified translations", href: "/en/court/court-translations", description: "Certified translations for legal proceedings" },
+              { label: "Court translations", href: "/en/court/court-translations", description: "Evidence document translation for court" },
             ],
           },
           {
@@ -449,8 +422,7 @@ const data: Record<"es" | "en", NavData> = {
               { label: "Rompetiket (traffic tickets)", href: "/en/other/traffic-tickets", description: "We check your traffic tickets and help you pay them" },
               { label: "Job applications", href: "/en/other/job-applications", description: "Help completing employment applications" },
               { label: "Unemployment application", href: "/en/other/unemployment", description: "Help applying for unemployment benefits" },
-              { label: "Birth certificate duplicate", href: "/en/other/birth-certificate-copy" },
-              { label: "Appointment help", href: "/en/other/appointment-help", description: "Consulates, banks, government offices and more" },
+              { label: "Birth certificate duplicate", href: "/en/other/birth-certificate-copy", description: "Nevada certificates only" },
               { label: "Copies, printing & fax", href: "/en/other/copies-printing-fax", description: "Right at our office" },
             ],
           },
@@ -608,6 +580,50 @@ const desktopMenus = await Promise.all(
                     categoryLabel={item.label}
                     miniLinks={item.miniLinks}
                   />
+                ) : item.dropdown ? (
+                  <div data-dropdown>
+                    <button
+                      type="button"
+                      data-dropdown-btn
+                      aria-expanded="false"
+                      aria-controls={`nav-dropdown-${i}`}
+                      class="group/dd flex items-center gap-1 whitespace-nowrap rounded-md px-2 xl:px-2.5 py-1.5 text-xs xl:text-sm font-medium text-neutral-grey transition-colors hover:cursor-pointer hover:text-brand-light aria-expanded:bg-gray-50 aria-expanded:text-brand-light"
+                    >
+                      {item.label}
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                        class="size-3.5 transition-transform duration-200 group-aria-expanded/dd:rotate-180"
+                        aria-hidden="true"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                          clip-rule="evenodd"></path>
+                      </svg>
+                    </button>
+                    <ul
+                      id={`nav-dropdown-${i}`}
+                      role="list"
+                      class="absolute left-0 top-full z-50 mt-2 hidden min-w-max rounded-lg border border-gray-100 bg-white py-2 shadow-lg"
+                    >
+                      {item.dropdown.map((link) => (
+                        <li>
+                          <a
+                            data-dropdown-link
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex min-h-11 items-center px-5 text-sm font-medium text-neutral-grey transition-colors hover:bg-gray-50 hover:text-brand-light"
+                          >
+                            {link.label}
+                            <span class="sr-only">{lang === "es" ? " (se abre en otra pestaña)" : " (opens in a new tab)"}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 ) : (
                   <a
                     href={item.href}
@@ -759,6 +775,39 @@ const desktopMenus = await Promise.all(
                     )}
                   </div>
                 </details>
+              ) : item.dropdown ? (
+                <details name="mobile-cat" class="group/mega">
+                  <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-fluid-sm text-fluid-sm font-semibold text-neutral-dark group-open/mega:text-brand [&::-webkit-details-marker]:hidden">
+                    {item.label}
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      class="size-5 shrink-0 text-neutral-grey transition-transform duration-200 group-open/mega:rotate-180 group-open/mega:text-brand"
+                      aria-hidden="true"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                    </svg>
+                  </summary>
+                  <ul class="mb-fluid-sm rounded-2xl bg-background-light px-fluid-sm" role="list">
+                    {item.dropdown.map((link) => (
+                      <li>
+                        <a
+                          data-dropdown-link
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="flex min-h-11 items-center py-fluid-xs text-fluid-card font-semibold text-neutral-dark transition-colors hover:text-brand"
+                        >
+                          {link.label}
+                          <span class="sr-only">{lang === "es" ? " (se abre en otra pestaña)" : " (opens in a new tab)"}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               ) : (
                 <a
                   href={item.href}
@@ -831,6 +880,40 @@ const desktopMenus = await Promise.all(
   // Rotar o agrandar la ventana a desktop: el panel no debe quedar abierto ni la página bloqueada
   desktopMq.addEventListener("change", (e) => {
     if (e.matches) setMobileMenu(false);
+  });
+
+  // Listas simples del menú desktop (Real Estate): abren por clic, como el megamenú.
+  const dropdowns = [...document.querySelectorAll<HTMLElement>("[data-dropdown]")];
+  function closeDropdowns(except?: HTMLElement) {
+    for (const dd of dropdowns) {
+      if (dd === except) continue;
+      dd.querySelector("[data-dropdown-btn]")?.setAttribute("aria-expanded", "false");
+      dd.querySelector("ul")?.classList.add("hidden");
+    }
+  }
+  for (const dd of dropdowns) {
+    const btn = dd.querySelector<HTMLButtonElement>("[data-dropdown-btn]");
+    const list = dd.querySelector("ul");
+    btn?.addEventListener("click", () => {
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      closeDropdowns(dd);
+      btn.setAttribute("aria-expanded", String(open));
+      list?.classList.toggle("hidden", !open);
+    });
+    // Al abrir el enlace (otra pestaña) la lista no queda abierta
+    list?.addEventListener("click", (e) => {
+      if ((e.target as Element).closest("a")) closeDropdowns();
+    });
+  }
+  document.addEventListener("click", (e) => {
+    if (!(e.target as Element).closest("[data-dropdown]")) closeDropdowns();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const open = dropdowns.find((dd) => dd.querySelector("[aria-expanded='true']"));
+    if (!open) return;
+    closeDropdowns();
+    open.querySelector<HTMLButtonElement>("[data-dropdown-btn]")?.focus();
   });
 
   const langBtn = document.getElementById("lang-btn");

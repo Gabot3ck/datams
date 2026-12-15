@@ -30,4 +30,9 @@ describe('/itin-ein/solicitar-ein', () => {
     for (const href of ['/taxes/declaracion-negocio', '/taxes/formularios-1099', '/itin-ein/solicitar-itin'])
       expect(main).toContain(`href="${href}"`);
   });
+  it('solo con Social Security o ITIN: no ofrece el trámite sin número (pregunta 45)', async () => {
+    const main = mainOf(await render());
+    expect(main).not.toMatch(/con o sin (SSN|Social Security)|tengas o no|sin ninguno de los dos/i);
+    expect(main).toContain('Ese trámite no lo hacemos: te ayudamos primero a sacar tu ITIN');
+  });
 });

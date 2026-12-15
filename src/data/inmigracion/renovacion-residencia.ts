@@ -29,7 +29,7 @@ const es: ServicePageContent = {
       { icon: 'language', title: 'Todo en español', body: 'Te leemos cada pregunta del formulario en español y revisamos que estén los documentos de la lista oficial.' },
       { icon: 'support', title: 'Tú decides cada respuesta', body: 'Llenamos con la información que tú nos das. Tú decides qué se escribe y revisas todo antes de firmar.' },
       { icon: 'idcard', title: 'Revisamos que no falte nada', body: 'Repasamos los campos y los documentos de la lista oficial contigo antes de que firmes.' },
-      { icon: 'price', title: 'Precio claro antes de empezar', body: 'Te decimos cuánto cuesta antes de empezar.' },
+      { icon: 'price', title: 'Precio claro antes de empezar', body: 'Un precio por trámite, que te decimos antes de empezar. La tarifa de USCIS va aparte.' },
       { icon: 'clock', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven con tu identificación y tus documentos. Te decimos cómo llegar.' },
     ],
@@ -81,8 +81,9 @@ const es: ServicePageContent = {
         intro: 'Mira qué dice tu tarjeta antes de presentar el formulario.',
         items: [
           { text: 'El plazo oficial de USCIS para renovar la tarjeta de 10 años es desde 6 meses antes de que venza' },
+          { text: 'Te recomendamos venir 5 meses antes, para renovarla a tiempo' },
           { text: 'La tarjeta de 2 años es una residencia condicional. No se renueva con el I-90: tiene otro trámite, el I-751, que se presenta dentro de los 90 días antes del vencimiento' },
-          { text: 'Esta página no cubre el I-751. Si ese es tu caso, habla con un abogado de inmigración o un representante acreditado' },
+          { text: 'El I-751 lo llenamos aparte, en otros formularios migratorios. Si te divorciaste o tienes dudas sobre tu caso, habla antes con un abogado de inmigración o un representante acreditado', href: '/inmigracion/formularios-inmigracion' },
           { text: 'Las tarifas del gobierno están en uscis.gov' },
         ],
       },
@@ -116,8 +117,8 @@ const es: ServicePageContent = {
       { title: 'Llenamos el I-90 con tus datos', body: 'Llenamos el I-90 con tus datos y el motivo que tú nos indicas.' },
       { title: 'Revisas cada respuesta', body: 'Lees todo con calma. Tú decides cada respuesta y corriges lo que haga falta. Nosotros no cambiamos tus datos.' },
       {
-        title: 'Firmas y presentas tú',
-        body: 'Firmas tu formulario y lo presentas tú, según las instrucciones de USCIS. Nosotros firmamos solo la sección de preparador, si el formulario la tiene.',
+        title: 'Firmas y lo enviamos a USCIS',
+        body: 'Firmas tu formulario y nosotros lo enviamos por correo a USCIS, según sus instrucciones. Te damos una copia y el comprobante de envío, y USCIS te escribe a ti. Firmamos la sección de preparador, si el formulario la tiene. La tarifa de USCIS va aparte y la pagas tú.',
       },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
@@ -150,10 +151,10 @@ const es: ServicePageContent = {
   faq: {
     kicker: 'Resolvemos tus dudas',
     items: [
-      { q: '¿Cuándo puedo renovar?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu tarjeta de 10 años. USCIS decide los tiempos: revisa las reglas vigentes en uscis.gov.' },
+      { q: '¿Cuándo puedo renovar?', a: 'El plazo oficial de USCIS es desde 6 meses antes de que venza tu tarjeta de 10 años. Te recomendamos venir 5 meses antes, para renovarla a tiempo. USCIS decide los tiempos: revisa las reglas vigentes en uscis.gov.' },
       {
         q: '¿Mi tarjeta es de 2 o de 10 años, y por qué importa?',
-        a: 'Lo dice tu tarjeta. La de 10 años se renueva con el I-90. La de 2 años es una residencia condicional y no se renueva con el I-90: tiene otro trámite, el I-751, que se presenta dentro de los 90 días antes del vencimiento. Esta página no cubre el I-751.',
+        a: 'Lo dice tu tarjeta. La de 10 años se renueva con el I-90. La de 2 años es una residencia condicional y no se renueva con el I-90: tiene otro trámite, el I-751, que se presenta dentro de los 90 días antes del vencimiento. Esta página no cubre el I-751: lo llenamos aparte, en otros formularios migratorios.',
       },
       { q: '¿Qué pasa si se me perdió?', a: 'El formulario es el mismo, el I-90, con otro motivo. Tú indicas el motivo y nosotros llenamos el formulario con tus datos.' },
       {
@@ -190,7 +191,7 @@ const en: ServicePageContent = {
       { icon: 'language', title: 'Service in English and Spanish', body: 'We go through each question on the form with you and check that the documents on the official list are there.' },
       { icon: 'support', title: 'You decide every answer', body: 'We fill out the form with the information you give us. You decide what is written and review everything before signing.' },
       { icon: 'idcard', title: 'We check nothing is missing', body: 'We go over the fields and the official document list with you before you sign.' },
-      { icon: 'price', title: 'Clear price before we start', body: 'We tell you the cost before we start.' },
+      { icon: 'price', title: 'Clear price before we start', body: 'One price per process, which we tell you before we start. The USCIS fee is separate.' },
       { icon: 'clock', title: 'No appointment needed', body: 'We see you first come, first served. If it is urgent, call us before you come.' },
       { icon: 'office', title: 'Physical office in Las Vegas', body: 'Come with your ID and your documents. We tell you how to get here.' },
     ],
@@ -242,8 +243,9 @@ const en: ServicePageContent = {
         intro: 'Check what your card says before you file the form.',
         items: [
           { text: 'The official USCIS window to renew the 10-year card is starting 6 months before it expires' },
+          { text: 'We recommend coming in 5 months before, so you renew on time' },
           { text: 'The 2-year card is conditional residence. It is not renewed with the I-90: it has a different process, Form I-751, filed within the 90 days before it expires' },
-          { text: 'This page does not cover the I-751. If that is your case, speak with an immigration attorney or an accredited representative' },
+          { text: 'We fill out the I-751 separately, under other immigration forms. If you divorced or have questions about your case, speak first with an immigration attorney or an accredited representative', href: '/en/immigration/immigration-forms' },
           { text: 'Government fees are listed at uscis.gov' },
         ],
       },
@@ -276,7 +278,7 @@ const en: ServicePageContent = {
       { title: 'Arrive with your documents', body: 'No appointment needed: we see you first come, first served. Bring your ID and the documents the form asks for.' },
       { title: 'We fill out the I-90 with your details', body: 'We fill out the I-90 with your details and the reason you tell us.' },
       { title: 'You review every answer', body: 'You read everything calmly. You decide every answer and fix whatever needs fixing. We do not change your information.' },
-      { title: 'You sign and file it yourself', body: 'You sign your form and file it yourself, following the USCIS instructions. We sign only the preparer section, if the form has one.' },
+      { title: 'You sign and we mail it to USCIS', body: 'You sign your form and we mail it to USCIS, following its instructions. We give you a copy and the mailing receipt, and USCIS writes to you. We sign the preparer section, if the form has one. The USCIS fee is separate and you pay it.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
@@ -308,10 +310,10 @@ const en: ServicePageContent = {
   faq: {
     kicker: 'We answer your questions',
     items: [
-      { q: 'When can I renew?', a: 'The official USCIS window starts 6 months before your 10-year card expires. USCIS decides processing times: check the current rules at uscis.gov.' },
+      { q: 'When can I renew?', a: 'The official USCIS window starts 6 months before your 10-year card expires. We recommend coming in 5 months before, so you renew on time. USCIS decides processing times: check the current rules at uscis.gov.' },
       {
         q: 'Is my card a 2-year or a 10-year card, and why does it matter?',
-        a: 'Your card says. The 10-year card is renewed with the I-90. The 2-year card is conditional residence and is not renewed with the I-90: it has a different process, Form I-751, filed within the 90 days before it expires. This page does not cover the I-751.',
+        a: 'Your card says. The 10-year card is renewed with the I-90. The 2-year card is conditional residence and is not renewed with the I-90: it has a different process, Form I-751, filed within the 90 days before it expires. This page does not cover the I-751: we fill it out separately, under other immigration forms.',
       },
       { q: 'What if I lost my card?', a: 'The form is the same, the I-90, with a different reason. You tell us the reason and we fill out the form with your details.' },
       {

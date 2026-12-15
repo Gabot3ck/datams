@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Manos buscando en un cajón de la cocina junto a un formulario' },
     notice: 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo.',
     paragraphs: [
-      'Te ayudamos a llenar el formulario SS-5 con tus datos y a reunir los documentos que pide el Social Security, ya sea para tu primera tarjeta, un duplicado o un cambio de nombre. Tú decides qué necesitas, revisas todo y firmas. No somos el Social Security ni parte del gobierno: ellos emiten la tarjeta.',
+      'Te ayudamos a llenar el formulario SS-5 con tus datos, ya sea para tu primera tarjeta, un duplicado o un cambio de nombre. Tú decides qué necesitas, revisas todo y firmas, y llevas tus documentos al Social Security. No somos el Social Security ni parte del gobierno: ellos emiten la tarjeta.',
     ],
   },
   features: {
@@ -30,9 +30,9 @@ const es: ServicePageContent = {
     intro: 'El formulario es corto, pero un dato mal escrito o un documento que falta te hace volver. Te ayudamos a llegar con todo listo.',
     image: { src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
     items: [
-      { icon: 'language', title: 'Atención en español', body: 'Te leemos cada pregunta del formulario en español y revisamos que estén los documentos de la lista oficial.' },
+      { icon: 'language', title: 'Atención en español', body: 'Te leemos cada pregunta del formulario en español, sin tecnicismos.' },
       { icon: 'support', title: 'Tú decides y firmas', body: 'Llenamos el SS-5 con la información que tú nos das. Tú revisas cada respuesta y firmas tu formulario.' },
-      { icon: 'idcard', title: 'Revisamos tus documentos', body: 'Antes de que vayas al Social Security, revisamos que lleves los documentos de su lista oficial.' },
+      { icon: 'idcard', title: 'Solo el formulario', body: 'Llenamos el SS-5 contigo. Los documentos los llevas tú al Social Security, según su lista oficial en ssa.gov.' },
       { icon: 'clock', title: 'Por orden de llegada', body: 'Te atendemos por orden de llegada, sin cita, también en la tarde y los sábados.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tus documentos. Si tienes dudas antes de venir, llámanos.' },
       { icon: 'pin', title: 'Fácil de ubicar', body: 'Usa "Cómo llegar" para ver la ruta desde donde estés.' },
@@ -55,7 +55,7 @@ const es: ServicePageContent = {
           { text: 'Te ayudamos a llenar el formulario SS-5 con tus datos' },
           { text: 'Primera tarjeta, duplicado o cambio de nombre: tú nos dices cuál necesitas' },
           { text: 'Te decimos qué documentos pide el Social Security, según su lista oficial en ssa.gov' },
-          { text: 'Revisamos que no falte ningún campo ni documento de la lista' },
+          { text: 'Revisamos que no falte ningún campo del formulario' },
           { text: 'Te explicamos dónde se presenta: en una oficina del Social Security' },
           { text: 'Tú decides cada respuesta y firmas tu formulario' },
           { text: 'Permiso de trabajo', href: '/inmigracion/permiso-trabajo', description: 'Si pides tu permiso de trabajo, el formulario I-765 trae una pregunta para pedir tu tarjeta de Social Security en el mismo trámite.' },
@@ -121,8 +121,8 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Cuánto cuesta este trámite?', a: 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo: llenamos el formulario SS-5 con tus datos y revisamos que lleves los documentos de la lista. Tú también puedes hacerlo por tu cuenta en el Social Security, sin pagarnos.' },
-      { q: '¿Qué documentos piden?', a: 'Depende de si es tu primera tarjeta, un duplicado o un cambio de nombre. Casi siempre piden una identificación con foto y un documento que pruebe tu estatus migratorio. La lista oficial está en ssa.gov y te la revisamos contigo antes de que vayas.' },
+      { q: '¿Cuánto cuesta este trámite?', a: 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo: llenamos el formulario SS-5 con tus datos. Tú también puedes hacerlo por tu cuenta en el Social Security, sin pagarnos.' },
+      { q: '¿Qué documentos piden?', a: 'Depende de si es tu primera tarjeta, un duplicado o un cambio de nombre. Casi siempre piden una identificación con foto y un documento que pruebe tu estatus migratorio. La lista oficial está en ssa.gov: revísala antes de ir.' },
       { q: '¿Puedo pedir mi tarjeta en el mismo trámite de mi permiso de trabajo o mi green card?', a: 'Los formularios I-765 (permiso de trabajo) e I-485 (residencia permanente) traen una pregunta para pedir tu tarjeta de Social Security. Si quieres, te ayudamos a llenarla con esos formularios. Revisa las instrucciones vigentes en uscis.gov.' },
       { q: '¿Sirve un ITIN en lugar de un número de Social Security?', a: 'No. Son números distintos y los emiten oficinas distintas: el ITIN lo emite el IRS y el número de Social Security, el Social Security. Un ITIN no autoriza a trabajar. Si buscas el ITIN, mira la página de Solicitud de ITIN.' },
       { q: '¿Pueden decirme si tengo derecho a un número de Social Security? ¿Necesito un abogado?', a: 'No, no decidimos si calificas. Si no sabes qué trámite te corresponde, si tienes antecedentes, una orden de deportación, una negativa anterior o dudas sobre tu estatus, habla antes con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (lista oficial en justice.gov/eoir).' },
@@ -143,7 +143,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Hands searching a kitchen drawer next to a form' },
     notice: 'This service is free at Social Security. We charge for helping you prepare it.',
     paragraphs: [
-      'We help you fill out Form SS-5 with your details and gather the documents Social Security asks for, whether it is your first card, a replacement or a name change. You decide what you need, review everything and sign. We are not Social Security or part of the government: they issue the card. Service in English and Spanish.',
+      'We help you fill out Form SS-5 with your details, whether it is your first card, a replacement or a name change. You decide what you need, review everything and sign, and you take your documents to Social Security. We are not Social Security or part of the government: they issue the card. Service in English and Spanish.',
     ],
   },
   features: {
@@ -153,9 +153,9 @@ const en: ServicePageContent = {
     intro: 'The form is short, but one wrong detail or one missing document sends you back. We help you arrive with everything ready.',
     image: { src: featureImg, alt: "Data's & Multiservices advisor smiling at her desk in the office" },
     items: [
-      { icon: 'language', title: 'Service in English and Spanish', body: 'We go through each question on the form with you and check that the documents on the official list are there.' },
+      { icon: 'language', title: 'Service in English and Spanish', body: 'We go through each question on the form with you, in plain language.' },
       { icon: 'support', title: 'You decide and sign', body: 'We fill out Form SS-5 with the information you give us. You review every answer and sign your own form.' },
-      { icon: 'idcard', title: 'We check your documents', body: 'Before you go to Social Security, we check that you have the documents on their official list.' },
+      { icon: 'idcard', title: 'Only the form', body: 'We fill out Form SS-5 with you. You take your documents to Social Security, following its official list at ssa.gov.' },
       { icon: 'clock', title: 'First come, first served', body: 'Walk-ins welcome, including evenings and Saturdays.' },
       { icon: 'office', title: 'Office in Las Vegas', body: 'Come to the office with your documents. If you have questions before coming, call us.' },
       { icon: 'pin', title: 'Easy to find', body: 'Use "Get directions" to see the route from where you are.' },
@@ -178,7 +178,7 @@ const en: ServicePageContent = {
           { text: 'We help you fill out Form SS-5 with your details' },
           { text: 'First card, replacement or name change: you tell us which one you need' },
           { text: "We tell you which documents Social Security asks for, based on its official list at ssa.gov" },
-          { text: 'We check that no field or document on the list is missing' },
+          { text: 'We check that no field on the form is missing' },
           { text: 'We explain where to submit it: at a Social Security office' },
           { text: 'You decide every answer and sign your own form' },
           { text: 'Work permit', href: '/en/immigration/work-permit', description: 'If you apply for a work permit, Form I-765 has a question to request your Social Security card in the same process.' },
@@ -244,8 +244,8 @@ const en: ServicePageContent = {
   faq: {
     kicker: "We answer your questions",
     items: [
-      { q: 'How much does this cost?', a: 'This service is free at Social Security. We charge for helping you prepare it: we fill out Form SS-5 with your details and check that you bring the documents on the list. You can also do it on your own at Social Security, without paying us.' },
-      { q: 'Which documents do they ask for?', a: 'It depends on whether it is your first card, a replacement or a name change. They almost always ask for a photo ID and a document that proves your immigration status. The official list is at ssa.gov and we go over it with you before you go.' },
+      { q: 'How much does this cost?', a: 'This service is free at Social Security. We charge for helping you prepare it: we fill out Form SS-5 with your details. You can also do it on your own at Social Security, without paying us.' },
+      { q: 'Which documents do they ask for?', a: 'It depends on whether it is your first card, a replacement or a name change. They almost always ask for a photo ID and a document that proves your immigration status. The official list is at ssa.gov: check it before you go.' },
       { q: 'Can I request my card in the same process as my work permit or green card?', a: 'Form I-765 (work permit) and Form I-485 (permanent residency) have a question to request your Social Security card. If you want, we help you fill it out with those forms. Check the current instructions at uscis.gov.' },
       { q: 'Can an ITIN be used instead of a Social Security number?', a: 'No. They are different numbers issued by different agencies: the IRS issues the ITIN and Social Security issues the Social Security number. An ITIN does not authorize you to work. If you are looking for an ITIN, see the ITIN application page.' },
       { q: 'Can you tell me if I am eligible for a Social Security number? Do I need an attorney?', a: 'No, we do not decide whether you qualify. If you do not know which process applies to you, or you have a criminal record, a deportation order, a prior denial or questions about your status, speak first with an immigration attorney or a representative accredited by the Department of Justice (official list at justice.gov/eoir).' },

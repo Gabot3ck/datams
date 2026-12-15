@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: imgDivorcio, alt: 'Hombre llenando un formulario en una mesa plegable, con cajas de mudanza en su departamento nuevo' },
     notice: 'El Family Law Self-Help Center de Clark County ofrece gratis formularios de divorcio e instrucciones. Si prefieres que te ayudemos en español a llenarlos, aquí estamos.',
     paragraphs: [
-      'Un divorcio se presenta con formularios largos, en inglés, que piden datos exactos sobre tu matrimonio, tus hijos y tus bienes. Aquí te ayudamos a llenarlos en español, con tus datos y con las decisiones que tú tomes. Tú revisas cada respuesta y firmas.',
+      'Un divorcio se presenta con formularios largos, en inglés, que piden datos exactos sobre tu matrimonio, tus hijos y tus bienes. Aquí te ayudamos con divorcios de mutuo acuerdo: los dos están de acuerdo en divorciarse y en cómo dividir todo. Llenamos los formularios en español, con tus datos y con las decisiones que ustedes tomen. Tú revisas cada respuesta y firmas.',
       'No somos abogados ni damos asesoría legal. Si no están de acuerdo, hay violencia o tienen bienes complejos, como un negocio o una casa con deuda, habla con un abogado. Te atendemos por orden de llegada.',
     ],
   },
@@ -62,7 +62,7 @@ const es: ServicePageContent = {
         title: 'Cuándo conviene hablar con un abogado',
         intro: 'No damos asesoría legal. Estos casos son para un abogado:',
         items: [
-          { text: 'Tu pareja no está de acuerdo con el divorcio o con algún punto' },
+          { text: 'Tu pareja no está de acuerdo con el divorcio o con algún punto: ese divorcio no lo atendemos' },
           { text: 'Hay violencia o miedo en la relación' },
           { text: 'Hay bienes complejos: un negocio, propiedades o deudas importantes' },
           { text: 'Tienes dudas sobre cómo el divorcio afecta tu trámite migratorio' },
@@ -122,6 +122,7 @@ const es: ServicePageContent = {
       { q: '¿La corte tiene ayuda gratuita para divorcios?', a: 'Sí. El Family Law Self-Help Center de Clark County, en 601 N. Pecos, ofrece gratis formularios, instrucciones y revisión de lo que ya llenaste, y tiene clases gratuitas, algunas en español. Puedes usarlo o venir con nosotros: tú decides.' },
       { q: '¿Me ayudan si tenemos hijos?', a: 'Sí, te ayudamos a llenar los formularios con los datos de tus hijos y con lo que tú decidas pedir sobre su custodia. No elegimos por ti qué pedir.' },
       { q: '¿Un divorcio afecta mi trámite migratorio?', a: 'Puede afectarlo. Eso es asesoría legal y no la damos: habla con un abogado de inmigración antes de presentar.' },
+      { q: '¿Hacen divorcios sin acuerdo?', a: 'No. Solo ayudamos a llenar los formularios de un divorcio de mutuo acuerdo. Si no hay acuerdo, habla con un abogado.' },
       { q: '¿Puede venir mi pareja también?', a: 'Sí, pueden venir los dos. Cada uno decide sus respuestas y firma lo suyo. Si no están de acuerdo, es mejor que cada uno hable con un abogado.' },
     ],
   },
@@ -139,7 +140,7 @@ const en: ServicePageContent = {
     image: { src: imgDivorcio, alt: 'Man filling out a form at a folding table, with moving boxes in his new apartment' },
     notice: 'The Clark County Family Law Self-Help Center offers free divorce forms and instructions. If you would rather have help filling them out in English or Spanish, we are here.',
     paragraphs: [
-      'A divorce is filed with long forms, in English, that ask for exact details about your marriage, your children and your property. We help you fill them out in English or Spanish, with your information and the decisions you make. You review every answer and sign.',
+      'A divorce is filed with long forms, in English, that ask for exact details about your marriage, your children and your property. We help with uncontested divorces: you both agree to divorce and on how to divide everything. We fill out the forms in English or Spanish, with your information and the decisions you both make. You review every answer and sign.',
       'We are not attorneys and do not give legal advice. If you disagree, there is violence, or you have complex property, such as a business or a house with debt, talk to an attorney. Our office is first come, first served.',
     ],
   },
@@ -181,7 +182,7 @@ const en: ServicePageContent = {
         title: 'When it makes sense to talk to an attorney',
         intro: 'We do not give legal advice. These cases are for an attorney:',
         items: [
-          { text: 'Your spouse does not agree to the divorce or to some point of it' },
+          { text: 'Your spouse does not agree to the divorce or to some point of it: we do not handle that divorce' },
           { text: 'There is violence or fear in the relationship' },
           { text: 'There is complex property: a business, real estate or large debts' },
           { text: 'You have questions about how the divorce affects your immigration case' },
@@ -241,6 +242,7 @@ const en: ServicePageContent = {
       { q: 'Does the court have free help for divorces?', a: 'Yes. The Clark County Family Law Self-Help Center, at 601 N. Pecos, offers free forms, instructions and a review of what you already filled out, and has free classes, some in Spanish. You can use it or come to us: you decide.' },
       { q: 'Will you help me if we have children?', a: 'Yes, we help you fill out the forms with your children\'s details and with what you decide to ask for about their custody. We do not choose for you what to ask for.' },
       { q: 'Does a divorce affect my immigration case?', a: 'It can. That is legal advice and we do not give it: talk to an immigration attorney before you file.' },
+      { q: 'Do you handle contested divorces?', a: 'No. We only help fill out the forms for an uncontested divorce. If there is no agreement, talk to an attorney.' },
       { q: 'Can my spouse come too?', a: 'Yes, you can both come. Each of you decides your own answers and signs your own part. If you disagree, it is better for each of you to talk to an attorney.' },
     ],
   },

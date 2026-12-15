@@ -49,4 +49,13 @@ describe('CommunitySection', () => {
     expect(es).toContain('Preparadores que completaron el Annual Filing Season Program del IRS');
     expect(en).toContain('Preparers who completed the IRS Annual Filing Season Program');
   });
+
+  it('Notary Public "con comisión de Nevada", nunca "certificada" (pregunta 119)', async () => {
+    const es = await render('es');
+    const en = await render('en');
+    expect(es).toContain('Notary Public con comisión de Nevada');
+    expect(en).toContain('Nevada-commissioned Notary Public');
+    expect(es).not.toMatch(/Notary Public Certificad/i);
+    expect(en).not.toMatch(/Certified Notary/i);
+  });
 });

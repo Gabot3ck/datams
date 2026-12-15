@@ -33,7 +33,7 @@ export function expectProcessSteps(html: string, titles: string[]): void {
 /** Textos literales del grupo "Lo que no cubre" (§1.12) que exige cada página nueva. */
 export const NO_CUBRE_BASE: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
-  'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.',
+  'No te representamos ante el IRS, tampoco en auditorías.',
   'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.',
   'No te representamos en apelaciones ante el IRS.',
 ];
@@ -41,7 +41,7 @@ export const NO_CUBRE_BASE: readonly string[] = [
 /** Versión EN de NO_CUBRE_BASE (misma regla AFSP: §1.7 y §1.12). */
 export const NO_CUBRE_BASE_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
-  'With the IRS, we only assist you in audits of returns we prepared.',
+  'We do not represent you before the IRS, including in audits.',
   'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.',
   'We do not represent you in IRS appeals.',
 ];
@@ -52,14 +52,16 @@ export const NO_CUBRE_NOTARY: readonly string[] = [
   'No decidimos qué debe decir tu documento ni si te conviene firmarlo.',
   'No emitimos apostillas ni actas: las emiten oficinas del gobierno.',
   'No prometemos que una institución, consulado o país acepte tu documento.',
+  'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.',
 ];
 
-/** Versión EN de NO_CUBRE_NOTARY: mismos 4 textos, mismo orden. */
+/** Versión EN de NO_CUBRE_NOTARY: mismos 5 textos, mismo orden. */
 export const NO_CUBRE_NOTARY_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
   'We do not decide what your document should say or whether you should sign it.',
   'We do not issue apostilles or vital records: government offices issue them.',
   'We do not promise that an institution, consulate or country will accept your document.',
+  'We do not notarize any signature without the signer present and a current ID.',
 ];
 
 /** Textos literales de "Lo que no hacemos / no cubre" de las 16 páginas de Inmigración (mapa §4). */
@@ -76,14 +78,6 @@ export const NO_CUBRE_INMIGRACION_EN: readonly string[] = [
   'We do not decide which process or form is right for you, or whether you qualify.',
   'We do not speak with USCIS for you or represent you before USCIS, a consulate or a court.',
   'We do not promise results, timelines or that your application will be approved.',
-];
-
-/** Real Estate (DECISIONES §3.15): 4 filas fijas del bloque de exclusiones, iguales en las 3 páginas. */
-export const NO_CUBRE_REAL_ESTATE: readonly string[] = [
-  'No somos abogados ni damos asesoría legal.',
-  'No revisamos contratos, títulos ni escrituras, ni damos asesoría fiscal: eso lo hace un abogado, una title o escrow company o un CPA.',
-  'No somos prestamistas ni aprobamos préstamos: lo decide tu prestamista.',
-  'No prometemos precios, tasas, plazos ni que te acepten una oferta.',
 ];
 
 /** Negocio (DECISIONES §3.11, §3.13): 4 filas fijas del bloque de exclusiones, iguales en las 4 páginas. */
@@ -106,7 +100,7 @@ export const NO_CUBRE_NEGOCIO_EN: readonly string[] = [
 export const NO_CUBRE_DMV: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
   'No somos el DMV ni estamos afiliados a él: somos un negocio independiente que te ayuda a preparar tus documentos.',
-  'No damos citas del DMV. La cita es gratis y la sacas tú, a tu nombre, en dmv.nv.gov. Venir con nosotros no te pasa antes que a otra persona.',
+  'No vendemos citas del DMV. La cita es gratis y queda a tu nombre: si quieres, la sacamos contigo en dmv.nv.gov, sin costo. Venir con nosotros no te pasa antes que a otra persona.',
   'No prometemos que el DMV apruebe tu trámite ni en cuánto tiempo.',
 ];
 
@@ -114,7 +108,7 @@ export const NO_CUBRE_DMV: readonly string[] = [
 export const NO_CUBRE_DMV_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
   'We are not the DMV and are not affiliated with it: we are an independent business that helps you prepare your documents.',
-  'We do not give out DMV appointments. The appointment is free and you book it yourself at dmv.nv.gov, in your name. Coming to us does not move you ahead of anyone else.',
+  'We do not sell DMV appointments. The appointment is free and in your name: if you want, we get it with you at dmv.nv.gov, at no cost. Coming to us does not move you ahead of anyone else.',
   'We do not promise that the DMV will approve your application, or how long it will take.',
 ];
 
@@ -123,14 +117,6 @@ export const DMV_NOTICE =
   'Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV).';
 export const DMV_NOTICE_EN =
   'This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles (DMV).';
-
-/** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
-export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
-  'We are not attorneys and do not give legal advice.',
-  'We do not review contracts, titles or deeds, or give tax advice: an attorney, a title or escrow company or a CPA does that.',
-  'We are not lenders and do not approve loans: your lender decides.',
-  'We do not promise prices, rates, timelines or that an offer will be accepted.',
-];
 
 type Crumb = { name: string; item?: string };
 

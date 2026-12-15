@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Mano con un bolígrafo sobre una agenda abierta, junto a sobres y una taza de café, de noche' },
     paragraphs: [
       'Si no vas a llegar a tiempo con tu declaración, la extensión te da seis meses más para presentarla y evita la multa por declarar tarde si la presentas dentro del nuevo plazo. Se pide con el Formulario 4868 del IRS, y la presentamos por ti.',
-      'Pero hay algo importante que casi todos confunden: la extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, tienes que pagar antes de la fecha límite de abril. Por eso, además de pedir la extensión, calculamos contigo un pago aproximado.',
+      'Pero hay algo importante que casi todos confunden: la extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, tienes que pagar antes de la fecha límite de abril. Por eso, además de pedir la extensión, te entregamos un estimado de cuánto pagar.',
     ],
   },
   features: {
@@ -32,7 +32,7 @@ const es: ServicePageContent = {
     items: [
       { icon: 'price', title: 'Precio fijo según tu situación', body: 'Te decimos cuánto cuesta antes de empezar. No cobramos por hora ni vamos sumando según avance.' },
       { icon: 'clock', title: 'Más tiempo para declarar', body: 'Presentamos tu Formulario 4868 para que tengas hasta octubre para entregar tu declaración.' },
-      { icon: 'support', title: 'Te decimos cuánto pagar ahora', body: 'Estimamos lo que debes para que el pago llegue a tiempo y evites multas e intereses innecesarios.' },
+      { icon: 'support', title: 'Un estimado de cuánto pagar', body: 'Te entregamos un estimado de lo que debes para que el pago llegue a tiempo y evites multas e intereses innecesarios. El monto final sale al preparar tu declaración.' },
       { icon: 'language', title: 'Atención en español', body: 'Hablamos tu idioma y respondemos tus dudas sin tecnicismos, desde que llegas hasta que terminamos.' },
       { icon: 'afsp', title: 'Revisión humana', body: 'Una persona revisa tus datos antes de enviar la extensión. No es solo un software automático.' },
       { icon: 'idcard', title: 'Con SSN o ITIN', body: 'Presentamos la extensión tengas Social Security o ITIN Number.' },
@@ -47,7 +47,7 @@ const es: ServicePageContent = {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
           { text: 'Preparación y presentación del Formulario 4868 (solicitud de extensión para personas)' },
-          { text: 'Estimación del impuesto que debes, para que hagas el pago antes de la fecha límite de abril' },
+          { text: 'Un estimado por escrito de cuánto pagar antes de la fecha límite de abril. Es aproximado: el monto final sale al preparar tu declaración' },
           { text: 'Explicación de cuándo vence la extensión y qué pasa si no declaras a tiempo' },
           { text: 'Tu declaración completa cuando tengas todos tus documentos', href: '/taxes/declaracion-personal', description: 'Cuando estés listo, preparamos tu declaración personal federal y estatal.' },
         ],
@@ -87,7 +87,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'Esta página es para personas. La extensión de impuestos de negocio es otro formulario y otro servicio.' },
@@ -102,7 +102,7 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
       { title: 'Trae lo que tengas', body: 'No necesitas todos tus documentos. Con tus datos y los formularios que ya te llegaron, podemos estimar tu pago.' },
-      { title: 'Presentamos tu extensión', body: 'Preparamos y enviamos el Formulario 4868, y te explicamos cuánto conviene pagar antes de la fecha límite.' },
+      { title: 'Presentamos tu extensión', body: 'Preparamos y enviamos el Formulario 4868, y te entregamos el estimado de cuánto pagar antes de la fecha límite.' },
       { title: 'Declaramos cuando estés listo', body: 'Cuando tengas todos tus documentos, preparamos tu declaración dentro del nuevo plazo.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
@@ -141,7 +141,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Hand holding a pen over an open planner, next to envelopes and a cup of coffee, at night' },
     paragraphs: [
       "If you won't get your tax return done on time, an extension gives you six more months to file it and avoids the late filing penalty as long as you file within the new deadline. It is requested with IRS Form 4868, and we file it for you.",
-      'But there is something important that almost everyone mixes up: the extension gives you more time to file, not more time to pay. If you owe taxes, you have to pay before the April deadline. That is why, besides requesting the extension, we work out an approximate payment with you.',
+      'But there is something important that almost everyone mixes up: the extension gives you more time to file, not more time to pay. If you owe taxes, you have to pay before the April deadline. That is why, besides requesting the extension, we give you an estimate of how much to pay.',
     ],
   },
   features: {
@@ -153,7 +153,7 @@ const en: ServicePageContent = {
     items: [
       { icon: 'price', title: 'Flat price based on your situation', body: "We tell you the cost before we start. We don't charge by the hour or keep adding fees as we go." },
       { icon: 'clock', title: 'More time to file', body: 'We file your Form 4868 so you have until October to submit your tax return.' },
-      { icon: 'support', title: 'We tell you how much to pay now', body: 'We estimate what you owe so your payment arrives on time and you avoid unnecessary penalties and interest.' },
+      { icon: 'support', title: 'An estimate of how much to pay', body: 'We give you an estimate of what you owe so your payment arrives on time and you avoid unnecessary penalties and interest. The final amount comes when we prepare your tax return.' },
       { icon: 'language', title: 'Service in English and Spanish', body: 'We speak your language, English or Spanish, and answer your questions without jargon, from the moment you walk in until we are done.' },
       { icon: 'afsp', title: 'Reviewed by a real person', body: "A person reviews your information before the extension is sent. It's not just automatic software." },
       { icon: 'idcard', title: 'With SSN or ITIN', body: 'We file your extension whether you have a Social Security number or an ITIN.' },
@@ -168,7 +168,7 @@ const en: ServicePageContent = {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
           { text: 'Preparing and filing Form 4868 (extension request for individuals)' },
-          { text: 'An estimate of the tax you owe, so you can pay before the April deadline' },
+          { text: 'A written estimate of how much to pay before the April deadline. It is approximate: the final amount comes when we prepare your tax return' },
           { text: 'An explanation of when the extension ends and what happens if you do not file on time' },
           { text: 'Your complete tax return when you have all your documents', href: '/en/taxes/personal-tax-return', description: 'When you are ready, we prepare your federal and state personal tax return.' },
         ],
@@ -208,7 +208,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'This page is for individuals. A business tax extension is a different form and a different service.' },
@@ -223,7 +223,7 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served, including evenings and Saturdays.' },
       { title: 'Bring what you have', body: "You don't need all your documents. With your information and the forms you already received, we can estimate your payment." },
-      { title: 'We file your extension', body: 'We prepare and send Form 4868, and explain how much it makes sense to pay before the deadline.' },
+      { title: 'We file your extension', body: 'We prepare and send Form 4868, and give you the estimate of how much to pay before the deadline.' },
       { title: 'We file when you are ready', body: 'When you have all your documents, we prepare your tax return within the new deadline.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,

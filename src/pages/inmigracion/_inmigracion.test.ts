@@ -165,3 +165,48 @@ describe('reglas propias de algunas páginas', () => {
     expect(main).not.toMatch(/aceptad\w+ por USCIS/i);
   });
 });
+
+describe('Inmigración: respuestas del cliente (2026-12-15)', () => {
+  const USCIS: Case[] = HIJAS.filter((c) =>
+    ['peticiones-familiares', 'ciudadania-americana', 'renovacion-daca', 'residencia-permanente', 'renovacion-residencia',
+      'permiso-trabajo', 'renovacion-permiso-trabajo', 'formularios-inmigracion'].some((s) => c.path.endsWith(s)));
+
+  it('pregunta 61: la oficina envía el formulario a USCIS; ya no dice "presentas tú"', async () => {
+    for (const c of USCIS) {
+      const main = mainOf(await renderPage(c.page, c.path));
+      expect(main, c.path).toMatch(/lo enviamos|enviamos tu solicitud/i);
+      expect(main, c.path).not.toMatch(/presentas tú|lo presentas tú/i);
+    }
+  });
+
+  it('pregunta 59: otros formularios lista I-751, N-565 y AR-11, sin el I-589 de asilo', async () => {
+    const main = mainOf(await renderPage(FormulariosInmigracion, '/inmigracion/formularios-inmigracion'));
+    for (const f of ['I-130A', 'I-864A', 'I-751', 'I-131', 'N-565', 'AR-11']) expect(main).toContain(f);
+    expect(main).not.toContain('I-589');
+  });
+
+  it('pregunta 22: las renovaciones recomiendan venir 5 meses antes y conservan el plazo oficial de 6', async () => {
+    for (const [page, path] of [[RenovacionResidencia, '/inmigracion/renovacion-residencia'], [RenovacionPermisoTrabajo, '/inmigracion/renovacion-permiso-trabajo']] as const) {
+      const main = mainOf(await renderPage(page, path));
+      expect(main, path).toContain('5 meses antes');
+      expect(main, path).toContain('6 meses antes');
+    }
+  });
+
+  it('pregunta 66: la carta de buena moral la trae el cliente ya escrita; no damos formato', async () => {
+    const main = mainOf(await renderPage(CartasBuenaMoral, '/inmigracion/cartas-buena-moral'));
+    expect(main).toContain('ya escrita');
+    expect(main).not.toMatch(/te damos (un|el) formato/i);
+  });
+
+  it('pregunta 65: Social Security es solo el SS-5; no revisamos ni acompañamos con los documentos', async () => {
+    const main = mainOf(await renderPage(TarjetaSocialSecurity, '/inmigracion/tarjeta-social-security'));
+    expect(main).toContain('Solo el formulario');
+    expect(main).not.toMatch(/revisamos tus documentos|te acompañamos/i);
+  });
+
+  it('pregunta 67: traduce alguien de la oficina y firma la certificación', async () => {
+    const main = mainOf(await renderPage(TraduccionesCertificadas, '/inmigracion/traducciones-certificadas'));
+    expect(main).toContain('alguien de nuestra oficina');
+  });
+});

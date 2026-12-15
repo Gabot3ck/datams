@@ -15,12 +15,14 @@ describe('/irs/auditorias', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_BASE) expect(main).toContain(t);
-    expectProcessSteps(html, ['Ven con tu carta', 'Te explicamos qué piden', 'Ordenamos tus documentos', 'Te acompañamos hasta el resultado']);
+    expectProcessSteps(html, ['Ven con tu carta', 'Te explicamos qué piden', 'Ordenamos tus documentos', 'Te explicamos cada paso']);
   });
-  it('usa el title literal y condiciona la representación a que preparemos la declaración', async () => {
+  it('usa el title literal y no promete representación en la auditoría (pregunta 42)', async () => {
     const html = await render();
     expect(html).toContain('<title>Auditoría del IRS en Español | Las Vegas</title>');
-    expect(html.toLowerCase()).toContain('si preparamos tu declaración');
+    const main = mainOf(html);
+    expect(main).not.toMatch(/(?<!no )te representamos|2848/i);
+    expect(main).toContain('a un abogado de impuestos, a un CPA o a un Enrolled Agent');
   });
   it('explica los tres tipos de auditoría', async () => {
     const main = mainOf(await render());

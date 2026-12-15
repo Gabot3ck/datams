@@ -83,7 +83,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Los taxes de negocio y de LLC son un servicio aparte.' },
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS solo te acompañamos en auditorías de declaraciones que nosotros preparamos.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No representamos en cobranza (deudas, planes de pago u Offer in Compromise) ni en apelaciones.' },
         ],
       },
@@ -197,7 +197,7 @@ const en: ServicePageContent = {
         intro: 'So you know what to expect, this is outside of this service.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'Business and LLC taxes are a separate service.' },
