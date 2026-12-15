@@ -108,9 +108,9 @@ describe('Navbar — Notary Public: 3 pestañas y título de trailer en Poderes 
     }
     expect(src).not.toContain('groups:');
   });
-  it('"Trámites de título de trailer" va en Poderes y Autorizaciones, conservando la URL', () => {
-    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trámites de título de trailer", href: "\/notary-public\/titulos-casas-moviles"/);
-    expect(src).toMatch(/label: "Powers & Authorizations",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trailer title services", href: "\/en\/notary-public\/mobile-home-titles"/);
+  it('"Trámites de título de traila (Mobile Home)" va en Poderes y Autorizaciones, conservando la URL (pregunta 21)', () => {
+    expect(src).toMatch(/label: "Poderes y Autorizaciones",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Trámites de título de traila \(Mobile Home\)", href: "\/notary-public\/titulos-casas-moviles"/);
+    expect(src).toMatch(/label: "Powers & Authorizations",\s*(?:imageKey: "[^"]+",\s*)?items: \[[^\]]*label: "Mobile home title services", href: "\/en\/notary-public\/mobile-home-titles"/);
   });
 });
 

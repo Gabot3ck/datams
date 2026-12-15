@@ -78,6 +78,7 @@ const es: ServicePageContent = {
         id: 'corralon-pide', nav: 'Qué suele pedir el corralón', title: 'Qué suele pedir el corralón',
         intro: 'Cada corralón tiene sus reglas. Estos son ejemplos, no reglas:',
         items: [
+          { text: 'Lo que más nos piden nuestros clientes es una carta poder del dueño para que un familiar retire el carro' },
           { text: 'Llama antes y pregunta qué documentos necesita la persona que va a retirar el carro' },
           { text: 'La persona autorizada suele llegar con su propia identificación y con la carta firmada' },
           { text: 'Los cargos del corralón suelen pagarse al retirar el vehículo: pregunta cuánto y cómo' },
@@ -101,6 +102,7 @@ const es: ServicePageContent = {
           { text: 'No decidimos qué debe decir tu documento ni si te conviene firmarlo.' },
           { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
           { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
+          { text: 'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.' },
           { text: 'No pagamos ni reclamamos cargos, multas o tickets con el corralón, y no opinamos sobre el motivo del remolque.' },
         ],
       },
@@ -211,6 +213,7 @@ const en: ServicePageContent = {
         id: 'corralon-pide', nav: 'What tow yards usually ask for', title: 'What tow yards usually ask for',
         intro: 'Each tow yard has its own rules. These are examples, not rules:',
         items: [
+          { text: 'What our clients ask us for most is a letter of attorney from the owner so a relative can pick up the car' },
           { text: 'Call first and ask which documents the person picking up the car needs' },
           { text: 'The authorized person usually arrives with their own ID and the signed letter' },
           { text: 'Tow yard fees are usually paid when the vehicle is picked up: ask how much and how' },
@@ -234,6 +237,7 @@ const en: ServicePageContent = {
           { text: 'We do not decide what your document should say or whether you should sign it.' },
           { text: 'We do not issue apostilles or vital records: government offices issue them.' },
           { text: 'We do not promise that an institution, consulate or country will accept your document.' },
+          { text: 'We do not notarize any signature without the signer present and a current ID.' },
           { text: 'We do not pay or dispute tow yard fees, fines or tickets, and we do not weigh in on the reason for the tow.' },
         ],
       },

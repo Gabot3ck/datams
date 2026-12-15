@@ -16,7 +16,7 @@ describe('/notary-public/titulos-casas-moviles', () => {
     const html = await render();
     const main = mainOf(html);
     for (const t of NO_CUBRE_NOTARY) expect(main).toContain(t);
-    expectProcessSteps(html, ['Ven con tus documentos', 'Revisamos contigo la lista que te dio la oficina del estado', 'Cada persona firma ante notary public', 'Presentas el trámite']);
+    expectProcessSteps(html, ['Ven con tus documentos', 'Revisamos que esté todo', 'Cada persona firma ante notary public', 'Presentas el trámite']);
   });
   it('enlaza a las 3 tarjetas relacionadas', async () => {
     const main = mainOf(await render());
@@ -28,5 +28,10 @@ describe('/notary-public/titulos-casas-moviles', () => {
     expect(main).toContain('Nevada Housing Division');
     expect(main).toMatch(/mobile home/i);
     expect(main).not.toContain('href="/dmv');
+  });
+  it('solo hace las firmas: no llena los formularios del título (pregunta 8)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('No llenamos los formularios del título');
+    expect(main).not.toMatch(/te ayudamos a reunir lo que piden/i);
   });
 });

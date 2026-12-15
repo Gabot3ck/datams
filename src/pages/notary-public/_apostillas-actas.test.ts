@@ -31,4 +31,9 @@ describe('/notary-public/apostillas-actas', () => {
     expect(main).toContain('se apostilla en México');
     expect(main).not.toMatch(/apostillamos|en todo el mundo|cualquier país/i);
   });
+  it('con un acta mexicana solo ofrece la traducción, sin llamarla certificada ni oficial (pregunta 49)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('traducirla al inglés');
+    expect(main).not.toMatch(/traducci[oó]n(es)? (certificada|oficial)/i);
+  });
 });

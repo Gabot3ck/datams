@@ -49,4 +49,9 @@ describe('/notary-public/', () => {
     const main = mainOf(await render());
     for (const href of HIJAS) expect(main).toContain(`href="${href}"`);
   });
+  it('cobra por firma la tarifa del Estado de Nevada, sin montos publicados (pregunta 53)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('la tarifa que fija el Estado de Nevada');
+    expect(main).not.toMatch(/\$\s?\d/);
+  });
 });

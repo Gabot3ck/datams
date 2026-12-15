@@ -31,4 +31,10 @@ describe('/notary-public/permiso-salida-menores', () => {
   it('dice que no decide quién puede autorizar', async () => {
     expect(mainOf(await render())).toContain('No decidimos quién puede autorizar');
   });
+  it('formato propio, firma de ambos padres y el menor no tiene que venir (pregunta 51)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('nuestro formato');
+    expect(main).toContain('Pedimos la firma de ambos padres');
+    expect(main).toContain('El menor no tiene que venir');
+  });
 });

@@ -35,4 +35,7 @@ describe('/notary-public/testamentos', () => {
       .replace('Hacemos la firma ante notary public. No redactamos testamentos ni damos asesoría legal.', '');
     expect(main).not.toMatch(/redactamos|preparamos tu (testamento|contrato|escritura)/i);
   });
+  it('ofrece el contacto de un abogado de confianza a quien no tiene testamento (pregunta 9)', async () => {
+    expect(mainOf(await render())).toContain('te pasamos el contacto de un abogado de confianza');
+  });
 });

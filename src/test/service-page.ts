@@ -52,14 +52,16 @@ export const NO_CUBRE_NOTARY: readonly string[] = [
   'No decidimos qué debe decir tu documento ni si te conviene firmarlo.',
   'No emitimos apostillas ni actas: las emiten oficinas del gobierno.',
   'No prometemos que una institución, consulado o país acepte tu documento.',
+  'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.',
 ];
 
-/** Versión EN de NO_CUBRE_NOTARY: mismos 4 textos, mismo orden. */
+/** Versión EN de NO_CUBRE_NOTARY: mismos 5 textos, mismo orden. */
 export const NO_CUBRE_NOTARY_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
   'We do not decide what your document should say or whether you should sign it.',
   'We do not issue apostilles or vital records: government offices issue them.',
   'We do not promise that an institution, consulate or country will accept your document.',
+  'We do not notarize any signature without the signer present and a current ID.',
 ];
 
 /** Textos literales de "Lo que no hacemos / no cubre" de las 16 páginas de Inmigración (mapa §4). */

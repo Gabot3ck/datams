@@ -84,12 +84,13 @@ describe('expectServicePageBasics: orden de noCubreTexts', () => {
 });
 
 describe('NO_CUBRE_NOTARY', () => {
-  it('tiene los 4 textos fijos en orden', () => {
+  it('tiene los 5 textos fijos en orden', () => {
     expect(NO_CUBRE_NOTARY).toEqual([
       'No somos abogados ni damos asesoría legal.',
       'No decidimos qué debe decir tu documento ni si te conviene firmarlo.',
       'No emitimos apostillas ni actas: las emiten oficinas del gobierno.',
       'No prometemos que una institución, consulado o país acepte tu documento.',
+      'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.',
     ]);
   });
 });
