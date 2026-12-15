@@ -321,7 +321,7 @@ Todo centralizado en `src/config/site.ts`:
 - [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
 - [x] Páginas EN de IRS: las 7 (2026-12-02), en `src/data/irs/`; los enlaces de Taxes EN a IRS ya apuntan a `/en/irs/`
 - [x] Páginas EN de ITIN-EIN: las 4 (2026-12-02), en `src/data/itin-ein/`. Ya no quedan `TODO EN:`: todo el menú Taxes existe en inglés
-- [ ] Al responder las dudas de ITIN-EIN (DECISIONES §7 n.º 45–46 y duda 38), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de ITIN-EIN"
+- [ ] Dudas de ITIN-EIN: 45 y 46 aplicadas en ES y EN (2026-12-14); falta la 127 (excepciones del W-7) y la duda 38. Corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de ITIN-EIN"
 - [ ] Al responder las dudas de IRS (DECISIONES §7 n.º 40–44 y dudas 36–37), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de IRS"
 - [ ] Al responder las dudas de Taxes (DECISIONES §7 n.º 33–39 y dudas 30–32), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md` → "Versión en inglés"
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
