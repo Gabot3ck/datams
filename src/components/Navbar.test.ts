@@ -65,6 +65,8 @@ describe('Navbar — pestaña IRS (decisiones 2026-10-10, ver DECISIONES-NEGOCIO
   const prohibidos = [
     'Representación profesional', 'Negociamos tu deuda',
     'Professional representation', 'We negotiate your tax debt',
+    // Pregunta 42 (2026-12-14): tampoco en auditorías
+    'Te acompañamos en tu auditoría', 'We guide you through your IRS audit',
   ];
   for (const p of prohibidos) {
     it(`no promete "${p}"`, () => {

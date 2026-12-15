@@ -104,7 +104,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'No prometemos que el IRS acepte tu respuesta ni cuánto tardará en contestar: lo decide el IRS.' },
@@ -139,7 +139,7 @@ const es: ServicePageContent = {
     items: [
       { q: 'Recibí una carta CP2000. ¿Significa que me van a hacer una auditoría?', a: 'No. El CP2000 dice que lo que reportaron terceros (por ejemplo tus empleadores) no coincide con tu declaración, y propone un ajuste. Puedes estar de acuerdo o no, y en los dos casos hay que responder dentro del plazo de la carta. Si no estás de acuerdo, se responde con documentos que lo respalden.' },
       { q: '¿Qué pasa si ignoro un aviso CP14?', a: 'El saldo no desaparece: siguen corriendo intereses y multas, y el IRS manda más avisos y puede pasar al cobro forzoso. Si no crees deber esa cantidad, o no puedes pagarla toda, lo importante es actuar a tiempo. Trae el aviso y revisamos tus opciones.' },
-      { q: 'Me llegó una carta LT11. ¿Qué hago?', a: 'Es un aviso de intención de embargo con derecho a una audiencia, y suele dar un plazo corto, por lo general de 30 días, para pedirla. No la dejes pasar. Te explicamos qué significa y qué opciones hay, pero no te representamos en cobranza ni en apelaciones: si necesitas representación, hay que acudir a un abogado de impuestos o a un Enrolled Agent.' },
+      { q: 'Me llegó una carta LT11. ¿Qué hago?', a: 'Es un aviso de intención de embargo con derecho a una audiencia, y suele dar un plazo corto, por lo general de 30 días, para pedirla. No la dejes pasar. Te explicamos qué significa y qué opciones hay, pero no te representamos en cobranza ni en apelaciones: si necesitas representación, hay que acudir a un abogado de impuestos, a un CPA o a un Enrolled Agent.' },
       { q: '¿Qué es una carta CP49?', a: 'Es el aviso de que tu reembolso, completo o en parte, se aplicó a una deuda de impuestos de otro año. No tienes que pagar nada por esa carta, pero conviene revisar con tus documentos si el cobro es correcto. Si crees que hay un error, te ayudamos a verlo.' },
       { q: '¿Todas las cartas del IRS dan miedo?', a: 'No. Muchas son avisos informativos, correcciones pequeñas o cambios en tu cuenta. Por eso es importante leerlas con calma y entender de qué tipo son antes de pagar o contestar.' },
     ],
@@ -243,7 +243,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'We do not promise that the IRS will accept your response or how long it will take to reply: the IRS decides.' },
@@ -278,7 +278,7 @@ const en: ServicePageContent = {
     items: [
       { q: 'I got a CP2000 letter. Does it mean I am being audited?', a: "No. The CP2000 says that what third parties reported (for example your employers) does not match your tax return, and it proposes an adjustment. You can agree or disagree, and in both cases you have to respond within the letter's deadline. If you disagree, you respond with documents that support your position." },
       { q: 'What happens if I ignore a CP14 notice?', a: 'The balance does not go away: interest and penalties keep growing, and the IRS sends more notices and may move to forced collection. If you do not think you owe that amount, or you cannot pay all of it, the important thing is to act on time. Bring the notice and we will go over your options.' },
-      { q: 'I received an LT11 letter. What should I do?', a: 'It is a notice of intent to levy with the right to a hearing, and it usually gives a short deadline, generally 30 days, to request it. Do not let it pass. We explain what it means and what options there are, but we do not represent you in collections or appeals: if you need representation, you have to go to a tax attorney or an Enrolled Agent.' },
+      { q: 'I received an LT11 letter. What should I do?', a: 'It is a notice of intent to levy with the right to a hearing, and it usually gives a short deadline, generally 30 days, to request it. Do not let it pass. We explain what it means and what options there are, but we do not represent you in collections or appeals: if you need representation, you have to go to a tax attorney, a CPA or an Enrolled Agent.' },
       { q: 'What is a CP49 letter?', a: 'It is the notice that your refund, in full or in part, was applied to a tax debt from another year. You do not have to pay anything because of this letter, but it is worth checking with your documents whether the offset is correct. If you think there is an error, we help you look into it.' },
       { q: 'Are all IRS letters something to worry about?', a: 'No. Many are informational notices, small corrections or changes to your account. That is why it is important to read them calmly and understand what type they are before you pay or reply.' },
     ],

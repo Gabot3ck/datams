@@ -106,7 +106,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
           { text: 'No te decimos qué tipo de entidad te conviene: esa decisión es legal y de impuestos, y la tomas con un abogado o un CPA.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'No prometemos un resultado ni un monto de impuestos: depende de tu negocio y de las reglas del IRS.' },
@@ -143,7 +143,7 @@ const es: ServicePageContent = {
       { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
       { q: 'Nevada no tiene impuesto estatal sobre la renta. ¿Entonces mi negocio no paga impuestos?', a: 'Sí tiene obligaciones. Nevada no cobra impuesto estatal sobre la renta, pero tu negocio igual declara al IRS a nivel federal y puede tener licencia, permisos y otros impuestos o cuotas del estado y de la ciudad. Te explicamos cuáles suelen aplicar y dónde confirmarlos.' },
       { q: '¿Cuándo conviene venir?', a: 'Entre más temprano, mejor: al abrir tu negocio, a mitad de año o antes de que termine el año. Así llevas tus registros desde el inicio y no los reconstruyes a última hora. También puedes venir cuando ya tengas dudas o una fecha encima.' },
-      { q: 'Debo impuestos o recibí una carta del IRS. ¿Me pueden ayudar?', a: 'Te ayudamos a entender qué dice la carta y cuáles son tus opciones, y te acompañamos en auditorías de declaraciones que preparamos nosotros. No te representamos en cobranza ni en apelaciones. Si debes y no puedes pagar todo, te ayudamos a preparar tu solicitud de plan de pagos.' },
+      { q: 'Debo impuestos o recibí una carta del IRS. ¿Me pueden ayudar?', a: 'Te ayudamos a entender qué dice la carta y cuáles son tus opciones. No te representamos ante el IRS: ni en auditorías, ni en cobranza, ni en apelaciones. Si debes y no puedes pagar todo, te ayudamos a preparar tu solicitud de plan de pagos.' },
     ],
   },
 };
@@ -247,7 +247,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
           { text: 'We do not tell you which type of entity is best for you: that is a legal and tax decision, made with an attorney or a CPA.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'We do not promise any result or tax amount: it depends on your business and on IRS rules.' },
@@ -284,7 +284,7 @@ const en: ServicePageContent = {
       { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal and tax decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },
       { q: 'Nevada has no state income tax. Does that mean my business pays no taxes?', a: 'It still has obligations. Nevada has no state income tax, but your business still files with the IRS at the federal level and may have a license, permits and other state and city taxes or fees. We explain which ones usually apply and where to confirm them.' },
       { q: 'When is the best time to come in?', a: 'The earlier the better: when you open your business, midyear or before the year ends. That way you keep your records from the start and do not rebuild them at the last minute. You can also come when you already have questions or a date coming up.' },
-      { q: 'I owe taxes or received an IRS letter. Can you help?', a: 'We help you understand what the letter says and what your options are, and we assist you in audits of returns we prepared. We do not represent you in collections or appeals. If you owe and cannot pay in full, we help you prepare your payment plan request.' },
+      { q: 'I owe taxes or received an IRS letter. Can you help?', a: 'We help you understand what the letter says and what your options are. We do not represent you before the IRS: not in audits, collections or appeals. If you owe and cannot pay in full, we help you prepare your payment plan request.' },
     ],
   },
 };

@@ -48,7 +48,7 @@ const es: ServicePageContent = {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
           { text: 'Te ayudamos a elegir la transcripción que necesitas y los años que hay que pedir' },
-          { text: 'Te ayudamos a pedirla: en línea con tu cuenta del IRS, por correo y, en algunos tipos, por teléfono' },
+          { text: 'La pides tú en línea desde tu cuenta del IRS, aquí en la oficina y con nosotros al lado. Si no puedes en línea, te ayudamos a pedirla por correo o, en algunos tipos, por teléfono' },
           { text: 'Explicación de qué dice tu transcripción, en español' },
           { text: 'Revisión de que los datos coincidan con tu declaración y tus documentos' },
           { text: 'Cuando falta un W-2 o un 1099, usamos la transcripción de ingresos reportados para completar tu declaración', href: '/taxes/declaracion-personal', description: 'Con esos datos preparamos tu declaración, incluso de años anteriores.' },
@@ -101,7 +101,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'No podemos acelerar la entrega: el tiempo lo decide el IRS.' },
@@ -116,7 +116,7 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
       { title: 'Cuéntanos para qué la necesitas', body: 'Préstamo, inmigración, ayuda financiera u otro trámite. Con eso te decimos qué transcripción pedir y de qué años.' },
-      { title: 'La pedimos contigo', body: 'Te ayudamos a pedirla en línea, por correo o, en algunos tipos, por teléfono, según lo que te convenga.' },
+      { title: 'La pides tú, te guiamos', body: 'La pides en línea desde tu cuenta del IRS con nosotros al lado, o por correo o, en algunos tipos, por teléfono.' },
       { title: 'Te explicamos qué dice', body: 'Cuando llega, la revisamos contigo, en español, y te decimos qué hacer con ella.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
@@ -184,7 +184,7 @@ const en: ServicePageContent = {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
           { text: 'We help you choose the transcript you need and the years to request' },
-          { text: 'We help you request it: online with your IRS account, by mail and, for some types, by phone' },
+          { text: 'You request it online from your own IRS account, here at the office with us beside you. If you cannot do it online, we help you request it by mail or, for some types, by phone' },
           { text: 'An explanation of what your transcript says, in English or Spanish' },
           { text: 'Checking that the data matches your tax return and your documents' },
           { text: 'When a W-2 or 1099 is missing, we use the wage and income transcript to complete your tax return', href: '/en/taxes/personal-tax-return', description: 'With that data we prepare your tax return, even for previous years.' },
@@ -237,7 +237,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'We cannot speed up delivery: the timing is up to the IRS.' },
@@ -252,7 +252,7 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served, including evenings and Saturdays.' },
       { title: 'Tell us what you need it for', body: 'Loan, immigration, financial aid or another process. With that we tell you which transcript to request and for which years.' },
-      { title: 'We request it with you', body: 'We help you request it online, by mail or, for some types, by phone, whichever suits you best.' },
+      { title: 'You request it, we guide you', body: 'You request it online from your IRS account with us beside you, or by mail or, for some types, by phone.' },
       { title: 'We explain what it says', body: 'When it arrives, we review it with you, in English or Spanish, and tell you what to do with it.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,

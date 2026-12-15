@@ -48,6 +48,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Lectura de tu carta contigo para saber cuál tienes y qué te piden' },
           { text: 'Guía paso a paso para verificarte en línea con ID.me, por teléfono o en una oficina del IRS, según lo que diga tu carta' },
+          { text: 'Una computadora en la oficina para verificarte con ID.me acompañado. Tú ingresas tus propios datos de acceso: nosotros no los guardamos' },
           { text: 'Lista de lo que debes reunir antes de empezar, para que el proceso salga a la primera' },
           { text: 'Explicación de qué pasa con tu reembolso mientras estás en verificación' },
           { text: 'Si crees que alguien usó tu número: te ayudamos a llenar el Formulario 14039 (declaración jurada de robo de identidad) y a entender el IP PIN' },
@@ -102,7 +103,7 @@ const es: ServicePageContent = {
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
           { text: 'No somos abogados ni damos asesoría legal.' },
-          { text: 'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.' },
+          { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
           { text: 'La verificación la haces tú: es tu identidad, y el IRS necesita que seas tú quien responda.' },
@@ -186,6 +187,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Reading your letter with you to know which one you have and what they ask of you' },
           { text: 'Step-by-step guidance to verify online with ID.me, by phone or at an IRS office, depending on what your letter says' },
+          { text: 'A computer at the office so you can verify with ID.me with someone beside you. You enter your own sign-in details: we do not keep them' },
           { text: 'A list of what to gather before you start, so the process goes right the first time' },
           { text: 'An explanation of what happens to your refund while you are being verified' },
           { text: 'If you think someone used your number: we help you fill out Form 14039 (identity theft affidavit) and understand the IP PIN' },
@@ -240,7 +242,7 @@ const en: ServicePageContent = {
         intro: 'We prefer that you know from the start.',
         items: [
           { text: 'We are not attorneys and do not give legal advice.' },
-          { text: 'With the IRS, we only assist you in audits of returns we prepared.' },
+          { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
           { text: 'You do the verification yourself: it is your identity, and the IRS needs you to be the one who responds.' },

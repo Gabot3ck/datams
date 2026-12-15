@@ -33,7 +33,7 @@ export function expectProcessSteps(html: string, titles: string[]): void {
 /** Textos literales del grupo "Lo que no cubre" (§1.12) que exige cada página nueva. */
 export const NO_CUBRE_BASE: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
-  'Ante el IRS te acompañamos solo en auditorías de declaraciones que preparamos nosotros.',
+  'No te representamos ante el IRS, tampoco en auditorías.',
   'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.',
   'No te representamos en apelaciones ante el IRS.',
 ];
@@ -41,7 +41,7 @@ export const NO_CUBRE_BASE: readonly string[] = [
 /** Versión EN de NO_CUBRE_BASE (misma regla AFSP: §1.7 y §1.12). */
 export const NO_CUBRE_BASE_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
-  'With the IRS, we only assist you in audits of returns we prepared.',
+  'We do not represent you before the IRS, including in audits.',
   'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.',
   'We do not represent you in IRS appeals.',
 ];
