@@ -79,7 +79,7 @@ const es: ServicePageContent = {
         title: 'Cuándo enviar tu renovación',
         intro: 'Los plazos los define USCIS y pueden cambiar. No prometemos que tu renovación llegue a tiempo.',
         items: [
-          { text: 'USCIS recomienda enviar la renovación con varios meses de anticipación' },
+          { text: 'USCIS recomienda enviar la renovación de 4 a 5 meses antes del vencimiento (entre 150 y 120 días)' },
           { text: 'Revisa la ventana vigente en uscis.gov antes de enviar' },
           { text: 'Si ya pasó la fecha de vencimiento, habla con un abogado de inmigración o un representante acreditado' },
           { text: 'Las tarifas del gobierno están en uscis.gov' },
@@ -151,7 +151,7 @@ const es: ServicePageContent = {
     items: [
       {
         q: '¿Cuándo debo enviar mi renovación?',
-        a: 'USCIS recomienda enviarla con varios meses de anticipación. La ventana exacta la define USCIS y puede cambiar: revísala en uscis.gov antes de enviar. No prometemos que tu renovación llegue a tiempo.',
+        a: 'USCIS recomienda enviarla de 4 a 5 meses antes del vencimiento (entre 150 y 120 días). La ventana exacta la define USCIS y puede cambiar: revísala en uscis.gov antes de enviar. No prometemos que tu renovación llegue a tiempo.',
       },
       {
         q: '¿Qué pasa si mi DACA ya venció?',
@@ -245,7 +245,7 @@ const en: ServicePageContent = {
         title: 'When to file your renewal',
         intro: 'USCIS sets the deadlines and they can change. We do not promise that your renewal will arrive on time.',
         items: [
-          { text: 'USCIS recommends filing the renewal several months ahead of time' },
+          { text: 'USCIS recommends filing the renewal 4 to 5 months before it expires (between 150 and 120 days)' },
           { text: 'Check the current window at uscis.gov before you file' },
           { text: 'If the expiration date has already passed, speak with an immigration attorney or an accredited representative' },
           { text: 'Government fees are listed at uscis.gov' },
@@ -314,7 +314,7 @@ const en: ServicePageContent = {
     items: [
       {
         q: 'When should I send my renewal?',
-        a: 'USCIS recommends sending it several months ahead of time. The exact window is set by USCIS and can change: check it at uscis.gov before you file. We do not promise that your renewal will arrive on time.',
+        a: 'USCIS recommends sending it 4 to 5 months before it expires (between 150 and 120 days). The exact window is set by USCIS and can change: check it at uscis.gov before you file. We do not promise that your renewal will arrive on time.',
       },
       {
         q: 'What if my DACA has already expired?',

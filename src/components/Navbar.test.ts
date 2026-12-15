@@ -315,3 +315,12 @@ describe('Navbar — menú mobile estilo Auna (2026-11-30)', () => {
     expect(script).toContain('--mobile-menu-top');
   });
 });
+
+describe('Navbar — textos corregidos antes de publicar (2026-12-15)', () => {
+  it('DACA sin prometer el resultado, traducciones sin "oficiales" y testamentos solo firma (ES y EN)', () => {
+    for (const k of ['Ven 5 meses antes para renovar a tiempo', 'Come 5 months early to renew on time',
+      'Traducción completa al inglés con la certificación de quien traduce', "Complete English translation with the translator's certification",
+      'Firma ante notary public de tu testamento ya redactado', 'Notarization of your already drafted will']) expect(src).toContain(k);
+    expect(src).not.toMatch(/Renovamos tu permiso DACA|We renew your DACA|Traducciones oficiales|Official translations|Redacción y firma de testamentos|Drafting and notarization/);
+  });
+});
