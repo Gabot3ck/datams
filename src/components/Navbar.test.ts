@@ -175,15 +175,15 @@ describe('Navbar — Inmigración: Tarjeta de Social Security y Affidavit of Sup
   });
 });
 
-describe('Navbar — Inmigración: renovaciones con el plazo de 6 meses de USCIS (decisión 2026-11-22)', () => {
-  it('residencia y permiso de trabajo llevan el plazo oficial (6 meses), ES y EN', () => {
-    expect(src).toContain('href: "/inmigracion/renovacion-residencia", description: "Renuévala desde 6 meses antes de que venza"');
-    expect(src).toContain('href: "/inmigracion/renovacion-permiso-trabajo", description: "Renuévalo desde 6 meses antes de que venza"');
-    expect(src).toContain('href: "/en/immigration/residency-renewal", description: "Renew it up to 6 months before it expires"');
-    expect(src).toContain('href: "/en/immigration/work-permit-renewal", description: "Renew it up to 6 months before it expires"');
+describe('Navbar — Inmigración: renovaciones "Ven 5 meses antes" (pregunta 22, 2026-12-15)', () => {
+  it('residencia y permiso de trabajo llevan la recomendación de la oficina (5 meses), ES y EN', () => {
+    expect(src).toContain('href: "/inmigracion/renovacion-residencia", description: "Ven 5 meses antes para renovar a tiempo"');
+    expect(src).toContain('href: "/inmigracion/renovacion-permiso-trabajo", description: "Ven 5 meses antes para renovar a tiempo"');
+    expect(src).toContain('href: "/en/immigration/residency-renewal", description: "Come in 5 months before it expires"');
+    expect(src).toContain('href: "/en/immigration/work-permit-renewal", description: "Come in 5 months before it expires"');
   });
-  it('no presenta "5 meses" como plazo', () => {
-    expect(src).not.toMatch(/5 meses|5 months/);
+  it('no reemplaza el plazo oficial: no dice "desde 5 meses"', () => {
+    expect(src).not.toMatch(/desde 5 meses|up to 5 months/);
   });
 });
 

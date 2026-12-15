@@ -19,7 +19,7 @@ const es: ServicePageContent = {
     headingAccent: "en Las Vegas",
     image: { src: heroImg, alt: 'Costurera con su pasaporte antiguo junto a la máquina de coser' },
     paragraphs: [
-      'El pasaporte de tu país de origen lo emite tu consulado, no nosotros ni el gobierno de Estados Unidos. Te ayudamos a revisar los requisitos que publica tu consulado y a llenar los formularios que pide, con tus datos y en español.',
+      'El pasaporte de tu país de origen lo emite tu consulado, no nosotros ni el gobierno de Estados Unidos. Te ayudamos a revisar los requisitos que publica tu consulado y a llenar los formularios que pide, con tus datos y en español. Atendemos pasaportes de México y de otros países.',
       'Cada consulado decide qué documentos pide, cuándo atiende y si acepta tu solicitud. Antes de venir, revisa el sitio de tu consulado. Si tienes dudas, llámanos.',
     ],
   },
@@ -128,7 +128,7 @@ const en: ServicePageContent = {
     headingAccent: "Form Help in Las Vegas",
     image: { src: heroImg, alt: 'Seamstress holding her old passport by her sewing machine' },
     paragraphs: [
-      'The passport from your home country is issued by your consulate, not by us or by the U.S. government. We help you review the requirements your consulate publishes and fill out the forms it asks for, with your details. Service in English and Spanish.',
+      'The passport from your home country is issued by your consulate, not by us or by the U.S. government. We help you review the requirements your consulate publishes and fill out the forms it asks for, with your details. We help with passports from Mexico and other countries. Service in English and Spanish.',
       'Each consulate decides which documents it asks for, when it serves the public and whether it accepts your application. Before you come, check your consulate\'s website. If you have questions, call us.',
     ],
   },

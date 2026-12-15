@@ -46,7 +46,7 @@ const es: ServicePageContent = {
       {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
-          { text: 'Si tu formulario no está en esta lista, llámanos antes de venir y te decimos si lo llenamos' },
+          { text: 'Si tu formulario no está en esta página, llámanos antes de venir y te decimos si lo llenamos' },
           { text: 'Revisamos que no falte ningún campo ni documento de la lista oficial' },
           { text: 'Tú decides cada respuesta y firmas tu formulario' },
         ],
@@ -65,6 +65,18 @@ const es: ServicePageContent = {
           { text: 'Pasaporte americano', href: '/inmigracion/pasaporte-americano' },
           { text: 'Tarjeta de Social Security', href: '/inmigracion/tarjeta-social-security' },
           { text: 'Affidavit of Support (I-864)', href: '/inmigracion/affidavit-of-support' },
+        ],
+      },
+      {
+        id: 'otros', nav: 'Otros formularios', title: 'Otros formularios que llenamos',
+        intro: 'Te decimos qué es cada uno para que lo reconozcas. Cuál te toca lo define tu trámite, no nosotros.',
+        items: [
+          { text: 'I-130A: los datos del cónyuge que acompañan a una petición I-130' },
+          { text: 'I-864A: el contrato entre quien patrocina y un miembro de su hogar que suma sus ingresos' },
+          { text: 'I-751: para quitar las condiciones a la residencia de 2 años' },
+          { text: 'I-131: documento de viaje o permiso de reingreso. Antes de viajar, habla con un abogado: no decidimos si te conviene' },
+          { text: 'N-565: para reemplazar el documento que prueba tu naturalización o tu ciudadanía' },
+          { text: 'AR-11: aviso de cambio de domicilio a USCIS' },
         ],
       },
       {
@@ -107,7 +119,7 @@ const es: ServicePageContent = {
       { title: 'Llega con tu formulario o tu carta', body: 'Te atendemos por orden de llegada. Trae el formulario o la carta de USCIS, tu identificación y tus documentos.' },
       { title: 'Llenamos el formulario con tus datos', body: 'Tú nos das la información y nosotros la escribimos en el formulario, campo por campo.' },
       { title: 'Revisas y firmas tú', body: 'Lees cada respuesta. Si algo está mal, lo corregimos. Tú firmas tu formulario.' },
-      { title: 'Presentas tú tu formulario', body: 'Tú lo envías o lo presentas como indiquen las instrucciones del formulario.' },
+      { title: 'Lo enviamos por ti', body: 'Si el formulario se envía a USCIS por correo, lo enviamos nosotros y te damos una copia y el comprobante. Si se presenta en otro lugar, te decimos dónde.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -172,7 +184,7 @@ const en: ServicePageContent = {
       {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
-          { text: 'If your form is not on this list, call us before you come and we will tell you whether we fill it out' },
+          { text: 'If your form is not on this page, call us before you come and we will tell you whether we fill it out' },
           { text: 'We check that no field or document on the official list is missing' },
           { text: 'You decide every answer and sign your own form' },
         ],
@@ -191,6 +203,18 @@ const en: ServicePageContent = {
           { text: 'U.S. passport', href: '/en/immigration/us-passport' },
           { text: 'Social Security card', href: '/en/immigration/social-security-card' },
           { text: 'Affidavit of Support (I-864)', href: '/en/immigration/affidavit-of-support' },
+        ],
+      },
+      {
+        id: 'otros', nav: 'Other forms', title: 'Other forms we fill out',
+        intro: 'We tell you what each one is so you can recognize it. Which one applies to you is set by your process, not by us.',
+        items: [
+          { text: 'I-130A: the spouse information that goes with an I-130 petition' },
+          { text: 'I-864A: the contract between a sponsor and a household member who adds their income' },
+          { text: 'I-751: to remove the conditions on a 2-year green card' },
+          { text: 'I-131: travel document or reentry permit. Before you travel, talk with an attorney: we do not decide whether it is right for you' },
+          { text: 'N-565: to replace the document that proves your naturalization or citizenship' },
+          { text: 'AR-11: change of address notice to USCIS' },
         ],
       },
       {
@@ -233,7 +257,7 @@ const en: ServicePageContent = {
       { title: 'Bring your form or your letter', body: 'Walk-ins welcome, first come, first served. Bring the form or the USCIS letter, your ID and your documents.' },
       { title: 'We fill out the form with your details', body: 'You give us the information and we write it on the form, field by field.' },
       { title: 'You review and sign', body: 'You read every answer. If something is wrong, we fix it. You sign your own form.' },
-      { title: 'You submit your form', body: 'You mail it or submit it as the form instructions indicate.' },
+      { title: 'We mail it for you', body: 'If the form is mailed to USCIS, we mail it and give you a copy and the receipt. If it is filed somewhere else, we tell you where.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
