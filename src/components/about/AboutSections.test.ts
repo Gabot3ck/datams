@@ -39,13 +39,18 @@ describe('TeamGrid', () => {
     const es = await render(TeamGrid, 'es');
     expect(es).toMatch(/<h2[^>]*id="team-heading"/);
     expect(count(es, /<h3[\s>]/g)).toBe(5);
-    // Orden confirmado: David Takamura, Karol Bello y luego los provisorios numerados por posición.
-    const order = ['David Takamura', 'Karol Bello', 'Asesor 3', 'Asesor 4', 'Asesor 5'].map((n) => es.indexOf(n));
+    // Orden confirmado por el cliente (pregunta 28).
+    const order = ['David Takamura', 'Karol Bello', 'Toshiro Takamura', 'Anarella Montero', 'Sara Luna'].map((n) =>
+      es.indexOf(n),
+    );
     expect(order.every((i) => i > -1)).toBe(true);
     expect([...order].sort((a, b) => a - b)).toEqual(order);
     const en = await render(TeamGrid, 'en');
     expect(en).toContain('Karol Bello');
-    expect(en).toContain('Advisor 5');
+    expect(en).toContain('Sara Luna');
+    // Subtítulo para todo el equipo (no solo preparadores): hay Manager, Realtor y Notary Public.
+    expect(es).toContain('Un equipo que te atiende en español y te explica cada paso.');
+    expect(en).toContain('A team that serves you in Spanish and English and walks you through every step.');
   });
 
   it('grilla 2 → 3 columnas (patrón staff médico)', async () => {
@@ -62,6 +67,7 @@ describe('TeamGrid', () => {
     const html = await render(TeamGrid, 'es');
     // El h3 va primero en el DOM (lectores de pantalla); el cargo sube visualmente con order-first.
     expect(html).toMatch(/<\/h3>\s*<p[^>]*order-first[^>]*>Tax Preparer<\/p>/);
+    expect(html).toMatch(/Sara Luna<\/h3>\s*<p[^>]*order-first[^>]*>Notary Public<\/p>/);
     expect(html).not.toMatch(/<a[\s>]/);
   });
 
@@ -162,7 +168,9 @@ describe('cumplimiento legal (Nevada / IRS)', () => {
     for (const C of [AboutHero, TeamGrid, ValuesSection]) {
       for (const lang of ['es', 'en'] as const) {
         const text = (await render(C, lang)).replace(/<[^>]+>/g, ' ');
-        expect(text).not.toMatch(/certific|realtor|notari[oa]|licenciad/i);
+        expect(text).not.toMatch(/certific|notari[oa]|licenciad/i);
+        // "Realtor" (marca de la NAR) solo como cargo de Karol Bello, a pedido del cliente (DECISIONES 3.15).
+        expect(text.match(/realtor/gi) ?? []).toHaveLength(C === TeamGrid ? 1 : 0);
       }
     }
   });

@@ -3,21 +3,32 @@ import { TEAM, TEAM_GROUP_PHOTO } from './team';
 
 describe('TEAM', () => {
   it('tiene 5 asesores en el orden confirmado, con id único', () => {
-    expect(TEAM.map((m) => m.id)).toEqual(['david-takamura', 'karol-bello', 'asesor-3', 'asesor-4', 'asesor-5']);
+    expect(TEAM.map((m) => m.id)).toEqual([
+      'david-takamura',
+      'karol-bello',
+      'toshiro-takamura',
+      'anarella-montero',
+      'sara-luna',
+    ]);
   });
 
-  it('nombres confirmados iguales en ES/EN; el resto provisorio numerado por posición', () => {
-    expect(TEAM[0].name).toEqual({ es: 'David Takamura', en: 'David Takamura' });
-    expect(TEAM[1].name).toEqual({ es: 'Karol Bello', en: 'Karol Bello' });
-    expect(TEAM[2].name).toEqual({ es: 'Asesor 3', en: 'Advisor 3' });
-    expect(TEAM[4].name).toEqual({ es: 'Asesor 5', en: 'Advisor 5' });
+  it('nombres reales (pregunta 28), iguales en ES y EN', () => {
+    for (const m of TEAM) expect(m.name.en).toBe(m.name.es);
+    expect(TEAM.map((m) => m.name.es)).toEqual([
+      'David Takamura',
+      'Karol Bello',
+      'Toshiro Takamura',
+      'Anarella Montero',
+      'Sara Luna',
+    ]);
   });
 
-  it('todos con cargo "Tax Preparer" y sin términos prohibidos', () => {
-    for (const m of TEAM) {
-      expect(m.role).toBe('Tax Preparer');
-      expect(`${m.name.es} ${m.name.en} ${m.role}`).not.toMatch(/certific|realtor|notari/i);
-    }
+  it('cargos confirmados por el cliente (2026-12-14)', () => {
+    expect(TEAM.map((m) => m.role)).toEqual(['Manager', 'Realtor', 'Tax Preparer', 'Tax Preparer', 'Notary Public']);
+  });
+
+  it('sin términos prohibidos: "certificado" (AFSP) ni "notario" (NRS 240.085)', () => {
+    for (const m of TEAM) expect(`${m.name.es} ${m.name.en} ${m.role}`).not.toMatch(/certific|notari/i);
   });
 
   it('cada asesor tiene foto 3:4', () => {
