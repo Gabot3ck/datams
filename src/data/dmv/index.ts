@@ -10,7 +10,7 @@ import featureImg from '../../assets/images/office/datamultiservices-asesora-ofi
 
 const es: ServicePageContent = {
   title: 'Servicios DMV en Español | Las Vegas',
-  description: 'Te ayudamos a preparar tus trámites del DMV en español: cita, formularios, registración, título, licencia y traducciones. No somos el DMV.',
+  description: 'Te ayudamos a preparar tus trámites del DMV en español: cita, formularios, registración, título y licencia. No somos el DMV.',
   breadcrumbLabel: 'Servicios DMV en Español en Las Vegas',
   service: { name: 'Servicios DMV', serviceType: 'Motor vehicle document preparation' },
   hero: {
@@ -21,7 +21,7 @@ const es: ServicePageContent = {
     notice: NOTICE.es,
     paragraphs: [
       'Los trámites del DMV de Nevada piden formularios, documentos originales y, muchas veces, una cita. Aquí te explicamos en español qué pide cada trámite y te ayudamos a preparar tus documentos con tus datos, para que vayas al DMV con todo listo.',
-      'No somos abogados ni damos asesoría legal. Nuestra oficina te atiende por orden de llegada, sin cita. La cita del DMV es otra cosa: es gratis y la sacas tú.',
+      'No somos abogados ni damos asesoría legal. Nuestra oficina te atiende por orden de llegada, sin cita. La cita del DMV es otra cosa: es gratis, va a tu nombre y, si quieres, la sacamos contigo sin costo.',
     ],
   },
   features: {
@@ -34,7 +34,7 @@ const es: ServicePageContent = {
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué pide el DMV y cómo llenar cada campo, sin tecnicismos.' },
       { icon: 'support', title: 'Revisamos tus documentos', body: 'Repasamos contigo la lista de documentos de tu trámite, para que no te falte ninguno.' },
       { icon: 'idcard', title: 'Tú decides y tú firmas', body: 'Preparamos con la información que tú nos das. Tú revisas y firmas tus formularios.' },
-      { icon: 'clock', title: 'La cita es gratis y es tuya', body: 'El DMV no cobra por las citas. La sacas tú, a tu nombre, y te acompañamos para que lo hagas bien.' },
+      { icon: 'clock', title: 'La cita es gratis y es tuya', body: 'El DMV no cobra por las citas. Va a tu nombre y, si quieres, la sacamos contigo sin costo.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven con tus documentos originales. Te decimos cómo llegar.' },
       { icon: 'pin', title: 'Por orden de llegada', body: 'Te atendemos sin cita. Si es urgente, llámanos antes de venir.' },
     ],
@@ -54,7 +54,6 @@ const es: ServicePageContent = {
           { text: 'Servicios de registración de vehículo', href: '/dmv/registracion-vehiculo', description: 'Te ayudamos a preparar y presentar tu registración.' },
           { text: 'Duplicado de título de vehículo o remolque', href: '/dmv/duplicado-titulo', description: 'Para vehículos particulares y remolques titulados en Nevada.' },
           { text: 'Licencia y permiso de conducir', href: '/dmv/permiso-conducir', description: 'Primera vez, renovación, permiso de aprendiz y Driver Authorization Card.' },
-          { text: 'Servicios de traducción para el DMV', href: '/dmv/traducciones-dmv', description: 'Documentos en otro idioma para tus trámites del DMV.' },
         ],
       },
       {
@@ -66,7 +65,6 @@ const es: ServicePageContent = {
           { text: 'Me mudé a Nevada con mi carro', href: '/dmv/registracion-vehiculo', description: 'Registración, seguro de Nevada y emisiones en Clark County.' },
           { text: 'Perdí el título de mi carro o de mi remolque', href: '/dmv/duplicado-titulo', description: 'Formulario VP 012 y quién puede pedirlo.' },
           { text: 'Mi licencia se vence', href: '/dmv/permiso-conducir', description: 'El DMV habilita la renovación 60 días antes.' },
-          { text: 'Mi documento está en otro idioma', href: '/dmv/traducciones-dmv', description: 'Qué pide el DMV para una traducción.' },
           { text: 'No sé qué formulario necesito', href: '/dmv/formularios-dmv', description: 'Te ayudamos a ubicarlo y a llenarlo.' },
         ],
       },
@@ -87,7 +85,7 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada. Trae tu identificación y los documentos de tu trámite.' },
       { title: 'Confirmamos tu trámite y tus documentos', body: 'Repasamos contigo qué trámite necesitas, qué documentos originales pide el DMV y si te hace falta cita.' },
-      { title: 'Preparamos contigo y vas al DMV con todo listo', body: 'Llenamos los formularios con tus datos. Tú revisas cada respuesta y firmas.' },
+      { title: 'Preparamos contigo y vas al DMV con todo listo', body: 'Llenamos los formularios con tus datos. Tú revisas cada respuesta y firmas. Si quieres, te acompañamos al DMV.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -116,7 +114,7 @@ const es: ServicePageContent = {
 
 const en: ServicePageContent = {
   title: 'DMV Services in English and Spanish | Las Vegas',
-  description: 'We help you prepare your Nevada DMV paperwork in English or Spanish: appointment, forms, registration, title, license and translations. Not the DMV.',
+  description: 'We help you prepare your Nevada DMV paperwork in English or Spanish: appointment, forms, registration, title and license. Not the DMV.',
   breadcrumbLabel: 'DMV Services in Las Vegas',
   service: { name: 'DMV services', serviceType: 'Motor vehicle document preparation' },
   hero: {
@@ -127,7 +125,7 @@ const en: ServicePageContent = {
     notice: NOTICE.en,
     paragraphs: [
       'Nevada DMV transactions ask for forms, original documents and, often, an appointment. We explain in plain language what each one needs and help you prepare your documents with your information, so you go to the DMV with everything ready.',
-      'We are not attorneys and do not give legal advice. Our office is first come, first served, no appointment needed. The DMV appointment is a different thing: it is free and you get it yourself.',
+      'We are not attorneys and do not give legal advice. Our office is first come, first served, no appointment needed. The DMV appointment is a different thing: it is free, it is in your name and, if you want, we get it with you at no cost.',
     ],
   },
   features: {
@@ -140,7 +138,7 @@ const en: ServicePageContent = {
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain what the DMV asks for and how to fill out each field, in plain language.' },
       { icon: 'support', title: 'We review your documents', body: 'We go over the document list for your transaction with you, so nothing is missing.' },
       { icon: 'idcard', title: 'You decide and you sign', body: 'We prepare with the information you give us. You review and sign your forms.' },
-      { icon: 'clock', title: 'The appointment is free and it is yours', body: 'The DMV does not charge for appointments. You get it yourself, in your name, and we guide you through it.' },
+      { icon: 'clock', title: 'The appointment is free and it is yours', body: 'The DMV does not charge for appointments. It is in your name and, if you want, we get it with you at no cost.' },
       { icon: 'office', title: 'Office in Las Vegas', body: 'Come in with your original documents. We tell you how to get here.' },
       { icon: 'pin', title: 'First come, first served', body: 'Walk-ins welcome. If it is urgent, call us before you come.' },
     ],
@@ -160,7 +158,6 @@ const en: ServicePageContent = {
           { text: 'Vehicle registration services', href: '/en/dmv/vehicle-registration', description: 'We help you prepare and file your registration.' },
           { text: 'Duplicate title for a vehicle or trailer', href: '/en/dmv/title-duplicate', description: 'For personal vehicles and trailers titled in Nevada.' },
           { text: "Driver's license and permit help", href: '/en/dmv/drivers-permit', description: 'First license, renewal, instruction permit and Driver Authorization Card.' },
-          { text: 'Translation services for the DMV', href: '/en/dmv/dmv-translations', description: 'Documents in another language for your DMV transactions.' },
         ],
       },
       {
@@ -172,7 +169,6 @@ const en: ServicePageContent = {
           { text: 'I moved to Nevada with my car', href: '/en/dmv/vehicle-registration', description: 'Registration, Nevada insurance and emissions in Clark County.' },
           { text: 'I lost the title to my car or trailer', href: '/en/dmv/title-duplicate', description: 'Form VP 012 and who can request it.' },
           { text: 'My license is about to expire', href: '/en/dmv/drivers-permit', description: 'The DMV opens renewal 60 days before.' },
-          { text: 'My document is in another language', href: '/en/dmv/dmv-translations', description: 'What the DMV asks for in a translation.' },
           { text: 'I do not know which form I need', href: '/en/dmv/dmv-forms', description: 'We help you find it and fill it out.' },
         ],
       },
@@ -193,7 +189,7 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served. Bring your ID and the documents for your transaction.' },
       { title: 'We confirm your transaction and your documents', body: 'We go over which transaction you need, which original documents the DMV asks for and whether you need an appointment.' },
-      { title: 'We prepare with you and you go to the DMV ready', body: 'We fill out the forms with your information. You review every answer and sign.' },
+      { title: 'We prepare with you and you go to the DMV ready', body: 'We fill out the forms with your information. You review every answer and sign. If you want, we go with you to the DMV.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },

@@ -33,7 +33,7 @@ const es: ServicePageContent = {
     image: { src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
     items: [
       { icon: 'price', title: 'La cita del DMV es gratis', body: 'El DMV no cobra por las citas. Nosotros cobramos por la ayuda con tus documentos, no por la cita.' },
-      { icon: 'idcard', title: 'La cita es tuya', body: 'Se saca a tu nombre y no se puede pasar a otra persona. Te acompañamos mientras la sacas.' },
+      { icon: 'idcard', title: 'La cita es tuya', body: 'Se saca a tu nombre y no se puede pasar a otra persona. Si quieres, la sacamos contigo, sin costo.' },
       { icon: 'support', title: 'Documentos listos', body: 'Armamos contigo la lista de documentos originales que pide tu trámite antes de la cita.' },
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué pide el DMV y cómo funciona el sitio de citas, sin tecnicismos.' },
       { icon: 'clock', title: 'Algunos trámites no piden cita', body: 'El DMV permite hacer algunos en línea, como la renovación si cumples sus requisitos. Te decimos si el tuyo es uno de ellos.' },
@@ -51,10 +51,10 @@ const es: ServicePageContent = {
         title: 'Qué incluye este servicio',
         items: [
           { text: 'Revisamos contigo qué trámite necesitas y si el DMV pide cita para ese trámite' },
-          { text: 'Te acompañamos a sacar tu cita en el sitio oficial del DMV (dmv.nv.gov), a tu nombre' },
+          { text: 'Sacamos contigo tu cita en el sitio oficial del DMV (dmv.nv.gov), a tu nombre y sin costo' },
           { text: 'Armamos contigo la lista de documentos originales que pide tu trámite' },
           { text: 'Preparamos los formularios con tus datos', href: '/dmv/formularios-dmv', description: 'Mira cómo te ayudamos a llenarlos.' },
-          { text: 'Revisamos si algún documento necesita traducción', href: '/dmv/traducciones-dmv', description: 'El DMV pide traducciones de un traductor de su lista.' },
+          { text: 'Si quieres, te acompañamos al DMV el día de tu cita. El trámite lo presentas tú' },
         ],
       },
       {
@@ -78,7 +78,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Tu identificación' },
           { text: 'Los documentos originales de tu trámite: el DMV no acepta copias ni escaneos en varios trámites' },
-          { text: 'Si un documento está en otro idioma, avísanos: puede necesitar traducción' },
+          { text: 'Si un documento está en otro idioma, el DMV pide la traducción de un traductor de su lista' },
           { text: 'Un correo electrónico y un teléfono propios, para recibir los datos de tu cita' },
         ],
       },
@@ -99,8 +99,8 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada. Trae tu identificación y lo que tengas de tu trámite.' },
       { title: 'Revisamos tu trámite y tus documentos', body: 'Confirmamos contigo si tu trámite pide cita y qué documentos originales necesitas llevar.' },
-      { title: 'Sacas tu cita en el sitio del DMV', body: 'Te acompañamos mientras eliges la oficina y el horario que el DMV tenga disponible. La cita queda a tu nombre y es gratis.' },
-      { title: 'Llevas todo listo a tu cita', body: 'Con tus documentos y formularios revisados, vas al DMV el día de tu cita.' },
+      { title: 'Sacamos tu cita contigo en el sitio del DMV', body: 'Eliges la oficina y el horario que el DMV tenga disponible. La cita queda a tu nombre y no te cobramos por sacarla.' },
+      { title: 'Llevas todo listo a tu cita', body: 'Con tus documentos y formularios revisados, vas al DMV el día de tu cita. Si quieres, te acompañamos.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -119,7 +119,7 @@ const es: ServicePageContent = {
     items: [
       { q: '¿Cuánto cuesta la cita del DMV?', a: 'Nada. El DMV no cobra por las citas. Nosotros cobramos por ayudarte a preparar tus documentos, no por la cita. Las tarifas del trámite se pagan al DMV.' },
       { q: '¿Me consiguen una cita más rápido?', a: 'No. Las citas las da el DMV, son gratis y cada persona saca la suya, a su nombre. Venir con nosotros no te pasa antes que a otra persona.' },
-      { q: '¿Pueden sacar mi cita sin que yo esté?', a: 'No. La cita es personal y va a tu nombre. Te acompañamos en la oficina para que la saques tú, con la información correcta.' },
+      { q: '¿Pueden sacar mi cita sin que yo esté?', a: 'No. La cita es personal y va a tu nombre. La sacamos contigo en la oficina, con la información correcta y sin costo.' },
       { q: '¿Puedo hacer mi trámite sin cita?', a: 'Algunos trámites se pueden hacer en línea, sin cita, si cumples los requisitos del DMV. Te decimos si el tuyo es uno de ellos.' },
       { q: '¿Qué pasa si no hay citas disponibles?', a: 'Las citas disponibles las decide el DMV. No prometemos una fecha ni un horario. Te explicamos qué opciones da el DMV para tu trámite.' },
       { q: '¿Necesito cita para venir con ustedes?', a: 'No. Te atendemos por orden de llegada. La cita del DMV es aparte. Si es urgente, llámanos antes de venir.' },
@@ -152,7 +152,7 @@ const en: ServicePageContent = {
     image: { src: featureImg, alt: "Data's & Multiservices advisor smiling at her desk in the office" },
     items: [
       { icon: 'price', title: 'The DMV appointment is free', body: 'The DMV does not charge for appointments. We charge for the help with your documents, not for the appointment.' },
-      { icon: 'idcard', title: 'The appointment is yours', body: 'It is made in your name and cannot be passed to someone else. We guide you while you get it.' },
+      { icon: 'idcard', title: 'The appointment is yours', body: 'It is made in your name and cannot be passed to someone else. If you want, we get it with you, at no cost.' },
       { icon: 'support', title: 'Documents ready', body: 'We build the list of original documents your transaction asks for before the appointment.' },
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain what the DMV asks for and how the appointment site works, in plain language.' },
       { icon: 'clock', title: 'Some transactions need no appointment', body: 'The DMV lets you do some online, such as renewal if you meet its requirements. We tell you if yours is one of them.' },
@@ -170,10 +170,10 @@ const en: ServicePageContent = {
         title: 'What this service includes',
         items: [
           { text: 'We go over which transaction you need and whether the DMV asks for an appointment for it' },
-          { text: 'We guide you while you get your appointment on the official DMV website (dmv.nv.gov), in your name' },
+          { text: 'We get your appointment with you on the official DMV website (dmv.nv.gov), in your name and at no cost' },
           { text: 'We build with you the list of original documents your transaction asks for' },
           { text: 'We prepare the forms with your information', href: '/en/dmv/dmv-forms', description: 'See how we help you fill them out.' },
-          { text: 'We check whether any document needs translation', href: '/en/dmv/dmv-translations', description: 'The DMV asks for translations by a translator on its list.' },
+          { text: 'If you want, we go with you to the DMV on the day of your appointment. You file the transaction yourself' },
         ],
       },
       {
@@ -197,7 +197,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Your ID' },
           { text: 'The original documents for your transaction: the DMV does not accept copies or scans for several transactions' },
-          { text: 'If a document is in another language, tell us: it may need translation' },
+          { text: 'If a document is in another language, the DMV asks for a translation by a translator on its list' },
           { text: 'Your own email and phone number, to receive your appointment details' },
         ],
       },
@@ -218,8 +218,8 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served. Bring your ID and whatever you have for your transaction.' },
       { title: 'We review your transaction and your documents', body: 'We confirm with you whether your transaction asks for an appointment and which original documents to bring.' },
-      { title: 'You get your appointment on the DMV site', body: 'We guide you while you choose the office and the time the DMV has available. The appointment is in your name and free.' },
-      { title: 'You go to your appointment ready', body: 'With your documents and forms reviewed, you go to the DMV on the day of your appointment.' },
+      { title: 'We get your appointment with you on the DMV site', body: 'You choose the office and the time the DMV has available. The appointment is in your name and we do not charge you for getting it.' },
+      { title: 'You go to your appointment ready', body: 'With your documents and forms reviewed, you go to the DMV on the day of your appointment. If you want, we go with you.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
@@ -238,7 +238,7 @@ const en: ServicePageContent = {
     items: [
       { q: 'How much does the DMV appointment cost?', a: 'Nothing. The DMV does not charge for appointments. We charge for helping you prepare your documents, not for the appointment. Transaction fees are paid to the DMV.' },
       { q: 'Can you get me an appointment sooner?', a: 'No. The DMV gives out the appointments, they are free and each person gets their own, in their name. Coming to us does not move you ahead of anyone else.' },
-      { q: 'Can you get my appointment without me there?', a: 'No. The appointment is personal and goes in your name. We guide you in the office so you get it yourself, with the right information.' },
+      { q: 'Can you get my appointment without me there?', a: 'No. The appointment is personal and goes in your name. We get it with you in the office, with the right information and at no cost.' },
       { q: 'Can I do my transaction without an appointment?', a: 'Some transactions can be done online, with no appointment, if you meet the DMV requirements. We tell you if yours is one of them.' },
       { q: 'What if there are no appointments available?', a: 'The DMV decides which appointments are available. We do not promise a date or a time. We explain which options the DMV gives for your transaction.' },
       { q: 'Do I need an appointment to see you?', a: 'No. We see you first come, first served. The DMV appointment is separate. If it is urgent, call us before you come.' },

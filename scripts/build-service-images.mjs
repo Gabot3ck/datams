@@ -18,7 +18,7 @@ export const GROUPS = {
   // `servicios-dmv` = pilar /dmv/ (la imagen `dmv` del megamenú queda solo en el megamenú).
   dmv: [
     'servicios-dmv', 'citas-dmv', 'formularios-dmv', 'registracion-vehiculo',
-    'duplicado-titulo', 'permiso-conducir', 'traducciones-dmv',
+    'duplicado-titulo', 'permiso-conducir',
   ],
   // Pilares: `formularios-corte` = /corte/ y `otros-servicios` = /otros/.
   corte: ['formularios-corte', 'divorcios', 'custodia-ninos', 'ordenes-proteccion', 'small-claims', 'traducciones-corte'],

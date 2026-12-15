@@ -5,3 +5,6 @@
 /bienes-raices/* /  301
 /en/real-estate /en/  301
 /en/real-estate/* /en/  301
+# Traducciones para el DMV se borró el 2026-12-15 (pregunta 89, DECISIONES §3.17): va al pilar de DMV.
+/dmv/traducciones-dmv /dmv/  301
+/en/dmv/dmv-translations /en/dmv/  301

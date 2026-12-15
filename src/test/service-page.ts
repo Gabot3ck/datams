@@ -100,7 +100,7 @@ export const NO_CUBRE_NEGOCIO_EN: readonly string[] = [
 export const NO_CUBRE_DMV: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
   'No somos el DMV ni estamos afiliados a él: somos un negocio independiente que te ayuda a preparar tus documentos.',
-  'No damos citas del DMV. La cita es gratis y la sacas tú, a tu nombre, en dmv.nv.gov. Venir con nosotros no te pasa antes que a otra persona.',
+  'No vendemos citas del DMV. La cita es gratis y queda a tu nombre: si quieres, la sacamos contigo en dmv.nv.gov, sin costo. Venir con nosotros no te pasa antes que a otra persona.',
   'No prometemos que el DMV apruebe tu trámite ni en cuánto tiempo.',
 ];
 
@@ -108,7 +108,7 @@ export const NO_CUBRE_DMV: readonly string[] = [
 export const NO_CUBRE_DMV_EN: readonly string[] = [
   'We are not attorneys and do not give legal advice.',
   'We are not the DMV and are not affiliated with it: we are an independent business that helps you prepare your documents.',
-  'We do not give out DMV appointments. The appointment is free and you book it yourself at dmv.nv.gov, in your name. Coming to us does not move you ahead of anyone else.',
+  'We do not sell DMV appointments. The appointment is free and in your name: if you want, we get it with you at dmv.nv.gov, at no cost. Coming to us does not move you ahead of anyone else.',
   'We do not promise that the DMV will approve your application, or how long it will take.',
 ];
 

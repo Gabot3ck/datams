@@ -1,9 +1,5 @@
 import { canonicalURL, stripTrailingSlash } from './site';
 
-/** Servicios DMV: noindex hasta resolver la ley SB 169 (pregunta 87) y la lista de traductores del DMV (pregunta 89).
- *  El registro NRS 240A (pregunta 29) ya está confirmado (2026-12-08). Quitar cuando se respondan las dos. */
-const DMV_NOINDEX = { noindex: true } as const;
-
 export interface RoutePair {
   es: string;
   en: string;
@@ -85,13 +81,13 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/formularios-inmigracion', en: '/en/immigration/immigration-forms', enBuilt: true },
   // Real Estate: sin páginas desde 2026-12-08 (el menú lleva al Instagram; /bienes-raices/* redirige en public/_redirects).
   // ── Servicios DMV ──────────────────────────────────────────────────
-  { es: '/dmv/',                        en: '/en/dmv/',                       enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/citas-dmv',               en: '/en/dmv/dmv-appointments',       enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/formularios-dmv',         en: '/en/dmv/dmv-forms',              enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/registracion-vehiculo',   en: '/en/dmv/vehicle-registration',   enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/duplicado-titulo',        en: '/en/dmv/title-duplicate',        enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/permiso-conducir',        en: '/en/dmv/drivers-permit',         enBuilt: true, ...DMV_NOINDEX },
-  { es: '/dmv/traducciones-dmv',        en: '/en/dmv/dmv-translations',       enBuilt: true, ...DMV_NOINDEX },
+  // Indexables desde 2026-12-15 (preguntas 29, 87 y 89). Traducciones DMV se borró (pregunta 89): /dmv/traducciones-dmv redirige en public/_redirects.
+  { es: '/dmv/',                        en: '/en/dmv/',                       enBuilt: true },
+  { es: '/dmv/citas-dmv',               en: '/en/dmv/dmv-appointments',       enBuilt: true },
+  { es: '/dmv/formularios-dmv',         en: '/en/dmv/dmv-forms',              enBuilt: true },
+  { es: '/dmv/registracion-vehiculo',   en: '/en/dmv/vehicle-registration',   enBuilt: true },
+  { es: '/dmv/duplicado-titulo',        en: '/en/dmv/title-duplicate',        enBuilt: true },
+  { es: '/dmv/permiso-conducir',        en: '/en/dmv/drivers-permit',         enBuilt: true },
   // ── Formularios Corte ──────────────────────────────────────────────
   { es: '/corte/',                      en: '/en/court/',                     enBuilt: true },
   { es: '/corte/divorcios',             en: '/en/court/divorce',              enBuilt: true },
