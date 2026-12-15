@@ -49,6 +49,7 @@ const es: ServicePageContent = {
         nav: 'Qué incluye',
         title: 'Qué incluye este servicio',
         items: [
+          { text: 'Te ayudamos con los formularios de la Las Vegas Justice Court. Si tu caso va a otra justice court, como Henderson o North Las Vegas, sus formularios son distintos: pregunta en esa corte' },
           { text: 'Te explicamos qué formularios se llenan en Small Claims y qué datos pide cada uno' },
           { text: 'Llenamos los formularios con tus datos, los de la otra parte y lo que tú decidas reclamar' },
           { text: 'Revisamos que nombres, direcciones y montos coincidan con tus documentos' },
@@ -166,6 +167,7 @@ const en: ServicePageContent = {
         nav: "What's included",
         title: 'What this service includes',
         items: [
+          { text: 'We help with the Las Vegas Justice Court forms. If your case goes to another justice court, such as Henderson or North Las Vegas, its forms are different: ask that court' },
           { text: 'We explain which forms are filled out in small claims and what each one asks for' },
           { text: 'We fill out the forms with your details, the other party\'s and what you decide to claim' },
           { text: 'We check that names, addresses and amounts match your documents' },
