@@ -4,7 +4,7 @@ Web de taxes, notary public y servicios corporativos para comunidad hispana en E
 
 > **Cumplimiento legal (Nevada):** el negocio NO es despacho de abogados, por lo que en español está prohibido usar "notario", "notaría", "notarial" o "licenciado" en publicidad (incluye este sitio). Usar siempre **"Notary Public"** / "notary public". Ver NRS 240.085.
 
-> **Cumplimiento legal (IRS):** confirmado PTIN + AFSP. El cliente dice "agentes certificados" pero **no aparecen como EA en el directorio del IRS**: todo el sitio usa la regla AFSP hasta ver la tarjeta EA (`DECISIONES-NEGOCIO.md` §1.7): representación ante el IRS **solo** en auditorías de declaraciones que ellos prepararon; nunca en cobranza (deudas, acuerdos de pago, OIC) ni apelaciones. Prohibido "certificado/certified" para el AFSP. Usar "te acompañamos / te ayudamos a preparar tu solicitud".
+> **Cumplimiento legal (IRS):** confirmado PTIN + AFSP. El cliente dice "agentes certificados" pero **no aparecen como EA en el directorio del IRS**: todo el sitio usa la regla AFSP hasta ver la tarjeta EA (`DECISIONES-NEGOCIO.md` §1.7). Desde 2026-12-14 (pregunta 42) **no ofrecen representación ante el IRS en nada**, tampoco en auditorías: te explicamos y te ayudamos a preparar, y el cliente presenta. Quien necesite representación: "un abogado de impuestos, un CPA o un Enrolled Agent" (en el aviso legal, "un profesional autorizado"). Prohibido "certificado/certified" para el AFSP. Usar "te acompañamos / te ayudamos a preparar tu solicitud".
 
 > **Datos de keywords:** `reference-data/` (gitignored) tiene los exports originales de Keyword Planner (UTF-16, tabulado; volúmenes en rangos 0/50/500/5000) y la copia original de `CONTENT-STRATEGY.md`. La versión vigente de la estrategia es `reference-md/CONTENT-STRATEGY.md`.
 
@@ -347,7 +347,7 @@ Todo centralizado en `src/config/site.ts`:
 - [x] Menú mobile estilo auna.org/pe (2026-11-30): panel fijo con scroll propio, 3 niveles. Diseño y plan en `docs/superpowers/`
 - [x] URLs reales en tarjetas de Services del Home (`/taxes`, `/notary-public`, `/negocio`)
 - [x] CTAs sin "Agendar cita" (solo orden de llegada): llamada `tel:` en Navbar, `ServiceHero` y `CtaSection`; "Cómo llegar" (`BUSINESS.directionsUrl`) en `CommunitySection`, menú mobile y `CtaBanner`. Ver `DECISIONES-NEGOCIO.md` §6.2
-- [ ] Copy por decidir: "Notary Public Certificada" (Community) y "Garantizamos tener el mejor reembolso" (WhyUs)
+- [ ] Copy por decidir: "Notary Public Certificada" (Community). WhyUs ya dice "Reembolso justo" (2026-12-14)
 - [ ] Confirmar con el cliente si la consulta es gratis (pregunta 5 de `DECISIONES-NEGOCIO.md`); si lo es, puede volver a los CTA
 - [x] `Navbar.test.ts` tolera CRLF (regex `\r?\n`); suite completa en verde
 - [ ] Limitar el ancho de párrafos: `max-w-*` está redefinido en `@theme` (xs=425px, md=768px…), así que esas clases casi no limitan
