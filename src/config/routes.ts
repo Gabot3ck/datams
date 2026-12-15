@@ -101,7 +101,6 @@ export const ROUTES: RoutePair[] = [
   { es: '/otros/aplicacion-empleo',     en: '/en/other/job-applications',     enBuilt: true },
   { es: '/otros/desempleo',             en: '/en/other/unemployment',         enBuilt: true },
   { es: '/otros/duplicado-actas',       en: '/en/other/birth-certificate-copy', enBuilt: true },
-  { es: '/otros/ayuda-citas',           en: '/en/other/appointment-help',     enBuilt: true, noindex: true }, // §3.11, SB 169 y consulado "sin intermediarios" (dudas O1 y O2)
   { es: '/otros/copias-impresiones-fax', en: '/en/other/copies-printing-fax', enBuilt: true },
 ];
 

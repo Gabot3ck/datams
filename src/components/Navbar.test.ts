@@ -242,9 +242,9 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
   const tabEs = src.slice(src.search(/label: "Otros Servicios",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "Nosotros"'));
   const tabEn = src.slice(src.search(/label: "Other Services",\r?\n(?:\s+imageKey: "[^"]+",\r?\n)?\s+items: \[/), src.indexOf('{ label: "About Us"'));
 
-  it('la pestaña queda con 6 ítems en ES y EN', () => {
-    expect(tabEs.match(/\{ label: /g)).toHaveLength(6);
-    expect(tabEn.match(/\{ label: /g)).toHaveLength(6);
+  it('la pestaña queda con 5 ítems en ES y EN (citas se borró 2026-12-15)', () => {
+    expect(tabEs.match(/\{ label: /g)).toHaveLength(5);
+    expect(tabEn.match(/\{ label: /g)).toHaveLength(5);
   });
   it('Rompetiket une revisión y pago de tickets en un solo ítem', () => {
     expect(src).toContain('{ label: "Rompetiket", href: "/otros/tickets-transito", description: "Revisamos tus multas de tránsito y te ayudamos a pagarlas" }');
@@ -256,9 +256,8 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
     expect(src).not.toMatch(/ticket dismissal/i);
     expect(src).not.toContain('pelear multas');
   });
-  it('"Ayuda para sacar citas" reemplaza a "Citas de consulado", sin "Agendamiento"', () => {
-    expect(src).toContain('{ label: "Ayuda para sacar citas", href: "/otros/ayuda-citas", description: "Consulados, bancos, oficinas de gobierno y más" }');
-    expect(src).toContain('{ label: "Appointment help", href: "/en/other/appointment-help", description: "Consulates, banks, government offices and more" }');
+  it('sin la página de citas (borrada 2026-12-15, pregunta 108) ni "Agendamiento"', () => {
+    expect(src).not.toMatch(/ayuda-citas|appointment-help|Ayuda para sacar citas/);
     expect(src).not.toContain('Citas de consulado');
     expect(src).not.toMatch(/Agendamiento/);
   });

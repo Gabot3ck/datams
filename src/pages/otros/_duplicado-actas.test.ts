@@ -23,8 +23,8 @@ describe('/otros/duplicado-actas', () => {
     expect(main).toContain('La copia certificada la emite el gobierno, no nosotros');
     expect(main).toContain('No emitimos actas');
   });
-  it('enlaza a citas, copias y desempleo dentro de <main>', async () => {
+  it('enlaza a tickets, copias y desempleo dentro de <main>', async () => {
     const main = mainOf(await render());
-    for (const p of ['/otros/ayuda-citas', '/otros/copias-impresiones-fax', '/otros/desempleo']) expect(main).toContain(`href="${p}"`);
+    for (const p of ['/otros/tickets-transito', '/otros/copias-impresiones-fax', '/otros/desempleo']) expect(main).toContain(`href="${p}"`);
   });
 });

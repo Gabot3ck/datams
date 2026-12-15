@@ -13,7 +13,7 @@ describe('/otros/desempleo', () => {
     });
   });
   it('muestra los pasos del proceso', async () => {
-    expectProcessSteps(await render(), ['Ven a la oficina', 'Reunimos tus datos', 'Llenamos tu solicitud en el sitio del DETR', 'Guardas tu confirmación y certificas cada semana']);
+    expectProcessSteps(await render(), ['Ven a la oficina', 'Reunimos tus datos', 'Creamos tu cuenta y llenas la solicitud con nosotros', 'Guardas tu confirmación y certificas cada semana']);
   });
   it('es indexable', async () => {
     expect(await render()).not.toMatch(/noindex/);
@@ -24,8 +24,8 @@ describe('/otros/desempleo', () => {
     expect(main).toContain('lo decide el DETR');
     expect(main).not.toMatch(/garantizamos|te aprobamos/i);
   });
-  it('enlaza a empleo, citas y copias dentro de <main>', async () => {
+  it('enlaza a empleo, actas y copias dentro de <main>', async () => {
     const main = mainOf(await render());
-    for (const p of ['/otros/aplicacion-empleo', '/otros/ayuda-citas', '/otros/copias-impresiones-fax']) expect(main).toContain(`href="${p}"`);
+    for (const p of ['/otros/aplicacion-empleo', '/otros/duplicado-actas', '/otros/copias-impresiones-fax']) expect(main).toContain(`href="${p}"`);
   });
 });

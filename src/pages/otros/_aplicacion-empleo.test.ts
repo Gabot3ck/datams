@@ -23,8 +23,8 @@ describe('/otros/aplicacion-empleo', () => {
     expect(main).toContain('No prometemos que te contraten');
     expect(main).not.toMatch(/garantizamos|te contratamos/i);
   });
-  it('enlaza a desempleo, copias y citas dentro de <main>', async () => {
+  it('enlaza a desempleo, copias y tickets dentro de <main>', async () => {
     const main = mainOf(await render());
-    for (const p of ['/otros/desempleo', '/otros/copias-impresiones-fax', '/otros/ayuda-citas']) expect(main).toContain(`href="${p}"`);
+    for (const p of ['/otros/desempleo', '/otros/copias-impresiones-fax', '/otros/tickets-transito']) expect(main).toContain(`href="${p}"`);
   });
 });

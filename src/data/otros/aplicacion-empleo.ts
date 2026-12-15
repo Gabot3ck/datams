@@ -44,7 +44,9 @@ const es: ServicePageContent = {
         items: [
           { text: 'Te explicamos qué pide la aplicación del puesto que te interesa' },
           { text: 'Llenamos la aplicación con tus datos, en línea o en papel' },
-          { text: 'Te ayudamos a crear tu cuenta en el portal del empleador' },
+          { text: 'Te ayudamos a crear tu cuenta en portales de empleo y en el del empleador' },
+          { text: 'Armamos contigo tu currículum, con tus datos y tu experiencia' },
+          { text: 'Te ayudamos a prepararte para la entrevista: qué suelen preguntar y qué llevar' },
           { text: 'Revisamos que las fechas, nombres y datos de contacto de tus empleos coincidan' },
           { text: 'Tú revisas todo y envías tu aplicación' },
           { text: 'Si necesitas imprimir o copiar algo, lo haces aquí', href: '/otros/copias-impresiones-fax', description: 'Directo en nuestra oficina.' },
@@ -95,7 +97,7 @@ const es: ServicePageContent = {
     cards: [
       { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
       { title: 'Copias, impresiones y fax', body: 'Imprime tu currículum o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
-      { title: 'Ayuda para sacar citas', body: 'Consulados, bancos y oficinas de gobierno. La cita es tuya y te acompañamos.', href: '/otros/ayuda-citas', image: { src: IMGS.citas, alt: ALT.citas.es } },
+      { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
     ],
   },
   faq: {
@@ -105,7 +107,7 @@ const es: ServicePageContent = {
       { q: '¿Cuánto cuesta?', a: 'Depende de la aplicación. Te decimos el precio en la oficina antes de empezar.' },
       { q: '¿Pueden aplicar por mí sin que yo esté?', a: 'No. Llenamos la aplicación contigo en la oficina, para que tú revises cada respuesta y decidas qué información compartes.' },
       { q: '¿Necesito saber inglés?', a: 'No. Te explicamos cada campo en español. Te atendemos en español y en inglés.' },
-      { q: '¿Hacen mi currículum?', a: 'Si ya tienes uno, tráelo y lo usamos para llenar la aplicación. Si necesitas armarlo, pregúntanos en la oficina.' },
+      { q: '¿Hacen mi currículum?', a: 'Sí. Armamos contigo tu currículum, con tus datos y tu experiencia. Si ya tienes uno, tráelo y lo usamos.' },
       { q: '¿Necesito cita para venir con ustedes?', a: 'No. Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
     ],
   },
@@ -153,7 +155,9 @@ const en: ServicePageContent = {
         items: [
           { text: 'We explain what the application for the job you want asks for' },
           { text: 'We fill out the application with your information, online or on paper' },
-          { text: 'We help you create your account on the employer portal' },
+          { text: 'We help you create your account on job portals and on the employer portal' },
+          { text: 'We build your resume with you, with your information and your experience' },
+          { text: 'We help you get ready for the interview: what they usually ask and what to bring' },
           { text: 'We check that the dates, names and contact details of your jobs match' },
           { text: 'You review everything and send your application' },
           { text: 'If you need to print or copy something, you can do it here', href: '/en/other/copies-printing-fax', description: 'Right at our office.' },
@@ -204,7 +208,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
       { title: 'Copies, printing and fax', body: 'Print your resume or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
-      { title: 'Appointment help', body: 'Consulates, banks and government offices. The appointment is yours and we guide you.', href: '/en/other/appointment-help', image: { src: IMGS.citas, alt: ALT.citas.en } },
+      { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
     ],
   },
   faq: {
@@ -214,7 +218,7 @@ const en: ServicePageContent = {
       { q: 'How much does it cost?', a: 'It depends on the application. We tell you the price at the office before we start.' },
       { q: 'Can you apply for me without me there?', a: 'No. We fill out the application with you in the office, so you review every answer and decide what information you share.' },
       { q: 'Do I need to know English?', a: 'No. We explain each field in plain language. We serve you in English and Spanish.' },
-      { q: 'Do you make my resume?', a: 'If you already have one, bring it and we use it to fill out the application. If you need to build one, ask us at the office.' },
+      { q: 'Do you make my resume?', a: 'Yes. We build your resume with you, with your information and your experience. If you already have one, bring it and we use it.' },
       { q: 'Do I need an appointment to see you?', a: 'No. We see you first come, first served. If it is urgent, call us before you come.' },
     ],
   },

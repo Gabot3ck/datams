@@ -24,7 +24,7 @@ export const GROUPS = {
   corte: ['formularios-corte', 'divorcios', 'custodia-ninos', 'ordenes-proteccion', 'small-claims', 'traducciones-corte'],
   otros: [
     'otros-servicios', 'tickets-transito', 'aplicacion-empleo', 'desempleo',
-    'duplicado-actas', 'ayuda-citas', 'copias-impresiones-fax',
+    'duplicado-actas', 'copias-impresiones-fax',
   ],
   'notary-public': [
     'carta-poder', 'permiso-salida-menores', 'autorizacion-vehiculo-corralon', 'titulos-casas-moviles',
