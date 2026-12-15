@@ -10,7 +10,7 @@ import imgEin from '../../assets/images/itin-ein/datamultiservices-itin-ein-soli
 const es: ServicePageContent = {
   title: "Asesoría de Impuestos para Negocios | Las Vegas",
   description:
-    "Te ayudamos a entender y organizar las obligaciones de impuestos de tu negocio o LLC, en español, en Las Vegas. Te atendemos por orden de llegada.",
+    "Orientación y seguimiento sin costo para los impuestos de tu negocio o LLC, en español, en Las Vegas. Te atendemos por orden de llegada.",
   breadcrumbLabel: "Asesoría de Impuestos para Negocios en Las Vegas",
   service: { name: 'Asesoría de impuestos para negocios', serviceType: 'Business tax guidance' },
   hero: {
@@ -20,8 +20,8 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' },
     imagePosition: 'object-[50%_68%]',
     paragraphs: [
-      'Cuando tienes tu propio negocio, los impuestos no son solo una declaración al año. Hay fechas, formularios y registros que llevar durante todo el año, y es fácil no saber por dónde empezar. Aquí te orientamos, en español, para que entiendas qué te toca y lo tengas organizado.',
-      'Sirve si ya tienes un Sole Proprietor, una LLC o una S-Corp, o si estás por abrir tu negocio y quieres saber qué impuestos vienen. Es orientación de impuestos para entender tus obligaciones, no asesoría legal.',
+      'Cuando tienes tu propio negocio, los impuestos no son solo una declaración al año. Hay fechas, formularios y registros que llevar durante todo el año, y es fácil no saber por dónde empezar. Aquí te orientamos y te damos seguimiento durante el año, sin costo y en español, para que entiendas qué te toca y lo tengas organizado. Te atiende David Takamura, manager de la oficina.',
+      'Sirve si ya tienes un Sole Proprietor, una LLC o una S-Corp, si estás por abrir tu negocio y quieres saber qué impuestos vienen, o si tu negocio también opera en otros estados. Es orientación de impuestos para entender tus obligaciones, no asesoría legal.',
     ],
   },
   features: {
@@ -35,7 +35,7 @@ const es: ServicePageContent = {
       { icon: 'support', title: 'Te explicamos tu estructura', body: 'Sole Proprietor, LLC o S-Corp: te contamos en general cómo tributa cada una y qué cambia para ti.' },
       { icon: 'clock', title: 'Te avisamos las fechas clave', body: 'Cada tipo de negocio tiene sus propias fechas. Te decimos cuáles son las tuyas para que no te tomen por sorpresa.' },
       { icon: 'afsp', title: 'Preparadores con PTIN y AFSP', body: 'Preparadores con PTIN que completaron el Annual Filing Season Program del IRS. Te decimos con claridad qué sí y qué no podemos hacer por ti.' },
-      { icon: 'pin', title: 'Conocemos Nevada', body: 'Te explicamos cómo se ve el panorama de impuestos para un negocio en Las Vegas, incluidas las obligaciones del estado y de la ciudad.' },
+      { icon: 'price', title: 'Sin costo', body: 'La orientación y el seguimiento no tienen costo. Si después necesitas que preparemos un trámite, te decimos el precio antes de empezar.' },
       { icon: 'idcard', title: 'Con SSN o ITIN', body: 'Te atendemos tengas Social Security o ITIN. Si tu negocio necesita un EIN, te ayudamos a preparar la solicitud.' },
     ],
   },
@@ -51,6 +51,7 @@ const es: ServicePageContent = {
           { text: 'Explicación del impuesto de autoempleo (self-employment tax) y de los pagos estimados trimestrales' },
           { text: 'Cómo llevar tus registros: ingresos, gastos y comprobantes del negocio' },
           { text: 'Qué formularios y fechas te corresponden en el año' },
+          { text: 'Formularios de nómina federal: preparamos el 941 de cada trimestre y los W-2 de tus empleados' },
           { text: 'Tu declaración de negocio', href: '/taxes/declaracion-negocio', description: 'Cuando llegue la fecha, preparamos la declaración de tu negocio o LLC.' },
           { text: 'Formularios 1099-NEC para tus contratistas', href: '/taxes/formularios-1099', description: 'Si le pagas a contratistas, te explicamos y preparamos los formularios.' },
           { text: 'Solicitud de EIN', href: '/itin-ein/solicitar-ein', description: 'Si tu negocio todavía no tiene EIN, te ayudamos a preparar la solicitud.' },
@@ -73,8 +74,9 @@ const es: ServicePageContent = {
         intro: 'Nevada no cobra impuesto estatal sobre la renta, pero tu negocio puede tener otras obligaciones estatales y locales.',
         items: [
           { text: 'Licencia de negocio del estado y permisos de la ciudad o el condado, según tu actividad' },
-          { text: 'Otros impuestos o cuotas del estado que pueden aplicar según el tipo y el tamaño del negocio, como el Commerce Tax' },
-          { text: 'Te explicamos que existen y cuándo preguntar. Los detalles y las fechas los confirmas con el estado o con la ciudad' },
+          { text: 'Preparamos y te orientamos con el Modified Business Tax (el impuesto de nómina de Nevada) y el sales tax (impuesto de ventas)' },
+          { text: 'Commerce Tax: aplica según el tamaño del negocio. Te explicamos si te toca' },
+          { text: 'Si tu negocio también opera en otros estados, te orientamos sobre lo que pide cada uno' },
           { text: 'Si tu negocio es nuevo y aún no tiene licencia, la creación de licencia es un trámite aparte' },
         ],
       },
@@ -122,7 +124,7 @@ const es: ServicePageContent = {
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
       { title: 'Cuéntanos de tu negocio', body: 'Qué haces, cómo está constituido, si tienes socios o contratistas, y qué te preocupa. Si tienes tus números a mano, mejor.' },
       { title: 'Revisamos y te explicamos', body: 'Repasamos qué impuestos y fechas te corresponden, y te lo explicamos en español, paso a paso.' },
-      { title: 'Sales con claridad', body: 'Sabes qué te toca hacer y cuándo, y qué servicio, si alguno, te hace falta para cumplirlo.' },
+      { title: 'Te damos seguimiento durante el año', body: 'Sabes qué te toca hacer y cuándo. Durante el año puedes volver con tus dudas, sin costo, y te decimos qué servicio, si alguno, te hace falta.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -140,6 +142,9 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿La asesoría de impuestos de negocio es asesoría legal?', a: 'No. Es orientación de impuestos: te explicamos qué obligaciones tiene tu negocio y cómo organizarte. No somos abogados, así que no damos asesoría legal ni decidimos por ti temas como el tipo de entidad.' },
+      { q: '¿La asesoría tiene costo?', a: 'No. La orientación y el seguimiento durante el año no tienen costo. Si necesitas que preparemos tu declaración u otro trámite, te decimos el precio antes de empezar.' },
+      { q: '¿Quién me atiende?', a: 'Te atiende David Takamura, manager de la oficina, en español o en inglés.' },
+      { q: '¿Atienden negocios que aún no abren o que operan en otros estados?', a: 'Sí. Si estás por abrir, te explicamos qué impuestos vienen. Si tu negocio opera en otros estados, te orientamos sobre lo que pide cada uno.' },
       { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
       { q: 'Nevada no tiene impuesto estatal sobre la renta. ¿Entonces mi negocio no paga impuestos?', a: 'Sí tiene obligaciones. Nevada no cobra impuesto estatal sobre la renta, pero tu negocio igual declara al IRS a nivel federal y puede tener licencia, permisos y otros impuestos o cuotas del estado y de la ciudad. Te explicamos cuáles suelen aplicar y dónde confirmarlos.' },
       { q: '¿Cuándo conviene venir?', a: 'Entre más temprano, mejor: al abrir tu negocio, a mitad de año o antes de que termine el año. Así llevas tus registros desde el inicio y no los reconstruyes a última hora. También puedes venir cuando ya tengas dudas o una fecha encima.' },
@@ -151,7 +156,7 @@ const es: ServicePageContent = {
 const en: ServicePageContent = {
   title: "Small Business Tax Advice | Las Vegas",
   description:
-    "We help you understand and organize the tax obligations of your business or LLC in Las Vegas, in English or Spanish. Walk-ins welcome.",
+    "Free guidance and follow-up on the taxes of your business or LLC in Las Vegas, in English or Spanish. Walk-ins welcome.",
   breadcrumbLabel: "Small Business Tax Advice in Las Vegas",
   service: { name: 'Small business tax advice', serviceType: 'Business tax guidance' },
   hero: {
@@ -161,8 +166,8 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' },
     imagePosition: 'object-[50%_68%]',
     paragraphs: [
-      'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you, in English or Spanish, so you understand what applies to you and keep it organized.',
-      'It works whether you are a sole proprietor, already have an LLC or an S-Corp, or are about to open a business and want to know which taxes are coming. It is tax guidance to help you understand your obligations, not legal advice.',
+      'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you and follow up during the year, free of charge, in English or Spanish, so you understand what applies to you and keep it organized. You are seen by David Takamura, the office manager.',
+      'It works whether you are a sole proprietor, already have an LLC or an S-Corp, are about to open a business and want to know which taxes are coming, or your business also operates in other states. It is tax guidance to help you understand your obligations, not legal advice.',
     ],
   },
   features: {
@@ -176,7 +181,7 @@ const en: ServicePageContent = {
       { icon: 'support', title: 'We explain your structure', body: 'Sole Proprietor, LLC or S-Corp: we tell you in general terms how each one is taxed and what changes for you.' },
       { icon: 'clock', title: 'We tell you the key dates', body: 'Each type of business has its own dates. We tell you yours so they do not catch you by surprise.' },
       { icon: 'afsp', title: 'Preparers with a PTIN and the AFSP', body: 'Preparers with a PTIN who completed the IRS Annual Filing Season Program (AFSP). We tell you clearly what we can and cannot do for you.' },
-      { icon: 'pin', title: 'We know Nevada', body: 'We explain what the tax picture looks like for a business in Las Vegas, including state and city obligations.' },
+      { icon: 'price', title: 'Free of charge', body: 'The guidance and follow-up are free. If you later need us to prepare something, we tell you the price before we start.' },
       { icon: 'idcard', title: 'With SSN or ITIN', body: 'We help you whether you have a Social Security number or an ITIN. If your business needs an EIN, we help you prepare the application.' },
     ],
   },
@@ -192,6 +197,7 @@ const en: ServicePageContent = {
           { text: 'An explanation of self-employment tax and quarterly estimated payments' },
           { text: 'How to keep your records: business income, expenses and receipts' },
           { text: 'Which forms and dates apply to you during the year' },
+          { text: 'Federal payroll forms: we prepare your quarterly 941 and your employees\' W-2s' },
           { text: 'Your business tax return', href: '/en/taxes/business-tax-return', description: 'When the time comes, we prepare the return for your business or LLC.' },
           { text: '1099-NEC forms for your contractors', href: '/en/taxes/1099-forms', description: 'If you pay contractors, we explain and prepare the forms.' },
           { text: 'EIN application', href: '/en/itin-ein/ein-application', description: 'If your business does not have an EIN yet, we help you prepare the application.' },
@@ -214,8 +220,9 @@ const en: ServicePageContent = {
         intro: 'Nevada has no state income tax, but your business may have other state and local obligations.',
         items: [
           { text: 'State business license and city or county permits, depending on your activity' },
-          { text: 'Other state taxes or fees that may apply depending on the type and size of the business, such as the Commerce Tax' },
-          { text: 'We explain that they exist and when to ask. You confirm the details and dates with the state or the city' },
+          { text: 'We prepare and guide you on the Modified Business Tax (Nevada\'s payroll tax) and sales tax' },
+          { text: 'Commerce Tax: it applies depending on the size of the business. We explain whether it applies to you' },
+          { text: 'If your business also operates in other states, we guide you on what each one requires' },
           { text: 'If your business is new and has no license yet, creating the license is a separate process' },
         ],
       },
@@ -263,7 +270,7 @@ const en: ServicePageContent = {
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served, including evenings and Saturdays.' },
       { title: 'Tell us about your business', body: 'What you do, how it is set up, whether you have partners or contractors, and what worries you. If you have your numbers on hand, even better.' },
       { title: 'We review and explain', body: 'We go over which taxes and dates apply to you, and explain it in plain language, in English or Spanish, step by step.' },
-      { title: 'You leave with clarity', body: 'You know what you need to do and when, and which service, if any, you need to get it done.' },
+      { title: 'We follow up during the year', body: 'You know what you need to do and when. During the year you can come back with your questions, free of charge, and we tell you which service, if any, you need.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
@@ -281,6 +288,9 @@ const en: ServicePageContent = {
     kicker: "We answer your questions",
     items: [
       { q: 'Is business tax advice the same as legal advice?', a: 'No. It is tax guidance: we explain what obligations your business has and how to organize. We are not attorneys, so we do not give legal advice or decide for you matters such as the type of entity.' },
+      { q: 'Is there a charge for the advice?', a: 'No. The guidance and follow-up during the year are free. If you need us to prepare your return or another filing, we tell you the price before we start.' },
+      { q: 'Who will I meet with?', a: 'You are seen by David Takamura, the office manager, in English or Spanish.' },
+      { q: 'Do you help businesses that have not opened yet or that operate in other states?', a: 'Yes. If you are about to open, we explain which taxes are coming. If your business operates in other states, we guide you on what each one requires.' },
       { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal and tax decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },
       { q: 'Nevada has no state income tax. Does that mean my business pays no taxes?', a: 'It still has obligations. Nevada has no state income tax, but your business still files with the IRS at the federal level and may have a license, permits and other state and city taxes or fees. We explain which ones usually apply and where to confirm them.' },
       { q: 'When is the best time to come in?', a: 'The earlier the better: when you open your business, midyear or before the year ends. That way you keep your records from the start and do not rebuild them at the last minute. You can also come when you already have questions or a date coming up.' },

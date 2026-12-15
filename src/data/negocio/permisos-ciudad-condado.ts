@@ -9,7 +9,7 @@ import imgAsesoria from '../../assets/images/negocio/datamultiservices-negocio-a
 
 const es: ServicePageContent = {
   title: 'Permisos y Licencias de Negocio | Las Vegas',
-  description: 'Te ayudamos a preparar tu solicitud de licencia o permiso de negocio en Las Vegas, Clark County, Henderson o North Las Vegas. No somos abogados.',
+  description: 'Te ayudamos con tu licencia o permiso de negocio en Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City o Mesquite. No somos abogados.',
   breadcrumbLabel: 'Permisos y Licencias de Negocio en Las Vegas',
   service: { name: 'Permisos y licencias locales de negocio', serviceType: 'Local business license application preparation' },
   hero: {
@@ -18,7 +18,7 @@ const es: ServicePageContent = {
     headingAccent: 'en Las Vegas',
     image: { src: heroImg, alt: 'Hombre con un mapa en el celular y las llaves de un local vacío, frente a su puerta de vidrio' },
     paragraphs: [
-      'Además de la licencia del estado, tu negocio puede necesitar una licencia o un permiso de la ciudad o del condado donde opera. Según la dirección de tu negocio, le toca a City of Las Vegas, a Clark County, a Henderson o a North Las Vegas. Aquí te ayudamos a preparar tu solicitud, en español, con tus datos.',
+      'Además de la licencia del estado, tu negocio puede necesitar una licencia o un permiso de la ciudad o del condado donde opera. Según la dirección de tu negocio, le toca a City of Las Vegas, a Clark County, a Henderson, a North Las Vegas, a Boulder City o a Mesquite. Aquí te ayudamos a preparar tu solicitud, en español, con tus datos.',
       'No somos abogados ni damos asesoría legal. Preparamos la solicitud con tu información: no prometemos que te la aprueben ni en cuánto tiempo, porque eso lo decide cada oficina. Te atendemos por orden de llegada, sin cita.',
     ],
   },
@@ -47,7 +47,7 @@ const es: ServicePageContent = {
         nav: 'Qué incluye',
         title: 'Qué incluye este servicio',
         items: [
-          { text: 'Te ayudamos a ubicar en qué jurisdicción está tu negocio: City of Las Vegas, Clark County (zonas no incorporadas), Henderson o North Las Vegas' },
+          { text: 'Te ayudamos a ubicar en qué jurisdicción está tu negocio: City of Las Vegas, Clark County (zonas no incorporadas), Henderson, North Las Vegas, Boulder City o Mesquite' },
           { text: 'Te ayudamos a preparar la solicitud de licencia o permiso de esa jurisdicción con tus datos' },
           { text: 'Revisamos que no falte ningún campo ni documento de la lista de la oficina' },
           { text: 'Tú decides cada respuesta y revisas todo antes de presentar' },
@@ -64,9 +64,10 @@ const es: ServicePageContent = {
           { text: 'City of Las Vegas: para negocios dentro de los límites de la ciudad. Pide una solicitud propia y, según el caso, documentos como el contrato de arrendamiento a nombre de la misma entidad del negocio' },
           { text: 'Clark County: para negocios en las zonas no incorporadas del condado. Antes de aplicar se identifica la jurisdicción principal con el localizador oficial del condado' },
           { text: 'Henderson: la solicitud nueva se hace por SilverFlume y el negocio debe estar registrado y activo ante la Secretaría de Estado' },
-          { text: 'North Las Vegas: tiene su propia oficina de licencias de negocio. Te ayudamos a preparar tu solicitud con los datos de tu negocio' },
+          { text: 'North Las Vegas: tiene su propia oficina de licencias de negocio. Suele pedir tu identificación, tu Social Security o ITIN Number y tus datos personales' },
+          { text: 'Boulder City y Mesquite: cada una tiene su propia oficina de licencias de negocio. Te ayudamos a preparar tu solicitud con los datos de tu negocio' },
           { text: 'Si tu negocio opera en más de una jurisdicción, puede necesitar una licencia en cada una' },
-          { text: 'Algunas actividades piden además permisos de otras agencias. Lo confirmas con la oficina de tu jurisdicción' },
+          { text: 'Atendemos todo tipo de negocio. Algunas actividades, como la venta de alcohol, la comida o los trabajos de contratista, piden además permisos de otras agencias. Te ayudamos a ver cuáles te tocan y a preparar la solicitud de tu ciudad o condado' },
         ],
       },
       {
@@ -104,9 +105,9 @@ const es: ServicePageContent = {
     headingAccent: 'funciona?',
     steps: [
       { title: 'Ven con la dirección de tu negocio', body: 'Te atendemos por orden de llegada. Trae tu identificación y los datos de tu negocio.' },
-      { title: 'Ubicamos tu jurisdicción', body: 'Revisamos contigo si tu dirección es de City of Las Vegas, de Clark County, de Henderson o de North Las Vegas.' },
+      { title: 'Ubicamos tu jurisdicción', body: 'Revisamos contigo si tu dirección es de City of Las Vegas, de Clark County, de Henderson, de North Las Vegas, de Boulder City o de Mesquite.' },
       { title: 'Preparamos tu solicitud', body: 'Llenamos la solicitud de esa oficina con la información que tú nos das y revisamos que no falte nada.' },
-      { title: 'Revisas y se presenta con tu visto bueno', body: 'Lees todo con calma y, con tu aprobación, se presenta ante la oficina. Las cuotas se pagan aparte.' },
+      { title: 'Revisas y lo presentamos contigo presente', body: 'Lees todo con calma y, con tu aprobación, lo presentamos ante la oficina contigo presente. Las cuotas se pagan aparte.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -128,6 +129,8 @@ const es: ServicePageContent = {
       { q: '¿Me aseguran que aprueben mi licencia o permiso?', a: 'No. La aprobación la decide cada oficina. Te ayudamos a preparar la solicitud y a revisar que no falte nada, pero no prometemos el resultado ni el tiempo.' },
       { q: '¿Hacen la inspección o ven la zonificación de mi local?', a: 'No. No hacemos inspecciones ni trámites de zonificación. Si tu actividad los requiere, lo confirmas con la oficina de tu ciudad o condado.' },
       { q: '¿Me dan asesoría legal sobre mi licencia?', a: 'No. No somos abogados ni damos asesoría legal. Preparamos tu solicitud con la información que tú nos das. Para una duda legal, habla con un abogado.' },
+      { q: 'Mi negocio está en Summerlin: ¿a quién le toca?', a: 'Summerlin no es una ciudad aparte. Según tu dirección, le toca City of Las Vegas o Clark County. Lo revisamos contigo con el localizador oficial del condado.' },
+      { q: '¿Cuánto cuesta?', a: 'El precio de nuestro servicio depende de tu caso. Te lo decimos en la oficina antes de empezar. Las cuotas de la ciudad o el condado las pagas tú directamente, aparte.' },
       { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Trae tu identificación y los datos de tu negocio. Si es urgente, llámanos antes de venir.' },
     ],
   },
@@ -135,7 +138,7 @@ const es: ServicePageContent = {
 
 const en: ServicePageContent = {
   title: 'Las Vegas and Clark County Business Permits',
-  description: 'We help you prepare your business license or permit application in Las Vegas, Clark County, Henderson or North Las Vegas. We are not attorneys.',
+  description: 'We help with your business license or permit in Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City or Mesquite. We are not attorneys.',
   breadcrumbLabel: 'Business Permits and Licenses in Las Vegas',
   service: { name: 'Local business permits and licenses', serviceType: 'Local business license application preparation' },
   hero: {
@@ -144,7 +147,7 @@ const en: ServicePageContent = {
     headingAccent: 'in Las Vegas',
     image: { src: heroImg, alt: 'Man holding a map on his phone and the keys to an empty storefront, in front of its glass door' },
     paragraphs: [
-      'On top of the state license, your business may need a license or permit from the city or county where it operates. Depending on your business address, that means the City of Las Vegas, Clark County, Henderson or North Las Vegas. We help you prepare your application, in English or Spanish, with your information.',
+      'On top of the state license, your business may need a license or permit from the city or county where it operates. Depending on your business address, that means the City of Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City or Mesquite. We help you prepare your application, in English or Spanish, with your information.',
       'We are not attorneys and do not give legal advice. We prepare the application with your information: we do not promise it will be approved or how long it will take, because each office decides that. Walk-ins welcome, first come, first served.',
     ],
   },
@@ -173,7 +176,7 @@ const en: ServicePageContent = {
         nav: "What's included",
         title: 'What this service includes',
         items: [
-          { text: 'We help you find which jurisdiction your business is in: City of Las Vegas, Clark County (unincorporated areas), Henderson or North Las Vegas' },
+          { text: 'We help you find which jurisdiction your business is in: City of Las Vegas, Clark County (unincorporated areas), Henderson, North Las Vegas, Boulder City or Mesquite' },
           { text: 'We help you prepare that jurisdiction\'s license or permit application with your information' },
           { text: 'We check that no field or document on the office\'s list is missing' },
           { text: 'You decide every answer and review everything before it is filed' },
@@ -190,9 +193,10 @@ const en: ServicePageContent = {
           { text: 'City of Las Vegas: for businesses inside the city limits. It has its own application and, depending on the case, documents such as a lease in the same entity name as the business' },
           { text: 'Clark County: for businesses in the unincorporated areas of the county. Before applying, the primary jurisdiction is identified with the county\'s official locator' },
           { text: 'Henderson: new applications are made through SilverFlume and the business must be registered and active with the Secretary of State' },
-          { text: 'North Las Vegas: it has its own business license office. We help you prepare your application with your business details' },
+          { text: 'North Las Vegas: it has its own business license office. It usually asks for your ID, your Social Security or ITIN Number and your personal details' },
+          { text: 'Boulder City and Mesquite: each one has its own business license office. We help you prepare your application with your business details' },
           { text: 'If your business operates in more than one jurisdiction, it may need a license in each one' },
-          { text: 'Some activities also require permits from other agencies. You confirm that with the office in your jurisdiction' },
+          { text: 'We help all kinds of businesses. Some activities, such as selling alcohol, food or contractor work, also require permits from other agencies. We help you see which ones apply to you and prepare your city or county application' },
         ],
       },
       {
@@ -230,9 +234,9 @@ const en: ServicePageContent = {
     headingAccent: 'work?',
     steps: [
       { title: 'Visit us with your business address', body: 'Walk-ins welcome, first come, first served. Bring your ID and your business details.' },
-      { title: 'We find your jurisdiction', body: 'We check with you whether your address is in the City of Las Vegas, Clark County, Henderson or North Las Vegas.' },
+      { title: 'We find your jurisdiction', body: 'We check with you whether your address is in the City of Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City or Mesquite.' },
       { title: 'We prepare your application', body: 'We fill out that office\'s application with the information you give us and check that nothing is missing.' },
-      { title: 'You review and it is filed with your approval', body: 'You read everything calmly and, with your approval, it is filed with the office. Fees are paid separately.' },
+      { title: 'You review and we file it with you present', body: 'You read everything calmly and, with your approval, we file it with the office with you present. Fees are paid separately.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },
@@ -254,6 +258,8 @@ const en: ServicePageContent = {
       { q: 'Can you promise that my license or permit will be approved?', a: 'No. Each office decides on approval. We help you prepare the application and check that nothing is missing, but we do not promise the result or the timing.' },
       { q: 'Do you do the inspection or check the zoning of my space?', a: 'No. We do not do inspections or zoning procedures. If your activity requires them, you confirm with the office in your city or county.' },
       { q: 'Do you give legal advice about my license?', a: 'No. We are not attorneys and do not give legal advice. We prepare your application with the information you give us. For a legal question, speak with an attorney.' },
+      { q: 'My business is in Summerlin: which office handles it?', a: 'Summerlin is not a separate city. Depending on your address, it falls under the City of Las Vegas or Clark County. We check it with you using the county\'s official locator.' },
+      { q: 'How much does it cost?', a: 'The price of our service depends on your case. We tell you at the office before we start. City or county fees are paid by you directly, separately.' },
       { q: 'Do I need to book ahead?', a: 'No. We see you first come, first served. Bring your ID and your business details. If it is urgent, call us before you come.' },
     ],
   },

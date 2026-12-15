@@ -78,8 +78,8 @@ describe('ROUTES', () => {
     ]);
   });
 
-  it('noindex: creación de licencia (pregunta 34), asilo, DMV, Corte y citas', () => {
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...DMV_ES, '/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas']);
+  it('noindex: asilo, DMV, Corte y citas (creación de licencia se indexa desde la pregunta 34)', () => {
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo', ...DMV_ES, '/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas']);
   });
 
   it('DMV: las 14 rutas (ES y EN) son noindex y quedan fuera del sitemap; Negocio no', () => {

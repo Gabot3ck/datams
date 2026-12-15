@@ -46,7 +46,7 @@ export const ROUTES: RoutePair[] = [
   // ── Negocio ────────────────────────────────────────────────────────
   { es: '/negocio/', en: '/en/business/', enBuilt: true  },
   { es: '/negocio/asesoria-impuestos-negocio', en: '/en/business/business-tax-advice', enBuilt: true  },
-  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true, noindex: true }, // texto completo, noindex hasta que el cliente confirme si hace el trámite (pregunta 34)
+  { es: '/negocio/creacion-licencia', en: '/en/business/llc-formation', enBuilt: true }, // indexable desde 2026-12-15: el cliente confirmó que hace el registro (pregunta 34)
   { es: '/negocio/renovacion-licencia', en: '/en/business/business-license-renewal', enBuilt: true },
   { es: '/negocio/permisos-ciudad-condado', en: '/en/business/business-permits', enBuilt: true },
   // ── Notary Public ──────────────────────────────────────────────────

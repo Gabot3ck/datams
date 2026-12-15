@@ -31,7 +31,7 @@ const es: ServicePageContent = {
     items: [
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos cada formulario y cada fecha en español, sin tecnicismos.' },
       { icon: 'support', title: 'Tú decides, nosotros preparamos', body: 'Llenamos los formularios con la información que tú nos das. Tú decides cada respuesta y revisas antes de firmar o enviar.' },
-      { icon: 'pin', title: 'Conocemos Las Vegas', body: 'Te ayudamos a ubicar si tu negocio depende de la ciudad de Las Vegas, de Clark County, de Henderson o de North Las Vegas.' },
+      { icon: 'pin', title: 'Conocemos Las Vegas', body: 'Te ayudamos a ubicar si tu negocio depende de la ciudad de Las Vegas, de Clark County, de Henderson, de North Las Vegas, de Boulder City o de Mesquite.' },
       { icon: 'clock', title: 'Revisamos que no falte nada', body: 'Repasamos contigo los campos y los datos que pide cada trámite antes de presentarlo.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven con tu identificación y los datos de tu negocio. Te decimos cómo llegar.' },
       { icon: 'idcard', title: 'Sin cita', body: 'Te atendemos por orden de llegada. Si es urgente, llámanos antes de venir.' },
@@ -72,7 +72,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Voy a abrir un negocio y no he registrado nada', href: '/negocio/creacion-licencia', description: 'Registro de LLC o Sole Proprietor ante el estado.' },
           { text: 'Mi licencia de negocio está por vencer', href: '/negocio/renovacion-licencia', description: 'Renovación de licencia estatal.' },
-          { text: 'Necesito la licencia de mi ciudad o condado', href: '/negocio/permisos-ciudad-condado', description: 'Permisos de City of Las Vegas, Clark County, Henderson o North Las Vegas.' },
+          { text: 'Necesito la licencia de mi ciudad o condado', href: '/negocio/permisos-ciudad-condado', description: 'Permisos de City of Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City o Mesquite.' },
           { text: 'Tengo dudas de los impuestos de mi negocio', href: '/negocio/asesoria-impuestos-negocio', description: 'Asesoría de impuestos para negocios.' },
           { text: 'No sé si me conviene una LLC o un Sole Proprietor', description: 'No lo decidimos nosotros. Habla antes con un abogado o con un CPA.' },
         ],
@@ -149,7 +149,7 @@ const en: ServicePageContent = {
     items: [
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain every form and every date in plain language, in English or Spanish.' },
       { icon: 'support', title: 'You decide, we prepare', body: 'We fill out the forms with the information you give us. You decide every answer and review before you sign or submit.' },
-      { icon: 'pin', title: 'We know Las Vegas', body: 'We help you find out whether your business falls under the City of Las Vegas, Clark County, Henderson or North Las Vegas.' },
+      { icon: 'pin', title: 'We know Las Vegas', body: 'We help you find out whether your business falls under the City of Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City or Mesquite.' },
       { icon: 'clock', title: 'We check nothing is missing', body: 'We go over the fields and the information each process asks for before it is filed.' },
       { icon: 'office', title: 'Office in Las Vegas', body: 'Come in with your ID and your business details. We tell you how to get here.' },
       { icon: 'idcard', title: 'Walk-ins welcome', body: 'We see you first come, first served. If it is urgent, call us before you come.' },
@@ -190,7 +190,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'I am about to open a business and have not registered anything', href: '/en/business/llc-formation', description: 'LLC or Sole Proprietor registration with the state.' },
           { text: 'My business license is about to expire', href: '/en/business/business-license-renewal', description: 'State license renewal.' },
-          { text: 'I need my city or county license', href: '/en/business/business-permits', description: 'Permits from the City of Las Vegas, Clark County, Henderson or North Las Vegas.' },
+          { text: 'I need my city or county license', href: '/en/business/business-permits', description: 'Permits from the City of Las Vegas, Clark County, Henderson, North Las Vegas, Boulder City or Mesquite.' },
           { text: 'I have questions about my business taxes', href: '/en/business/business-tax-advice', description: 'Small business tax advice.' },
           { text: 'I do not know whether an LLC or a Sole Proprietor suits me', description: 'We do not decide that. Speak first with an attorney or a CPA.' },
         ],

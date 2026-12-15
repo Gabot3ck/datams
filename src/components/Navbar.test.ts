@@ -24,6 +24,10 @@ describe('Navbar — hrefs alineados al CONTENT-STRATEGY', () => {
       expect(src).toContain(f);
     });
   }
+  it('Negocio: descripciones del menú aprobadas por el cliente (preguntas 56 y 77)', () => {
+    for (const k of ['Te ayudamos a preparar tu registro de negocio', 'We help you prepare your business registration', 'Orientación sin costo para los impuestos de tu negocio', 'Free guidance on your business taxes']) expect(src).toContain(k);
+    expect(src).not.toMatch(/Constituimos|form your business legally|maximiz/i);
+  });
   it('pillarUrls con barra final', () => {
     expect(src).toMatch(/label:\s*"Taxes",\s*\n\s*href:\s*"\/taxes\/"/);
   });
