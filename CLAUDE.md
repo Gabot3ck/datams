@@ -304,8 +304,7 @@ Todo centralizado en `src/config/site.ts`:
 > - [x] Fecha de vigencia → `EFFECTIVE_DATE` en `src/config/legal.ts` = 1 de diciembre de 2026
 > - [x] Plazo de conservación de los mensajes → `RETENTION` en `src/config/legal.ts` = 3 meses (2026-12-02)
 > - [x] Claves de Cloudflare Turnstile y Resend: 5 variables en Pages (Producción), formulario probado en producción 2026-12-01. Falta el entorno Vista previa. Ver `docs/DEPLOY.md`
-> - [ ] Revisión de la política y el aviso legal por el cliente o un abogado
-> Falta solo la revisión legal: publicar sin ella es un riesgo. Ver `DECISIONES-NEGOCIO.md` §1.11 y preguntas 30–32.
+> - [x] Revisión legal (pregunta 32, 2026-12-15): el cliente pidió guiarse por las páginas legales de theprofessionalmultiservices.com (plantillas genéricas); se sumaron 4 puntos en ES y EN. **Sin revisión de abogado: riesgo asumido por el cliente.** Ver `DECISIONES-NEGOCIO.md` §1.11
 
 - [x] Sistema de páginas de servicio + clúster Taxes/IRS/ITIN ES (pilar `/taxes/` + `/taxes/declaracion-personal` hechos; resto en Plan 2)
 - [x] `@astrojs/sitemap` y `robots.txt` (endpoint `src/pages/robots.txt.ts`)
