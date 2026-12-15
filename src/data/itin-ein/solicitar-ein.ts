@@ -10,7 +10,7 @@ import imgItin from '../../assets/images/megamenu/datamultiservices-itin-ein.web
 const es: ServicePageContent = {
   title: "Solicitar EIN para tu Negocio | Las Vegas",
   description:
-    "Te ayudamos a preparar tu solicitud de EIN (Formulario SS-4) para tu negocio o LLC, con o sin Social Security o ITIN. En español, en Las Vegas.",
+    "Te ayudamos a preparar tu solicitud de EIN (Formulario SS-4) para tu negocio o LLC, con tu Social Security o ITIN. En español, en Las Vegas.",
   breadcrumbLabel: "Solicitar un EIN para tu Negocio en Las Vegas",
   service: { name: 'Solicitud de EIN', serviceType: 'EIN application assistance' },
   hero: {
@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Pintora firmando un contrato sobre un tarro de pintura en una casa vacía' },
     paragraphs: [
       'El EIN es el número de identificación de tu negocio, como el Social Security de una persona. Lo necesitas para abrir una cuenta bancaria del negocio, contratar empleados, declarar los impuestos de una LLC con socios o de una corporación, y para que tus clientes no tengan que usar tu número personal.',
-      'Se pide con el Formulario SS-4, y el IRS no cobra por darlo. Te ayudamos a preparar tu solicitud con los datos de tu negocio, en español, tengas o no Social Security o ITIN.',
+      'Se pide con el Formulario SS-4, y el IRS no cobra por darlo. Te ayudamos a preparar tu solicitud con los datos de tu negocio, en español. Necesitas Social Security o ITIN: si todavía no tienes ITIN, primero te ayudamos a sacarlo.',
     ],
   },
   features: {
@@ -32,9 +32,9 @@ const es: ServicePageContent = {
     items: [
       { icon: 'price', title: 'Precio fijo según tu situación', body: 'Te decimos cuánto cuesta antes de empezar. No cobramos por hora ni vamos sumando según avance.' },
       { icon: 'support', title: 'Preparamos tu solicitud', body: 'Completamos el Formulario SS-4 contigo, con los datos de tu negocio escritos como los pide el IRS.' },
-      { icon: 'idcard', title: 'Con o sin SSN o ITIN', body: 'Te ayudamos tengas o no Social Security o ITIN Number. Te decimos qué camino sigue cada caso.' },
+      { icon: 'idcard', title: 'Con SSN o ITIN', body: 'Te ayudamos tengas Social Security o ITIN Number. Si aún no tienes ITIN, empezamos por ahí.' },
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos cada pregunta del formulario, sin tecnicismos.' },
-      { icon: 'clock', title: 'Te decimos qué esperar', body: 'En línea el número puede darse en el mismo trámite. Por fax o correo tarda más. Te explicamos cuál aplica a ti.' },
+      { icon: 'clock', title: 'Te decimos qué esperar', body: 'En línea, el IRS puede dar el número al terminar el trámite. Te explicamos qué hacer después.' },
       { icon: 'afsp', title: 'Revisión humana', body: 'Una persona revisa tu solicitud antes de enviarla. No es solo un software automático.' },
     ],
   },
@@ -48,8 +48,8 @@ const es: ServicePageContent = {
         items: [
           { text: 'Te ayudamos a preparar tu solicitud de EIN con el Formulario SS-4' },
           { text: 'Te ayudamos a indicar en el formulario el tipo de entidad que ya tiene tu negocio: Sole Proprietor, LLC, sociedad o corporación' },
-          { text: 'Solicitud en línea cuando el responsable del negocio tiene Social Security o ITIN' },
-          { text: 'Solicitud por fax o por correo cuando el responsable no tiene Social Security ni ITIN' },
+          { text: 'Solicitud en línea, con el Social Security o el ITIN del responsable del negocio' },
+          { text: 'Si todavía no tienes ITIN, primero te ayudamos a sacarlo', href: '/itin-ein/solicitar-itin', description: 'Para pedir el EIN necesitas Social Security o ITIN.' },
           { text: 'Explicación de para qué sirve tu EIN y de cómo usarlo con tu banco y con tus clientes' },
           { text: 'Tus impuestos de negocio, cuando llegue el momento', href: '/taxes/declaracion-negocio', description: 'Con tu EIN preparamos la declaración de tu negocio o LLC.' },
           { text: 'Formularios 1099-NEC, si vas a pagar a contratistas', href: '/taxes/formularios-1099', description: 'Los contratistas necesitan que tu negocio tenga su número para recibir sus formularios.' },
@@ -63,7 +63,7 @@ const es: ServicePageContent = {
           { text: 'Dirección del negocio, y dirección postal si es distinta' },
           { text: 'Tipo de negocio: Sole Proprietor, LLC, sociedad o corporación, y a qué se dedica' },
           { text: 'Fecha en que empezó o va a empezar el negocio, y cuántos empleados esperas tener' },
-          { text: 'Social Security o ITIN del dueño o del responsable, si lo tiene, y su identificación oficial' },
+          { text: 'Social Security o ITIN del dueño o del responsable, y su identificación oficial' },
           { text: 'Si es una LLC: los documentos de registro de la LLC y los nombres de los miembros' },
         ],
       },
@@ -74,7 +74,7 @@ const es: ServicePageContent = {
           { text: 'Dueños de una LLC ya registrada, que necesitan su EIN para el banco o los impuestos' },
           { text: 'Quienes van a contratar empleados' },
           { text: 'Quienes pagan a contratistas y necesitan declarar los formularios 1099' },
-          { text: 'Dueños con Social Security, con ITIN o sin ninguno de los dos' },
+          { text: 'Dueños con Social Security o con ITIN' },
         ],
       },
       {
@@ -88,10 +88,10 @@ const es: ServicePageContent = {
         ],
       },
       {
-        id: 'como', nav: 'En línea o por fax', title: 'En línea o por fax y correo',
+        id: 'como', nav: 'Cómo se pide', title: 'Cómo se pide el EIN',
         items: [
-          { text: 'En línea: si el responsable del negocio tiene Social Security o ITIN, el IRS puede dar el EIN al terminar el trámite. Es la forma más rápida' },
-          { text: 'Por fax o correo: si el responsable no tiene Social Security ni ITIN, se envía el Formulario SS-4 por fax o por correo. Tarda más' },
+          { text: 'En línea: con el Social Security o el ITIN del responsable del negocio, el IRS puede dar el EIN al terminar el trámite. Es la forma más rápida' },
+          { text: 'Sin Social Security ni ITIN, el IRS solo lo acepta por fax o por correo. Ese trámite no lo hacemos: te ayudamos primero a sacar tu ITIN' },
           { text: 'El EIN no vence, y el IRS no cobra por darlo. Desconfía de sitios que cobran como si el IRS lo hiciera' },
         ],
       },
@@ -134,9 +134,9 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿Cuánto cuesta un EIN?', a: 'El IRS no cobra por dar un EIN. Nuestro servicio tiene un precio fijo según tu situación, y te lo decimos antes de empezar. Desconfía de sitios que cobran como si fueran el IRS.' },
-      { q: '¿Puedo pedir un EIN si no tengo Social Security ni ITIN?', a: 'Sí. En ese caso no se puede pedir en línea: se envía el Formulario SS-4 por fax o por correo, y tarda más. Te ayudamos a prepararlo y te explicamos cómo se llena la parte del número de identificación.' },
+      { q: '¿Puedo pedir un EIN si no tengo Social Security ni ITIN?', a: 'El IRS lo permite por fax o por correo, pero nosotros te ayudamos con el EIN cuando ya tienes Social Security o ITIN. Si no tienes ITIN, empezamos por ahí: te ayudamos a solicitarlo.' },
       { q: '¿Necesito un EIN para mi LLC?', a: 'Si tu LLC tiene socios o empleados, sí. Si es de un solo dueño, no tiene empleados y no eligió tributar como corporación, por lo general el IRS no lo exige, pero casi todos los bancos lo piden para abrir una cuenta del negocio. Eso sí: la LLC debe estar registrada antes de pedir el EIN.' },
-      { q: '¿Cuánto tarda en llegar el EIN?', a: 'En línea, el número se puede dar al terminar el trámite. Por fax o por correo tarda más. El tiempo lo decide el IRS, y no podemos prometerte un plazo.' },
+      { q: '¿Cuánto tarda en llegar el EIN?', a: 'En línea, el número se puede dar al terminar el trámite. El tiempo lo decide el IRS, y no podemos prometerte un plazo.' },
       { q: '¿El EIN vence?', a: 'No. Una vez que el IRS te lo da, es el número de tu negocio mientras exista. Guarda bien la carta del IRS que lo confirma.' },
     ],
   },
@@ -146,7 +146,7 @@ const es: ServicePageContent = {
 const en: ServicePageContent = {
   title: "EIN Application for Your Business | Las Vegas",
   description:
-    "We help you prepare your EIN application (Form SS-4) for your business or LLC, with or without an SSN or ITIN. In English or Spanish, in Las Vegas.",
+    "We help you prepare your EIN application (Form SS-4) for your business or LLC, with your SSN or ITIN. In English or Spanish, in Las Vegas.",
   breadcrumbLabel: "Apply for an EIN for Your Business in Las Vegas",
   service: { name: 'EIN application', serviceType: 'EIN application assistance' },
   hero: {
@@ -156,7 +156,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Painter signing a contract on top of a paint can in an empty house' },
     paragraphs: [
       "An EIN is your business's identification number, like a Social Security number for a person. You need it to open a business bank account, hire employees, file taxes for an LLC with partners or for a corporation, and so your clients do not have to use your personal number.",
-      'It is requested with Form SS-4, and the IRS does not charge for it. We help you prepare your application with your business information, in English or Spanish, whether or not you have a Social Security number or ITIN.',
+      'It is requested with Form SS-4, and the IRS does not charge for it. We help you prepare your application with your business information, in English or Spanish. You need a Social Security number or ITIN: if you do not have an ITIN yet, we help you get it first.',
     ],
   },
   features: {
@@ -168,9 +168,9 @@ const en: ServicePageContent = {
     items: [
       { icon: 'price', title: 'Fixed price based on your situation', body: "We tell you the cost before we start. We don't charge by the hour or keep adding fees as we go." },
       { icon: 'support', title: 'We prepare your application', body: 'We complete Form SS-4 with you, with your business information written the way the IRS requires.' },
-      { icon: 'idcard', title: 'With or without an SSN or ITIN', body: 'We help you whether or not you have a Social Security number or ITIN number. We tell you which path applies in each case.' },
+      { icon: 'idcard', title: 'With an SSN or ITIN', body: 'We help you whether you have a Social Security number or an ITIN. If you do not have an ITIN yet, we start there.' },
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain every question on the form, without jargon.' },
-      { icon: 'clock', title: 'We tell you what to expect', body: 'Online, the number can be issued in the same session. By fax or mail it takes longer. We explain which one applies to you.' },
+      { icon: 'clock', title: 'We tell you what to expect', body: 'Online, the IRS can issue the number when the process is finished. We explain what to do next.' },
       { icon: 'afsp', title: 'Reviewed by a person', body: 'A person reviews your application before it is sent. It is not just automated software.' },
     ],
   },
@@ -184,8 +184,8 @@ const en: ServicePageContent = {
         items: [
           { text: 'We help you prepare your EIN application with Form SS-4' },
           { text: 'We help you indicate on the form the type of entity your business already is: Sole Proprietor, LLC, partnership or corporation' },
-          { text: 'Online application when the responsible party of the business has a Social Security number or ITIN' },
-          { text: 'Application by fax or mail when the responsible party has neither a Social Security number nor an ITIN' },
+          { text: 'Online application, with the Social Security number or ITIN of the responsible party of the business' },
+          { text: 'If you do not have an ITIN yet, we help you get it first', href: '/en/itin-ein/itin-application', description: 'To apply for an EIN you need a Social Security number or ITIN.' },
           { text: 'An explanation of what your EIN is for and how to use it with your bank and your clients' },
           { text: 'Your business taxes, when the time comes', href: '/en/taxes/business-tax-return', description: 'With your EIN we prepare the tax return for your business or LLC.' },
           { text: 'Forms 1099-NEC, if you will pay contractors', href: '/en/taxes/1099-forms', description: 'Contractors need your business to have its number to receive their forms.' },
@@ -199,7 +199,7 @@ const en: ServicePageContent = {
           { text: 'Business address, and mailing address if it is different' },
           { text: 'Type of business: Sole Proprietor, LLC, partnership or corporation, and what it does' },
           { text: 'Date the business started or will start, and how many employees you expect to have' },
-          { text: "The owner's or responsible party's Social Security number or ITIN, if they have one, and their official ID" },
+          { text: "The owner's or responsible party's Social Security number or ITIN, and their official ID" },
           { text: 'If it is an LLC: the LLC registration documents and the names of the members' },
         ],
       },
@@ -210,7 +210,7 @@ const en: ServicePageContent = {
           { text: 'Owners of an LLC that is already registered and who need an EIN for the bank or for taxes' },
           { text: 'People who are going to hire employees' },
           { text: 'People who pay contractors and need to file 1099 forms' },
-          { text: 'Owners with a Social Security number, with an ITIN or with neither' },
+          { text: 'Owners with a Social Security number or an ITIN' },
         ],
       },
       {
@@ -224,10 +224,10 @@ const en: ServicePageContent = {
         ],
       },
       {
-        id: 'como', nav: 'Online or by fax', title: 'Online or by fax and mail',
+        id: 'como', nav: 'How to apply', title: 'How the EIN is requested',
         items: [
-          { text: 'Online: if the responsible party of the business has a Social Security number or ITIN, the IRS can issue the EIN when the process is finished. It is the fastest way' },
-          { text: 'By fax or mail: if the responsible party has neither a Social Security number nor an ITIN, Form SS-4 is sent by fax or by mail. It takes longer' },
+          { text: 'Online: with the Social Security number or ITIN of the responsible party of the business, the IRS can issue the EIN when the process is finished. It is the fastest way' },
+          { text: 'Without a Social Security number or ITIN, the IRS only accepts it by fax or mail. We do not handle that process: we help you get your ITIN first' },
           { text: 'An EIN does not expire, and the IRS does not charge for it. Be wary of sites that charge as if they were the IRS' },
         ],
       },
@@ -270,9 +270,9 @@ const en: ServicePageContent = {
     kicker: "We answer your questions",
     items: [
       { q: 'How much does an EIN cost?', a: 'The IRS does not charge for an EIN. Our service has a fixed price based on your situation, and we tell you before we start. Be wary of sites that charge as if they were the IRS.' },
-      { q: "Can I get an EIN if I don't have a Social Security number or ITIN?", a: 'Yes. In that case it cannot be requested online: Form SS-4 is sent by fax or by mail, and it takes longer. We help you prepare it and explain how to fill in the identification number section.' },
+      { q: "Can I get an EIN if I don't have a Social Security number or ITIN?", a: 'The IRS allows it by fax or mail, but we help you with the EIN once you have a Social Security number or ITIN. If you do not have an ITIN, we start there: we help you apply for it.' },
       { q: 'Do I need an EIN for my LLC?', a: "If your LLC has partners or employees, yes. If it has a single owner, has no employees and did not elect to be taxed as a corporation, the IRS generally does not require it, but almost every bank asks for it to open a business account. Keep in mind that the LLC must be registered before you request the EIN." },
-      { q: 'How long does it take to get an EIN?', a: 'Online, the number can be issued when you finish the process. By fax or mail it takes longer. The IRS decides the timing, and we cannot promise you a timeline.' },
+      { q: 'How long does it take to get an EIN?', a: 'Online, the number can be issued when you finish the process. The IRS decides the timing, and we cannot promise you a timeline.' },
       { q: 'Does an EIN expire?', a: 'No. Once the IRS gives it to you, it is your business number for as long as the business exists. Keep the IRS letter that confirms it in a safe place.' },
     ],
   },

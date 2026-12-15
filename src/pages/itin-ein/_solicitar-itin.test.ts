@@ -32,4 +32,10 @@ describe('/itin-ein/solicitar-itin', () => {
     for (const href of ['/taxes/declaracion-personal', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein'])
       expect(main).toContain(`href="${href}"`);
   });
+  it('dependientes: acta de nacimiento y prueba de residencia por separado (pregunta 46)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('El acta de nacimiento no sirve como esta prueba');
+    expect(main).toContain('¿Qué necesita mi hijo para sacar el ITIN?');
+    expect(main).not.toContain('Hay algunas excepciones.');
+  });
 });
