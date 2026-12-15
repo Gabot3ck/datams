@@ -28,7 +28,7 @@ export interface ServicePageContent {
   description: string;
   /** H1 exacto (heading + headingAccent del hero). */
   breadcrumbLabel: string;
-  /** `provider: false` omite el LocalBusiness del JSON-LD Service (Real Estate: el proveedor es el brokerage). */
+  /** `provider: false` omite el LocalBusiness del JSON-LD Service (servicio que presta un tercero). */
   service: { name: string; serviceType: string; provider?: false; areaServed?: AreaServed };
   hero: SectionHeading & {
     image: Img;

@@ -13,7 +13,7 @@ type Modules = Record<string, { default: ImageMetadata }>;
 type Routes = Pick<RoutePair, "es" | "en">[];
 
 const files = import.meta.glob<{ default: ImageMetadata }>(
-  ["../assets/images/faq/*.webp", "../assets/images/megamenu/datamultiservices-notary-documentos.webp"],
+  "../assets/images/faq/*.webp",
   { eager: true },
 );
 
@@ -33,15 +33,6 @@ export const FAQ_PHOTOS = {
       en: "Data's & Multiservices advisor at the Las Vegas office",
     },
   },
-  // Real Estate: sin personas. Ahí quien atiende es la agente con licencia, no un
-  // asesor de la oficina (DECISIONES §3.15; los tests prohíben "asesor/advisor").
-  documentos: {
-    file: "megamenu/datamultiservices-notary-documentos",
-    alt: {
-      es: "Pila de documentos con un clip y una pluma sobre un escritorio negro, junto a una caja de archivo vino",
-      en: "A stack of clipped documents and a pen on a black desk, next to a wine-colored file box",
-    },
-  },
 } as const;
 
 type PhotoKey = keyof typeof FAQ_PHOTOS;
@@ -52,7 +43,6 @@ export const FAQ_BY_CATEGORY: Record<string, PhotoKey> = {
   irs: "asesora",
   "itin-ein": "asesora",
   negocio: "asesora",
-  "bienes-raices": "documentos",
   "notary-public": "asesor",
   inmigracion: "asesor",
   dmv: "asesor",

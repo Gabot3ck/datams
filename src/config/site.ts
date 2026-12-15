@@ -4,18 +4,11 @@ export const SITE_NAME = "Data's & Multiservices";
 export const OG_IMAGE = `${SITE_URL}/assets/og-image.webp`; // ← PROD: crear imagen 1200×675
 export const GSC_VERIFICATION = ''; // ← PROD: código de Google Search Console
 
-/**
- * Brokerage con el que trabaja la agente de Real Estate. NAC 645.610/645.613 exige su nombre
- * con prominencia en todo anuncio (el sitio cuenta): sale en el aviso destacado de las 3 páginas
- * /bienes-raices/*. ← PROD: NO publicar Real Estate hasta reemplazar ambos valores (pregunta 25).
- */
-export const REAL_ESTATE = {
-  brokerage: '[PLACEHOLDER: nombre del brokerage]',
-  license: '[PLACEHOLDER: número de licencia]',
+/** Redes del negocio: las usan el Footer y el ítem "Real Estate" del Navbar (DECISIONES §3.15). */
+export const SOCIAL = {
+  instagram: 'https://www.instagram.com/datasmultiservices/',
+  facebook: 'https://www.facebook.com/david.data.s.2025',
 } as const;
-
-/** true mientras falte el dato del brokerage: las páginas de Real Estate van noindex y fuera del sitemap. */
-export const REAL_ESTATE_PENDING = Object.values(REAL_ESTATE).some((v) => v.includes('PLACEHOLDER'));
 
 export const BUSINESS = {
   phone: '+17026400088',
@@ -78,9 +71,9 @@ export const TRUST_BAR_DEFAULT_ES = [
 
 const PILLAR_PATHS = new Set([
   '/taxes', '/irs', '/itin-ein', '/notary-public', '/inmigracion',
-  '/negocio', '/dmv', '/corte', '/otros', '/bienes-raices',
+  '/negocio', '/dmv', '/corte', '/otros',
   // Pilares EN con slug traducido (se comparan sin el prefijo /en).
-  '/immigration', '/business', '/court', '/other', '/real-estate',
+  '/immigration', '/business', '/court', '/other',
 ]);
 
 /** Quita barras finales, conservando '/' para la home.
@@ -212,8 +205,8 @@ export function buildLocalBusinessJsonLd(lang: 'es' | 'en') {
 export type AreaServed = { '@type': 'City' | 'State'; name: string };
 
 /**
- * JSON-LD Service. `provider: false` lo omite: en Real Estate quien da el servicio es el
- * brokerage de la agente, no Data's & Multiservices (NAC 645.610/645.613).
+ * JSON-LD Service. `provider: false` lo omite, para un servicio que presta un tercero
+ * y no Data's & Multiservices.
  */
 export function buildServiceJsonLd(opts: {
   name: string; description: string; serviceType: string; url: string; lang: 'es' | 'en';

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getAlternates, inSitemap, isNoindex, ROUTES, type RoutePair } from './routes';
-import { REAL_ESTATE_PENDING, SITE_URL } from './site';
+import { SITE_URL } from './site';
 
 describe('getAlternates', () => {
   it('para una ruta ES con contraparte EN sin construir: en = null', () => {
@@ -74,14 +74,12 @@ describe('ROUTES', () => {
       '/inmigracion/renovacion-permiso-trabajo', '/inmigracion/asilo', '/inmigracion/pasaporte-americano',
       '/inmigracion/pasaporte-otros-paises', '/inmigracion/tarjeta-social-security', '/inmigracion/affidavit-of-support',
       '/inmigracion/cartas-buena-moral', '/inmigracion/traducciones-certificadas', '/inmigracion/formularios-inmigracion',
-      '/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno',
       '/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir', '/dmv/traducciones-dmv', ...CORTE_OTROS_BUILT,
     ]);
   });
 
-  it('noindex: creación de licencia (pregunta 34), asilo y Real Estate mientras falte el brokerage', () => {
-    const re = ['/bienes-raices/', '/bienes-raices/comprar-casa', '/bienes-raices/comprar-terreno'];
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...(REAL_ESTATE_PENDING ? re : []), ...DMV_ES, '/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas']);
+  it('noindex: creación de licencia (pregunta 34), asilo, DMV, Corte y citas', () => {
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/negocio/creacion-licencia', '/inmigracion/asilo', ...DMV_ES, '/corte/ordenes-proteccion', '/corte/traducciones-corte', '/otros/ayuda-citas']);
   });
 
   it('DMV: las 14 rutas (ES y EN) son noindex y quedan fuera del sitemap; Negocio no', () => {
@@ -139,7 +137,7 @@ describe('inSitemap (filtro de @astrojs/sitemap)', () => {
   const routes: RoutePair[] = [
     { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true },
     { es: '/inmigracion/', en: '/en/immigration/', enBuilt: true },
-    { es: '/bienes-raices/', en: '/en/real-estate/', enBuilt: false },
+    { es: '/negocio/', en: '/en/business/', enBuilt: false },
   ];
   const url = (p: string) => `${SITE_URL}${p}`;
 
@@ -150,7 +148,7 @@ describe('inSitemap (filtro de @astrojs/sitemap)', () => {
   });
 
   it('excluye EN sin construir', () => {
-    expect(inSitemap(url('/en/real-estate/'), routes)).toBe(false);
+    expect(inSitemap(url('/en/business/'), routes)).toBe(false);
   });
 
   it('excluye páginas noindex en ES y EN', () => {

@@ -1,0 +1,7 @@
+# Cloudflare Pages: redirecciones permanentes.
+# Real Estate se quedó sin páginas el 2026-12-08 (pregunta 25, DECISIONES §3.15):
+# el menú lleva al Instagram del negocio y las URLs viejas van a la home de su idioma.
+/bienes-raices /  301
+/bienes-raices/* /  301
+/en/real-estate /en/  301
+/en/real-estate/* /en/  301

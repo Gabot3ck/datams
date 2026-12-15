@@ -1,9 +1,7 @@
-import { canonicalURL, REAL_ESTATE_PENDING, stripTrailingSlash } from './site';
+import { canonicalURL, stripTrailingSlash } from './site';
 
-/** Real Estate: noindex mientras falte el brokerage (NAC 645.610); se quita solo al cargar el dato en site.ts. */
-const RE_NOINDEX = REAL_ESTATE_PENDING ? ({ noindex: true } as const) : {};
-
-/** Servicios DMV: noindex hasta que el cliente confirme el registro NRS 240A (pregunta 29). Quitar cuando lo confirme. */
+/** Servicios DMV: noindex hasta resolver la ley SB 169 (pregunta 87) y la lista de traductores del DMV (pregunta 89).
+ *  El registro NRS 240A (pregunta 29) ya está confirmado (2026-12-08). Quitar cuando se respondan las dos. */
 const DMV_NOINDEX = { noindex: true } as const;
 
 export interface RoutePair {
@@ -85,10 +83,7 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/cartas-buena-moral', en: '/en/immigration/good-moral-letter', enBuilt: true },
   { es: '/inmigracion/traducciones-certificadas', en: '/en/immigration/certified-translations', enBuilt: true },
   { es: '/inmigracion/formularios-inmigracion', en: '/en/immigration/immigration-forms', enBuilt: true },
-  // ── Real Estate ────────────────────────────────────────────────────
-  { es: '/bienes-raices/',              en: '/en/real-estate/',               enBuilt: true, ...RE_NOINDEX },
-  { es: '/bienes-raices/comprar-casa',  en: '/en/real-estate/buy-a-home',     enBuilt: true, ...RE_NOINDEX },
-  { es: '/bienes-raices/comprar-terreno', en: '/en/real-estate/buy-land',     enBuilt: true, ...RE_NOINDEX },
+  // Real Estate: sin páginas desde 2026-12-08 (el menú lleva al Instagram; /bienes-raices/* redirige en public/_redirects).
   // ── Servicios DMV ──────────────────────────────────────────────────
   { es: '/dmv/',                        en: '/en/dmv/',                       enBuilt: true, ...DMV_NOINDEX },
   { es: '/dmv/citas-dmv',               en: '/en/dmv/dmv-appointments',       enBuilt: true, ...DMV_NOINDEX },

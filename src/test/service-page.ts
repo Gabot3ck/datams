@@ -78,14 +78,6 @@ export const NO_CUBRE_INMIGRACION_EN: readonly string[] = [
   'We do not promise results, timelines or that your application will be approved.',
 ];
 
-/** Real Estate (DECISIONES §3.15): 4 filas fijas del bloque de exclusiones, iguales en las 3 páginas. */
-export const NO_CUBRE_REAL_ESTATE: readonly string[] = [
-  'No somos abogados ni damos asesoría legal.',
-  'No revisamos contratos, títulos ni escrituras, ni damos asesoría fiscal: eso lo hace un abogado, una title o escrow company o un CPA.',
-  'No somos prestamistas ni aprobamos préstamos: lo decide tu prestamista.',
-  'No prometemos precios, tasas, plazos ni que te acepten una oferta.',
-];
-
 /** Negocio (DECISIONES §3.11, §3.13): 4 filas fijas del bloque de exclusiones, iguales en las 4 páginas. */
 export const NO_CUBRE_NEGOCIO: readonly string[] = [
   'No somos abogados ni damos asesoría legal.',
@@ -123,14 +115,6 @@ export const DMV_NOTICE =
   'Este servicio de preparación de documentos es un negocio independiente, no afiliado al Departamento de Vehículos Motorizados de Nevada (DMV).';
 export const DMV_NOTICE_EN =
   'This document preparation service is a third-party business not affiliated with the Nevada Department of Motor Vehicles (DMV).';
-
-/** Versión EN de NO_CUBRE_REAL_ESTATE: mismos 4 textos, mismo orden. */
-export const NO_CUBRE_REAL_ESTATE_EN: readonly string[] = [
-  'We are not attorneys and do not give legal advice.',
-  'We do not review contracts, titles or deeds, or give tax advice: an attorney, a title or escrow company or a CPA does that.',
-  'We are not lenders and do not approve loans: your lender decides.',
-  'We do not promise prices, rates, timelines or that an offer will be accepted.',
-];
 
 type Crumb = { name: string; item?: string };
 

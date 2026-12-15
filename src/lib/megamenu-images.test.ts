@@ -74,9 +74,10 @@ describe("Navbar — claves de imagen", () => {
   const keys = [...navbar.matchAll(/imageKey: "([^"]+)"/g)].map((m) => m[1]);
   const docs = readFileSync(new URL("../../docs/megamenu-images/PROMPTS.md", import.meta.url), "utf8");
 
-  it("cada subcategoría ES y EN tiene clave (14 × 2)", () => {
-    expect(keys).toHaveLength(28);
-    expect(new Set(keys).size).toBe(14);
+  // 13 desde 2026-12-08: Real Estate quedó como lista simple, sin panel ni imagen.
+  it("cada subcategoría ES y EN tiene clave (13 × 2)", () => {
+    expect(keys).toHaveLength(26);
+    expect(new Set(keys).size).toBe(13);
   });
 
   it("todas las claves tienen prompt documentado", () => {

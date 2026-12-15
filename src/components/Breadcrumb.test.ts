@@ -22,12 +22,6 @@ describe('Breadcrumb', () => {
     expect(html).toContain('href="/irs/"');
     expect(html).toContain('Solución de deudas');
   });
-  it('Real Estate: categoría en ES (/bienes-raices/) y en EN (/en/real-estate/)', async () => {
-    const es = await renderAt('/bienes-raices/comprar-casa', { lang: 'es', currentLabel: 'Compra de casa' });
-    expect(es).toContain('href="/bienes-raices/"');
-    const en = await renderAt('/en/real-estate/buy-a-home', { lang: 'en', currentLabel: 'Buying a home' });
-    expect(en).toContain('href="/en/real-estate/"');
-  });
   it.each([
     ['/en/immigration/us-citizenship', '/en/immigration/', 'Immigration'],
     ['/en/court/divorce', '/en/court/', 'Court Forms'],

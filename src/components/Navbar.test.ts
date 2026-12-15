@@ -203,25 +203,31 @@ describe('Navbar — DMV: permisos de conducir con aviso de 3 meses para la cita
   });
 });
 
-describe('Navbar — categoría Real Estate entre Inmigración y Más Servicios (decisión 2026-11-22)', () => {
+describe('Navbar — Real Estate: solo "Karol Bello Realtor" al Instagram (pregunta 25, 2026-12-08)', () => {
+  const RE_ITEM = '{ label: "Real Estate", href: "#", dropdown: [{ label: "Karol Bello Realtor", href: SOCIAL.instagram }] }';
   it('va después de Inmigración y antes de Más Servicios, en ES y EN', () => {
-    const es = [src.indexOf('label: "Inmigración"'), src.indexOf('href: "/bienes-raices/"'), src.indexOf('label: "Más Servicios"')];
-    const en = [src.indexOf('label: "Immigration"'), src.indexOf('href: "/en/real-estate/"'), src.indexOf('label: "More Services"')];
+    const at = [src.indexOf(RE_ITEM), src.lastIndexOf(RE_ITEM)];
+    const es = [src.indexOf('label: "Inmigración"'), at[0], src.indexOf('label: "Más Servicios"')];
+    const en = [src.indexOf('label: "Immigration"'), at[1], src.indexOf('label: "More Services"')];
+    expect(at[1]).toBeGreaterThan(at[0]);
     for (const [a, b, c] of [es, en]) {
       expect(a).toBeGreaterThan(-1);
       expect(b).toBeGreaterThan(a);
       expect(c).toBeGreaterThan(b);
     }
   });
-  it('dos ítems de compra (casa y terreno), ES y EN', () => {
-    expect(src).toContain('{ label: "Compra de casa", href: "/bienes-raices/comprar-casa"');
-    expect(src).toContain('{ label: "Compra de terreno", href: "/bienes-raices/comprar-terreno"');
-    expect(src).toContain('{ label: "Buying a home", href: "/en/real-estate/buy-a-home"');
-    expect(src).toContain('{ label: "Buying land", href: "/en/real-estate/buy-land"');
+  it('ya no enlaza a las páginas borradas', () => {
+    expect(src).not.toMatch(/bienes-raices|\/en\/real-estate/);
   });
-  it('se escribe "Real Estate" (no "Real State") y no usa "Realtor"', () => {
+  it('la lista simple abre el enlace externo en otra pestaña, en desktop y mobile', () => {
+    expect(src.match(/data-dropdown-link[\s\S]{0,200}target="_blank"\s+rel="noopener noreferrer"/g)).toHaveLength(2);
+  });
+  it('desktop: botón con aria-expanded y aria-controls; se cierra con Esc y al hacer clic fuera', () => {
+    expect(src).toMatch(/data-dropdown-btn[\s\S]{0,200}aria-expanded="false"[\s\S]{0,80}aria-controls=/);
+    expect(src).toContain('closeDropdowns');
+  });
+  it('se escribe "Real Estate" (no "Real State")', () => {
     expect(src).not.toMatch(/Real State/i);
-    expect(src).not.toMatch(/Realtor/i);
   });
 });
 

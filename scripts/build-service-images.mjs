@@ -15,8 +15,6 @@ export const GROUPS = {
   'itin-ein': ['renovar-itin', 'solicitar-ein'],
   // El pilar /negocio/ se queda con la imagen `negocio` del megamenú.
   negocio: ['asesoria-impuestos-negocio', 'creacion-licencia', 'renovacion-licencia', 'permisos-ciudad-condado'],
-  // El pilar /bienes-raices/ se queda con la imagen `bienes-raices` del megamenú.
-  'bienes-raices': ['comprar-casa', 'comprar-terreno'],
   // `servicios-dmv` = pilar /dmv/ (la imagen `dmv` del megamenú queda solo en el megamenú).
   dmv: [
     'servicios-dmv', 'citas-dmv', 'formularios-dmv', 'registracion-vehiculo',

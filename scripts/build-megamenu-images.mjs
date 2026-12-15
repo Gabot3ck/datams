@@ -11,14 +11,12 @@ export const KEYS = [
   'itin-ein',
   'notary-poderes', 'notary-documentos', 'notary-apostillas',
   'inmigracion-tramites', 'inmigracion-documentos',
-  'bienes-raices',
   'negocio', 'dmv', 'corte', 'otros',
 ];
 
 // Recorte previo (fracciones de la imagen fuente) cuando el sujeto sale chico a 320px.
 // Se mantiene 4:5: el alto se calcula desde el ancho. `bottom` = margen inferior.
 const CROPS = {
-  'bienes-raices': { left: 0.12, width: 0.7, bottom: 0.05 }, // familia más grande, menos cielo
   negocio: { left: 0.08, width: 0.9, bottom: 0 }, // quita la nariz del cliente y el mentón de la dueña (borde superior)
 };
 
