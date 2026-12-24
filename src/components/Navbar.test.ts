@@ -201,11 +201,11 @@ describe('Navbar — Negocio: renovación de licencia con aviso de 1 mes (decisi
   });
 });
 
-describe('Navbar — DMV: permisos de conducir con aviso de 3 meses para la cita (decisión 2026-11-22)', () => {
-  it('los 3 meses se refieren a sacar la cita, no al plazo de renovación (ES y EN)', () => {
-    expect(src).toContain('href: "/dmv/permiso-conducir", description: "¿Se vence tu licencia? Ven 3 meses antes a sacar tu cita"');
-    expect(src).toContain('href: "/en/dmv/drivers-permit", description: "License expiring? Come in 3 months early to book your appointment"');
-    expect(src).not.toMatch(/[Rr]enuévala 3 meses|[Rr]enew it 3 months/);
+describe('Navbar — DMV: permisos de conducir desde 60 días antes (pregunta 23, 2026-12-24)', () => {
+  it('dice 60 días, ya no 3 meses (ES y EN)', () => {
+    expect(src).toContain('href: "/dmv/permiso-conducir", description: "¿Se vence tu licencia? Ven desde 60 días antes"');
+    expect(src).toContain('href: "/en/dmv/drivers-permit", description: "License expiring? Come in from 60 days before"');
+    expect(src).not.toMatch(/3 meses antes|3 months early/);
   });
 });
 

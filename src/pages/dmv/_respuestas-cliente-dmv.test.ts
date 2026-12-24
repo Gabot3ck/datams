@@ -2,7 +2,12 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { mainOf, renderPage } from '../../test/service-page';
 import { NO_CUBRE_DMV, NO_CUBRE_DMV_EN } from '../../data/dmv/shared';
+import { content as citas } from '../../data/dmv/citas-dmv';
+import { content as duplicado } from '../../data/dmv/duplicado-titulo';
+import { content as formularios } from '../../data/dmv/formularios-dmv';
+import { content as pilar } from '../../data/dmv/index';
 import { content as permiso } from '../../data/dmv/permiso-conducir';
+import { content as registracion } from '../../data/dmv/registracion-vehiculo';
 import Citas from './citas-dmv.astro';
 import Formularios from './formularios-dmv.astro';
 import Registracion from './registracion-vehiculo.astro';
@@ -42,11 +47,26 @@ describe('DMV: respuestas del cliente (2026-12-15)', () => {
     expect(home).toContain('ayuda con tu cita, formularios, registración de vehículo, licencia de conducir y duplicado de título');
     expect(home).not.toMatch(/traducciones certificadas|certified translations|placas|license plates/i);
   });
-  it('88 y 93: el cliente presenta el trámite y, si quiere, lo acompañamos al DMV', async () => {
-    for (const [page, path] of [[Registracion, '/dmv/registracion-vehiculo'], [Duplicado, '/dmv/duplicado-titulo'], [Formularios, '/dmv/formularios-dmv'], [Permiso, '/dmv/permiso-conducir']] as const) {
-      expect(mainOf(await renderPage(page, path)), path).toMatch(/te acompañamos( al DMV)?/);
+  it('142: nadie ofrece acompañar al DMV, en ES y EN (2026-12-24, reemplaza la 93)', async () => {
+    for (const c of [citas, duplicado, formularios, pilar, permiso, registracion]) {
+      expect(JSON.stringify(c.es)).not.toMatch(/si quieres, te acompañamos/i);
+      expect(JSON.stringify(c.en)).not.toMatch(/if you want, we go with you/i);
     }
+    for (const c of [permiso, registracion]) {
+      expect(c.es.faq.items.find((i) => i.q === '¿Me acompañan al DMV?')?.a).toMatch(/^No\./);
+      expect(c.en.faq.items.find((i) => i.q === 'Do you go with me to the DMV?')?.a).toMatch(/^No\./);
+    }
+    expect(mainOf(await renderPage(Duplicado, '/dmv/duplicado-titulo'))).toContain('Tú presentas la solicitud en el DMV');
     expect(mainOf(await renderPage(Registracion, '/dmv/registracion-vehiculo'))).toContain('Tú presentas la registración en el DMV');
+  });
+  it('142: registración ayuda con los formularios de la renovación anual (ES y EN)', () => {
+    expect(registracion.es.faq.items.find((i) => i.q === '¿Ayudan con la renovación anual?')?.a).toMatch(/^Sí, llenamos los formularios/);
+    expect(registracion.en.faq.items.find((i) => i.q === 'Do you help with the annual renewal?')?.a).toMatch(/^Yes, we fill out the forms/);
+  });
+  it('23: la licencia se renueva desde 60 días antes, sin "3 meses" (ES y EN)', () => {
+    expect(JSON.stringify(permiso.es)).toContain('Desde 60 días antes del vencimiento.');
+    expect(JSON.stringify(permiso.es)).not.toContain('3 meses');
+    expect(JSON.stringify(permiso.en)).not.toContain('3 months');
   });
   it('91: la DAC se puede sacar sin papeles, sin asesoría migratoria (ES y EN)', () => {
     const es = permiso.es.faq.items.find((i) => i.q === '¿Puedo sacar la licencia sin papeles?');
