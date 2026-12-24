@@ -35,9 +35,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 6. Servicios DMV
 
-25. **[23]** Permiso de conducir: el sitio dice "¿Se vence tu licencia? Ven 3 meses antes a sacar tu cita". ¿Los 3 meses son por la espera de las citas del DMV? El DMV permite renovar desde 60 días antes del vencimiento.
-26. **[142]** ¿Ayudan con la **renovación anual** de la registración del vehículo? ¿Cobran por acompañar al cliente al DMV?
-27. **[141]** Duplicado de título de botes: dijeron que lo hacen. En Nevada los títulos de botes los lleva el Departamento de Vida Silvestre (NDOW), no el DMV. ¿Preparan la solicitud de NDOW? ¿Qué parte del trámite hacen?
+✅ Preguntas 25 a 27 respondidas el 24 de diciembre de 2026 ([23], [142] y [141]). No queda nada pendiente en este grupo.
 
 ## 7. Formularios para la corte
 
