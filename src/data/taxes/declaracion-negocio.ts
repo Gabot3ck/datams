@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Recibo, tableta con gráficas y papeles sobre el banco de trabajo de un taller' },
     paragraphs: [
       'Tener tu propio negocio cambia la forma de declarar. Los ingresos del negocio, los gastos que sí puedes deducir y el impuesto de autoempleo se calculan aparte de tus taxes personales, y un error aquí puede costarte dinero o complicarte con el IRS. Por eso lo revisamos contigo, en español, antes de enviar nada.',
-      'Trabajamos con dueños de negocio de todo tipo: Sole Proprietor, LLC con un solo dueño o con socios, y corporaciones que eligieron tributar como S-Corp. Si todavía no sabes cuál estructura te conviene, te explicamos las diferencias.',
+      'Trabajamos con dueños de negocio de todo tipo: Sole Proprietor, LLC con un solo dueño o con socios, S-Corp y corporaciones. Si todavía no sabes cuál estructura te conviene, te explicamos las diferencias.',
     ],
   },
   features: {
@@ -48,7 +48,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Declaración de Sole Proprietor con Schedule C (ganancias y pérdidas del negocio)' },
           { text: 'Declaración de LLC de un solo dueño y de LLC con socios, según cómo esté configurada' },
-          { text: 'Declaración de S-Corp (Formulario 1120-S) y de sociedades (Formulario 1065)' },
+          { text: 'Declaración de S-Corp (Formulario 1120-S), de sociedades (Formulario 1065) y de corporaciones (Formulario 1120)' },
           { text: 'Revisión de gastos deducibles del negocio: herramientas, vehículo, oficina en casa, publicidad y más, según aplique' },
           { text: 'Cálculo del impuesto de autoempleo (self-employment tax)' },
           { text: 'Formularios 1099-NEC para los contratistas que pagaste', href: '/taxes/formularios-1099', description: 'Si pagaste a contratistas, preparamos los formularios que el IRS exige.' },
@@ -72,7 +72,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Dueños de un negocio como Sole Proprietor, con o sin registro formal' },
           { text: 'Dueños de una LLC, con un solo dueño o con socios' },
-          { text: 'Corporaciones que tributan como S-Corp' },
+          { text: 'Corporaciones, tributen o no como S-Corp' },
           { text: 'Personas con ITIN o con Social Security' },
           { text: 'Quienes no saben aún qué estructura les conviene: te la explicamos' },
         ],
@@ -83,7 +83,8 @@ const es: ServicePageContent = {
         items: [
           { text: 'Sole Proprietor y LLC de un solo dueño: declaran con tu declaración personal, con fecha límite en abril' },
           { text: 'S-Corp y sociedades (LLC con socios): su fecha límite es el 15 de marzo, un mes antes que la personal' },
-          { text: 'Si necesitas más tiempo, existe una extensión, pero da más plazo para declarar, no para pagar' },
+          { text: 'Corporaciones (Formulario 1120) con año calendario: su fecha límite es el 15 de abril' },
+          { text: 'Si necesitas más tiempo, existe una extensión, pero da más plazo para declarar, no para pagar', href: '/taxes/extension', description: 'Presentamos el Formulario 7004 para S-Corp, LLC con socios y corporaciones, o el 4868 si declaras con tu declaración personal.' },
         ],
       },
       {
@@ -124,8 +125,8 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Qué diferencia hay entre declarar como Sole Proprietor, LLC o S-Corp?', a: 'Un Sole Proprietor y una LLC de un solo dueño reportan las ganancias del negocio en su declaración personal con el Schedule C. Una S-Corp y una LLC con socios presentan su propia declaración de negocio, además de la personal de cada dueño. Te explicamos cuál aplica a tu caso.' },
-      { q: '¿Cuándo vence la declaración de mi negocio?', a: 'Para S-Corp y sociedades la fecha límite es el 15 de marzo. Para Sole Proprietor y LLC de un solo dueño es la misma de tu declaración personal, en abril. Si necesitas más tiempo, se puede pedir una extensión, que alarga el plazo para declarar pero no para pagar.' },
+      { q: '¿Qué diferencia hay entre declarar como Sole Proprietor, LLC o S-Corp?', a: 'Un Sole Proprietor y una LLC de un solo dueño reportan las ganancias del negocio en su declaración personal con el Schedule C. Una S-Corp, una corporación y una LLC con socios presentan su propia declaración de negocio, además de la personal de cada dueño. Te explicamos cuál aplica a tu caso.' },
+      { q: '¿Cuándo vence la declaración de mi negocio?', a: 'Para S-Corp y sociedades la fecha límite es el 15 de marzo. Para corporaciones con año calendario es el 15 de abril. Para Sole Proprietor y LLC de un solo dueño es la misma de tu declaración personal, en abril. Si necesitas más tiempo, se puede pedir una extensión, que alarga el plazo para declarar pero no para pagar.' },
       { q: '¿Qué gastos de mi negocio puedo deducir?', a: 'Por lo general, los gastos comunes y necesarios para operar: materiales, herramientas, publicidad, seguros, renta, gasolina o millaje del vehículo usado en el trabajo, entre otros. Lo que aplica depende de tu caso y de que tengas los comprobantes, y lo revisamos contigo.' },
       { q: '¿Qué es el impuesto de autoempleo y tengo que pagarlo?', a: 'Es el impuesto de Seguro Social y Medicare que pagan quienes trabajan por cuenta propia. Si tu negocio tuvo ganancias, por lo general se calcula junto con tu declaración. Te explicamos cuánto es y por qué.' },
     ],
@@ -145,7 +146,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Receipt, tablet with charts and papers on a workshop bench' },
     paragraphs: [
       'Owning your own business changes how you file. Business income, the expenses you can deduct and self-employment tax are calculated separately from your personal taxes, and a mistake here can cost you money or get you into trouble with the IRS. That is why we review it with you, in English or Spanish, before filing anything.',
-      'We work with business owners of all kinds: Sole Proprietors, single-owner LLCs or LLCs with partners, and corporations that elected to be taxed as an S-Corp. If you are not sure which structure is right for you, we explain the differences.',
+      'We work with business owners of all kinds: Sole Proprietors, single-owner LLCs or LLCs with partners, S-Corps and corporations. If you are not sure which structure is right for you, we explain the differences.',
     ],
   },
   features: {
@@ -173,7 +174,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Sole Proprietor return with Schedule C (business profit and loss)' },
           { text: 'Single-owner LLC and multi-member LLC returns, depending on how it is set up' },
-          { text: 'S-Corp (Form 1120-S) and partnership (Form 1065) returns' },
+          { text: 'S-Corp (Form 1120-S), partnership (Form 1065) and corporation (Form 1120) returns' },
           { text: 'Review of deductible business expenses: tools, vehicle, home office, advertising and more, as applicable' },
           { text: 'Self-employment tax calculation' },
           { text: '1099-NEC forms for the contractors you paid', href: '/en/taxes/1099-forms', description: 'If you paid contractors, we prepare the forms the IRS requires.' },
@@ -197,7 +198,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Business owners who are Sole Proprietors, with or without formal registration' },
           { text: 'LLC owners, single-owner or with partners' },
-          { text: 'Corporations taxed as an S-Corp' },
+          { text: 'Corporations, whether or not they are taxed as an S-Corp' },
           { text: 'People with an ITIN or a Social Security number' },
           { text: 'Those who are not sure yet which structure suits them: we explain it' },
         ],
@@ -208,7 +209,8 @@ const en: ServicePageContent = {
         items: [
           { text: 'Sole Proprietor and single-owner LLC: filed with your personal return, with an April deadline' },
           { text: 'S-Corp and partnerships (LLC with partners): the deadline is March 15, one month before the personal one' },
-          { text: 'If you need more time, an extension exists, but it gives you more time to file, not to pay' },
+          { text: 'Corporations (Form 1120) on a calendar year: the deadline is April 15' },
+          { text: 'If you need more time, an extension exists, but it gives you more time to file, not to pay', href: '/en/taxes/tax-extension', description: 'We file Form 7004 for S-Corps, multi-member LLCs and corporations, or Form 4868 if your business goes on your personal return.' },
         ],
       },
       {
@@ -251,8 +253,8 @@ const en: ServicePageContent = {
   faq: {
     kicker: "We answer your questions",
     items: [
-      { q: 'What is the difference between filing as a Sole Proprietor, LLC or S-Corp?', a: 'A Sole Proprietor and a single-owner LLC report the business profit on their personal return with Schedule C. An S-Corp and a multi-member LLC file their own business return, in addition to each owner\'s personal return. We explain which one applies to your case.' },
-      { q: 'When is my business tax return due?', a: 'For S-Corps and partnerships the deadline is March 15. For Sole Proprietors and single-owner LLCs it is the same as your personal return, in April. If you need more time, you can request an extension, which extends the time to file but not to pay.' },
+      { q: 'What is the difference between filing as a Sole Proprietor, LLC or S-Corp?', a: 'A Sole Proprietor and a single-owner LLC report the business profit on their personal return with Schedule C. An S-Corp, a corporation and a multi-member LLC file their own business return, in addition to each owner\'s personal return. We explain which one applies to your case.' },
+      { q: 'When is my business tax return due?', a: 'For S-Corps and partnerships the deadline is March 15. For corporations on a calendar year it is April 15. For Sole Proprietors and single-owner LLCs it is the same as your personal return, in April. If you need more time, you can request an extension, which extends the time to file but not to pay.' },
       { q: 'What business expenses can I deduct?', a: 'Generally, the common and necessary expenses to run the business: materials, tools, advertising, insurance, rent, gas or mileage for a vehicle used for work, among others. What applies depends on your case and on having the receipts, and we review it with you.' },
       { q: 'What is self-employment tax and do I have to pay it?', a: 'It is the Social Security and Medicare tax paid by people who work for themselves. If your business had a profit, it is generally calculated along with your return. We explain how much it is and why.' },
     ],

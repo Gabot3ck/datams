@@ -81,6 +81,7 @@ const es: ServicePageContent = {
           { text: 'Enviarlos por correo al IRS junto con tu solicitud. El IRS los revisa y los devuelve por correo' },
           { text: 'Llevarlos a una oficina del IRS (Taxpayer Assistance Center) para que los revisen en persona, siguiendo las instrucciones del IRS' },
           { text: 'Según el documento, el IRS acepta el original o una copia oficial sellada por la agencia que lo emitió' },
+          { text: 'Elijas la opción que elijas, te ayudamos a hacer el seguimiento de tu solicitud' },
         ],
       },
       {
@@ -133,7 +134,7 @@ const es: ServicePageContent = {
     items: [
       { q: '¿Qué documentos necesito para solicitar el ITIN?', a: 'Un pasaporte vigente, que por sí solo prueba tu identidad y tu país de origen, o, si no lo tienes, una combinación de al menos dos documentos de una lista del IRS. Te decimos cuáles sirven según tu caso.' },
       { q: '¿Tengo que mandar mis documentos al IRS?', a: 'El IRS necesita ver tus documentos de identidad. Se pueden enviar por correo, y el IRS los devuelve, o llevar a una oficina del IRS. Te explicamos las dos opciones antes de que decidas.' },
-      { q: '¿Se puede pedir el ITIN sin hacer la declaración?', a: 'Por lo general, no: el ITIN se pide con una declaración de impuestos federal, y por eso preparamos tu declaración junto con la solicitud del W-7. Hay excepciones. Si tu caso es una de ellas, te ayudamos a preparar la solicitud con los documentos que pide esa excepción.' },
+      { q: '¿Se puede pedir el ITIN sin hacer la declaración?', a: 'Por lo general, no: el ITIN se pide con una declaración de impuestos federal, y por eso preparamos tu declaración junto con la solicitud del W-7. Hay excepciones, como ciertos casos de intereses de hipoteca, ingresos con retención o beneficios de un tratado. Si tu caso es una de ellas, te ayudamos a preparar la solicitud con los documentos que pide esa excepción.' },
       { q: '¿Qué necesita mi hijo para sacar el ITIN?', a: 'Su acta de nacimiento (original o una copia oficial), si es menor de 18 años y no tiene pasaporte, y una prueba de que vive en Estados Unidos, como registros médicos o escolares. El acta prueba quién es, pero no que vive aquí: se necesitan los dos. Te decimos qué documentos sirven en tu caso.' },
       { q: '¿Cuánto tarda el IRS en dar el ITIN?', a: 'Por lo general, entre 7 y 11 semanas, y puede tardar más en temporada de impuestos. El tiempo lo decide el IRS, y no podemos prometerte un plazo.' },
       { q: '¿El ITIN me da permiso de trabajo o Social Security?', a: 'No. El ITIN sirve solo para declarar impuestos. No da permiso de trabajo, no cambia tu estatus migratorio y no da derecho a beneficios del Seguro Social.' },
@@ -216,6 +217,7 @@ const en: ServicePageContent = {
           { text: 'Mail them to the IRS along with your application. The IRS reviews them and mails them back' },
           { text: 'Take them to an IRS office (Taxpayer Assistance Center) to have them reviewed in person, following IRS instructions' },
           { text: 'Depending on the document, the IRS accepts the original or an official copy stamped by the agency that issued it' },
+          { text: 'Whichever option you choose, we help you follow up on your application' },
         ],
       },
       {
@@ -268,7 +270,7 @@ const en: ServicePageContent = {
     items: [
       { q: 'What documents do I need to apply for an ITIN?', a: 'A valid passport, which on its own proves your identity and your country of origin, or, if you do not have one, a combination of at least two documents from an IRS list. We tell you which ones work in your case.' },
       { q: 'Do I have to mail my documents to the IRS?', a: 'The IRS needs to see your identity documents. They can be mailed, and the IRS sends them back, or taken to an IRS office. We explain both options before you decide.' },
-      { q: 'Can I apply for an ITIN without filing a tax return?', a: 'Generally, no: an ITIN is requested with a federal tax return, which is why we prepare your return together with the Form W-7 application. There are exceptions. If your case is one of them, we help you prepare the application with the documents that exception requires.' },
+      { q: 'Can I apply for an ITIN without filing a tax return?', a: 'Generally, no: an ITIN is requested with a federal tax return, which is why we prepare your return together with the Form W-7 application. There are exceptions, such as certain cases involving mortgage interest, income subject to withholding or tax treaty benefits. If your case is one of them, we help you prepare the application with the documents that exception requires.' },
       { q: 'What does my child need to get an ITIN?', a: 'Their birth certificate (original or an official copy), if they are under 18 and do not have a passport, and proof that they live in the United States, such as medical or school records. The birth certificate proves who they are, but not that they live here: both are needed. We tell you which documents work in your case.' },
       { q: 'How long does the IRS take to issue an ITIN?', a: 'Generally between 7 and 11 weeks, and it can take longer during tax season. The IRS decides the timing, and we cannot promise you a timeline.' },
       { q: 'Does an ITIN give me work authorization or a Social Security number?', a: 'No. An ITIN is used only to file taxes. It does not give work authorization, does not change your immigration status and does not entitle you to Social Security benefits.' },
