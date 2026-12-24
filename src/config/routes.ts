@@ -92,9 +92,9 @@ export const ROUTES: RoutePair[] = [
   { es: '/corte/',                      en: '/en/court/',                     enBuilt: true },
   { es: '/corte/divorcios',             en: '/en/court/divorce',              enBuilt: true },
   { es: '/corte/custodia-ninos',        en: '/en/court/child-custody',        enBuilt: true },
-  { es: '/corte/ordenes-proteccion',    en: '/en/court/restraining-orders',   enBuilt: true, noindex: true }, // víctimas de violencia doméstica: ayuda gratuita existe y el riesgo es alto (duda K4)
+  { es: '/corte/ordenes-proteccion',    en: '/en/court/restraining-orders',   enBuilt: true, noindex: true }, // víctimas de violencia doméstica: ayuda gratuita existe y el riesgo es alto (pregunta 143: sigue fuera de Google)
   { es: '/corte/small-claims',          en: '/en/court/small-claims',         enBuilt: true },
-  { es: '/corte/traducciones-corte',    en: '/en/court/court-translations',   enBuilt: true, noindex: true }, // sin "traducción certificada/oficial" hasta que el cliente confirme (duda K6)
+  { es: '/corte/traducciones-corte',    en: '/en/court/court-translations',   enBuilt: true }, // se indexa desde 2026-12-24 (pregunta 144)
   // ── Otros Servicios ────────────────────────────────────────────────
   { es: '/otros/',                      en: '/en/other/',                     enBuilt: true  },
   { es: '/otros/tickets-transito',      en: '/en/other/traffic-tickets',      enBuilt: true  },

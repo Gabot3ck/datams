@@ -116,7 +116,7 @@ const es: ServicePageContent = {
   faq: {
     kicker: 'Resolvemos tus dudas',
     items: [
-      { q: '¿Cuesta pedir una orden de protección?', a: 'La solicitud de orden de protección por violencia doméstica es gratis, y la corte y las organizaciones de apoyo a víctimas ayudan sin costo. No tienes que pagar a nadie para pedirla.' },
+      { q: '¿Cuesta pedir una orden de protección?', a: 'La solicitud de orden de protección por violencia doméstica es gratis, y la corte y las organizaciones de apoyo a víctimas ayudan sin costo. No tienes que pagar a nadie para pedirla. Si prefieres que te ayudemos nosotros, antes de empezar te decimos si nuestra ayuda tiene costo.' },
       { q: 'Estoy en peligro ahora, ¿qué hago?', a: 'Llama al 911. Para orientación, SafeNest atiende las 24 horas en el 702-646-4981 y la Línea Nacional de Violencia Doméstica en el 1-800-799-7233.' },
       { q: '¿Me van a dar la orden?', a: 'Eso lo decide la corte. No podemos prometerlo ni darte asesoría legal. Un abogado de ayuda legal gratuita o una organización de apoyo a víctimas puede orientarte.' },
       { q: '¿Pedir una orden afecta mi situación migratoria?', a: 'No podemos asesorarte sobre eso. Las organizaciones de apoyo a víctimas y los abogados de ayuda legal pueden orientarte sin costo antes de que decidas.' },
@@ -234,7 +234,7 @@ const en: ServicePageContent = {
   faq: {
     kicker: 'We answer your questions',
     items: [
-      { q: 'Does it cost anything to ask for a protection order?', a: 'The application for a domestic violence protection order is free, and the court and victim support organizations help at no cost. You do not have to pay anyone to ask for it.' },
+      { q: 'Does it cost anything to ask for a protection order?', a: 'The application for a domestic violence protection order is free, and the court and victim support organizations help at no cost. You do not have to pay anyone to ask for it. If you prefer our help, we tell you before we start whether it has a cost.' },
       { q: 'I am in danger right now, what do I do?', a: 'Call 911. For guidance, SafeNest answers 24 hours a day at 702-646-4981 and the National Domestic Violence Hotline at 1-800-799-7233.' },
       { q: 'Will I get the order?', a: 'The court decides that. We cannot promise it or give you legal advice. A free legal aid attorney or a victim support organization can guide you.' },
       { q: 'Does asking for an order affect my immigration situation?', a: 'We cannot advise you on that. Victim support organizations and legal aid attorneys can guide you at no cost before you decide.' },
