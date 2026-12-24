@@ -31,9 +31,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 5. Inmigración
 
-22. **(prioritaria) [136]** Asilo (I-589): ¿un abogado les confirmó que pueden anunciar la ayuda para llenarlo? ¿Qué hacen si el cliente pide ayuda con su declaración personal? Mientras no haya respuesta, la página sigue fuera de Google.
-23. **[138]** Traducciones: ¿de qué idiomas traducen? Hoy la página dice "documentos en español u otro idioma".
-24. **[137]** Pasaporte mexicano: ¿ayudan con el pasaporte de hijos nacidos en EE. UU.? Primero tienen que registrar la nacionalidad mexicana.
+✅ Preguntas 22 a 24 respondidas el 24 de diciembre de 2026 ([136] a [138]). No queda nada pendiente en este grupo.
 
 ## 6. Servicios DMV
 
@@ -44,7 +42,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 ## 7. Formularios para la corte
 
 28. **(prioritaria) [143]** ¿Cobran por los servicios de Corte? Respondieron "no se cobra ya que no se hace" y no quedó claro. En especial: ¿cobran por ayudar con una **orden de protección**? ¿Esa página sigue fuera de Google o la quitamos?
-29. **(prioritaria) [144]** Traducciones para la corte: ¿quién traduce (alguien de la oficina o un traductor externo) y de qué idiomas? ¿Alguna corte de Clark County les rechazó una traducción? Mientras no haya respuesta, la página sigue fuera de Google.
+29. **(prioritaria) [144]** Traducciones para la corte: ¿quién traduce, alguien de la oficina o un traductor externo? ¿Alguna corte de Clark County les rechazó una traducción? Mientras no haya respuesta, la página sigue fuera de Google.
 30. **[145]** Small Claims: ¿ayudan también a quien **recibe** un reclamo (el demandado)?
 
 ## 8. Otros servicios
@@ -69,5 +67,6 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 - **Firmas a domicilio [129]:** la ley fija un máximo por hora para el traslado. Hay que acordarlo antes con el cliente y anotarlo en el libro de registro.
 - **Contratos [131]:** las cláusulas las deciden las partes. Elegirlas o redactarlas por el cliente es trabajo de abogado.
 - **Comisiones de Notary Public [128]:** la primera en vencer es la de David Takamura (diciembre de 2027), y le sigue la de Karol Bello (febrero de 2028).
+- **Asilo [136]:** la historia la cuenta la persona con sus palabras. En la oficina no deben escribirla, mejorarla ni sugerir qué decir. La página sigue fuera de Google mientras no la revise un abogado.
 - **Textos legales [32]:** tomamos como guía las páginas que indicaron y sumamos 4 puntos. Ningún abogado revisó la Política de Privacidad ni el Aviso Legal: el riesgo queda a cargo del negocio.
 - **Ya no aplican:** las preguntas de Real Estate [26, 27, 71, 72, 73], porque Real Estate quedó sin páginas.
