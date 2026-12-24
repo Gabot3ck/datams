@@ -71,7 +71,7 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/renovacion-residencia', en: '/en/immigration/residency-renewal', enBuilt: true },
   { es: '/inmigracion/permiso-trabajo', en: '/en/immigration/work-permit', enBuilt: true },
   { es: '/inmigracion/renovacion-permiso-trabajo', en: '/en/immigration/work-permit-renewal', enBuilt: true },
-  { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true }, // texto mínimo hasta que el cliente confirme (duda C3)
+  { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true }, // sin revisión de un abogado: fuera de Google (pregunta 136, 2026-12-24)
   { es: '/inmigracion/pasaporte-americano', en: '/en/immigration/us-passport', enBuilt: true },
   { es: '/inmigracion/pasaporte-otros-paises', en: '/en/immigration/foreign-passport', enBuilt: true },
   { es: '/inmigracion/tarjeta-social-security', en: '/en/immigration/social-security-card', enBuilt: true },

@@ -58,7 +58,6 @@ const es: ServicePageContent = {
         intro: 'No necesitas todo para empezar. Si te falta algo, llámanos antes de venir.',
         items: [
           { text: 'Una copia legible del documento, por los dos lados si tiene datos atrás' },
-          { text: 'El idioma en que está escrito el documento' },
           { text: 'Cómo se escriben tus nombres en tus otros documentos, para que coincidan' },
           { text: 'La carta o la indicación de USCIS que te pidió el documento, si la tienes' },
         ],
@@ -66,7 +65,7 @@ const es: ServicePageContent = {
       {
         id: 'quien', nav: 'Para quién es', title: 'Quién puede usar este servicio',
         items: [
-          { text: 'Quien tiene documentos en español u otro idioma y debe presentarlos ante USCIS' },
+          { text: 'Quien tiene documentos en español y debe presentarlos ante USCIS' },
           { text: 'Quien ya sabe cuáles documentos tiene que traducir' },
           { text: 'Para el DMV o la corte, cada oficina decide qué pide: pregúntales primero' },
         ],
@@ -110,6 +109,7 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿Qué es una traducción certificada para USCIS?', a: 'Es una traducción completa al inglés de todo el documento, acompañada de la certificación de quien tradujo: una declaración firmada de que la traducción está completa y es exacta, y de que esa persona puede traducir del idioma original al inglés. No es un sello del gobierno ni de USCIS.' },
+      { q: '¿De qué idiomas traducen?', a: 'Del español al inglés y del inglés al español. Para USCIS, la traducción es al inglés. Si es para una oficina de otro país, pregunta antes si acepta nuestra traducción o si pide un traductor autorizado allá.' },
       { q: '¿Debo traducir todo?', a: 'USCIS pide traducir lo que no esté en inglés. Revisa la lista de documentos de tu trámite o la carta que te enviaron, y trae lo que tengas que presentar. Nosotros traducimos el documento completo, sin dejar partes fuera.' },
       { q: '¿Necesito una apostilla antes de traducir?', a: 'Para USCIS, las instrucciones de cada formulario dicen qué documentos piden y cómo. La apostilla sirve para que un documento de Nevada valga en otro país; si es tu caso, mira la página de Apostilla de otros documentos.' },
       { q: '¿Sirve también para el DMV o la corte?', a: 'Cada oficina decide qué traducción pide y cómo la quiere. Pregúntales antes de traducir. Esta página es para trámites migratorios ante USCIS.' },
@@ -169,7 +169,6 @@ const en: ServicePageContent = {
         intro: 'You do not need everything to get started. If something is missing, call us before you come.',
         items: [
           { text: 'A legible copy of the document, both sides if there is information on the back' },
-          { text: 'The language the document is written in' },
           { text: 'How your names are spelled on your other documents, so they match' },
           { text: 'The letter or notice from USCIS that asked for the document, if you have it' },
         ],
@@ -177,7 +176,7 @@ const en: ServicePageContent = {
       {
         id: 'quien', nav: "Who it's for", title: 'Who can use this service',
         items: [
-          { text: 'People with documents in Spanish or another language who must submit them to USCIS' },
+          { text: 'People with documents in Spanish who must submit them to USCIS' },
           { text: 'People who already know which documents they need to translate' },
           { text: 'For the DMV or a court, each office decides what it asks for: check with them first' },
         ],
@@ -221,6 +220,7 @@ const en: ServicePageContent = {
     kicker: "We answer your questions",
     items: [
       { q: 'What is a certified translation for USCIS?', a: 'It is a complete English translation of the entire document, with the translator\'s certification: a signed statement that the translation is complete and accurate, and that the translator is competent to translate from the original language into English. It is not a seal from the government or from USCIS.' },
+      { q: 'Which languages do you translate?', a: 'Spanish to English and English to Spanish. For USCIS, the translation is into English. If it is for an office in another country, ask first whether it accepts our translation or requires a translator authorized there.' },
       { q: 'Do I have to translate everything?', a: 'USCIS asks for a translation of anything not in English. Check the document list for your process or the letter you received, and bring what you have to submit. We translate the whole document, without leaving parts out.' },
       { q: 'Do I need an apostille before translating?', a: 'For USCIS, the instructions of each form say which documents they ask for and how. An apostille makes a Nevada document valid in another country; if that is your case, see the Apostille for other documents page.' },
       { q: 'Does it also work for the DMV or a court?', a: 'Each office decides what translation it asks for and how. Check with them before translating. This page is for immigration processes with USCIS.' },

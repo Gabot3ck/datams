@@ -210,3 +210,25 @@ describe('Inmigración: respuestas del cliente (2026-12-15)', () => {
     expect(main).toContain('alguien de nuestra oficina');
   });
 });
+
+describe('Respuestas del cliente (2026-12-24)', () => {
+  it('traducciones: solo español e inglés, en ES y EN (pregunta 138)', () => {
+    const es = JSON.stringify(cTraduccionesCertificadas.es);
+    const en = JSON.stringify(cTraduccionesCertificadas.en);
+    expect(es).toContain('Del español al inglés y del inglés al español.');
+    expect(en).toContain('Spanish to English and English to Spanish.');
+    expect(es).not.toContain('español u otro idioma');
+    expect(en).not.toContain('Spanish or another language');
+  });
+  it('pasaporte: hijos nacidos en EE. UU., primero el registro en el consulado, en ES y EN (pregunta 137)', () => {
+    const es = JSON.stringify(cPasaporteOtrosPaises.es);
+    const en = JSON.stringify(cPasaporteOtrosPaises.en);
+    expect(es).toContain('primero se registra el nacimiento de tu hijo en el consulado de México');
+    expect(en).toContain('at the Mexican consulate, and then apply for the passport');
+    expect(es).not.toContain('Este servicio es para tu propio pasaporte');
+    expect(en).not.toContain('This service is for your own passport');
+  });
+  it('asilo: sigue fuera de Google mientras no lo revise un abogado (pregunta 136)', () => {
+    expect(ROUTES.find((r) => r.es === '/inmigracion/asilo')?.noindex).toBe(true);
+  });
+});

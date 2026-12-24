@@ -91,7 +91,7 @@ const es: ServicePageContent = {
     headingAccent: 'funciona?',
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada. Trae los documentos que quieres traducir.' },
-      { title: 'Revisamos tus documentos', body: 'Confirmamos qué se va a traducir y qué idioma tiene cada documento.' },
+      { title: 'Revisamos tus documentos', body: 'Confirmamos qué documentos en español se van a traducir al inglés.' },
       { title: 'Traducimos tus documentos', body: 'Los traducimos completos al inglés, con sellos y notas. Quien traduce firma la certificación.' },
       { title: 'Recibes la traducción', body: 'Te entregamos la traducción con la certificación firmada. Tú decides cómo presentarla.' },
     ],
@@ -203,7 +203,7 @@ const en: ServicePageContent = {
     headingAccent: 'work?',
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served. Bring the documents you want translated.' },
-      { title: 'We review your documents', body: 'We confirm what will be translated and what language each document is in.' },
+      { title: 'We review your documents', body: 'We confirm which documents in Spanish will be translated into English.' },
       { title: 'We translate your documents', body: "We translate them in full into English, with stamps and notes. The translator signs the certification." },
       { title: 'You receive the translation', body: 'We hand you the translation with the signed certification. You decide how to file it.' },
     ],
