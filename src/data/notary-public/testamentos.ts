@@ -59,7 +59,7 @@ const es: ServicePageContent = {
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
           { text: 'Tu testamento ya redactado, completo y sin firmar' },
-          { text: 'Tu ID vigente con foto (licencia, pasaporte o identificación consular)' },
+          { text: 'Tu ID vigente con foto (Real ID, pasaporte o matrícula consular)' },
           { text: 'Las instrucciones de tu abogado sobre la firma, si te las dio: por ejemplo, si piden testigos' },
           { text: 'Los testigos que pida tu abogado o el estado, en persona y con su ID' },
           { text: 'No firmes el testamento antes de venir: la firma se hace delante del Notary Public' },
@@ -194,7 +194,7 @@ const en: ServicePageContent = {
         intro: 'If you are missing something on this list, call us before you come: there are often alternatives.',
         items: [
           { text: 'Your will, already drafted, complete and unsigned' },
-          { text: 'Your valid photo ID (driver license, passport or consular ID)' },
+          { text: 'Your valid photo ID (Real ID, passport or consular ID)' },
           { text: "Your attorney's instructions about signing, if they gave you any: for example, if they require witnesses" },
           { text: 'The witnesses your attorney or the state requires, in person and with their ID' },
           { text: 'Do not sign your will before you come: signing happens in front of the Notary Public' },

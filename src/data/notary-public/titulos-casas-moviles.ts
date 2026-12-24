@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Trámites de título de traila o mobile home en Las Vegas: firmas ante notary public para el traspaso o duplicado. Atención en español. No somos abogados.",
   breadcrumbLabel: "Trámites de Título de Traila (Mobile Home) en Las Vegas",
-  service: { name: 'Trámites de título de traila (mobile home)', serviceType: 'Mobile home title notary signing' },
+  service: { name: 'Trámites de título de traila (mobile home)', serviceType: 'Mobile home title Notary Public signing' },
   hero: {
     eyebrow: "Título de traila",
     heading: "Trámites de Título de Traila (Mobile Home)",
@@ -92,6 +92,15 @@ const es: ServicePageContent = {
         ],
       },
       {
+        id: 'living-trust', nav: 'Living trust', title: 'Pasar tu mobile home a un living trust que ya tienes',
+        items: [
+          { text: 'Si ya tienes un living trust hecho por un abogado, aquí firmas ante notary public el formulario del estado (T1) para poner tu mobile home a su nombre' },
+          { text: 'Firma quien administra el trust (trustee), en persona y con su identificación vigente' },
+          { text: 'Trae el formulario ya lleno y sin firmar, y los papeles del trust que pida la Nevada Housing Division' },
+          { text: 'No creamos trusts ni te decimos si te conviene uno: eso es trabajo de un abogado' },
+        ],
+      },
+      {
         id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
@@ -137,6 +146,7 @@ const es: ServicePageContent = {
       { q: 'Perdí el título de mi traila. ¿Pueden ayudarme?', a: 'El duplicado es un trámite de la oficina del estado. Lo tramitas tú; si su formulario pide firma ante notary public, la hacemos aquí. No emitimos el título ni prometemos cuánto tarda.' },
       { q: '¿Cuánto cuesta y cuánto tarda?', a: 'El trámite de la oficina del estado tiene un costo que fija esa oficina, y el tiempo lo decide ella. Lo nuestro, te lo decimos antes de empezar.' },
       { q: '¿Ustedes llenan los formularios?', a: 'No. Los formularios del título los llenas tú con la información que pide la Housing Division. Nosotros hacemos las firmas ante notary public de cada persona, con su identificación vigente.' },
+      { q: '¿Puedo pasar mi mobile home a un living trust?', a: 'Sí, si el trust ya existe. Hacemos la firma ante notary public del formulario del estado, que llevas ya lleno. No creamos trusts: si todavía no tienes uno, consulta con un abogado de Nevada.' },
     ],
   },
 };
@@ -146,7 +156,7 @@ const en: ServicePageContent = {
   description:
     "Mobile home title paperwork in Las Vegas: signatures before a notary public for a transfer or duplicate. English or Spanish. We are not attorneys.",
   breadcrumbLabel: "Mobile Home Title Services in Las Vegas",
-  service: { name: 'Mobile home title services', serviceType: 'Mobile home title notary signing' },
+  service: { name: 'Mobile home title services', serviceType: 'Mobile home title Notary Public signing' },
   hero: {
     eyebrow: "Mobile home title",
     heading: "Mobile Home Title Services",
@@ -226,6 +236,15 @@ const en: ServicePageContent = {
         ],
       },
       {
+        id: 'living-trust', nav: 'Living trust', title: 'Moving your mobile home into a living trust you already have',
+        items: [
+          { text: 'If you already have a living trust prepared by an attorney, you sign the state form (T1) here before a notary public to put your mobile home in its name' },
+          { text: 'The person who manages the trust (trustee) signs, in person and with a valid ID' },
+          { text: 'Bring the form already filled out and unsigned, and the trust papers the Nevada Housing Division asks for' },
+          { text: 'We do not create trusts or tell you whether one suits you: that is the work of an attorney' },
+        ],
+      },
+      {
         id: 'no-cubre', nav: "What's not covered", title: "What's not covered", tone: 'exclude',
         intro: 'We prefer that you know from the start.',
         items: [
@@ -271,6 +290,7 @@ const en: ServicePageContent = {
       { q: 'I lost my mobile home title. Can you help me?', a: 'The duplicate is a process handled by the state office. You request it; if its form needs a notarized signature, we do it here. We do not issue the title or promise how long it takes.' },
       { q: 'How much does it cost and how long does it take?', a: 'The state office process has a fee set by that office, and it decides the timing. For our part, we tell you the cost before we start.' },
       { q: 'Do you fill out the forms?', a: 'No. You fill out the title forms with the information the Housing Division asks for. We notarize the signature of each person, with their current ID.' },
+      { q: 'Can I move my mobile home into a living trust?', a: 'Yes, if the trust already exists. You sign the state form, already filled out, before a notary public here. We do not create trusts: if you do not have one yet, consult a Nevada attorney.' },
     ],
   },
 };

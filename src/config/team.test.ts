@@ -23,8 +23,8 @@ describe('TEAM', () => {
     ]);
   });
 
-  it('cargos confirmados por el cliente (2026-12-14)', () => {
-    expect(TEAM.map((m) => m.role)).toEqual(['Manager', 'Realtor', 'Tax Preparer', 'Tax Preparer', 'Notary Public']);
+  it('cargos confirmados por el cliente (2026-12-14) y comisiones de Notary Public (pregunta 128)', () => {
+    expect(TEAM.map((m) => m.role)).toEqual(['Manager · Notary Public', 'Realtor · Notary Public', 'Tax Preparer', 'Tax Preparer', 'Notary Public']);
   });
 
   it('sin términos prohibidos: "certificado" (AFSP) ni "notario" (NRS 240.085)', () => {

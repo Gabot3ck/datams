@@ -10,7 +10,7 @@ import imgFachada from '../../assets/images/office/datamultiservices-fachada-las
 const es: ServicePageContent = {
   title: "Quit Claim Deed en Español | Las Vegas",
   description:
-    "Firma tu quit claim deed ante notary public en Las Vegas, con atención en español. No somos abogados: no redactamos la escritura ni damos asesoría legal.",
+    "Llenamos el formulario de tu quit claim deed con tus datos y lo firmas ante notary public en Las Vegas, en español. No somos abogados ni damos asesoría legal.",
   breadcrumbLabel: "Quit Claim Deed en Español en Las Vegas",
   service: { name: 'Quit claim deed con firma ante notary public', serviceType: 'Notary Public quit claim deed signing' },
   hero: {
@@ -19,21 +19,21 @@ const es: ServicePageContent = {
     headingAccent: "en Las Vegas",
     image: { src: heroImg, alt: 'Mujer mayor entregando la llave de la casa y una carpeta a su hijo en la puerta' },
     paragraphs: [
-      'Un quit claim deed es una escritura con la que pasas tu parte de una propiedad a otra persona, sin garantías. Se usa, por ejemplo, entre familiares. Aquí te atendemos para la firma ante notary public: un Notary Public de Nevada confirma tu identidad y certifica tu firma en la escritura.',
-      'La escritura ya debe estar preparada por un abogado o por una compañía de títulos. Nosotros no la redactamos ni la registramos. Antes de firmar, cambiar el nombre en un título puede tener consecuencias que solo un abogado puede explicarte. Tú decides si firmas.',
+      'Un quit claim deed es una escritura con la que pasas tu parte de una propiedad a otra persona, sin garantías. Se usa, por ejemplo, entre familiares. Llenamos el formulario con los datos que tú nos das y lo firmas ante notary public: un Notary Public de Nevada confirma tu identidad y certifica tu firma en la escritura.',
+      'Solo pasamos tus datos al formulario: no decidimos qué debe decir ni registramos la escritura. Si ya la tienes preparada, tráela sin firmar. Antes de firmar, ten en cuenta que cambiar el nombre en un título puede tener consecuencias que solo un abogado puede explicarte. Tú decides si firmas.',
     ],
   },
   features: {
     eyebrow: "Por qué elegirnos",
     heading: "Por qué elegirnos para tu",
     headingAccent: "quit claim deed",
-    intro: 'Si tu escritura ya está preparada, la firma ante notary public se hace en una visita. Lo demás lo decides con tu abogado.',
+    intro: 'Con tus datos completos, llenamos el formulario y firmas ante notary public. Si dudas sobre qué te conviene, consúltalo antes con un abogado.',
     image: { src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
     items: [
       { icon: 'language', title: 'Te atendemos en español', body: 'Te explicamos cómo es la firma ante notary public antes de empezar.' },
       { icon: 'idcard', title: 'Identidad confirmada', body: 'El Notary Public revisa tu ID vigente con foto y comprueba que firmas por voluntad propia.' },
-      { icon: 'support', title: 'Te decimos qué hacemos y qué no', body: 'Hacemos la firma ante notary public. No redactamos la escritura ni damos asesoría legal.' },
-      { icon: 'clock', title: 'Sin cita, por orden de llegada', body: 'Llega con tu escritura sin firmar y te atendemos en la misma visita.' },
+      { icon: 'support', title: 'Te decimos qué hacemos y qué no', body: 'Llenamos el formulario con tus datos y hacemos la firma ante notary public. No damos asesoría legal.' },
+      { icon: 'clock', title: 'Sin cita, por orden de llegada', body: 'Llega con tus datos, o con tu escritura sin firmar, y tu ID.' },
       { icon: 'office', title: 'Oficina física en Las Vegas', body: 'Ven a la oficina con tu escritura y tu identificación. Si tienes dudas antes de venir, llámanos.' },
       { icon: 'pin', title: 'Fácil de ubicar', body: 'Usa "Cómo llegar" para ver la ruta desde donde estés.' },
     ],
@@ -46,7 +46,8 @@ const es: ServicePageContent = {
       {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
-          { text: 'Firma de tu quit claim deed ya preparado, ante notary public' },
+          { text: 'Llenamos el formulario del quit claim deed con los datos que tú nos das' },
+          { text: 'Firma de tu quit claim deed ante notary public' },
           { text: 'Verificación de tu identidad con una ID vigente con foto' },
           { text: 'Revisión de que la escritura esté completa y sin firmar antes de empezar' },
           { text: 'Certificación de tu firma por el Notary Public' },
@@ -58,18 +59,19 @@ const es: ServicePageContent = {
         id: 'documentos', nav: 'Documentos que traer', title: 'Documentos que necesitas traer',
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
-          { text: 'La escritura (quit claim deed) ya preparada, completa y sin firmar' },
-          { text: 'Tu ID vigente con foto (licencia, pasaporte o identificación consular)' },
+          { text: 'La escritura actual de la propiedad: de ahí copiamos la descripción y los nombres' },
+          { text: 'Si ya tienes el quit claim deed preparado, tráelo completo y sin firmar' },
+          { text: 'Tu ID vigente con foto (Real ID, pasaporte o matrícula consular)' },
           { text: 'Todas las personas que deben firmar, presentes en persona y con su ID' },
-          { text: 'Los datos de la propiedad que aparecen en la escritura, a la mano' },
+          { text: 'El nombre completo y la dirección de quien recibe la propiedad' },
           { text: 'No firmes la escritura antes de venir: la firma se hace delante del Notary Public' },
         ],
       },
       {
         id: 'requisitos', nav: 'Requisitos', title: 'Quién puede usar este servicio',
         items: [
-          { text: 'Familiares que ya tienen su escritura preparada y quieren firmarla ante notary public' },
-          { text: 'Personas que quieren agregar, quitar o cambiar un nombre en una propiedad, con la escritura hecha por su abogado o compañía de títulos' },
+          { text: 'Familiares que quieren pasar su parte de una propiedad y tienen los datos a la mano' },
+          { text: 'Personas que quieren agregar, quitar o cambiar un nombre en una propiedad, y ya decidieron cómo debe quedar' },
           { text: 'Quienes pueden firmar en persona, con ID vigente con foto y entendiendo lo que firman' },
           { text: 'Quienes no son parte de la escritura: un Notary Public no puede firmar si está nombrado en ella o es pariente de quien firma' },
         ],
@@ -79,15 +81,15 @@ const es: ServicePageContent = {
         items: [
           { text: 'Es una escritura con la que una persona pasa su parte de una propiedad a otra, sin garantías' },
           { text: 'Se usa mucho entre familiares: pasar una casa a un hijo, agregar a un esposo, quitar a alguien' },
-          { text: 'Aquí te atendemos con tu escritura ya preparada: no la redactamos' },
-          { text: 'Quien la prepara suele ser un abogado o una compañía de títulos' },
+          { text: 'Aquí llenamos el formulario con los datos que tú nos das: solo los transcribimos' },
+          { text: 'Si tu caso es complicado, como una herencia o un divorcio, consulta antes con un abogado o una compañía de títulos' },
           { text: 'Si compras una casa o un terreno, eso es otro trámite y no es esta página' },
         ],
       },
       {
         id: 'despues', nav: 'Después de firmar', title: 'Antes y después de firmar',
         items: [
-          { text: 'Después de firmar, la escritura se registra en el Clark County Recorder. Nosotros no la registramos' },
+          { text: 'Después de firmar, la escritura se registra en el Clark County Recorder. El registro y la declaración de valor que pide esa oficina los haces tú' },
           { text: 'Cambiar un título puede tener consecuencias con la hipoteca, los impuestos y la herencia, y solo un abogado puede explicártelas' },
           { text: 'Consulta con un abogado de Nevada antes de firmar si tienes dudas sobre qué conviene' },
           { text: 'Este aviso es informativo: no es asesoría legal y no te decimos si te conviene hacerlo' },
@@ -103,7 +105,7 @@ const es: ServicePageContent = {
           { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
           { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
           { text: 'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.' },
-          { text: 'No redactamos ni registramos la escritura.' },
+          { text: 'No decidimos los datos de la escritura ni la registramos.' },
         ],
       },
     ],
@@ -113,8 +115,8 @@ const es: ServicePageContent = {
     heading: "¿Cómo",
     headingAccent: "funciona?",
     steps: [
-      { title: 'Ven con tu escritura y tu ID', body: 'Te atendemos sin cita, por orden de llegada. Trae la escritura ya preparada y sin firmar, y tu ID vigente con foto.' },
-      { title: 'Revisamos que esté completa', body: 'Vemos que la escritura tenga todas las páginas y que no esté firmada. Si falta algo, te decimos qué.' },
+      { title: 'Ven con tus datos y tu ID', body: 'Te atendemos sin cita, por orden de llegada. Trae la escritura actual de la propiedad, los datos de quien la recibe y tu ID vigente con foto.' },
+      { title: 'Llenamos el formulario', body: 'Pasamos al formulario los datos que tú nos das. Tú lo revisas y confirmas que todo esté bien antes de firmar.' },
       { title: 'Confirmamos tu identidad', body: 'El Notary Public revisa tu ID y comprueba que firmas por voluntad propia.' },
       { title: 'Firmas ante notary public', body: 'Firmas delante del Notary Public y él certifica tu firma. El registro de la escritura lo haces después, aparte.' },
     ],
@@ -133,11 +135,11 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Pueden preparar mi quit claim deed?', a: 'No. Preparar una escritura es trabajo de un abogado o de una compañía de títulos. Nosotros hacemos la firma ante notary public de una escritura que ya está preparada.' },
-      { q: '¿Ustedes la registran?', a: 'No. Después de firmar, la escritura se registra en el Clark County Recorder. Pregúntale a quien la preparó cómo y cuándo hacerlo.' },
+      { q: '¿Pueden preparar mi quit claim deed?', a: 'Llenamos el formulario con los datos que tú nos das: nombres y descripción de la propiedad. No decidimos qué debe decir ni te aconsejamos sobre la propiedad. Para eso, consulta con un abogado de Nevada.' },
+      { q: '¿Ustedes la registran?', a: 'No. Después de firmar, la escritura se registra en el Clark County Recorder. Esa oficina también pide una declaración de valor. Los dos pasos los haces tú.' },
       { q: '¿Me conviene pasar mi casa a nombre de un familiar con este documento?', a: 'No podemos decirte eso. Cambiar un título puede tener consecuencias con la hipoteca, los impuestos y la herencia, y solo un abogado de Nevada puede explicártelas. Nosotros hacemos la firma si tú decides firmar.' },
       { q: '¿Tienen que venir todos los que firman?', a: 'Sí. Todos los que firman deben estar presentes, cada uno con su ID vigente con foto. No firmamos por otra persona ni una escritura que ya venga firmada.' },
-      { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Trae tu escritura sin firmar y tu ID vigente con foto.' },
+      { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Trae los datos de la propiedad y tu ID vigente con foto.' },
     ],
   },
 };
@@ -145,7 +147,7 @@ const es: ServicePageContent = {
 const en: ServicePageContent = {
   title: "Quitclaim Deed Signing | Las Vegas Notary Public",
   description:
-    "Sign your quitclaim deed before a Notary Public in Las Vegas, in English or Spanish. We are not attorneys: we do not draft the deed or give legal advice.",
+    "We fill out your quitclaim deed form with your information and you sign before a Notary Public in Las Vegas. English or Spanish. We are not attorneys.",
   breadcrumbLabel: "Quitclaim Deed Signing in Las Vegas",
   service: { name: 'Quitclaim deed signing before a Notary Public', serviceType: 'Notary Public quitclaim deed signing' },
   hero: {
@@ -154,21 +156,21 @@ const en: ServicePageContent = {
     headingAccent: "in Las Vegas",
     image: { src: heroImg, alt: 'Older woman handing the house key and a folder to her son at the front door' },
     paragraphs: [
-      'A quitclaim deed is a deed you use to transfer your share of a property to another person, without warranties. It is used, for example, between relatives. We help you here with signing before a Notary Public: a Nevada Notary Public confirms your identity and notarizes your signature on the deed.',
-      'The deed must already be prepared by an attorney or a title company. We do not draft or record it. Before you sign, changing a name on a title can have consequences that only an attorney can explain to you. You decide whether you sign.',
+      'A quitclaim deed is a deed you use to transfer your share of a property to another person, without warranties. It is used, for example, between relatives. We fill out the form with the information you give us and you sign it before a Notary Public: a Nevada Notary Public confirms your identity and notarizes your signature on the deed.',
+      'We only transfer your information to the form: we do not decide what it should say or record the deed. If you already have it prepared, bring it unsigned. Before you sign, keep in mind that changing a name on a title can have consequences that only an attorney can explain to you. You decide whether you sign.',
     ],
   },
   features: {
     eyebrow: "Why choose us",
     heading: "Why choose us for your",
     headingAccent: "quitclaim deed",
-    intro: 'If your deed is already prepared, signing before a Notary Public happens in one visit. Everything else you decide with your attorney.',
+    intro: 'With your complete information, we fill out the form and you sign before a Notary Public. If you are unsure what suits you, ask an attorney first.',
     image: { src: featureImg, alt: "Data's & Multiservices advisor smiling at her desk in the office" },
     items: [
       { icon: 'language', title: 'In English or Spanish', body: 'We explain how signing before a Notary Public works before we begin.' },
       { icon: 'idcard', title: 'Identity confirmed', body: 'The Notary Public checks your valid photo ID and confirms you are signing willingly.' },
-      { icon: 'support', title: 'We tell you what we do and what we do not', body: 'We handle the signing before a Notary Public. We do not draft the deed or give legal advice.' },
-      { icon: 'clock', title: 'No appointment, first come, first served', body: 'Arrive with your unsigned deed and we help you in the same visit.' },
+      { icon: 'support', title: 'We tell you what we do and what we do not', body: 'We fill out the form with your information and handle the signing before a Notary Public. We do not give legal advice.' },
+      { icon: 'clock', title: 'No appointment, first come, first served', body: 'Arrive with your information, or your unsigned deed, and your ID.' },
       { icon: 'office', title: 'Physical office in Las Vegas', body: 'Come to the office with your deed and your ID. If you have questions before you come, call us.' },
       { icon: 'pin', title: 'Easy to find', body: 'Use "Get directions" to see the route from wherever you are.' },
     ],
@@ -181,7 +183,8 @@ const en: ServicePageContent = {
       {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
-          { text: 'Signing of your already prepared quitclaim deed before a Notary Public' },
+          { text: 'We fill out the quitclaim deed form with the information you give us' },
+          { text: 'Signing of your quitclaim deed before a Notary Public' },
           { text: 'Verification of your identity with a valid photo ID' },
           { text: 'A check that the deed is complete and unsigned before we begin' },
           { text: 'Notarization of your signature by the Notary Public' },
@@ -193,18 +196,19 @@ const en: ServicePageContent = {
         id: 'documentos', nav: 'Documents to bring', title: 'Documents you need to bring',
         intro: 'If you are missing something on this list, call us before you come: there are often alternatives.',
         items: [
-          { text: 'The deed (quitclaim deed) already prepared, complete and unsigned' },
-          { text: 'Your valid photo ID (driver license, passport or consular ID)' },
+          { text: 'The current deed to the property: we copy the description and the names from it' },
+          { text: 'If you already have the quitclaim deed prepared, bring it complete and unsigned' },
+          { text: 'Your valid photo ID (Real ID, passport or consular ID)' },
           { text: 'Everyone who must sign, present in person and with their ID' },
-          { text: 'The property details that appear on the deed, at hand' },
+          { text: 'The full name and address of the person receiving the property' },
           { text: 'Do not sign the deed before you come: signing happens in front of the Notary Public' },
         ],
       },
       {
         id: 'requisitos', nav: "Who it's for", title: 'Who can use this service',
         items: [
-          { text: 'Relatives who already have their deed prepared and want to sign it before a Notary Public' },
-          { text: 'People who want to add, remove or change a name on a property, with the deed prepared by their attorney or title company' },
+          { text: 'Relatives who want to transfer their share of a property and have the information at hand' },
+          { text: 'People who want to add, remove or change a name on a property, and have already decided how it should read' },
           { text: 'People who can sign in person, with a valid photo ID and who understand what they are signing' },
           { text: 'People who are not a party to the deed: a Notary Public cannot sign if they are named in it or are related to the person signing' },
         ],
@@ -214,15 +218,15 @@ const en: ServicePageContent = {
         items: [
           { text: 'It is a deed with which one person transfers their share of a property to another, without warranties' },
           { text: 'It is often used between relatives: passing a house to a child, adding a spouse, removing someone' },
-          { text: 'Here we help you with your deed already prepared: we do not draft it' },
-          { text: 'The person who prepares it is usually an attorney or a title company' },
+          { text: 'Here we fill out the form with the information you give us: we only transcribe it' },
+          { text: 'If your case is complicated, such as an inheritance or a divorce, consult an attorney or a title company first' },
           { text: 'If you are buying a house or a lot, that is a different process and not this page' },
         ],
       },
       {
         id: 'despues', nav: 'After signing', title: 'Before and after signing',
         items: [
-          { text: 'After signing, the deed is recorded with the Clark County Recorder. We do not record it' },
+          { text: 'After signing, the deed is recorded with the Clark County Recorder. You handle the recording and the declaration of value that office asks for' },
           { text: 'Changing a title can have consequences for the mortgage, taxes and inheritance, and only an attorney can explain them to you' },
           { text: 'Consult a Nevada attorney before signing if you have questions about what makes sense' },
           { text: 'This notice is informational: it is not legal advice and we do not tell you whether you should do it' },
@@ -238,7 +242,7 @@ const en: ServicePageContent = {
           { text: 'We do not issue apostilles or vital records: government offices issue them.' },
           { text: 'We do not promise that an institution, consulate or country will accept your document.' },
           { text: 'We do not notarize any signature without the signer present and a current ID.' },
-          { text: 'We do not draft or record the deed.' },
+          { text: 'We do not decide the information on the deed or record it.' },
         ],
       },
     ],
@@ -248,8 +252,8 @@ const en: ServicePageContent = {
     heading: "How does it",
     headingAccent: "work?",
     steps: [
-      { title: 'Come with your deed and your ID', body: 'Walk-ins welcome, no appointment needed, first come, first served. Bring the deed already prepared and unsigned, and your valid photo ID.' },
-      { title: 'We check that it is complete', body: 'We check that the deed has all its pages and is not signed. If something is missing, we tell you what.' },
+      { title: 'Come with your information and your ID', body: 'Walk-ins welcome, no appointment needed, first come, first served. Bring the current deed to the property, the details of the person receiving it and your valid photo ID.' },
+      { title: 'We fill out the form', body: 'We transfer the information you give us to the form. You review it and confirm that everything is right before you sign.' },
       { title: 'We confirm your identity', body: 'The Notary Public checks your ID and confirms you are signing willingly.' },
       { title: 'You sign before a Notary Public', body: 'You sign in front of the Notary Public, who notarizes your signature. Recording the deed is something you do afterward, separately.' },
     ],
@@ -268,11 +272,11 @@ const en: ServicePageContent = {
   faq: {
     kicker: "Frequently asked questions",
     items: [
-      { q: 'Can you prepare my quitclaim deed?', a: 'No. Preparing a deed is the work of an attorney or a title company. We handle the signing before a Notary Public of a deed that is already prepared.' },
-      { q: 'Do you record it?', a: 'No. After signing, the deed is recorded with the Clark County Recorder. Ask whoever prepared it how and when to do it.' },
+      { q: 'Can you prepare my quitclaim deed?', a: 'We fill out the form with the information you give us: names and property description. We do not decide what it should say or advise you about the property. For that, consult a Nevada attorney.' },
+      { q: 'Do you record it?', a: 'No. After signing, the deed is recorded with the Clark County Recorder. That office also asks for a declaration of value. You handle both steps.' },
       { q: 'Is it a good idea to put my house in a relative\'s name with this document?', a: 'We cannot tell you that. Changing a title can have consequences for the mortgage, taxes and inheritance, and only a Nevada attorney can explain them to you. We handle the signing if you decide to sign.' },
       { q: 'Do all the people who sign have to come?', a: 'Yes. Everyone who signs must be present, each with a valid photo ID. We do not sign for another person or accept a deed that is already signed.' },
-      { q: 'Do I need an appointment?', a: 'No. We help you first come, first served. Bring your unsigned deed and your valid photo ID.' },
+      { q: 'Do I need an appointment?', a: 'No. We help you first come, first served. Bring the property information and your valid photo ID.' },
     ],
   },
 };

@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Carta de autorización para que otra persona retire tu carro del corralón, con tu firma ante notary public en Las Vegas. Atención en español.",
   breadcrumbLabel: "Autorización para Retirar tu Vehículo del Corralón en Las Vegas",
-  service: { name: 'Autorización para retirar vehículo del corralón', serviceType: 'Vehicle release authorization notary signing' },
+  service: { name: 'Autorización para retirar vehículo del corralón', serviceType: 'Vehicle release authorization Notary Public signing' },
   hero: {
     eyebrow: "Retiro de vehículo",
     heading: "Autorización para Retirar tu Vehículo del Corralón",
@@ -147,7 +147,7 @@ const en: ServicePageContent = {
   description:
     "Authorization letter so someone else can pick up your car from the tow yard, signed before a notary public in Las Vegas. English or Spanish.",
   breadcrumbLabel: "Authorization to Release Your Vehicle from the Tow Yard in Las Vegas",
-  service: { name: 'Vehicle release authorization from a tow yard', serviceType: 'Vehicle release authorization notary signing' },
+  service: { name: 'Vehicle release authorization from a tow yard', serviceType: 'Vehicle release authorization Notary Public signing' },
   hero: {
     eyebrow: "Vehicle release",
     heading: "Authorization to Release Your Vehicle from the Tow Yard",

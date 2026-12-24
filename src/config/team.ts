@@ -19,10 +19,10 @@ export interface TeamMember {
 
 // Orden en pantalla (asesorN = retrato N del cliente). Retratos 1 y 3: 2026-11-28; el resto y
 // los cargos: 2026-12-14. Las placas de las fotos originales no coinciden con estos nombres
-// (se prestan): manda lo que dijo el cliente. "Realtor" es riesgo asumido por el cliente (DECISIONES 3.15).
+// (se prestan): manda lo que dijo el cliente. Comisiones de Notary Public: pregunta 128 (2026-12-24). "Realtor" es riesgo asumido por el cliente (DECISIONES 3.15).
 const people: { photo: ImageMetadata; name: string; role: string }[] = [
-  { photo: asesor1, name: 'David Takamura', role: 'Manager' },
-  { photo: asesor3, name: 'Karol Bello', role: 'Realtor' },
+  { photo: asesor1, name: 'David Takamura', role: 'Manager · Notary Public' },
+  { photo: asesor3, name: 'Karol Bello', role: 'Realtor · Notary Public' },
   { photo: asesor2, name: 'Toshiro Takamura', role: 'Tax Preparer' },
   { photo: asesor4, name: 'Anarella Montero', role: 'Tax Preparer' },
   { photo: asesor5, name: 'Sara Luna', role: 'Notary Public' },

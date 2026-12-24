@@ -29,6 +29,11 @@ describe('/notary-public/titulos-casas-moviles', () => {
     expect(main).toMatch(/mobile home/i);
     expect(main).not.toContain('href="/dmv');
   });
+  it('living trust: solo la firma y solo si el trust ya existe (pregunta 135)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('Si ya tienes un living trust hecho por un abogado');
+    expect(main).toContain('No creamos trusts');
+  });
   it('solo hace las firmas: no llena los formularios del título (pregunta 8)', async () => {
     const main = mainOf(await render());
     expect(main).toContain('No llenamos los formularios del título');

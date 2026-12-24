@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Permiso para que tu hijo viaje sin ti: firma ante notary public en Las Vegas, en español. Te decimos qué suelen pedir aerolíneas y consulados.",
   breadcrumbLabel: "Permiso de Salida para Menores en Las Vegas",
-  service: { name: 'Permiso de salida para menores', serviceType: 'Minor travel permission notary signing' },
+  service: { name: 'Permiso de salida para menores', serviceType: 'Minor travel permission Notary Public signing' },
   hero: {
     eyebrow: "Permiso de salida",
     heading: "Permiso de Salida para Menores",
@@ -144,11 +144,11 @@ const es: ServicePageContent = {
 };
 
 const en: ServicePageContent = {
-  title: "Minor Travel Consent Letter | Las Vegas Notary",
+  title: "Minor Travel Consent Letter | Las Vegas",
   description:
     "Consent for your child to travel without you: sign before a notary public in Las Vegas, in English or Spanish. We explain what airlines often ask.",
   breadcrumbLabel: "Minor Travel Consent in Las Vegas",
-  service: { name: 'Minor travel consent', serviceType: 'Minor travel permission notary signing' },
+  service: { name: 'Minor travel consent', serviceType: 'Minor travel permission Notary Public signing' },
   hero: {
     eyebrow: "Travel consent",
     heading: "Minor Travel Consent",

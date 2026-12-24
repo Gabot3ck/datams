@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Carta poder para trámites en Las Vegas, en México y otros países: firma ante notary public en español y, si hace falta, apostilla. No somos abogados.",
   breadcrumbLabel: "Carta Poder en Español en Las Vegas",
-  service: { name: 'Carta poder', serviceType: 'Carta poder notary signing' },
+  service: { name: 'Carta poder', serviceType: 'Carta poder Notary Public signing' },
   hero: {
     eyebrow: "Carta Poder",
     heading: "Carta Poder en Español",
@@ -146,7 +146,7 @@ const en: ServicePageContent = {
   description:
     "Carta poder for errands in Las Vegas, Mexico and abroad: sign before a notary public in English or Spanish, plus an apostille if needed. Not attorneys.",
   breadcrumbLabel: "Carta Poder (Letter of Attorney) in Las Vegas",
-  service: { name: 'Letter of attorney (carta poder)', serviceType: 'Letter of attorney notary signing' },
+  service: { name: 'Letter of attorney (carta poder)', serviceType: 'Letter of attorney Notary Public signing' },
   hero: {
     eyebrow: "Letter of Attorney",
     heading: "Carta Poder (Letter of Attorney)",

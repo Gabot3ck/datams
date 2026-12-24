@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Dueña e inquilino firmando un contrato de renta en la cocina de un departamento vacío' },
     paragraphs: [
       'Si vas a rentar o a dar en renta una casa, un apartamento o un cuarto, lo normal es dejar el acuerdo por escrito y que los dos firmen. Aquí puedes firmar tu contrato de renta ante notary public: un Notary Public de Nevada confirma la identidad de cada firmante y certifica sus firmas.',
-      'El contrato ya debe estar redactado, por ustedes, por su abogado o por la inmobiliaria. Nosotros no lo redactamos ni decidimos qué lleva. Vienen los dos, con su ID y el contrato sin firmar, y firman en español, por orden de llegada.',
+      'Si ya tienen el contrato, tráiganlo sin firmar. Si no, te ayudamos a llenar un formato con lo que ustedes acordaron. No decidimos las cláusulas ni les decimos cuáles les convienen. Vienen los dos con su ID y firman en español, por orden de llegada.',
     ],
   },
   features: {
@@ -46,7 +46,8 @@ const es: ServicePageContent = {
       {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
-          { text: 'Firma de tu contrato de renta ya redactado, ante notary public' },
+          { text: 'Firma de tu contrato de renta ante notary public' },
+          { text: 'Si no tienen contrato, te ayudamos a llenar un formato con lo que ustedes acordaron' },
           { text: 'Verificación de la identidad de cada firmante con una ID vigente con foto' },
           { text: 'Revisión de que el contrato esté completo y sin firmar antes de empezar' },
           { text: 'Certificación de las firmas por el Notary Public' },
@@ -58,10 +59,10 @@ const es: ServicePageContent = {
         id: 'documentos', nav: 'Documentos que traer', title: 'Documentos que necesitas traer',
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
-          { text: 'El contrato de renta completo, sin firmar, con todas las páginas' },
+          { text: 'El contrato de renta, sin firmar y con todas las páginas, si ya lo tienen' },
           { text: 'ID vigente con foto de cada persona que firma' },
           { text: 'Todos los firmantes presentes en persona: propietario, inquilino y quien más firme' },
-          { text: 'Los datos del contrato a la mano: dirección, nombres completos y fechas' },
+          { text: 'Los datos del contrato a la mano: dirección, nombres completos, monto, fechas y lo demás que acordaron' },
           { text: 'Una copia del contrato para cada parte, si la quieren' },
           { text: 'No firmen antes de venir: la firma se hace delante del Notary Public' },
         ],
@@ -76,9 +77,9 @@ const es: ServicePageContent = {
         ],
       },
       {
-        id: 'quien-redacta', nav: 'Quién lo redacta', title: 'Quién redacta el contrato y quién firma',
+        id: 'quien-redacta', nav: 'Quién decide', title: 'Quién decide el contrato y quién firma',
         items: [
-          { text: 'El contrato lo redactan las partes, su abogado o la inmobiliaria: nosotros no' },
+          { text: 'Las condiciones las acuerdan las partes. Nosotros te ayudamos a pasarlas a un formato' },
           { text: 'El Notary Public no decide las cláusulas, el monto ni los plazos' },
           { text: 'El Notary Public no verifica que lo que dice el contrato sea verdadero ni válido' },
           { text: 'Si necesitan saber qué conviene incluir o cuáles son sus derechos como propietario o inquilino, consulten con un abogado de Nevada' },
@@ -104,7 +105,7 @@ const es: ServicePageContent = {
           { text: 'No emitimos apostillas ni actas: las emiten oficinas del gobierno.' },
           { text: 'No prometemos que una institución, consulado o país acepte tu documento.' },
           { text: 'No hacemos ninguna firma sin la presencia de quien firma ni sin una identificación vigente.' },
-          { text: 'No redactamos contratos ni te asesoramos sobre desalojos, depósitos o disputas entre propietario e inquilino.' },
+          { text: 'No decidimos las cláusulas del contrato ni te asesoramos sobre desalojos, depósitos o disputas entre propietario e inquilino.' },
         ],
       },
     ],
@@ -114,8 +115,8 @@ const es: ServicePageContent = {
     heading: "¿Cómo",
     headingAccent: "funciona?",
     steps: [
-      { title: 'Vengan con el contrato y sus ID', body: 'Los atendemos sin cita, por orden de llegada. Traigan el contrato sin firmar y la ID vigente con foto de cada firmante.' },
-      { title: 'Revisamos que esté completo', body: 'Vemos que el contrato tenga todas las páginas, los nombres y las fechas, y que nadie lo haya firmado todavía.' },
+      { title: 'Vengan con el contrato y sus ID', body: 'Los atendemos sin cita, por orden de llegada. Traigan el contrato sin firmar, o las condiciones que acordaron, y la ID vigente con foto de cada firmante.' },
+      { title: 'Revisamos que esté completo', body: 'Si no traen contrato, te ayudamos a llenar un formato con lo que acordaron. Vemos que tenga todas las páginas, los nombres y las fechas, y que nadie lo haya firmado todavía.' },
       { title: 'Confirmamos la identidad', body: 'El Notary Public revisa las ID y comprueba que cada persona firma por voluntad propia.' },
       { title: 'Firman ante notary public', body: 'Cada parte firma delante del Notary Public y él certifica las firmas.' },
     ],
@@ -134,7 +135,7 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Pueden redactar mi contrato de renta?', a: 'No. El contrato lo redactan las partes, su abogado o la inmobiliaria. Nosotros hacemos la firma ante notary public de un contrato que ya tienen. Si necesitan un formato, consulten con un abogado de Nevada o con la inmobiliaria.' },
+      { q: '¿Pueden redactar mi contrato de renta?', a: 'Te ayudamos a llenar un formato con lo que ustedes acordaron. No decidimos las cláusulas ni les decimos cuáles les convienen. Si necesitan ayuda para saber qué incluir, consulten con un abogado de Nevada.' },
       { q: '¿Tienen que venir los dos, propietario e inquilino?', a: 'Sí. Todos los que firman deben estar presentes, cada uno con su ID vigente con foto. No firmamos por otra persona ni un contrato que ya venga firmado.' },
       { q: '¿Con esto el contrato queda protegido ante una corte?', a: 'No podemos decir eso. El Notary Public certifica las firmas, pero no verifica el contenido ni decide si el contrato es válido o qué efecto tendrá. Eso es una pregunta para un abogado de Nevada.' },
       { q: '¿Puede firmar un familiar mío como Notary Public?', a: 'No. Un Notary Public no puede firmar si es parte del documento, está nombrado en él o es pariente de quien firma. Por eso la firma se hace con alguien independiente.' },
@@ -144,7 +145,7 @@ const es: ServicePageContent = {
 };
 
 const en: ServicePageContent = {
-  title: "Rental Agreement Notary | Las Vegas",
+  title: "Rental Agreement Signing | Las Vegas",
   description:
     "Sign your rental agreement before a notary public in Las Vegas, in English or Spanish, for landlords and tenants. We are not attorneys.",
   breadcrumbLabel: "Rental Agreement Signing Before a Notary Public in Las Vegas",
@@ -156,7 +157,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Landlord and tenant signing a rental agreement in the kitchen of an empty apartment' },
     paragraphs: [
       'If you are going to rent or lease out a house, an apartment or a room, the usual thing is to put the agreement in writing and have both parties sign. Here you can sign your rental agreement before a notary public: a Nevada Notary Public confirms each signer\'s identity and notarizes their signatures.',
-      'The agreement must already be drafted, by you, by your attorney or by the property manager. We do not draft it or decide what goes in it. Both of you come, with your IDs and the unsigned agreement, and sign in English or Spanish, first come, first served.',
+      'If you already have the agreement, bring it unsigned. If not, we help you fill out a form with what you both agreed on. We do not decide the clauses or tell you which ones suit you. Both of you come with your IDs and sign in English or Spanish, first come, first served.',
     ],
   },
   features: {
@@ -182,7 +183,8 @@ const en: ServicePageContent = {
       {
         id: 'incluye', nav: "What's included", title: "What's included in this service",
         items: [
-          { text: 'Signing your already drafted rental agreement before a notary public' },
+          { text: 'Signing your rental agreement before a notary public' },
+          { text: 'If you do not have an agreement, we help you fill out a form with what you both agreed on' },
           { text: "Verification of each signer's identity with a valid photo ID" },
           { text: 'A check that the agreement is complete and unsigned before we start' },
           { text: 'Notarization of the signatures by the Notary Public' },
@@ -194,10 +196,10 @@ const en: ServicePageContent = {
         id: 'documentos', nav: 'Documents to bring', title: 'Documents you need to bring',
         intro: 'If you are missing something from this list, call us before you come: there are often alternatives.',
         items: [
-          { text: 'The complete rental agreement, unsigned, with all pages' },
+          { text: 'The rental agreement, unsigned and with all pages, if you already have it' },
           { text: 'A valid photo ID for each person who signs' },
           { text: 'All signers present in person: landlord, tenant and anyone else who signs' },
-          { text: 'The agreement details at hand: address, full names and dates' },
+          { text: 'The agreement details at hand: address, full names, amount, dates and anything else you agreed on' },
           { text: 'A copy of the agreement for each party, if you want one' },
           { text: 'Do not sign before you come: the signature is made in front of the Notary Public' },
         ],
@@ -212,9 +214,9 @@ const en: ServicePageContent = {
         ],
       },
       {
-        id: 'quien-redacta', nav: 'Who drafts it', title: 'Who drafts the agreement and who signs',
+        id: 'quien-redacta', nav: 'Who decides', title: 'Who decides the agreement and who signs',
         items: [
-          { text: 'The agreement is drafted by the parties, their attorney or the property manager: not by us' },
+          { text: 'The parties agree on the terms. We help you put them on a form' },
           { text: 'The Notary Public does not decide the clauses, the amount or the terms' },
           { text: 'The Notary Public does not verify that what the agreement says is true or valid' },
           { text: 'If you need to know what to include or what your rights are as a landlord or tenant, consult a Nevada attorney' },
@@ -240,7 +242,7 @@ const en: ServicePageContent = {
           { text: 'We do not issue apostilles or vital records: government offices issue them.' },
           { text: 'We do not promise that an institution, consulate or country will accept your document.' },
           { text: 'We do not notarize any signature without the signer present and a current ID.' },
-          { text: 'We do not draft agreements or advise you on evictions, deposits or landlord-tenant disputes.' },
+          { text: 'We do not decide the clauses of the agreement or advise you on evictions, deposits or landlord-tenant disputes.' },
         ],
       },
     ],
@@ -250,8 +252,8 @@ const en: ServicePageContent = {
     heading: "How does it",
     headingAccent: "work?",
     steps: [
-      { title: 'Come with the agreement and your IDs', body: 'We serve you with no appointment, first come, first served. Bring the unsigned agreement and the valid photo ID of each signer.' },
-      { title: 'We check that it is complete', body: 'We see that the agreement has all its pages, the names and the dates, and that no one has signed it yet.' },
+      { title: 'Come with the agreement and your IDs', body: 'We serve you with no appointment, first come, first served. Bring the unsigned agreement, or the terms you agreed on, and the valid photo ID of each signer.' },
+      { title: 'We check that it is complete', body: 'If you do not bring an agreement, we help you fill out a form with what you agreed on. We check that it has all its pages, the names and the dates, and that no one has signed it yet.' },
       { title: 'We confirm identity', body: 'The Notary Public checks the IDs and confirms that each person signs of their own free will.' },
       { title: 'You sign before a notary public', body: 'Each party signs in front of the Notary Public, who notarizes the signatures.' },
     ],
@@ -270,7 +272,7 @@ const en: ServicePageContent = {
   faq: {
     kicker: "Frequently asked questions",
     items: [
-      { q: 'Can you draft my rental agreement?', a: 'No. The agreement is drafted by the parties, their attorney or the property manager. We handle the signing before a notary public of an agreement you already have. If you need a form, consult a Nevada attorney or the property manager.' },
+      { q: 'Can you draft my rental agreement?', a: 'We help you fill out a form with what you both agreed on. We do not decide the clauses or tell you which ones suit you. If you need help knowing what to include, consult a Nevada attorney.' },
       { q: 'Do both the landlord and the tenant have to come?', a: 'Yes. Everyone who signs must be present, each with a valid photo ID. We do not sign for someone else or accept an agreement that arrives already signed.' },
       { q: 'Does this protect the agreement in court?', a: 'We cannot say that. The Notary Public notarizes the signatures, but does not verify the content or decide whether the agreement is valid or what effect it will have. That is a question for a Nevada attorney.' },
       { q: 'Can a relative of mine act as the Notary Public?', a: 'No. A Notary Public cannot sign if they are a party to the document, are named in it or are related to the signer. That is why the signing is done with an independent party.' },
