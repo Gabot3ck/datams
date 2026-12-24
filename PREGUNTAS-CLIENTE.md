@@ -27,14 +27,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 4. Notary Public
 
-14. **(prioritaria) [130]** Testamentos: dijeron que hacen "firma y redacción". Redactar un testamento es trabajo de abogado y no lo puede hacer un Document Preparation Service. ¿Aceptan que la página ofrezca solo la **firma ante Notary Public** y que la redacción se derive a un abogado?
-15. **(prioritaria) [131]** Contratos de renta y de acuerdo de pago: cuando los hacen ustedes, ¿**redactan las cláusulas** o **llenan un formato** con lo que las partes ya acordaron? Proponemos decir "te ayudamos a llenar un formato con lo que ustedes acordaron".
-16. **(prioritaria) [132]** Quit claim deed: al llenar el formulario, ¿quién decide los datos (nombres, descripción de la propiedad)? ¿Ayudan con la declaración de valor y con el registro en el Clark County Recorder? Proponemos decir "llenamos el formulario con los datos que tú nos das".
-17. **[133]** Corrección de nombre en un acta: ¿atienden actas de Nevada, mexicanas o las dos? Si también mexicanas, ¿cómo lo hacen? La corrección se hace ante el Registro Civil del estado de México que corresponda.
-18. **[134]** Identificaciones: además de Real ID, pasaporte y matrícula consular, ¿aceptan la licencia o el ID de Nevada que **no** es Real ID y la Driver Authorization Card?
-19. **[128]** ¿Quiénes son las 4 personas con comisión de Notary Public y cuándo vence cada una? En Nevada la comisión dura 4 años. En Nosotros solo Sara Luna figura como Notary Public.
-20. **[129]** Firma en línea: ¿están registrados ante la Secretaría de Estado como **electronic notary** y qué plataforma usan? ¿Van también a domicilio? Si no están registrados, no se puede ofrecer.
-21. **[135]** ¿Quieren volver a ofrecer el paso de una mobile home a un living trust que ya existe (firma del formulario T1 ante Notary Public)?
+✅ Preguntas 14 a 21 respondidas el 24 de diciembre de 2026 ([128] a [135]). No queda nada pendiente en este grupo.
 
 ## 5. Inmigración
 
@@ -61,7 +54,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 9. Fotos y equipo
 
-33. **[124]** ¿Los nombres y cargos de la página Nosotros están bajo la foto correcta? (Se envía captura.) Las placas de las fotos no coinciden: en el retrato de Sara Luna dice "Karol Bello" y en el de Anarella Montero dice "Anabella Montero". Falta también el retrato de la 6.ª persona.
+33. **[124]** ¿Los nombres y cargos de la página Nosotros están bajo la foto correcta? (Se envía captura.) Las placas de las fotos no coinciden: en el retrato de Sara Luna dice "Karol Bello" y en el de Anarella Montero dice "Anabella Montero". Falta también el retrato de la 6.ª persona: ¿es Sulymar Ramírez, y cuál es su cargo?
 34. **[17]** ¿Hay una foto de la asesora en su escritorio, igual a la del asesor? Por WhatsApp, enviada **"como documento"** para que no pierda calidad.
 35. **[18]** ¿Pueden volver a sacar la foto del interior (el logo dorado y los escritorios)? De día, desde el mismo lugar, con la luz de la sala del fondo apagada o corriéndose un paso para que no salga el reflejo en el vidrio. Enviada "como documento".
 36. **[38]** ¿Tienen fotos propias de la oficina, de la atención a clientes o de documentos para las páginas de servicios? Hoy se repiten pocas fotos.
@@ -72,5 +65,9 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 - **Affidavit of Support (I-864) [68]:** dijeron que revisan si los ingresos del patrocinador alcanzan. Eso es asesoría legal y no lo puede hacer un Document Preparation Service. El sitio no lo ofrece, y conviene no hacerlo en la oficina.
 - **Desempleo [112]:** el sitio dice "creamos contigo tu cuenta del DETR, a tu nombre, con una contraseña que eliges y guardas tú". La certificación semanal la responde el cliente; si la responde otra persona, el DETR puede tomarlo como fraude. En la apelación ayudan a llenar el formulario, sin representar al cliente en la audiencia.
+- **Firma en línea [129]:** sin registro como electronic notary no se puede hacer. Si la hacen hoy, tienen que dejar de hacerla.
+- **Firmas a domicilio [129]:** la ley fija un máximo por hora para el traslado. Hay que acordarlo antes con el cliente y anotarlo en el libro de registro.
+- **Contratos [131]:** las cláusulas las deciden las partes. Elegirlas o redactarlas por el cliente es trabajo de abogado.
+- **Comisiones de Notary Public [128]:** la primera en vencer es la de David Takamura (diciembre de 2027), y le sigue la de Karol Bello (febrero de 2028).
 - **Textos legales [32]:** tomamos como guía las páginas que indicaron y sumamos 4 puntos. Ningún abogado revisó la Política de Privacidad ni el Aviso Legal: el riesgo queda a cargo del negocio.
 - **Ya no aplican:** las preguntas de Real Estate [26, 27, 71, 72, 73], porque Real Estate quedó sin páginas.
