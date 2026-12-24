@@ -50,7 +50,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Declaración de impuestos personales', href: '/taxes/declaracion-personal', description: 'Para individuos y familias, incluyendo declaración federal y estatal. Si trabajas con W-2, eres contratista 1099, o tienes ITIN en lugar de número de Social Security, aquí es donde empezamos.' },
           { text: 'Declaración de impuestos de negocio y LLC', href: '/taxes/declaracion-negocio', description: 'Si tienes tu propio negocio, eres Sole Proprietor o manejas una LLC, declaramos tus impuestos de negocio por separado, con la asesoría que evita que pagues de más.' },
-          { text: 'Declaraciones en todos los estados', href: '/taxes/todos-los-estados', description: '¿Trabajaste en más de un estado este año? Lo manejamos sin que tengas que ir a dos lugares distintos.' },
+          { text: 'Declaraciones en varios estados', href: '/taxes/varios-estados', description: '¿Trabajaste en más de un estado este año? Lo manejamos sin que tengas que ir a dos lugares distintos.' },
           { text: 'Extensión de taxes', href: '/taxes/extension', description: 'Más tiempo para presentar tu declaración, no para pagar.' },
           { text: 'Enmiendas de impuestos', href: '/taxes/enmiendas', description: 'Si una declaración anterior (con nosotros o con otra persona) tuvo un error, la corregimos.' },
           { text: 'Seguimiento de tu reembolso', href: '/taxes/seguimiento-reembolso', description: 'Si ya declaraste y tu reembolso no ha llegado, te ayudamos a rastrearlo directamente con el IRS.' },
@@ -169,7 +169,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'Personal tax return', href: '/en/taxes/personal-tax-return', description: 'For individuals and families, including federal and state returns. If you work with a W-2, you are a 1099 contractor, or you have an ITIN instead of a Social Security number, this is where we start.' },
           { text: 'Business and LLC tax return', href: '/en/taxes/business-tax-return', description: 'If you have your own business, are a Sole Proprietor or run an LLC, we file your business taxes separately, with the guidance that keeps you from overpaying.' },
-          { text: 'Tax returns in all states', href: '/en/taxes/all-states', description: 'Did you work in more than one state this year? We handle it so you do not have to go to two different places.' },
+          { text: 'Tax returns in multiple states', href: '/en/taxes/multi-state', description: 'Did you work in more than one state this year? We handle it so you do not have to go to two different places.' },
           { text: 'Tax extension', href: '/en/taxes/tax-extension', description: 'More time to file your return, not to pay.' },
           { text: 'Amended returns', href: '/en/taxes/amended-returns', description: 'If a previous return (with us or with someone else) had an error, we correct it.' },
           { text: 'Refund tracking', href: '/en/taxes/refund-tracking', description: 'If you already filed and your refund has not arrived, we help you track it directly with the IRS.' },

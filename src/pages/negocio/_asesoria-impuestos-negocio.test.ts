@@ -43,12 +43,17 @@ describe('/negocio/asesoria-impuestos-negocio', () => {
     for (const k of ['sin costo', 'David Takamura', '¿La asesoría tiene costo?']) expect(main).toContain(k);
     expect(content.en.description).toContain('Free guidance');
   });
-  it('prepara nómina federal, MBT y sales tax; en otros estados solo orienta (pregunta 57)', async () => {
+  it('prepara nómina federal, MBT y sales tax (pregunta 57)', async () => {
     const main = mainOf(await render());
     for (const k of ['941', 'W-2', 'Modified Business Tax', 'sales tax']) expect(main).toContain(k);
-    expect(main).toContain('te orientamos sobre lo que pide cada uno');
-    expect(main).not.toMatch(/preparamos[^.]*otros estados/i);
-    expect(JSON.stringify(content.en)).not.toMatch(/we prepare[^.]*other states/i);
+  });
+  it('otros estados con 4 excepciones y sin Commerce Tax, en ES y EN (preguntas 139 y 140)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('menos las de California, Oregon, Nueva York y Maryland');
+    expect(main).toMatch(/Commerce Tax: solo lo declaran[^<]*No lo preparamos/);
+    const en = JSON.stringify(content.en);
+    expect(en).toContain('except for California, Oregon, New York and Maryland');
+    expect(en).toMatch(/Commerce Tax: only businesses[^"]*We do not prepare it/);
   });
   it('remite la decisión de entidad a un abogado o CPA', () => {
     expect(JSON.stringify(content.es)).toContain('abogado o a un CPA');

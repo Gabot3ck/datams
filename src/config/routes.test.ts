@@ -58,7 +58,7 @@ describe('ROUTES', () => {
   it('enBuilt=true: páginas generales, menú Taxes (Taxes, IRS, ITIN-EIN), Notary Public, Negocio e Inmigración', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/contacto', '/nosotros', '/politica-de-privacidad', '/aviso-legal',
-      '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
+      '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/varios-estados',
       '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
       '/irs/transcripciones', '/irs/verificacion-identidad',

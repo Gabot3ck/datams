@@ -43,7 +43,7 @@ describe('/taxes/', () => {
   it('enlaza a las 7 hijas con slugs finales', async () => {
     const html = await render();
     for (const href of [
-      '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
+      '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/varios-estados',
       '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
     ]) expect(html).toContain(`href="${href}"`);
   });

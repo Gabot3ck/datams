@@ -18,7 +18,7 @@ describe('/taxes/declaracion-personal', () => {
   });
   it('interlinking a hermanas y pilar', async () => {
     const html = await render();
-    expect(html).toContain('href="/taxes/todos-los-estados"');
+    expect(html).toContain('href="/taxes/varios-estados"');
     expect(html).toContain('href="/taxes/seguimiento-reembolso"');
     expect(html).toContain('href="/itin-ein/solicitar-itin"');
   });

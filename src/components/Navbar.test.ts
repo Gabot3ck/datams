@@ -277,9 +277,9 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
 });
 
 describe('Navbar — Taxes Personales: "Extensión de taxes" (decisión 2026-10-17)', () => {
-  it('nuevo ítem ES y EN, después de "todos los estados"', () => {
-    expect(src).toMatch(/href: "\/taxes\/todos-los-estados"[^\n]*\n\s*\{ label: "Extensión de taxes", href: "\/taxes\/extension", description: "Evita la multa por declarar tarde" \}/);
-    expect(src).toMatch(/href: "\/en\/taxes\/all-states"[^\n]*\n\s*\{ label: "Tax extension", href: "\/en\/taxes\/tax-extension", description: "Avoid the late-filing penalty" \}/);
+  it('nuevo ítem ES y EN, después de "varios estados"', () => {
+    expect(src).toMatch(/href: "\/taxes\/varios-estados"[^\n]*\n\s*\{ label: "Extensión de taxes", href: "\/taxes\/extension", description: "Evita la multa por declarar tarde" \}/);
+    expect(src).toMatch(/href: "\/en\/taxes\/multi-state"[^\n]*\n\s*\{ label: "Tax extension", href: "\/en\/taxes\/tax-extension", description: "Avoid the late-filing penalty" \}/);
   });
   it('no promete evitar toda multa (la extensión no cubre el pago tardío)', () => {
     expect(src).not.toContain('"Para evitar multa"');

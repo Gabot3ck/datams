@@ -51,7 +51,7 @@ const es: ServicePageContent = {
           { text: 'Revisión de todas las deducciones y créditos que te correspondan según tu situación' },
           { text: 'Declaración para quienes usan ITIN Number en lugar de Social Security' },
           { text: 'Declaración para ingresos por contrato (1099) o trabajo independiente' },
-          { text: 'Declaraciones en todos los estados', href: '/taxes/todos-los-estados', description: '¿Trabajaste en más de un estado? Las preparamos en la misma visita.' },
+          { text: 'Declaraciones en varios estados', href: '/taxes/varios-estados', description: '¿Trabajaste en más de un estado? Las preparamos en la misma visita.' },
           { text: 'Seguimiento de tu reembolso', href: '/taxes/seguimiento-reembolso', description: 'Si tu reembolso se retrasa, te ayudamos a rastrearlo con el IRS.' },
         ],
       },
@@ -114,7 +114,7 @@ const es: ServicePageContent = {
   faq: {
     kicker: "Resolvemos tus dudas",
     items: [
-      { q: '¿Puedo declarar si trabajé en más de un estado este año?', a: 'Sí, preparamos declaraciones de todos los estados donde hayas trabajado, en una sola visita.' },
+      { q: '¿Puedo declarar si trabajé en más de un estado este año?', a: 'Sí, preparamos declaraciones de varios estados en una sola visita. Dinos en cuáles trabajaste y te confirmamos cuáles preparamos.' },
       { q: '¿Qué pasa si soy contratista independiente (1099) y no empleado?', a: 'También te ayudamos. La declaración de ingresos 1099 tiene reglas distintas a un W-2, y te explicamos qué te corresponde declarar.' },
       { q: '¿Cuánto tiempo tarda mi reembolso después de declarar?', a: 'El tiempo lo determina el IRS, no nosotros, pero si pasa más tiempo del esperado, te ayudamos con el seguimiento de tu reembolso.' },
       { q: '¿Necesito sacar mi ITIN antes de poder declarar?', a: 'Si no tienes Social Security ni ITIN todavía, podemos ayudarte a solicitar tu ITIN como parte del mismo proceso.' },
@@ -166,7 +166,7 @@ const en: ServicePageContent = {
           { text: 'Review of all the deductions and credits that apply to your situation' },
           { text: 'Returns for people who use an ITIN instead of a Social Security number' },
           { text: 'Returns for contract income (1099) or self-employment' },
-          { text: 'Tax returns in all states', href: '/en/taxes/all-states', description: 'Did you work in more than one state? We prepare them in the same visit.' },
+          { text: 'Tax returns in multiple states', href: '/en/taxes/multi-state', description: 'Did you work in more than one state? We prepare them in the same visit.' },
           { text: 'Refund tracking', href: '/en/taxes/refund-tracking', description: 'If your refund is delayed, we help you track it with the IRS.' },
         ],
       },
@@ -234,7 +234,7 @@ const en: ServicePageContent = {
   faq: {
     kicker: "We answer your questions",
     items: [
-      { q: 'Can I file if I worked in more than one state this year?', a: 'Yes, we prepare returns for every state where you worked, in a single visit.' },
+      { q: 'Can I file if I worked in more than one state this year?', a: 'Yes, we prepare returns for more than one state in a single visit. Tell us where you worked and we will confirm which ones we prepare.' },
       { q: 'What if I am an independent contractor (1099) and not an employee?', a: 'We help you too. Reporting 1099 income has different rules than a W-2, and we explain what you need to report.' },
       { q: 'How long does my refund take after I file?', a: 'The timing is set by the IRS, not by us, but if it takes longer than expected, we help you track your refund.' },
       { q: 'Do I need to get my ITIN before I can file?', a: 'If you do not have a Social Security number or an ITIN yet, we can help you apply for your ITIN as part of the same process.' },

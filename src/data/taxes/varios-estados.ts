@@ -8,15 +8,15 @@ import imgNegocio from '../../assets/images/megamenu/datamultiservices-taxes-neg
 import imgIrs from '../../assets/images/megamenu/datamultiservices-ayuda-irs.webp';
 
 const es: ServicePageContent = {
-  title: "Taxes en Todos los Estados | Las Vegas",
+  title: "Taxes en Varios Estados | Las Vegas",
   description:
-    "Preparamos tus taxes de todos los estados donde trabajaste o viviste: part-year, nonresident y crédito por impuestos pagados. En español y en Las Vegas.",
-  breadcrumbLabel: "Declaraciones de Impuestos en Todos los Estados",
-  service: { name: 'Declaración de impuestos en todos los estados', serviceType: 'Multi-state tax preparation' },
+    "¿Trabajaste o viviste en más de un estado? Preparamos tus taxes: part-year, nonresident y crédito por impuestos pagados. En español y en Las Vegas.",
+  breadcrumbLabel: "Declaraciones de Impuestos en Varios Estados",
+  service: { name: 'Declaración de impuestos en varios estados', serviceType: 'Multi-state tax preparation' },
   hero: {
     eyebrow: "Taxes en varios estados",
     heading: "Declaraciones de Impuestos",
-    headingAccent: "en Todos los Estados",
+    headingAccent: "en Varios Estados",
     image: { src: heroImg, alt: 'Manos rotulando una caja de mudanza junto a unas llaves nuevas en un departamento' },
     paragraphs: [
       'Si trabajaste en un estado distinto al que vives, te mudaste durante el año o trabajaste de forma remota para una empresa de otro estado, es posible que tengas que declarar en más de un estado. Es una de las situaciones que más confunde, y también donde más fácil es pagar de más o declarar de menos.',
@@ -31,7 +31,7 @@ const es: ServicePageContent = {
     image: { src: featureImg, alt: "Asesor de Data's & Multiservices con saco oscuro, sonriendo en la oficina" },
     items: [
       { icon: 'price', title: 'Precio fijo según tu situación', body: 'Te decimos cuánto cuesta antes de empezar, según los estados que tengas que declarar.' },
-      { icon: 'pin', title: 'Todos los estados en una visita', body: 'No tienes que ir a un lugar para la federal y a otro para cada estado. Las preparamos juntas.' },
+      { icon: 'pin', title: 'Varios estados en una visita', body: 'No tienes que ir a un lugar para la federal y a otro para cada estado. Las preparamos juntas.' },
       { icon: 'support', title: 'Evitamos que pagues doble', body: 'Revisamos si te corresponde un crédito por los impuestos que pagaste a otro estado.' },
       { icon: 'language', title: 'Atención en español', body: 'Hablamos tu idioma y respondemos tus dudas sin tecnicismos, desde que llegas hasta que terminamos.' },
       { icon: 'clock', title: 'Seguimos contigo después', body: 'Si un estado te escribe o tu reembolso se retrasa, seguimos siendo tu punto de contacto.' },
@@ -106,7 +106,7 @@ const es: ServicePageContent = {
     headingAccent: "funciona?",
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
-      { title: 'Cuéntanos dónde viviste y trabajaste', body: 'Trae tus documentos y dinos en qué estados estuviste durante el año. Si no sabes qué traer, llámanos antes.' },
+      { title: 'Cuéntanos dónde viviste y trabajaste', body: 'Trae tus documentos y dinos en qué estados estuviste durante el año: te confirmamos cuáles preparamos. Si no sabes qué traer, llámanos antes.' },
       { title: 'Preparamos y revisamos contigo', body: 'Preparamos la declaración federal y las estatales, y las revisamos contigo en español antes de enviarlas.' },
       { title: 'Te damos tu comprobante', body: 'Recibes la confirmación de cada declaración presentada y te explicamos cuándo esperar tu reembolso.' },
     ],
@@ -134,15 +134,15 @@ const es: ServicePageContent = {
 };
 
 const en: ServicePageContent = {
-  title: "Tax Returns in All States | Las Vegas",
+  title: "Multi-State Tax Returns | Las Vegas",
   description:
-    "We prepare your taxes for every state where you worked or lived: part-year, nonresident and credit for taxes paid. Bilingual, in Las Vegas.",
-  breadcrumbLabel: "Tax Returns in All States",
-  service: { name: 'Tax returns in all states', serviceType: 'Multi-state tax preparation' },
+    "Worked or lived in more than one state? We prepare your taxes: part-year, nonresident and credit for taxes paid. Bilingual, in Las Vegas.",
+  breadcrumbLabel: "Tax Returns in Multiple States",
+  service: { name: 'Tax returns in multiple states', serviceType: 'Multi-state tax preparation' },
   hero: {
     eyebrow: "Multi-state taxes",
     heading: "Tax Returns",
-    headingAccent: "in All States",
+    headingAccent: "in Multiple States",
     image: { src: heroImg, alt: 'Hands labeling a moving box next to new keys in an apartment' },
     paragraphs: [
       'If you worked in a different state than the one you live in, moved during the year, or worked remotely for a company in another state, you may have to file in more than one state. It is one of the most confusing situations, and also where it is easiest to overpay or underreport.',
@@ -157,7 +157,7 @@ const en: ServicePageContent = {
     image: { src: featureImg, alt: "Data's & Multiservices advisor in a dark jacket, smiling in the office" },
     items: [
       { icon: 'price', title: 'Flat price based on your situation', body: 'We tell you the cost before we start, based on the states you need to file in.' },
-      { icon: 'pin', title: 'All states in one visit', body: 'You do not have to go to one place for the federal return and another for each state. We prepare them together.' },
+      { icon: 'pin', title: 'Multiple states in one visit', body: 'You do not have to go to one place for the federal return and another for each state. We prepare them together.' },
       { icon: 'support', title: 'We help you avoid paying twice', body: 'We check whether you qualify for a credit for the taxes you paid to another state.' },
       { icon: 'language', title: 'Service in English and Spanish', body: 'We speak your language, English or Spanish, and answer your questions without jargon, from the moment you walk in until we are done.' },
       { icon: 'clock', title: 'We stay with you afterward', body: 'If a state writes to you or your refund is delayed, we are still your point of contact.' },
