@@ -23,8 +23,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 3. Negocio
 
-12. **(prioritaria) [140]** En una respuesta dijeron que solo preparan la **renovación de la licencia** y en otra que preparan el **Commerce Tax**. ¿Cuál es correcta? Además, la licencia de una LLC en Nevada se renueva en el mismo trámite que la **lista anual (Annual List)**: ¿la preparan así? (El Commerce Tax solo aplica a negocios con más de 4 millones de dólares al año en Nevada.)
-13. **[139]** Negocios de otros estados: ¿preparan declaraciones de impuestos de otros estados o solo orientan? ¿De cuáles? California, Oregon, Nueva York y Maryland piden un registro o una licencia propia para cobrar por preparar sus declaraciones.
+✅ Preguntas 12 y 13 respondidas el 24 de diciembre de 2026 ([139], [140]). No queda nada pendiente en este grupo.
 
 ## 4. Notary Public
 
