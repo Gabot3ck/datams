@@ -4,7 +4,7 @@ Web de taxes, notary public y servicios corporativos para comunidad hispana en E
 
 > **Cumplimiento legal (Nevada):** el negocio NO es despacho de abogados, por lo que en español está prohibido usar "notario", "notaría", "notarial" o "licenciado" en publicidad (incluye este sitio). Usar siempre **"Notary Public"** / "notary public". Ver NRS 240.085.
 
-> **Cumplimiento legal (IRS):** confirmado PTIN + AFSP. El cliente dice "agentes certificados" pero **no aparecen como EA en el directorio del IRS**: todo el sitio usa la regla AFSP hasta ver la tarjeta EA (`DECISIONES-NEGOCIO.md` §1.7). Desde 2026-12-14 (pregunta 42) **no ofrecen representación ante el IRS en nada**, tampoco en auditorías: te explicamos y te ayudamos a preparar, y el cliente presenta. Quien necesite representación: "un abogado de impuestos, un CPA o un Enrolled Agent" (en el aviso legal, "un profesional autorizado"). Prohibido "certificado/certified" para el AFSP. Usar "te acompañamos / te ayudamos a preparar tu solicitud".
+> **Cumplimiento legal (IRS):** confirmado PTIN + AFSP. **Nadie es Enrolled Agent** (confirmado por el cliente 2026-12-24, pregunta 122): todo el sitio usa la regla AFSP (`DECISIONES-NEGOCIO.md` §1.7). PTIN y AFSP 2027 renovados según el cliente; vencen cada 31 de diciembre. Desde 2026-12-14 (pregunta 42) **no ofrecen representación ante el IRS en nada**, tampoco en auditorías: te explicamos y te ayudamos a preparar, y el cliente presenta. Quien necesite representación: "un abogado de impuestos, un CPA o un Enrolled Agent" (en el aviso legal, "un profesional autorizado"). Prohibido "certificado/certified" para el AFSP. Usar "te acompañamos / te ayudamos a preparar tu solicitud".
 
 > **Datos de keywords:** `reference-data/` (gitignored) tiene los exports originales de Keyword Planner (UTF-16, tabulado; volúmenes en rangos 0/50/500/5000) y la copia original de `CONTENT-STRATEGY.md`. La versión vigente de la estrategia es `reference-md/CONTENT-STRATEGY.md`.
 
@@ -320,9 +320,10 @@ Todo centralizado en `src/config/site.ts`:
 - [x] Páginas EN de Taxes: las 8 (2026-12-02), con texto ES/EN junto en `src/data/taxes/`
 - [x] Páginas EN de IRS: las 7 (2026-12-02), en `src/data/irs/`; los enlaces de Taxes EN a IRS ya apuntan a `/en/irs/`
 - [x] Páginas EN de ITIN-EIN: las 4 (2026-12-02), en `src/data/itin-ein/`. Ya no quedan `TODO EN:`: todo el menú Taxes existe en inglés
-- [ ] Dudas de ITIN-EIN: 45 y 46 aplicadas en ES y EN (2026-12-14); falta la 127 (excepciones del W-7) y la duda 38. Corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de ITIN-EIN"
+- [ ] Dudas de ITIN-EIN: 45 y 46 aplicadas en ES y EN (2026-12-14), 121 y 127 (2026-12-24: dos vías para los originales, seguimiento y excepciones del W-7); falta la duda 38. Corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de ITIN-EIN"
 - [ ] Al responder las dudas de IRS (DECISIONES §7 n.º 40–44 y dudas 36–37), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-irs-itin-dudas.md` → "Versión en inglés de IRS"
-- [ ] Al responder las dudas de Taxes (DECISIONES §7 n.º 33–39 y dudas 30–32), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md` → "Versión en inglés"
+- [x] Extensión de negocio (2026-12-24, preguntas 12, 33 y 125): `/taxes/extension` ofrece el Formulario 7004 y `declaracion-negocio` suma corporaciones (1120), ES y EN
+- [ ] Al responder las dudas de Taxes (DECISIONES §7 n.º 34–39 y dudas 30–32), corregir ES y EN juntos: mapa en `docs/superpowers/plans/2026-12-02-taxes-hijas-dudas.md` → "Versión en inglés"
 - [x] Formulario real en `/contacto` (diseño de Scanavini; Cloudflare Pages Function `functions/api/contact.ts` + Turnstile + Resend). En `npm run dev` no existe `/api/contact`: probar el envío con `npx wrangler pages dev` y un `.dev.vars`
 - [x] Claves de Turnstile y Resend + email real del negocio para activar el envío (2026-12-01; guía en `docs/DEPLOY.md`)
 - [ ] Variables del formulario en el entorno Vista previa de Pages (para que `/contacto` envíe en las previews de `dev`)
