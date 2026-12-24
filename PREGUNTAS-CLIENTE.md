@@ -39,9 +39,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 7. Formularios para la corte
 
-28. **(prioritaria) [143]** ¿Cobran por los servicios de Corte? Respondieron "no se cobra ya que no se hace" y no quedó claro. En especial: ¿cobran por ayudar con una **orden de protección**? ¿Esa página sigue fuera de Google o la quitamos?
-29. **(prioritaria) [144]** Traducciones para la corte: ¿quién traduce, alguien de la oficina o un traductor externo? ¿Alguna corte de Clark County les rechazó una traducción? Mientras no haya respuesta, la página sigue fuera de Google.
-30. **[145]** Small Claims: ¿ayudan también a quien **recibe** un reclamo (el demandado)?
+✅ Preguntas 28 a 30 respondidas el 24 de diciembre de 2026 ([143] a [145]). No queda nada pendiente en este grupo.
 
 ## 8. Otros servicios
 
@@ -66,5 +64,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 - **Contratos [131]:** las cláusulas las deciden las partes. Elegirlas o redactarlas por el cliente es trabajo de abogado.
 - **Comisiones de Notary Public [128]:** la primera en vencer es la de David Takamura (diciembre de 2027), y le sigue la de Karol Bello (febrero de 2028).
 - **Asilo [136]:** la historia la cuenta la persona con sus palabras. En la oficina no deben escribirla, mejorarla ni sugerir qué decir. La página sigue fuera de Google mientras no la revise un abogado.
+- **Órdenes de protección [143]:** pedir la orden por violencia doméstica es gratis y la corte ayuda sin costo. Recomendamos no cobrar por esta ayuda. Si cobran, tienen que decirlo antes de empezar.
+- **Traducciones para la corte [144]:** la página ya sale en Google. Si una corte les rechaza una traducción, avísennos para revisarla.
 - **Textos legales [32]:** tomamos como guía las páginas que indicaron y sumamos 4 puntos. Ningún abogado revisó la Política de Privacidad ni el Aviso Legal: el riesgo queda a cargo del negocio.
 - **Ya no aplican:** las preguntas de Real Estate [26, 27, 71, 72, 73], porque Real Estate quedó sin páginas.
