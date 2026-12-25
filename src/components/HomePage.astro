@@ -5,6 +5,7 @@ import ServicesSection from './ServicesSection.astro';
 import WhyUsSection from './WhyUsSection.astro';
 import TestimonialsSection from './TestimonialsSection.astro';
 import OfficeSection from './OfficeSection.astro';
+import { SHOW_TEAM_AND_OFFICE } from '@config/site';
 import FaqSection from './FaqSection.astro';
 import imgFaq from '../assets/images/faq/datamultiservices-preguntas-frecuentes-las-vegas.webp';
 import CtaSection from './CtaSection.astro';
@@ -103,7 +104,7 @@ const faqImage = {
   <TestimonialsSection lang={lang} />
 
   <!-- ─── OFICINA — GALERÍA IMÁGENES + VIDEO ────────────────────────── -->
-  <OfficeSection lang={lang} />
+  {SHOW_TEAM_AND_OFFICE && <OfficeSection lang={lang} />}
 
   <!-- ─── FAQ ──────────────────────────────────────────────────────── -->
   <FaqSection
