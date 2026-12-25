@@ -1,3 +1,9 @@
+# TEMPORAL (2026-12-24 al 2026-12-26): Nosotros está oculto. Borrar estas líneas al poner SHOW_TEAM_AND_OFFICE = true en src/config/site.ts.
+/nosotros /  302
+/nosotros/ /  302
+/en/about /en/  302
+/en/about/ /en/  302
+
 # Cloudflare Pages: redirecciones permanentes.
 # Real Estate se quedó sin páginas el 2026-12-08 (pregunta 25, DECISIONES §3.15):
 # el menú lleva al Instagram del negocio y las URLs viejas van a la home de su idioma.

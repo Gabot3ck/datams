@@ -2,7 +2,7 @@
 import MegaMenu from "./MegaMenu.tsx";
 import type { MegaMiniLink } from "./MegaMenu.tsx";
 import { withMegaImages, type SubcategoryWithKey } from "../lib/megamenu-images";
-import { BUSINESS, SOCIAL } from "../config/site";
+import { BUSINESS, SOCIAL, SHOW_TEAM_AND_OFFICE } from "../config/site";
 import { getAlternates } from "../config/routes";
 
 const lang = Astro.url.pathname.startsWith("/en") ? "en" : "es";
@@ -231,7 +231,7 @@ const data: Record<"es" | "en", NavData> = {
           },
         ],
       },
-      { label: "Nosotros", href: "/nosotros" },
+      ...(SHOW_TEAM_AND_OFFICE ? [{ label: "Nosotros", href: "/nosotros" }] : []),
       { label: "Contacto", href: "/contacto" },
     ],
   },
@@ -428,7 +428,7 @@ const data: Record<"es" | "en", NavData> = {
           },
         ],
       },
-      { label: "About Us", href: "/en/about" },
+      ...(SHOW_TEAM_AND_OFFICE ? [{ label: "About Us", href: "/en/about" }] : []),
       { label: "Contact", href: "/en/contact" },
     ],
   },
