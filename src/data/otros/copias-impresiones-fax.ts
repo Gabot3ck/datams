@@ -95,7 +95,7 @@ const es: ServicePageContent = {
     heading: 'También te puede',
     headingAccent: 'interesar',
     cards: [
-      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
+      { title: 'Duplicado de actas americanas', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
       { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
       { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
     ],
@@ -206,7 +206,7 @@ const en: ServicePageContent = {
     heading: 'You may also',
     headingAccent: 'be interested in',
     cards: [
-      { title: 'Birth certificate copy', body: 'The certified copy of a Nevada birth certificate is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
+      { title: 'Birth, marriage and death certificates', body: 'Certified copies of Nevada certificates are issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
       { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
       { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
     ],

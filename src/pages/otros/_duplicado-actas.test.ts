@@ -7,7 +7,7 @@ const render = () => renderPage(Page, '/otros/duplicado-actas');
 describe('/otros/duplicado-actas', () => {
   it('cumple lo básico de una página de servicio', async () => {
     expectServicePageBasics(await render(), {
-      h1: 'Duplicado de Actas de Nacimiento Americanas en Las Vegas',
+      h1: 'Duplicado de Actas Americanas en Las Vegas',
       pillarHref: '/otros/',
       noCubreTexts: NO_CUBRE_OTROS,
     });

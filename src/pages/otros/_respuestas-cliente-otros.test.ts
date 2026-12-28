@@ -23,15 +23,27 @@ describe('Otros: respuestas del cliente (2026-12-15)', () => {
     expect(navbar).not.toMatch(/ayuda-citas|appointment-help/);
     expect(await renderPage(Pilar, '/otros/')).not.toContain('ayuda-citas');
   });
-  it('116 y 111: menú "Duplicado de actas de nacimiento americanas", solo Nevada (ES y EN)', () => {
-    expect(navbar).toContain('{ label: "Duplicado de actas de nacimiento americanas", href: "/otros/duplicado-actas", description: "Solo actas de Nevada" }');
-    expect(navbar).toContain('description: "Nevada certificates only"');
+  it('146: menú con nacimiento, matrimonio y defunción, solo Nevada (ES y EN)', () => {
+    expect(navbar).toContain('{ label: "Duplicado de actas americanas", href: "/otros/duplicado-actas", description: "Nacimiento, matrimonio y defunción de Nevada" }');
+    expect(navbar).toContain('label: "Birth, marriage and death certificates", href: "/en/other/birth-certificate-copy", description: "Copies of Nevada certificates only"');
   });
   it('111: actas solo de Nevada (ES y EN)', async () => {
     const main = mainOf(await renderPage(Actas, '/otros/duplicado-actas'));
     expect(main).toContain('Solo ayudamos con actas de Nevada');
     expect(main).not.toContain('u otro estado');
-    expect(actas.en.faq.items.find((i) => i.q === 'Do you help with birth certificates from another state?')?.a).toMatch(/^No\. We only help with Nevada/);
+    expect(actas.en.faq.items.find((i) => i.q === 'Do you help with certificates from another state?')?.a).toMatch(/^No\. We only help with Nevada/);
+  });
+  it('146: matrimonio (condado) y defunción, sin herencias ni "cobramos" (ES y EN)', async () => {
+    const main = mainOf(await renderPage(Actas, '/otros/duplicado-actas'));
+    expect(main).toContain('la emite el condado donde se sacó la licencia, no el estado');
+    expect(main).toContain('Para un acta de defunción');
+    expect(main).toContain('No llevamos herencias ni sucesiones: para eso, habla con un abogado.');
+    // Sin las tarjetas relacionadas: la de desempleo sí dice que el DETR es gratis.
+    expect(JSON.stringify({ ...actas.es, related: null })).not.toMatch(/cobramos|gratis/i);
+    const en = JSON.stringify(actas.en);
+    expect(en).toContain('issued by the county where the license was issued, not by the state');
+    expect(en).toContain('We do not handle inheritances or probate: for that, talk to an attorney.');
+    expect(en).not.toMatch(/we charge/i);
   });
   it('110: Rompetiket atiende tickets de otras ciudades y estados; el cliente paga a la corte', async () => {
     const main = mainOf(await renderPage(Tickets, '/otros/tickets-transito'));
