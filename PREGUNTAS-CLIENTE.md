@@ -43,8 +43,7 @@ Las marcadas con **(prioritaria)** cambian lo que dice el sitio o impiden mostra
 
 ## 8. Otros servicios
 
-31. **(prioritaria) [147]** Social Security: respondieron "solo citas". ¿Quiere decir que solo ayudan a sacar la cita y **no llenan** el formulario SS-5? Antes dijeron que sí llenan el SS-5. La cita del Social Security es gratis.
-32. **[146]** Actas: dijeron "solo Nevada". ¿Ayudan también con actas de **matrimonio y defunción** de Nevada, o solo con las de nacimiento?
+✅ Preguntas 31 y 32 respondidas el 28 de diciembre de 2026 ([147] y [146]). No queda nada pendiente en este grupo.
 
 ## 9. Fotos y equipo
 
