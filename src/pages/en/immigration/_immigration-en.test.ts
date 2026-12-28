@@ -86,10 +86,11 @@ describe('/en/immigration: reglas propias', () => {
   });
 
   it('Social Security: aviso de gratuidad (Sección 1140) en un recuadro destacado del hero', async () => {
-    const notice = 'This service is free at Social Security. We charge for helping you prepare it.';
+    const notice = 'This service is free at Social Security. If you prefer, we help you fill out Form SS-5.';
     expect(cSocialSecurityCard.en.hero.notice).toBe(notice);
     const main = mainOf(await renderPage(SocialSecurityCard, '/en/immigration/social-security-card'));
-    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*This service is free at Social Security\. We charge for helping you prepare it\./);
+    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*This service is free at Social Security\. If you prefer, we help you fill out Form SS-5\./);
+    expect(JSON.stringify(cSocialSecurityCard.en)).not.toMatch(/we charge/i);
   });
 
   it('el hero de cada página EN dice "Service in English and Spanish"', () => {

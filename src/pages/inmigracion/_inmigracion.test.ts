@@ -139,10 +139,12 @@ describe('indexación', () => {
 
 describe('reglas propias de algunas páginas', () => {
   it('Social Security: aviso de gratuidad (Sección 1140, DECISIONES §1.9) en un recuadro destacado del hero', async () => {
-    const aviso = 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo.';
+    const aviso = 'Este trámite es gratis en el Social Security. Si prefieres, te ayudamos a llenar el formulario SS-5.';
     expect(cTarjetaSocialSecurity.es.hero.notice).toBe(aviso);
     const main = mainOf(await renderPage(TarjetaSocialSecurity, '/inmigracion/tarjeta-social-security'));
-    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*Este trámite es gratis en el Social Security\. Nosotros cobramos por ayudarte a prepararlo\./);
+    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*Este trámite es gratis en el Social Security\. Si prefieres, te ayudamos a llenar el formulario SS-5\./);
+    // La Sección 1140 exige avisar que es gratis; no exige decir "cobramos" (pregunta 147).
+    expect(JSON.stringify(cTarjetaSocialSecurity.es)).not.toMatch(/cobramos/i);
   });
 
   it('solo Social Security lleva aviso destacado en el hero', () => {
