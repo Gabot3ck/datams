@@ -58,7 +58,7 @@ const es: ServicePageContent = {
         id: 'documentos', nav: 'Documentos que traer', title: 'Documentos que necesitas traer',
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
-          { text: 'Tu ID vigente con foto (licencia, pasaporte o identificación consular)' },
+          { text: 'Tu ID vigente con foto (Real ID, pasaporte o matrícula consular)' },
           { text: 'El affidavit o el texto que te pidió la institución, sin firmar' },
           { text: 'La carta o el correo de quien te lo pidió, si lo tienes, para ver qué exigen' },
           { text: 'Los datos que vas a declarar, claros y ordenados' },
@@ -196,7 +196,7 @@ const en: ServicePageContent = {
         id: 'documentos', nav: 'Documents to bring', title: 'Documents you need to bring',
         intro: 'If you are missing something from this list, call us before you come: there are often alternatives.',
         items: [
-          { text: 'Your valid photo ID (driver license, passport or consular ID)' },
+          { text: 'Your valid photo ID (Real ID, passport or consular ID)' },
           { text: 'The affidavit or the text the institution asked for, unsigned' },
           { text: 'The letter or email from whoever asked for it, if you have it, to see what they require' },
           { text: 'The facts you are going to state, clear and organized' },

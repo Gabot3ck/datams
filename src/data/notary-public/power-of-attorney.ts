@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Firma tu power of attorney ante notary public en Las Vegas, con atención en español. Te explicamos cómo es el trámite y qué traer. No somos abogados.",
   breadcrumbLabel: "Power of Attorney en Español en Las Vegas",
-  service: { name: 'Power of Attorney', serviceType: 'Power of attorney notary signing' },
+  service: { name: 'Power of Attorney', serviceType: 'Power of attorney Notary Public signing' },
   hero: {
     eyebrow: "Power of Attorney",
     heading: "Power of Attorney en Español",
@@ -146,7 +146,7 @@ const en: ServicePageContent = {
   description:
     "Sign your power of attorney before a notary public in Las Vegas, in English or Spanish. We explain the process and what to bring. We are not attorneys.",
   breadcrumbLabel: "Power of Attorney in Las Vegas",
-  service: { name: 'Power of Attorney', serviceType: 'Power of attorney notary signing' },
+  service: { name: 'Power of Attorney', serviceType: 'Power of attorney Notary Public signing' },
   hero: {
     eyebrow: "Power of Attorney",
     heading: "Power of Attorney",

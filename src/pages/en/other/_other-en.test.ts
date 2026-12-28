@@ -129,7 +129,7 @@ describe('/en/other/birth-certificate-copy', () => {
   it('dice que la copia la emite el gobierno, no nosotros', async () => {
     const main = mainOf(await render());
     expect(main).toContain('issued by the government, not by us');
-    expect(main).toContain('We do not issue birth certificates');
+    expect(main).toContain('We do not issue certificates');
   });
   it('enlaza a tickets, copias y desempleo dentro de <main>', async () => {
     const main = mainOf(await render());

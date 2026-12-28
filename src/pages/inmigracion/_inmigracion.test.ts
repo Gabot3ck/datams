@@ -139,10 +139,12 @@ describe('indexación', () => {
 
 describe('reglas propias de algunas páginas', () => {
   it('Social Security: aviso de gratuidad (Sección 1140, DECISIONES §1.9) en un recuadro destacado del hero', async () => {
-    const aviso = 'Este trámite es gratis en el Social Security. Nosotros cobramos por ayudarte a prepararlo.';
+    const aviso = 'Este trámite es gratis en el Social Security. Si prefieres, te ayudamos a llenar el formulario SS-5.';
     expect(cTarjetaSocialSecurity.es.hero.notice).toBe(aviso);
     const main = mainOf(await renderPage(TarjetaSocialSecurity, '/inmigracion/tarjeta-social-security'));
-    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*Este trámite es gratis en el Social Security\. Nosotros cobramos por ayudarte a prepararlo\./);
+    expect(main).toMatch(/<p[^>]*role="note"[^>]*>\s*Este trámite es gratis en el Social Security\. Si prefieres, te ayudamos a llenar el formulario SS-5\./);
+    // La Sección 1140 exige avisar que es gratis; no exige decir "cobramos" (pregunta 147).
+    expect(JSON.stringify(cTarjetaSocialSecurity.es)).not.toMatch(/cobramos/i);
   });
 
   it('solo Social Security lleva aviso destacado en el hero', () => {
@@ -208,5 +210,27 @@ describe('Inmigración: respuestas del cliente (2026-12-15)', () => {
   it('pregunta 67: traduce alguien de la oficina y firma la certificación', async () => {
     const main = mainOf(await renderPage(TraduccionesCertificadas, '/inmigracion/traducciones-certificadas'));
     expect(main).toContain('alguien de nuestra oficina');
+  });
+});
+
+describe('Respuestas del cliente (2026-12-24)', () => {
+  it('traducciones: solo español e inglés, en ES y EN (pregunta 138)', () => {
+    const es = JSON.stringify(cTraduccionesCertificadas.es);
+    const en = JSON.stringify(cTraduccionesCertificadas.en);
+    expect(es).toContain('Del español al inglés y del inglés al español.');
+    expect(en).toContain('Spanish to English and English to Spanish.');
+    expect(es).not.toContain('español u otro idioma');
+    expect(en).not.toContain('Spanish or another language');
+  });
+  it('pasaporte: hijos nacidos en EE. UU., primero el registro en el consulado, en ES y EN (pregunta 137)', () => {
+    const es = JSON.stringify(cPasaporteOtrosPaises.es);
+    const en = JSON.stringify(cPasaporteOtrosPaises.en);
+    expect(es).toContain('primero se registra el nacimiento de tu hijo en el consulado de México');
+    expect(en).toContain('at the Mexican consulate, and then apply for the passport');
+    expect(es).not.toContain('Este servicio es para tu propio pasaporte');
+    expect(en).not.toContain('This service is for your own passport');
+  });
+  it('asilo: sigue fuera de Google mientras no lo revise un abogado (pregunta 136)', () => {
+    expect(ROUTES.find((r) => r.es === '/inmigracion/asilo')?.noindex).toBe(true);
   });
 });

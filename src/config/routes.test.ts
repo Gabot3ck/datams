@@ -46,7 +46,7 @@ describe('getAlternates', () => {
 
 const CORTE_OTROS_ES = ['/corte/', '/corte/divorcios', '/corte/custodia-ninos', '/corte/ordenes-proteccion', '/corte/small-claims', '/corte/traducciones-corte', '/otros/', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/copias-impresiones-fax'];
 const CORTE_OTROS_EN = ['/en/court/', '/en/court/divorce', '/en/court/child-custody', '/en/court/restraining-orders', '/en/court/small-claims', '/en/court/court-translations', '/en/other/', '/en/other/traffic-tickets', '/en/other/job-applications', '/en/other/unemployment', '/en/other/birth-certificate-copy', '/en/other/copies-printing-fax'];
-const CORTE_OTROS_NOINDEX = ['/corte/ordenes-proteccion', '/corte/traducciones-corte', '/en/court/restraining-orders', '/en/court/court-translations'];
+const CORTE_OTROS_NOINDEX = ['/corte/ordenes-proteccion', '/en/court/restraining-orders'];
 const DMV_ES = ['/dmv/', '/dmv/citas-dmv', '/dmv/formularios-dmv', '/dmv/registracion-vehiculo', '/dmv/duplicado-titulo', '/dmv/permiso-conducir'];
 // Páginas de Corte/Otros construidas en EN.
 const CORTE_OTROS_BUILT = ['/corte/', '/corte/divorcios', '/corte/custodia-ninos', '/corte/ordenes-proteccion', '/corte/small-claims', '/corte/traducciones-corte', '/otros/', '/otros/tickets-transito', '/otros/aplicacion-empleo', '/otros/desempleo', '/otros/duplicado-actas', '/otros/copias-impresiones-fax'];
@@ -58,7 +58,7 @@ describe('ROUTES', () => {
   it('enBuilt=true: páginas generales, menú Taxes (Taxes, IRS, ITIN-EIN), Notary Public, Negocio e Inmigración', () => {
     expect(ROUTES.filter((r) => r.enBuilt).map((r) => r.es)).toEqual([
       '/', '/contacto', '/nosotros', '/politica-de-privacidad', '/aviso-legal',
-      '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/todos-los-estados',
+      '/taxes/', '/taxes/declaracion-personal', '/taxes/declaracion-negocio', '/taxes/varios-estados',
       '/taxes/extension', '/taxes/enmiendas', '/taxes/seguimiento-reembolso', '/taxes/formularios-1099',
       '/irs/', '/irs/solucion-deudas', '/irs/auditorias', '/irs/resolucion-cartas', '/irs/acuerdos-pago',
       '/irs/transcripciones', '/irs/verificacion-identidad',
@@ -78,8 +78,8 @@ describe('ROUTES', () => {
     ]);
   });
 
-  it('noindex: asilo y Corte (creación de licencia y DMV se indexan desde 2026-12-15; citas se borró)', () => {
-    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo', '/corte/ordenes-proteccion', '/corte/traducciones-corte']);
+  it('noindex: asilo y órdenes de protección (traducciones para la corte se indexa desde 2026-12-24; creación de licencia y DMV se indexan desde 2026-12-15; citas se borró)', () => {
+    expect(ROUTES.filter((r) => r.noindex).map((r) => r.es)).toEqual(['/inmigracion/asilo', '/corte/ordenes-proteccion']);
   });
 
   it('DMV: las 12 rutas (ES y EN) se indexan y entran al sitemap; Traducciones DMV ya no existe (preguntas 29, 87 y 89)', () => {
@@ -101,7 +101,7 @@ describe('Corte y Otros (13 rutas, EN construido)', () => {
       expect(r!.enBuilt, es).toBe(CORTE_OTROS_BUILT.includes(es));
     }
   });
-  it('noindex en las 6 rutas marcadas (ES+EN) y fuera del sitemap; las otras 20 se indexan', () => {
+  it('noindex solo en órdenes de protección (ES+EN), fuera del sitemap; las demás se indexan', () => {
     for (const path of [...CORTE_OTROS_ES, ...CORTE_OTROS_EN]) {
       const marked = CORTE_OTROS_NOINDEX.includes(path);
       expect(isNoindex(path), path).toBe(marked);

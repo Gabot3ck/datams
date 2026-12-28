@@ -12,7 +12,7 @@ const es: ServicePageContent = {
   description:
     "Te ayudamos a pedir la extensión de taxes (Formulario 4868) para tener más tiempo de declarar. Recuerda: da más tiempo para declarar, no para pagar.",
   breadcrumbLabel: "Extensión de Taxes en Las Vegas",
-  service: { name: 'Extensión de taxes personales', serviceType: 'Tax extension filing' },
+  service: { name: 'Extensión de taxes personales y de negocio', serviceType: 'Tax extension filing' },
   hero: {
     eyebrow: "Extensión de taxes",
     heading: "Extensión de Taxes",
@@ -47,6 +47,7 @@ const es: ServicePageContent = {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
           { text: 'Preparación y presentación del Formulario 4868 (solicitud de extensión para personas)' },
+          { text: 'Preparación y presentación del Formulario 7004 (extensión para S-Corp, LLC con socios y corporaciones)' },
           { text: 'Un estimado por escrito de cuánto pagar antes de la fecha límite de abril. Es aproximado: el monto final sale al preparar tu declaración' },
           { text: 'Explicación de cuándo vence la extensión y qué pasa si no declaras a tiempo' },
           { text: 'Tu declaración completa cuando tengas todos tus documentos', href: '/taxes/declaracion-personal', description: 'Cuando estés listo, preparamos tu declaración personal federal y estatal.' },
@@ -61,6 +62,7 @@ const es: ServicePageContent = {
           { text: 'Los W-2 y 1099 que ya tengas, para calcular un pago aproximado' },
           { text: 'Declaración del año anterior, si la tienes' },
           { text: 'Información de cuenta bancaria, si quieres pagar por débito directo' },
+          { text: 'Para la extensión de tu negocio: el EIN, el nombre legal y la declaración del año anterior, si la tienes' },
         ],
       },
       {
@@ -70,6 +72,7 @@ const es: ServicePageContent = {
           { text: 'Personas a quienes les falta un documento, como un W-2, un 1099 o un estado de cuenta' },
           { text: 'Quienes tienen una situación complicada y necesitan más tiempo para revisarla' },
           { text: 'Personas con ITIN o con Social Security' },
+          { text: 'Negocios que declaran aparte de su dueño: S-Corp, LLC con socios y corporaciones' },
         ],
       },
       {
@@ -83,6 +86,16 @@ const es: ServicePageContent = {
         ],
       },
       {
+        id: 'negocio', nav: 'Para tu negocio', title: 'Extensión para tu negocio (Formulario 7004)',
+        intro: 'Da seis meses más para declarar, no para pagar. Estas son las fechas si tu negocio usa el año calendario:',
+        items: [
+          { text: 'S-Corp y sociedades (LLC con socios): se pide hasta el 15 de marzo y da plazo hasta el 15 de septiembre' },
+          { text: 'Corporaciones (Formulario 1120): se pide hasta el 15 de abril y da plazo hasta el 15 de octubre' },
+          { text: 'Sole Proprietor y LLC de un solo dueño: por lo general, tu negocio va en tu declaración personal, así que usas el Formulario 4868' },
+          { text: 'La declaración de tu negocio', href: '/taxes/declaracion-negocio', description: 'Cuando tengas tus números listos, preparamos la declaración dentro del nuevo plazo.' },
+        ],
+      },
+      {
         id: 'no-cubre', nav: 'Lo que no cubre', title: 'Lo que no cubre', tone: 'exclude',
         intro: 'Preferimos que lo sepas desde el inicio.',
         items: [
@@ -90,7 +103,6 @@ const es: ServicePageContent = {
           { text: 'No te representamos ante el IRS, tampoco en auditorías.' },
           { text: 'No te representamos en cobranza: deudas, planes de pago ni Offer in Compromise.' },
           { text: 'No te representamos en apelaciones ante el IRS.' },
-          { text: 'Esta página es para personas. La extensión de impuestos de negocio es otro formulario y otro servicio.' },
         ],
       },
     ],
@@ -102,7 +114,7 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada, también en la tarde y los sábados.' },
       { title: 'Trae lo que tengas', body: 'No necesitas todos tus documentos. Con tus datos y los formularios que ya te llegaron, podemos estimar tu pago.' },
-      { title: 'Presentamos tu extensión', body: 'Preparamos y enviamos el Formulario 4868, y te entregamos el estimado de cuánto pagar antes de la fecha límite.' },
+      { title: 'Presentamos tu extensión', body: 'Preparamos y enviamos el Formulario 4868, o el 7004 si es para tu negocio, y te entregamos el estimado de cuánto pagar antes de la fecha límite.' },
       { title: 'Declaramos cuando estés listo', body: 'Cuando tengas todos tus documentos, preparamos tu declaración dentro del nuevo plazo.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
@@ -123,7 +135,7 @@ const es: ServicePageContent = {
       { q: '¿La extensión me da más tiempo para pagar mis impuestos?', a: 'No. La extensión te da más tiempo para declarar, no para pagar. Si debes impuestos, el pago vence en la fecha límite de abril. Pagar después genera intereses y una multa por pago tardío.' },
       { q: '¿Cuánto tiempo me da la extensión?', a: 'Seis meses más para presentar tu declaración, es decir, hasta mediados de octubre. Es tiempo para declarar, no para pagar.' },
       { q: '¿Qué pasa si no puedo pagar lo que debo?', a: 'Igual conviene pedir la extensión para evitar la multa por declarar tarde (si presentas tu declaración dentro del nuevo plazo), y pagar lo que puedas. Para el resto, te ayudamos a preparar tu solicitud de acuerdo de pago con el IRS.' },
-      { q: '¿También pueden pedir extensión para mi negocio?', a: 'Esta página es solo para declaraciones de personas, con el Formulario 4868. Las declaraciones de negocio tienen otro formulario y otras fechas; llámanos y te orientamos.' },
+      { q: '¿También pueden pedir extensión para mi negocio?', a: 'Sí. Para una S-Corp, una LLC con socios o una corporación presentamos el Formulario 7004, que da seis meses más para declarar, no para pagar. Si eres Sole Proprietor o tienes una LLC de un solo dueño, por lo general te sirve la extensión personal, con el Formulario 4868.' },
     ],
   },
 };
@@ -133,7 +145,7 @@ const en: ServicePageContent = {
   description:
     "We help you file a tax extension (Form 4868) in Las Vegas for more time to file. Remember: it gives more time to file, not more time to pay.",
   breadcrumbLabel: "Tax Extension in Las Vegas",
-  service: { name: 'Personal tax extension', serviceType: 'Tax extension filing' },
+  service: { name: 'Personal and business tax extension', serviceType: 'Tax extension filing' },
   hero: {
     eyebrow: "Tax extension",
     heading: "Tax Extension",
@@ -168,6 +180,7 @@ const en: ServicePageContent = {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
           { text: 'Preparing and filing Form 4868 (extension request for individuals)' },
+          { text: 'Preparing and filing Form 7004 (extension for S-Corps, multi-member LLCs and corporations)' },
           { text: 'A written estimate of how much to pay before the April deadline. It is approximate: the final amount comes when we prepare your tax return' },
           { text: 'An explanation of when the extension ends and what happens if you do not file on time' },
           { text: 'Your complete tax return when you have all your documents', href: '/en/taxes/personal-tax-return', description: 'When you are ready, we prepare your federal and state personal tax return.' },
@@ -182,6 +195,7 @@ const en: ServicePageContent = {
           { text: 'The W-2s and 1099s you already have, to estimate an approximate payment' },
           { text: 'Last year\'s tax return, if you have it' },
           { text: 'Bank account information, if you want to pay by direct debit' },
+          { text: 'For your business extension: the EIN, the legal name and last year\'s tax return, if you have it' },
         ],
       },
       {
@@ -191,6 +205,7 @@ const en: ServicePageContent = {
           { text: 'People who are missing a document, such as a W-2, a 1099 or a bank statement' },
           { text: 'People with a complicated situation who need more time to review it' },
           { text: 'People with an ITIN or a Social Security number' },
+          { text: 'Businesses that file separately from their owner: S-Corps, multi-member LLCs and corporations' },
         ],
       },
       {
@@ -204,6 +219,16 @@ const en: ServicePageContent = {
         ],
       },
       {
+        id: 'negocio', nav: 'For your business', title: 'Extension for your business (Form 7004)',
+        intro: 'It gives you six more months to file, not to pay. These are the dates if your business uses the calendar year:',
+        items: [
+          { text: 'S-Corps and partnerships (multi-member LLCs): request it by March 15 and file by September 15' },
+          { text: 'Corporations (Form 1120): request it by April 15 and file by October 15' },
+          { text: 'Sole Proprietors and single-owner LLCs: your business generally goes on your personal return, so you use Form 4868' },
+          { text: 'Your business tax return', href: '/en/taxes/business-tax-return', description: 'When your numbers are ready, we prepare the return within the new deadline.' },
+        ],
+      },
+      {
         id: 'no-cubre', nav: "What's not covered", title: "What's not covered", tone: 'exclude',
         intro: 'We prefer that you know from the start.',
         items: [
@@ -211,7 +236,6 @@ const en: ServicePageContent = {
           { text: 'We do not represent you before the IRS, including in audits.' },
           { text: 'We do not represent you in collections: tax debts, payment plans or Offer in Compromise.' },
           { text: 'We do not represent you in IRS appeals.' },
-          { text: 'This page is for individuals. A business tax extension is a different form and a different service.' },
         ],
       },
     ],
@@ -223,7 +247,7 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served, including evenings and Saturdays.' },
       { title: 'Bring what you have', body: "You don't need all your documents. With your information and the forms you already received, we can estimate your payment." },
-      { title: 'We file your extension', body: 'We prepare and send Form 4868, and give you the estimate of how much to pay before the deadline.' },
+      { title: 'We file your extension', body: 'We prepare and send Form 4868, or Form 7004 for your business, and give you the estimate of how much to pay before the deadline.' },
       { title: 'We file when you are ready', body: 'When you have all your documents, we prepare your tax return within the new deadline.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
@@ -244,7 +268,7 @@ const en: ServicePageContent = {
       { q: 'Does a tax extension give me more time to pay my taxes?', a: 'No. The extension gives you more time to file, not more time to pay. If you owe taxes, payment is due on the April deadline. Paying later adds interest and a late payment penalty.' },
       { q: 'How long does a tax extension last?', a: 'Six more months to file your tax return, which means until mid-October. It is time to file, not time to pay.' },
       { q: "What if I can't pay what I owe?", a: 'It still makes sense to request the extension to avoid the late filing penalty (if you file your tax return within the new deadline), and to pay what you can. For the rest, we help you prepare your IRS payment plan request.' },
-      { q: 'Can you also file an extension for my business?', a: 'This page is only for individual tax returns, with Form 4868. Business tax returns use a different form and different dates; call us and we will point you in the right direction.' },
+      { q: 'Can you also file an extension for my business?', a: 'Yes. For an S-Corp, a multi-member LLC or a corporation we file Form 7004, which gives you six more months to file, not to pay. If you are a Sole Proprietor or have a single-owner LLC, the personal extension with Form 4868 generally covers you.' },
     ],
   },
 };

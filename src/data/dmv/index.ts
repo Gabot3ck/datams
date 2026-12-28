@@ -85,7 +85,7 @@ const es: ServicePageContent = {
     steps: [
       { title: 'Ven a la oficina', body: 'Te atendemos por orden de llegada. Trae tu identificación y los documentos de tu trámite.' },
       { title: 'Confirmamos tu trámite y tus documentos', body: 'Repasamos contigo qué trámite necesitas, qué documentos originales pide el DMV y si te hace falta cita.' },
-      { title: 'Preparamos contigo y vas al DMV con todo listo', body: 'Llenamos los formularios con tus datos. Tú revisas cada respuesta y firmas. Si quieres, te acompañamos al DMV.' },
+      { title: 'Preparamos contigo y vas al DMV con todo listo', body: 'Llenamos los formularios con tus datos. Tú revisas cada respuesta y firmas. Tú presentas el trámite en el DMV.' },
     ],
     ctaLabel: `Llámanos: ${BUSINESS.phoneDisplay}`,
   },
@@ -189,7 +189,7 @@ const en: ServicePageContent = {
     steps: [
       { title: 'Visit our office', body: 'Walk-ins welcome, first come, first served. Bring your ID and the documents for your transaction.' },
       { title: 'We confirm your transaction and your documents', body: 'We go over which transaction you need, which original documents the DMV asks for and whether you need an appointment.' },
-      { title: 'We prepare with you and you go to the DMV ready', body: 'We fill out the forms with your information. You review every answer and sign. If you want, we go with you to the DMV.' },
+      { title: 'We prepare with you and you go to the DMV ready', body: 'We fill out the forms with your information. You review every answer and sign. You file the transaction at the DMV.' },
     ],
     ctaLabel: `Call us: ${BUSINESS.phoneDisplay}`,
   },

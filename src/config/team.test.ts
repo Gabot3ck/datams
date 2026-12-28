@@ -6,8 +6,8 @@ describe('TEAM', () => {
     expect(TEAM.map((m) => m.id)).toEqual([
       'david-takamura',
       'karol-bello',
-      'toshiro-takamura',
-      'anarella-montero',
+      'giaccomo-takamura',
+      'sulymar-ramirez',
       'sara-luna',
     ]);
   });
@@ -17,14 +17,20 @@ describe('TEAM', () => {
     expect(TEAM.map((m) => m.name.es)).toEqual([
       'David Takamura',
       'Karol Bello',
-      'Toshiro Takamura',
-      'Anarella Montero',
+      'Giaccomo Takamura',
+      'Sulymar Ramírez',
       'Sara Luna',
     ]);
   });
 
-  it('cargos confirmados por el cliente (2026-12-14)', () => {
-    expect(TEAM.map((m) => m.role)).toEqual(['Manager', 'Realtor', 'Tax Preparer', 'Tax Preparer', 'Notary Public']);
+  it('cargos pedidos el 2026-12-28', () => {
+    expect(TEAM.map((m) => m.role)).toEqual([
+      'Owner',
+      'Manager & Realtor',
+      'Tax Preparer',
+      'Tax Preparer · Notary Public',
+      'Tax Preparer · Notary Public',
+    ]);
   });
 
   it('sin términos prohibidos: "certificado" (AFSP) ni "notario" (NRS 240.085)', () => {

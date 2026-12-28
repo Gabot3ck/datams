@@ -59,7 +59,7 @@ const es: ServicePageContent = {
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
           { text: 'Tu acta de nacimiento de Nevada, con el error' },
-          { text: 'Tu ID vigente con foto (licencia, pasaporte o identificación consular)' },
+          { text: 'Tu ID vigente con foto (Real ID, pasaporte o matrícula consular)' },
           { text: 'Documentos que prueben el dato correcto: por ejemplo un registro de vacunas, de escuela, de hospital o una ID' },
           { text: 'Si la corrección es de un menor, el padre, la madre o el tutor presente, con su ID' },
           { text: 'El formato de affidavit de corrección, si ya lo tienes: no lo firmes antes de venir' },
@@ -90,6 +90,7 @@ const es: ServicePageContent = {
         items: [
           { text: 'Un acta mexicana se corrige en el Registro Civil del estado donde te registraron' },
           { text: 'No tramitamos correcciones de actas mexicanas desde Las Vegas' },
+          { text: 'Te orientamos sobre a dónde ir y qué tienes que pedir. Lo mismo si tu acta es de otro estado de EE.UU.' },
           { text: 'El consulado de México puede orientarte, y puede ayudar con copias certificadas, pero no con la corrección' },
           { text: 'Cada estado de México tiene sus propios requisitos: pregunta en el Registro Civil que corresponde' },
         ],
@@ -134,7 +135,7 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿Pueden cambiar mi nombre en el acta?', a: 'No. Cambiar tu nombre porque tú lo decides lo decide una corte, y un abogado de Nevada te puede orientar. Esta página es para corregir un error, como una letra mal escrita o un dato incorrecto. La Office of Vital Records decide si aprueba la corrección.' },
-      { q: 'Mi acta es de México. ¿Me ayudan?', a: 'No desde Las Vegas. Un acta mexicana se corrige en el Registro Civil del estado de México donde te registraron. El consulado puede orientarte y ayudar con copias, pero la corrección se hace allá.' },
+      { q: 'Mi acta es de México. ¿Me ayudan?', a: 'No hacemos ese trámite, pero te orientamos sobre a dónde ir y qué pedir. Un acta mexicana se corrige en el Registro Civil del estado de México donde te registraron. El consulado puede orientarte y ayudar con copias, pero la corrección se hace allá.' },
       { q: '¿Qué documentos prueban que el dato correcto es otro?', a: 'Depende del caso: por ejemplo registros de escuela, de hospital, de vacunas o identificaciones. La oficina decide qué le basta. Trae lo que tengas y lo revisamos contigo para ver qué falta.' },
       { q: '¿Me aprueban seguro la corrección?', a: 'No lo podemos prometer. La decide la Office of Vital Records de Nevada. Nosotros te ayudamos a reunir los documentos y a firmar el affidavit ante notary public, pero no decidimos el resultado ni cuánto tarda.' },
       { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Trae tu acta, tu ID vigente con foto y los documentos que prueban el dato correcto.' },
@@ -194,7 +195,7 @@ const en: ServicePageContent = {
         intro: 'If you are missing something on this list, call us before you come: there are often alternatives.',
         items: [
           { text: 'Your Nevada birth certificate, with the error' },
-          { text: 'Your valid photo ID (driver license, passport or consular ID)' },
+          { text: 'Your valid photo ID (Real ID, passport or consular ID)' },
           { text: 'Documents that prove the correct information: for example a vaccination, school or hospital record, or an ID' },
           { text: 'If the correction is for a minor, the parent or guardian present, with their ID' },
           { text: 'The correction affidavit form, if you already have it: do not sign it before you come' },
@@ -225,6 +226,7 @@ const en: ServicePageContent = {
         items: [
           { text: 'A Mexican birth certificate is corrected at the Civil Registry of the state where you were registered' },
           { text: 'We do not handle corrections of Mexican birth certificates from Las Vegas' },
+          { text: 'We point you to where to go and what to ask for. The same applies if your birth certificate is from another U.S. state' },
           { text: 'The Mexican consulate can guide you, and can help with certified copies, but not with the correction' },
           { text: 'Each state in Mexico has its own requirements: ask the corresponding Civil Registry' },
         ],
@@ -269,7 +271,7 @@ const en: ServicePageContent = {
     kicker: "Frequently asked questions",
     items: [
       { q: 'Can you change my name on the birth certificate?', a: 'No. Changing your name because you choose to is decided by a court, and a Nevada attorney can guide you. This page is for correcting an error, such as a misspelled letter or an incorrect detail. The Office of Vital Records decides whether it approves the correction.' },
-      { q: 'My birth certificate is from Mexico. Can you help?', a: 'Not from Las Vegas. A Mexican birth certificate is corrected at the Civil Registry of the Mexican state where you were registered. The consulate can guide you and help with copies, but the correction is done there.' },
+      { q: 'My birth certificate is from Mexico. Can you help?', a: 'We do not handle that process, but we point you to where to go and what to ask for. A Mexican birth certificate is corrected at the Civil Registry of the Mexican state where you were registered. The consulate can guide you and help with copies, but the correction is done there.' },
       { q: 'Which documents prove that the correct information is different?', a: 'It depends on the case: for example school, hospital or vaccination records, or IDs. The office decides what is enough for it. Bring what you have and we review it with you to see what is missing.' },
       { q: 'Will the correction definitely be approved?', a: 'We cannot promise that. The Nevada Office of Vital Records decides. We help you gather the documents and sign the affidavit before a Notary Public, but we do not decide the outcome or how long it takes.' },
       { q: 'Do I need an appointment?', a: 'No. We help you first come, first served. Bring your birth certificate, your valid photo ID and the documents that prove the correct information.' },

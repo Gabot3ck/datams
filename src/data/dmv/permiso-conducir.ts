@@ -21,7 +21,7 @@ const es: ServicePageContent = {
     notice: NOTICE.es,
     paragraphs: [
       'Aquí te ayudamos con los formularios, los documentos y la cita para sacar tu licencia de Nevada por primera vez, renovarla, sacar el permiso de aprendiz o la Driver Authorization Card, en español. El DMV habilita la renovación de la licencia 60 días antes de que venza.',
-      'Nuestra recomendación: ven 3 meses antes de que venza para revisar tus documentos y tu cita, sin esperar a la fecha límite. No damos clases de manejo ni tomamos exámenes, y no somos el DMV. Te atendemos por orden de llegada.',
+      'Ven apenas se abra ese plazo, porque la cita del DMV puede tardar. No damos clases de manejo ni tomamos exámenes, y no somos el DMV. Te atendemos por orden de llegada.',
     ],
   },
   features: {
@@ -32,7 +32,7 @@ const es: ServicePageContent = {
     image: { src: featureImg, alt: "Asesora de Data's & Multiservices sonriendo en su escritorio de la oficina" },
     items: [
       { icon: 'language', title: 'Todo en español', body: 'Te explicamos qué pide el DMV para tu caso y cómo llenar el formulario, sin tecnicismos.' },
-      { icon: 'clock', title: 'Ven con tiempo', body: 'Recomendamos venir 3 meses antes del vencimiento. Es consejo de nuestra oficina: el DMV habilita la renovación 60 días antes.' },
+      { icon: 'clock', title: 'Ven con tiempo', body: 'Puedes renovar tu licencia desde 60 días antes del vencimiento. No esperes a la fecha límite: la cita del DMV puede tardar.' },
       { icon: 'support', title: 'Documentos originales', body: 'Armamos contigo la lista: identidad, número de Social Security si aplica y dos pruebas de domicilio en Nevada.' },
       { icon: 'idcard', title: 'Tu cita, sin costo', body: 'La cita del DMV es gratis y va a tu nombre. Si quieres, la sacamos contigo sin costo.' },
       { icon: 'pin', title: 'Driver Authorization Card', body: 'Si no cumples los requisitos de identidad o de Social Security de una licencia estándar, te explicamos qué es la DAC.' },
@@ -52,7 +52,7 @@ const es: ServicePageContent = {
           { text: 'Te ayudamos a preparar la solicitud de licencia, permiso o tarjeta (formulario DMV 002) con tus datos', href: '/dmv/formularios-dmv', description: 'Mira cómo te ayudamos con los formularios.' },
           { text: 'Armamos contigo la lista de documentos originales que pide tu caso' },
           { text: 'Sacamos contigo tu cita en el sitio del DMV, a tu nombre', href: '/dmv/citas-dmv', description: 'La cita es gratis y no te cobramos por sacarla.' },
-          { text: 'Si quieres, te acompañamos al DMV el día de tu cita. El trámite lo presentas tú' },
+          { text: 'El día de tu cita vas tú al DMV y presentas el trámite' },
           { text: 'Tú decides cada respuesta y revisas todo antes de firmar' },
         ],
       },
@@ -120,12 +120,13 @@ const es: ServicePageContent = {
   faq: {
     kicker: 'Resolvemos tus dudas',
     items: [
-      { q: '¿Con cuánta anticipación puedo renovar mi licencia?', a: 'El DMV habilita la renovación 60 días antes del vencimiento. Nuestra recomendación es venir 3 meses antes para revisar tus documentos y tu cita, sin esperar a la fecha límite. Ese consejo es de nuestra oficina, no una regla del DMV.' },
+      { q: '¿Con cuánta anticipación puedo renovar mi licencia?', a: 'Desde 60 días antes del vencimiento. Ven apenas se abra ese plazo, porque la cita del DMV puede tardar.' },
       { q: '¿Qué es la Driver Authorization Card?', a: 'Es una tarjeta del DMV de Nevada para quien no cumple los requisitos de identidad o de número de Social Security de una licencia estándar. Vale 4 años, no se acepta como identificación y se renueva solo en persona. El DMV explica que la información que das para obtenerla no se usa para determinar tu estatus migratorio.' },
       { q: '¿Puedo sacar la licencia sin papeles?', a: 'Sí, con la Driver Authorization Card (DAC). Es para quien no puede cumplir los requisitos de identidad o de Social Security de una licencia estándar, y el DMV no pide tu estatus migratorio para darla. Te ayudamos a llenar el formulario. No damos asesoría migratoria.' },
       { q: '¿Me ayudan con el permiso de aprendiz?', a: 'Sí, con los formularios, los documentos y la cita. Desde los 15 años y medio, con padre o tutor si eres menor de 18. Las pruebas las toma el DMV.' },
       { q: '¿Dan clases de manejo o toman los exámenes?', a: 'No. Las pruebas de visión, escrita y de manejo las hace el DMV. Nosotros te ayudamos con los documentos y la cita.' },
       { q: '¿La cita del DMV tiene costo?', a: 'No. Es gratis y va a tu nombre. Si quieres, la sacamos contigo sin costo. Nosotros cobramos por ayudarte a preparar tus documentos, no por la cita.' },
+      { q: '¿Me acompañan al DMV?', a: 'No. Te dejamos los formularios y los documentos listos, y tú presentas el trámite.' },
       { q: '¿Puedo renovar en línea?', a: 'Algunas renovaciones se pueden hacer en línea si cumples los requisitos del DMV. El permiso de aprendiz y la DAC se renuevan solo en persona. Te decimos cuál es tu caso.' },
     ],
   },
@@ -144,7 +145,7 @@ const en: ServicePageContent = {
     notice: NOTICE.en,
     paragraphs: [
       'We help with the forms, the documents and the appointment to get your Nevada license for the first time, renew it, get an instruction permit or a Driver Authorization Card, in English or Spanish. The DMV opens license renewal 60 days before it expires.',
-      'Our recommendation: come in 3 months before it expires to go over your documents and your appointment, without waiting for the deadline. We do not give driving lessons or give the tests, and we are not the DMV. Walk-ins welcome, first come, first served.',
+      'Come in as soon as that window opens, because the DMV appointment can take time. We do not give driving lessons or give the tests, and we are not the DMV. Walk-ins welcome, first come, first served.',
     ],
   },
   features: {
@@ -155,7 +156,7 @@ const en: ServicePageContent = {
     image: { src: featureImg, alt: "Data's & Multiservices advisor smiling at her desk in the office" },
     items: [
       { icon: 'language', title: 'Service in English and Spanish', body: 'We explain what the DMV asks for in your case and how to fill out the form, in plain language.' },
-      { icon: 'clock', title: 'Come in early', body: 'We recommend coming in 3 months before it expires. It is our office advice: the DMV opens renewal 60 days before.' },
+      { icon: 'clock', title: 'Come in early', body: 'You can renew your license from 60 days before it expires. Do not wait for the deadline: the DMV appointment can take time.' },
       { icon: 'support', title: 'Original documents', body: 'We build the list with you: identity, Social Security number if it applies and two proofs of Nevada address.' },
       { icon: 'idcard', title: 'Your appointment, at no cost', body: 'The DMV appointment is free and in your name. If you want, we get it with you at no cost.' },
       { icon: 'pin', title: 'Driver Authorization Card', body: 'If you do not meet the identity or Social Security requirements of a standard license, we explain what the DAC is.' },
@@ -175,7 +176,7 @@ const en: ServicePageContent = {
           { text: 'We help you prepare the license, permit or card application (form DMV 002) with your information', href: '/en/dmv/dmv-forms', description: 'See how we help with forms.' },
           { text: 'We build with you the list of original documents your case asks for' },
           { text: 'We get your appointment with you on the DMV site, in your name', href: '/en/dmv/dmv-appointments', description: 'The appointment is free and we do not charge you for getting it.' },
-          { text: 'If you want, we go with you to the DMV on the day of your appointment. You file the transaction yourself' },
+          { text: 'On the day of your appointment, you go to the DMV and file the transaction yourself' },
           { text: 'You decide every answer and review everything before signing' },
         ],
       },
@@ -243,12 +244,13 @@ const en: ServicePageContent = {
   faq: {
     kicker: 'We answer your questions',
     items: [
-      { q: 'How early can I renew my license?', a: 'The DMV opens renewal 60 days before expiration. Our recommendation is to come in 3 months before to go over your documents and your appointment, without waiting for the deadline. That advice is from our office, not a DMV rule.' },
+      { q: 'How early can I renew my license?', a: 'From 60 days before expiration. Come in as soon as that window opens, because the DMV appointment can take time.' },
       { q: 'What is the Driver Authorization Card?', a: 'It is a Nevada DMV card for those who do not meet the identity or Social Security number requirements of a standard license. It is valid for 4 years, is not accepted as identification and is renewed only in person. The DMV explains that the information you give to get it is not used to determine your immigration status.' },
       { q: 'Can I get a license without papers?', a: 'Yes, with the Driver Authorization Card (DAC). It is for those who cannot meet the identity or Social Security requirements of a standard license, and the DMV does not ask for your immigration status to issue it. We help you fill out the form. We do not give immigration advice.' },
       { q: 'Do you help with the instruction permit?', a: 'Yes, with the forms, the documents and the appointment. From age 15 and a half, with a parent or guardian if you are under 18. The DMV gives the tests.' },
       { q: 'Do you give driving lessons or give the tests?', a: 'No. The vision, written and driving tests are given by the DMV. We help you with the documents and the appointment.' },
       { q: 'Does the DMV appointment cost anything?', a: 'No. It is free and in your name. If you want, we get it with you at no cost. We charge for helping you prepare your documents, not for the appointment.' },
+      { q: 'Do you go with me to the DMV?', a: 'No. We leave your forms and documents ready, and you file the transaction.' },
       { q: 'Can I renew online?', a: 'Some renewals can be done online if you meet the DMV requirements. The instruction permit and the DAC are renewed only in person. We tell you which one is your case.' },
     ],
   },

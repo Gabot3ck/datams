@@ -14,8 +14,8 @@ describe('WhyUsSection', () => {
   });
 
   it('la imagen usa el alt correcto por idioma', async () => {
-    expect(await render('es')).toContain('alt="David Takamura, Manager"');
-    expect(await render('en')).toContain('alt="David Takamura, Manager"');
+    expect(await render('es')).toContain('alt="David Takamura, Owner"');
+    expect(await render('en')).toContain('alt="David Takamura, Owner"');
   });
 
   it('renderiza una lista de 4 items', async () => {

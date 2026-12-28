@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { NO_CUBRE_NOTARY, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
+import { content } from '../../data/notary-public/contrato-pago';
 import Page from './contrato-pago.astro';
 
 const render = () => renderPage(Page, '/notary-public/contrato-pago');
@@ -28,9 +29,14 @@ describe('/notary-public/contrato-pago', () => {
     expect(main).toContain('acuerdo con el IRS');
     expect(main).toContain('entre personas');
   });
+  it('ayuda a llenar un formato con lo que acordaron, sin decidir cláusulas, en ES y EN (pregunta 131)', async () => {
+    expect(mainOf(await render())).toContain('te ayudamos a llenar un formato con lo que ustedes acordaron');
+    const en = JSON.stringify(content.en);
+    expect(en).toContain('we help you fill out a form with what you both agreed on');
+    expect(en).toContain('We do not decide the clauses');
+  });
   it('no ofrece redactar contratos', async () => {
-    const main = mainOf(await render())
-      .replace('Nosotros no lo redactamos', '');
+    const main = mainOf(await render());
     expect(main).not.toMatch(/redactamos|preparamos tu (testamento|contrato|escritura)/i);
   });
 });

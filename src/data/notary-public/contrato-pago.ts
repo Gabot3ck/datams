@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Dos hombres firmando un acuerdo de pago sobre la compuerta de una camioneta' },
     paragraphs: [
       'Esta página es para un acuerdo de pago entre personas: dos particulares que acuerdan cómo y cuándo se va a pagar una cantidad, por ejemplo un préstamo entre familiares o amigos, y quieren dejarlo firmado. ¿Buscas un acuerdo de pago con el IRS? Eso es otro trámite: mira Acuerdos de pago con el IRS.',
-      'El contrato ya debe estar redactado por ustedes o por su abogado. Nosotros no lo redactamos ni decidimos qué lleva. Los dos vienen con su ID y el contrato sin firmar, y firman ante notary public, en español, por orden de llegada.',
+      'Si ya tienen el contrato, tráiganlo sin firmar. Si no, te ayudamos a llenar un formato con lo que ustedes acordaron. No decidimos las condiciones ni les decimos cuáles les convienen. Los dos vienen con su ID y firman ante notary public, en español, por orden de llegada.',
     ],
   },
   features: {
@@ -46,11 +46,12 @@ const es: ServicePageContent = {
       {
         id: 'incluye', nav: 'Qué incluye', title: 'Qué incluye este servicio',
         items: [
-          { text: 'Firma ante notary public de un contrato de acuerdo de pago o de préstamo entre personas que ya tienen' },
+          { text: 'Firma ante notary public de un contrato de acuerdo de pago o de préstamo entre personas' },
+          { text: 'Si no tienen contrato, te ayudamos a llenar un formato con lo que ustedes acordaron' },
           { text: 'Verificación de la identidad de cada firmante con una ID vigente con foto' },
           { text: 'Revisión de que el contrato esté completo y sin firmar antes de empezar' },
           { text: 'Certificación de las firmas por el Notary Public' },
-          { text: 'Pagaré o contrato a plazos entre particulares: firmamos el documento que ya tienen' },
+          { text: 'Pagaré o contrato a plazos entre particulares: lo firman aquí ante notary public' },
           { text: 'Acuerdos de pago con el IRS', href: '/irs/acuerdos-pago', description: 'Si lo que buscas es un acuerdo con el IRS por impuestos que debes, es otro trámite y tiene su propia página.' },
         ],
       },
@@ -58,7 +59,7 @@ const es: ServicePageContent = {
         id: 'documentos', nav: 'Documentos que traer', title: 'Documentos que necesitas traer',
         intro: 'Si te falta algo de esta lista, llámanos antes de venir: muchas veces hay alternativas.',
         items: [
-          { text: 'El contrato de acuerdo de pago completo, sin firmar, con todas las páginas' },
+          { text: 'El contrato de acuerdo de pago, sin firmar y con todas las páginas, si ya lo tienen' },
           { text: 'ID vigente con foto de cada persona que firma' },
           { text: 'Las dos partes presentes en persona' },
           { text: 'Los datos del acuerdo a la mano: nombres completos, montos y fechas que ustedes acordaron' },
@@ -72,7 +73,7 @@ const es: ServicePageContent = {
           { text: 'Dos personas que acuerdan cómo y cuándo se va a pagar una cantidad entre ellas' },
           { text: 'Familiares, amigos o conocidos que quieren dejar un préstamo firmado' },
           { text: 'Personas que pueden firmar en persona, con ID vigente con foto y entendiendo lo que firman' },
-          { text: 'Quienes ya tienen el contrato redactado por ellos o por su abogado' },
+          { text: 'Quienes ya tienen su contrato, o ya acordaron las condiciones y quieren ponerlas en un formato' },
         ],
       },
       {
@@ -114,8 +115,8 @@ const es: ServicePageContent = {
     heading: "¿Cómo",
     headingAccent: "funciona?",
     steps: [
-      { title: 'Vengan con el contrato y sus ID', body: 'Los atendemos sin cita, por orden de llegada. Traigan el contrato sin firmar y la ID vigente con foto de cada firmante.' },
-      { title: 'Revisamos que esté completo', body: 'Vemos que el contrato tenga todas las páginas, los nombres y las fechas, y que nadie lo haya firmado todavía.' },
+      { title: 'Vengan con el contrato y sus ID', body: 'Los atendemos sin cita, por orden de llegada. Traigan el contrato sin firmar, o las condiciones que acordaron, y la ID vigente con foto de cada firmante.' },
+      { title: 'Revisamos que esté completo', body: 'Si no traen contrato, te ayudamos a llenar un formato con lo que acordaron. Vemos que tenga todas las páginas, los nombres y las fechas, y que nadie lo haya firmado todavía.' },
       { title: 'Confirmamos la identidad', body: 'El Notary Public revisa las ID y comprueba que cada persona firma por voluntad propia.' },
       { title: 'Firman ante notary public', body: 'Cada parte firma delante del Notary Public y él certifica las firmas.' },
     ],
@@ -135,7 +136,7 @@ const es: ServicePageContent = {
     kicker: "Resolvemos tus dudas",
     items: [
       { q: '¿Es lo mismo que un acuerdo de pago con el IRS?', a: 'No. Esta página es para acuerdos entre dos personas, por ejemplo un préstamo entre familiares. Si debes impuestos y quieres pagar en partes al IRS, ese trámite está en la página de Acuerdos de pago con el IRS.' },
-      { q: '¿Pueden redactar nuestro contrato?', a: 'No. El contrato lo redactan ustedes o su abogado. Nosotros hacemos la firma ante notary public de un contrato que ya tienen. Si necesitan ayuda para saber qué incluir, consulten con un abogado de Nevada.' },
+      { q: '¿Pueden redactar nuestro contrato?', a: 'Te ayudamos a llenar un formato con lo que ustedes acordaron. No decidimos las cláusulas ni les decimos cuáles les convienen. Si necesitan ayuda para saber qué incluir, consulten con un abogado de Nevada.' },
       { q: '¿Tienen que venir los dos?', a: 'Sí. Todos los que firman deben estar presentes, cada uno con su ID vigente con foto. No firmamos por otra persona ni un contrato que ya venga firmado.' },
       { q: '¿Con esto puedo cobrar si la otra persona no paga?', a: 'No podemos decir eso. El Notary Public certifica las firmas, pero no verifica el contenido ni decide qué efecto tendrá el contrato. Para saber qué hacer si alguien no paga, consulta con un abogado de Nevada.' },
       { q: '¿Necesito cita?', a: 'No. Te atendemos por orden de llegada. Lleguen todos los firmantes juntos, con su ID y el contrato sin firmar.' },
@@ -156,7 +157,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Two men signing a payment agreement on the tailgate of a pickup truck' },
     paragraphs: [
       'This page is for a payment agreement between individuals: two private parties who agree on how and when an amount will be paid, for example a loan between relatives or friends, and want to sign it. Looking for a payment plan with the IRS? That is a different process: see IRS payment plans.',
-      'The contract must already be drafted by you or by your attorney. We do not draft it or decide what it says. Both of you come with your ID and the unsigned contract, and sign before a Notary Public, in English or Spanish, first come, first served.',
+      'If you already have the contract, bring it unsigned. If not, we help you fill out a form with what you both agreed on. We do not decide the terms or tell you which ones suit you. Both of you come with your ID and sign before a Notary Public, in English or Spanish, first come, first served.',
     ],
   },
   features: {
@@ -182,11 +183,12 @@ const en: ServicePageContent = {
       {
         id: 'incluye', nav: "What's included", title: 'What this service includes',
         items: [
-          { text: 'Signing before a Notary Public of a payment agreement or loan contract between individuals that you already have' },
+          { text: 'Signing before a Notary Public of a payment agreement or loan contract between individuals' },
+          { text: 'If you do not have a contract, we help you fill out a form with what you both agreed on' },
           { text: 'Identity check of each signer with a valid photo ID' },
           { text: 'A check that the contract is complete and unsigned before we begin' },
           { text: 'Notarization of the signatures by the Notary Public' },
-          { text: 'Promissory note or installment contract between individuals: we notarize the document you already have' },
+          { text: 'Promissory note or installment contract between individuals: you sign it here before a Notary Public' },
           { text: 'IRS payment plans', href: '/en/irs/payment-plans', description: 'If you are looking for an agreement with the IRS for taxes you owe, that is a different process and has its own page.' },
         ],
       },
@@ -194,7 +196,7 @@ const en: ServicePageContent = {
         id: 'documentos', nav: 'Documents to bring', title: 'Documents you need to bring',
         intro: 'If you are missing something on this list, call us before you come: there are often alternatives.',
         items: [
-          { text: 'The complete payment agreement, unsigned, with all pages' },
+          { text: 'The payment agreement, unsigned and with all pages, if you already have it' },
           { text: 'Valid photo ID for each person who signs' },
           { text: 'Both parties present in person' },
           { text: 'The details of the agreement at hand: full names, amounts and dates that you agreed on' },
@@ -208,7 +210,7 @@ const en: ServicePageContent = {
           { text: 'Two people who agree on how and when an amount will be paid between them' },
           { text: 'Relatives, friends or acquaintances who want to sign a loan' },
           { text: 'People who can sign in person, with a valid photo ID and who understand what they are signing' },
-          { text: 'People who already have the contract drafted by themselves or by their attorney' },
+          { text: 'People who already have their contract, or already agreed on the terms and want to put them on a form' },
         ],
       },
       {
@@ -250,8 +252,8 @@ const en: ServicePageContent = {
     heading: "How does it",
     headingAccent: "work?",
     steps: [
-      { title: 'Come with the contract and your IDs', body: 'Walk-ins welcome, no appointment needed, first come, first served. Bring the unsigned contract and a valid photo ID for each signer.' },
-      { title: 'We check that it is complete', body: 'We check that the contract has all its pages, names and dates, and that no one has signed it yet.' },
+      { title: 'Come with the contract and your IDs', body: 'Walk-ins welcome, no appointment needed, first come, first served. Bring the unsigned contract, or the terms you agreed on, and a valid photo ID for each signer.' },
+      { title: 'We check that it is complete', body: 'If you do not bring a contract, we help you fill out a form with what you agreed on. We check that it has all its pages, names and dates, and that no one has signed it yet.' },
       { title: 'We confirm identity', body: 'The Notary Public checks the IDs and confirms that each person is signing willingly.' },
       { title: 'You sign before a Notary Public', body: 'Each party signs in front of the Notary Public, who notarizes the signatures.' },
     ],
@@ -271,7 +273,7 @@ const en: ServicePageContent = {
     kicker: "Frequently asked questions",
     items: [
       { q: 'Is this the same as a payment plan with the IRS?', a: 'No. This page is for agreements between two people, for example a loan between relatives. If you owe taxes and want to pay the IRS in installments, that process is on the IRS payment plans page.' },
-      { q: 'Can you draft our contract?', a: 'No. You or your attorney draft the contract. We handle the signing before a Notary Public of a contract you already have. If you need help knowing what to include, consult a Nevada attorney.' },
+      { q: 'Can you draft our contract?', a: 'We help you fill out a form with what you both agreed on. We do not decide the clauses or tell you which ones suit you. If you need help knowing what to include, consult a Nevada attorney.' },
       { q: 'Do both of us have to come?', a: 'Yes. Everyone who signs must be present, each with a valid photo ID. We do not sign for another person or accept a contract that is already signed.' },
       { q: 'Can I collect with this if the other person does not pay?', a: 'We cannot say that. The Notary Public notarizes the signatures, but does not verify the content or decide what effect the contract will have. To know what to do if someone does not pay, consult a Nevada attorney.' },
       { q: 'Do I need an appointment?', a: 'No. We help you first come, first served. Come together with all signers, with your IDs and the unsigned contract.' },

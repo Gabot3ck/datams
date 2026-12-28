@@ -20,8 +20,21 @@ Los 5 retratos de `/nosotros` llevan **el mismo fondo, la misma luz y el mismo d
 | 1 | `1.20.29 PM.jpeg` | "Data's Multiservices · David Takamura · Tax Preparer" (coincide con team.ts) | ✅ |
 | 2 | `1.19.26 PM (2).jpeg` | | ✅ |
 | 3 | `1.19.26 PM.jpeg` | de otra empresa: "Professional Multiservice · David Takamura" (DECISIONES P19) | ✅ |
-| 4 | `1.20.30 PM (1).jpeg` | "Anabella Montero · Tax Preparer" | ✅ |
+| 4 | `1.20.30 PM (1).jpeg` | "Anabella Montero · Tax Preparer" | Fuera de la página desde 2026-12-28 |
 | 5 | `1.20.30 PM (4).jpeg` | "Karol Bello" (choca con team.ts: confirmar) | ✅ |
+| 6 | `Sulymar_ramirez.jpeg` | "Data's Multiservices · Sulymar Ramirez · Tax Preparer" (coincide con team.ts) | ✅ (2026-12-28) |
+
+## Retrato 6 (Sulymar Ramírez)
+
+**Fuente:** `../datams/team/nosotros/Sulymar_ramirez.jpeg` (682×1024). Mujer de pelo negro largo y lacio sobre un hombro, chaqueta negra con botones dorados en las mangas, blusa blanca de cuello mao, fondo blanco liso.
+
+**Imágenes:** 1 = la foto original; 2 = `asesor_3_retocado.png` (solo fondo y luz).
+
+**Prompt (editar imagen):**
+
+> Edit image 1, a photo of a real person. Image 2 is only a reference for the background, light and color: do not copy the man in it or any of his features. Keep the woman in image 1 exactly as she is: same face, eyes, eyebrows, nose, smile, skin tone, body shape, pose, long straight black hair falling over one shoulder, black jacket with gold sleeve buttons and white mandarin-collar blouse. Do not alter, slim, beautify, rejuvenate or regenerate any facial feature. Do not add earrings, necklace, pin or glasses. Remove the rectangular name badge from the jacket and fill the area with the same black fabric. Replace the plain white background, including the gap between her arm and her body, with the same office interior as image 2 (gold "DATA'S" logo wall, ceiling lights, dark desks and chairs), softly out of focus as in a portrait taken with a wide-aperture lens, so she stays sharp and the office reads as context. Place the logo and the ceiling lights at the same height and scale as in image 2. Match image 2's light, color and depth of field so both photos look like they were taken in the same session. Keep the hair edges clean and natural, with individual strands and no white halo. Vertical 4:5 framing, from the head to mid-torso, with a little space above the head. Upscale to at least 1080×1440 with natural, photographic detail, no plastic or waxy skin. No added text, no watermark, no extra people.
+
+Guardar el resultado como `../datams/team/nosotros/sulymar_ramirez_retocado.png` y correr `node scripts/build-team-photos.mjs ../datams/team`. Si la cara queda más grande o más chica que las demás, ajustar `crop` en el retrato 6 del script.
 
 ## Retrato 4
 

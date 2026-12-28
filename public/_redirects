@@ -11,3 +11,6 @@
 # Ayuda para sacar citas se borró el 2026-12-15 (preguntas 108, 109 y 116, DECISIONES §3.19): va al pilar de Otros.
 /otros/ayuda-citas /otros/  301
 /en/other/appointment-help /en/other/  301
+# "Todos los estados" pasó a "varios estados" el 2026-12-24 (pregunta 139, DECISIONES §3.16).
+/taxes/todos-los-estados /taxes/varios-estados  301
+/en/taxes/all-states /en/taxes/multi-state  301

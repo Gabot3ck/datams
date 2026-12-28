@@ -21,7 +21,7 @@ export const ROUTES: RoutePair[] = [
   { es: '/taxes/',                      en: '/en/taxes/',                     enBuilt: true  },
   { es: '/taxes/declaracion-personal',  en: '/en/taxes/personal-tax-return',  enBuilt: true  },
   { es: '/taxes/declaracion-negocio',   en: '/en/taxes/business-tax-return',  enBuilt: true  },
-  { es: '/taxes/todos-los-estados',     en: '/en/taxes/all-states',           enBuilt: true  },
+  { es: '/taxes/varios-estados',     en: '/en/taxes/multi-state',           enBuilt: true  },
   { es: '/taxes/extension',          en: '/en/taxes/tax-extension',        enBuilt: true  },
   { es: '/taxes/enmiendas',             en: '/en/taxes/amended-returns',      enBuilt: true  },
   { es: '/taxes/seguimiento-reembolso', en: '/en/taxes/refund-tracking',      enBuilt: true  },
@@ -71,7 +71,7 @@ export const ROUTES: RoutePair[] = [
   { es: '/inmigracion/renovacion-residencia', en: '/en/immigration/residency-renewal', enBuilt: true },
   { es: '/inmigracion/permiso-trabajo', en: '/en/immigration/work-permit', enBuilt: true },
   { es: '/inmigracion/renovacion-permiso-trabajo', en: '/en/immigration/work-permit-renewal', enBuilt: true },
-  { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true }, // texto mínimo hasta que el cliente confirme (duda C3)
+  { es: '/inmigracion/asilo', en: '/en/immigration/asylum', enBuilt: true, noindex: true }, // sin revisión de un abogado: fuera de Google (pregunta 136, 2026-12-24)
   { es: '/inmigracion/pasaporte-americano', en: '/en/immigration/us-passport', enBuilt: true },
   { es: '/inmigracion/pasaporte-otros-paises', en: '/en/immigration/foreign-passport', enBuilt: true },
   { es: '/inmigracion/tarjeta-social-security', en: '/en/immigration/social-security-card', enBuilt: true },
@@ -92,9 +92,9 @@ export const ROUTES: RoutePair[] = [
   { es: '/corte/',                      en: '/en/court/',                     enBuilt: true },
   { es: '/corte/divorcios',             en: '/en/court/divorce',              enBuilt: true },
   { es: '/corte/custodia-ninos',        en: '/en/court/child-custody',        enBuilt: true },
-  { es: '/corte/ordenes-proteccion',    en: '/en/court/restraining-orders',   enBuilt: true, noindex: true }, // víctimas de violencia doméstica: ayuda gratuita existe y el riesgo es alto (duda K4)
+  { es: '/corte/ordenes-proteccion',    en: '/en/court/restraining-orders',   enBuilt: true, noindex: true }, // víctimas de violencia doméstica: ayuda gratuita existe y el riesgo es alto (pregunta 143: sigue fuera de Google)
   { es: '/corte/small-claims',          en: '/en/court/small-claims',         enBuilt: true },
-  { es: '/corte/traducciones-corte',    en: '/en/court/court-translations',   enBuilt: true, noindex: true }, // sin "traducción certificada/oficial" hasta que el cliente confirme (duda K6)
+  { es: '/corte/traducciones-corte',    en: '/en/court/court-translations',   enBuilt: true }, // se indexa desde 2026-12-24 (pregunta 144)
   // ── Otros Servicios ────────────────────────────────────────────────
   { es: '/otros/',                      en: '/en/other/',                     enBuilt: true  },
   { es: '/otros/tickets-transito',      en: '/en/other/traffic-tickets',      enBuilt: true  },

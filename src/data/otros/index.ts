@@ -4,7 +4,7 @@ import { IMGS, ALT, NO_CUBRE_OTROS, NO_CUBRE_OTROS_EN } from './shared';
 
 const es: ServicePageContent = {
   title: 'Otros Servicios y Trámites en Las Vegas',
-  description: 'Tickets de tránsito, desempleo, actas de nacimiento, copias y fax, todo en un solo lugar y en español.',
+  description: 'Tickets de tránsito, desempleo, actas de Nevada, copias y fax, todo en un solo lugar y en español.',
   breadcrumbLabel: 'Otros Servicios y Trámites en Las Vegas',
   service: { name: 'Otros servicios y trámites', serviceType: 'Document preparation and administrative help' },
   hero: {
@@ -14,7 +14,7 @@ const es: ServicePageContent = {
     image: { src: IMGS.pilar, alt: ALT.pilar.es },
     imagePosition: 'object-[50%_30%]',
     paragraphs: [
-      'Un ticket de tránsito, la solicitud de desempleo, una copia del acta de nacimiento o un fax urgente: son trámites sueltos que se enredan cuando no hablas el idioma. Aquí te los explicamos en español y te ayudamos a prepararlos con tus datos.',
+      'Un ticket de tránsito, la solicitud de desempleo, la copia de un acta o un fax urgente: son trámites sueltos que se enredan cuando no hablas el idioma. Aquí te los explicamos en español y te ayudamos a prepararlos con tus datos.',
       'No somos abogados ni una agencia del gobierno. Tú decides, tú revisas y tú presentas. Te atendemos por orden de llegada, sin cita.',
     ],
   },
@@ -46,7 +46,7 @@ const es: ServicePageContent = {
           { text: 'Rompetiket: tickets de tránsito', href: '/otros/tickets-transito', description: 'Revisamos tus multas de tránsito y te ayudamos a pagarlas.' },
           { text: 'Aplicaciones de empleo', href: '/otros/aplicacion-empleo', description: 'Te ayudamos a completar solicitudes de trabajo.' },
           { text: 'Aplicación de desempleo', href: '/otros/desempleo', description: 'Solicitud de beneficios de desempleo: en el DETR es gratis.' },
-          { text: 'Duplicado de actas americanas', href: '/otros/duplicado-actas', description: 'Te ayudamos a pedir la copia certificada de un acta de nacimiento.' },
+          { text: 'Duplicado de actas americanas', href: '/otros/duplicado-actas', description: 'Copia certificada de actas de nacimiento, matrimonio y defunción de Nevada.' },
           { text: 'Copias, impresiones y fax', href: '/otros/copias-impresiones-fax', description: 'Directo en nuestra oficina.' },
         ],
       },
@@ -58,7 +58,7 @@ const es: ServicePageContent = {
           { text: 'Me dieron un ticket de tránsito', href: '/otros/tickets-transito', description: 'Revisamos cuánto debes y a qué corte pertenece.' },
           { text: 'Perdí mi trabajo', href: '/otros/desempleo', description: 'La solicitud en el DETR es gratis.' },
           { text: 'Estoy buscando trabajo', href: '/otros/aplicacion-empleo', description: 'Te ayudamos a llenar la aplicación.' },
-          { text: 'Necesito una copia de mi acta de nacimiento', href: '/otros/duplicado-actas', description: 'La emite el gobierno; te ayudamos con la solicitud.' },
+          { text: 'Necesito la copia de un acta de nacimiento, matrimonio o defunción', href: '/otros/duplicado-actas', description: 'La emite el gobierno; te ayudamos con la solicitud.' },
           { text: 'Necesito copiar, imprimir o enviar un fax', href: '/otros/copias-impresiones-fax', description: 'Sin cita, por orden de llegada.' },
         ],
       },
@@ -90,7 +90,7 @@ const es: ServicePageContent = {
     cards: [
       { title: 'Rompetiket: tickets de tránsito', body: 'Revisamos si tienes tickets pendientes y te ayudamos a pagarlos.', href: '/otros/tickets-transito', image: { src: IMGS.tickets, alt: ALT.tickets.es } },
       { title: 'Aplicación de desempleo', body: 'Presentar la solicitud en el DETR es gratis. Te ayudamos a prepararla.', href: '/otros/desempleo', image: { src: IMGS.desempleo, alt: ALT.desempleo.es } },
-      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
+      { title: 'Duplicado de actas americanas', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
     ],
   },
   faq: {
@@ -108,7 +108,7 @@ const es: ServicePageContent = {
 
 const en: ServicePageContent = {
   title: 'Other Services and Paperwork in Las Vegas',
-  description: 'Traffic tickets, unemployment, birth certificate copies, copies and fax: paperwork help in English and Spanish, all in one place.',
+  description: 'Traffic tickets, unemployment, Nevada certificates, copies and fax: paperwork help in English and Spanish, all in one place.',
   breadcrumbLabel: 'Other Services and Paperwork in Las Vegas',
   service: { name: 'Other services and paperwork', serviceType: 'Document preparation and administrative help' },
   hero: {
@@ -118,7 +118,7 @@ const en: ServicePageContent = {
     image: { src: IMGS.pilar, alt: ALT.pilar.en },
     imagePosition: 'object-[50%_30%]',
     paragraphs: [
-      'A traffic ticket, an unemployment application, a copy of a birth certificate or an urgent fax: these loose errands get tangled when you do not speak the language. We explain them in plain language and help you prepare them with your information.',
+      'A traffic ticket, an unemployment application, a copy of a certificate or an urgent fax: these loose errands get tangled when you do not speak the language. We explain them in plain language and help you prepare them with your information.',
       'We are not attorneys or a government agency. You decide, you review and you file. Our office is first come, first served, no appointment needed.',
     ],
   },
@@ -150,7 +150,7 @@ const en: ServicePageContent = {
           { text: 'Rompetiket: traffic tickets', href: '/en/other/traffic-tickets', description: 'We check your traffic tickets and help you pay them.' },
           { text: 'Job applications', href: '/en/other/job-applications', description: 'We help you complete employment applications.' },
           { text: 'Unemployment application', href: '/en/other/unemployment', description: 'Applying for unemployment benefits is free at the DETR.' },
-          { text: 'Birth certificate copy', href: '/en/other/birth-certificate-copy', description: 'We help you request a certified copy of a birth certificate.' },
+          { text: 'Birth, marriage and death certificates', href: '/en/other/birth-certificate-copy', description: 'We help you request a certified copy of a Nevada certificate.' },
           { text: 'Copies, printing and fax', href: '/en/other/copies-printing-fax', description: 'Right at our office.' },
         ],
       },
@@ -162,7 +162,7 @@ const en: ServicePageContent = {
           { text: 'I got a traffic ticket', href: '/en/other/traffic-tickets', description: 'We check what you owe and which court it belongs to.' },
           { text: 'I lost my job', href: '/en/other/unemployment', description: 'Applying at the DETR is free.' },
           { text: 'I am looking for work', href: '/en/other/job-applications', description: 'We help you fill out the application.' },
-          { text: 'I need a copy of my birth certificate', href: '/en/other/birth-certificate-copy', description: 'The government issues it; we help with the request.' },
+          { text: 'I need a copy of a birth, marriage or death certificate', href: '/en/other/birth-certificate-copy', description: 'The government issues it; we help with the request.' },
           { text: 'I need to copy, print or send a fax', href: '/en/other/copies-printing-fax', description: 'No appointment, first come, first served.' },
         ],
       },
@@ -194,7 +194,7 @@ const en: ServicePageContent = {
     cards: [
       { title: 'Rompetiket: traffic tickets', body: 'We check whether you have open tickets and help you pay them.', href: '/en/other/traffic-tickets', image: { src: IMGS.tickets, alt: ALT.tickets.en } },
       { title: 'Unemployment application', body: 'Applying at the DETR is free. We help you prepare it.', href: '/en/other/unemployment', image: { src: IMGS.desempleo, alt: ALT.desempleo.en } },
-      { title: 'Birth certificate copy', body: 'The certified copy of a Nevada birth certificate is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
+      { title: 'Birth, marriage and death certificates', body: 'Certified copies of Nevada certificates are issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
     ],
   },
   faq: {

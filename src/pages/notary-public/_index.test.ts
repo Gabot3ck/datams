@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { NO_CUBRE_NOTARY, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
+import { content } from '../../data/notary-public/index';
 import Page from './index.astro';
 
 const render = () => renderPage(Page, '/notary-public/');
@@ -48,6 +49,15 @@ describe('/notary-public/', () => {
   it('enlaza a las 15 hijas dentro de <main>', async () => {
     const main = mainOf(await render());
     for (const href of HIJAS) expect(main).toContain(`href="${href}"`);
+  });
+  it('identificaciones, domicilio y sin firma en línea, en ES y EN (preguntas 129 y 134)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('Real ID, pasaporte o matrícula consular');
+    expect(main).toContain('¿Van a domicilio?');
+    expect(main).toContain('No hacemos firmas en línea.');
+    const en = JSON.stringify(content.en);
+    expect(en).toContain('Real ID, passport or consular ID');
+    expect(en).toContain('We do not offer online signings.');
   });
   it('cobra por firma la tarifa del Estado de Nevada, sin montos publicados (pregunta 53)', async () => {
     const main = mainOf(await render());

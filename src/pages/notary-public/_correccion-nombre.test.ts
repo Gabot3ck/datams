@@ -34,6 +34,7 @@ describe('/notary-public/correccion-nombre', () => {
     expect(main).toContain('Office of Vital Records');
     expect(main).toContain('Un acta mexicana se corrige en el Registro Civil del estado donde te registraron');
     expect(main).toContain('No tramitamos correcciones de actas mexicanas desde Las Vegas');
+    expect(main).toContain('te orientamos sobre a dónde ir y qué pedir'); // pregunta 133
     expect(main).not.toMatch(/cambiamos tu nombre/i);
   });
 });

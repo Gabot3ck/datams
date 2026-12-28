@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { NO_CUBRE_BASE, expectServicePageBasics, mainOf, renderPage, expectProcessSteps } from '../../test/service-page';
+import { content } from '../../data/itin-ein/solicitar-itin';
 import Page from './solicitar-itin.astro';
 
 const render = () => renderPage(Page, '/itin-ein/solicitar-itin');
@@ -31,6 +32,14 @@ describe('/itin-ein/solicitar-itin', () => {
     const main = mainOf(await render());
     for (const href of ['/taxes/declaracion-personal', '/itin-ein/renovar-itin', '/itin-ein/solicitar-ein'])
       expect(main).toContain(`href="${href}"`);
+  });
+  it('nombra ejemplos de excepciones del W-7 y el seguimiento, en ES y EN (preguntas 121 y 127)', async () => {
+    const main = mainOf(await render());
+    expect(main).toContain('intereses de hipoteca, ingresos con retención o beneficios de un tratado');
+    expect(main).toContain('te ayudamos a hacer el seguimiento de tu solicitud');
+    const en = JSON.stringify(content.en);
+    expect(en).toContain('mortgage interest, income subject to withholding or tax treaty benefits');
+    expect(en).toContain('we help you follow up on your application');
   });
   it('dependientes: acta de nacimiento y prueba de residencia por separado (pregunta 46)', async () => {
     const main = mainOf(await render());

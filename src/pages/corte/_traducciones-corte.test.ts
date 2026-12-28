@@ -16,8 +16,8 @@ describe('/corte/traducciones-corte', () => {
   it('muestra los pasos del proceso', async () => {
     expectProcessSteps(await render(), ['Ven a la oficina', 'Revisamos tus documentos', 'Traducimos tus documentos', 'Recibes la traducción']);
   });
-  it('lleva noindex', async () => {
-    expect(await render()).toContain('<meta name="robots" content="noindex,follow">');
+  it('es indexable (pregunta 144, 2026-12-24)', async () => {
+    expect(await render()).not.toMatch(/noindex/);
   });
   it('no dice traducción certificada ni oficial', async () => {
     expect(mainOf(await render())).not.toMatch(/traducci[oó]n(es)? (certificada|oficial)/i);

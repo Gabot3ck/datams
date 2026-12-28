@@ -201,11 +201,11 @@ describe('Navbar — Negocio: renovación de licencia con aviso de 1 mes (decisi
   });
 });
 
-describe('Navbar — DMV: permisos de conducir con aviso de 3 meses para la cita (decisión 2026-11-22)', () => {
-  it('los 3 meses se refieren a sacar la cita, no al plazo de renovación (ES y EN)', () => {
-    expect(src).toContain('href: "/dmv/permiso-conducir", description: "¿Se vence tu licencia? Ven 3 meses antes a sacar tu cita"');
-    expect(src).toContain('href: "/en/dmv/drivers-permit", description: "License expiring? Come in 3 months early to book your appointment"');
-    expect(src).not.toMatch(/[Rr]enuévala 3 meses|[Rr]enew it 3 months/);
+describe('Navbar — DMV: permisos de conducir desde 60 días antes (pregunta 23, 2026-12-24)', () => {
+  it('dice 60 días, ya no 3 meses (ES y EN)', () => {
+    expect(src).toContain('href: "/dmv/permiso-conducir", description: "¿Se vence tu licencia? Ven desde 60 días antes"');
+    expect(src).toContain('href: "/en/dmv/drivers-permit", description: "License expiring? Come in from 60 days before"');
+    expect(src).not.toMatch(/3 meses antes|3 months early/);
   });
 });
 
@@ -277,9 +277,9 @@ describe('Navbar — Otros Servicios: Rompetiket, citas y copias (decisión 2026
 });
 
 describe('Navbar — Taxes Personales: "Extensión de taxes" (decisión 2026-10-17)', () => {
-  it('nuevo ítem ES y EN, después de "todos los estados"', () => {
-    expect(src).toMatch(/href: "\/taxes\/todos-los-estados"[^\n]*\n\s*\{ label: "Extensión de taxes", href: "\/taxes\/extension", description: "Evita la multa por declarar tarde" \}/);
-    expect(src).toMatch(/href: "\/en\/taxes\/all-states"[^\n]*\n\s*\{ label: "Tax extension", href: "\/en\/taxes\/tax-extension", description: "Avoid the late-filing penalty" \}/);
+  it('nuevo ítem ES y EN, después de "varios estados"', () => {
+    expect(src).toMatch(/href: "\/taxes\/varios-estados"[^\n]*\n\s*\{ label: "Extensión de taxes", href: "\/taxes\/extension", description: "Evita la multa por declarar tarde" \}/);
+    expect(src).toMatch(/href: "\/en\/taxes\/multi-state"[^\n]*\n\s*\{ label: "Tax extension", href: "\/en\/taxes\/tax-extension", description: "Avoid the late-filing penalty" \}/);
   });
   it('no promete evitar toda multa (la extensión no cubre el pago tardío)', () => {
     expect(src).not.toContain('"Para evitar multa"');

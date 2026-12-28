@@ -108,7 +108,7 @@ const es: ServicePageContent = {
     headingAccent: 'interesar',
     cards: [
       { title: 'Aplicaciones de empleo', body: 'Te ayudamos a completar solicitudes de trabajo, en español.', href: '/otros/aplicacion-empleo', image: { src: IMGS.empleo, alt: ALT.empleo.es } },
-      { title: 'Duplicado de actas de nacimiento', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
+      { title: 'Duplicado de actas americanas', body: 'La copia certificada de un acta de Nevada la emite el gobierno. Te ayudamos con la solicitud.', href: '/otros/duplicado-actas', image: { src: IMGS.actas, alt: ALT.actas.es } },
       { title: 'Copias, impresiones y fax', body: 'Imprime tu confirmación o tus documentos directo en la oficina.', href: '/otros/copias-impresiones-fax', image: { src: IMGS.copias, alt: ALT.copias.es } },
     ],
   },
@@ -233,7 +233,7 @@ const en: ServicePageContent = {
     headingAccent: 'be interested in',
     cards: [
       { title: 'Job applications', body: 'We help you complete employment applications, in plain language.', href: '/en/other/job-applications', image: { src: IMGS.empleo, alt: ALT.empleo.en } },
-      { title: 'Birth certificate copy', body: 'The certified copy of a Nevada birth certificate is issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
+      { title: 'Birth, marriage and death certificates', body: 'Certified copies of Nevada certificates are issued by the government. We help with the request.', href: '/en/other/birth-certificate-copy', image: { src: IMGS.actas, alt: ALT.actas.en } },
       { title: 'Copies, printing and fax', body: 'Print your confirmation or your documents right at the office.', href: '/en/other/copies-printing-fax', image: { src: IMGS.copias, alt: ALT.copias.en } },
     ],
   },

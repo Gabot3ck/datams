@@ -232,12 +232,12 @@ function expectLegalCopyEn(raw: string, allowNotary = false, allowCertified = fa
   expect(text).not.toMatch(/—/);
   expect(text).not.toMatch(/no surprises/i);
   expect(text).not.toMatch(/(book|schedule|make) an? appointment/i);
-  // "Birth/marriage certificate" (actas, también en el slug apostille-birth-certificate) y "certified copy"
+  // "Certificate" como documento: birth/marriage/death certificate (actas, también en el slug apostille-birth-certificate) y "certified copy"
   // (la emite el registro civil) son documentos, no credenciales.
   if (!allowCertified) {
     // "Certified translation" / "translator's certification": nombre del servicio de traducciones.
     expect(
-      text.replace(/(birth|marriage)[- ]certificates?|certified cop(y|ies)|certified translations?|translator(&#39;|')s certification/gi, ''),
+      text.replace(/\bcertificates?\b|certified cop(y|ies)|certified translations?|translator(&#39;|')s certification/gi, ''),
     ).not.toMatch(/certifi/i);
   }
   // Inmigración: solo llenamos formularios (8 CFR 292.1, NRS 240A).

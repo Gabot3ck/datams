@@ -139,8 +139,8 @@ describe('/en/court/court-translations', () => {
   it('muestra los pasos del proceso', async () => {
     expectProcessSteps(await render(), ['Visit our office', 'We review your documents', 'We translate your documents', 'You receive the translation']);
   });
-  it('lleva noindex', async () => {
-    expect(await render()).toContain('<meta name="robots" content="noindex,follow">');
+  it('es indexable (pregunta 144, 2026-12-24)', async () => {
+    expect(await render()).not.toMatch(/noindex/);
   });
   it('no dice certified translation ni official translation', async () => {
     expect(mainOf(await render())).not.toMatch(/certified translation|official translation/i);

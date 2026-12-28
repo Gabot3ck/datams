@@ -20,7 +20,7 @@ const es: ServicePageContent = {
     image: { src: heroImg, alt: 'Dueña de un food truck anotando en un cuaderno junto a un calendario, recibos y su laptop después del cierre' },
     imagePosition: 'object-[50%_68%]',
     paragraphs: [
-      'Cuando tienes tu propio negocio, los impuestos no son solo una declaración al año. Hay fechas, formularios y registros que llevar durante todo el año, y es fácil no saber por dónde empezar. Aquí te orientamos y te damos seguimiento durante el año, sin costo y en español, para que entiendas qué te toca y lo tengas organizado. Te atiende David Takamura, manager de la oficina.',
+      'Cuando tienes tu propio negocio, los impuestos no son solo una declaración al año. Hay fechas, formularios y registros que llevar durante todo el año, y es fácil no saber por dónde empezar. Aquí te orientamos y te damos seguimiento durante el año, sin costo y en español, para que entiendas qué te toca y lo tengas organizado. Te atiende David Takamura, Owner de la oficina.',
       'Sirve si ya tienes un Sole Proprietor, una LLC o una S-Corp, si estás por abrir tu negocio y quieres saber qué impuestos vienen, o si tu negocio también opera en otros estados. Es orientación de impuestos para entender tus obligaciones, no asesoría legal.',
     ],
   },
@@ -75,8 +75,8 @@ const es: ServicePageContent = {
         items: [
           { text: 'Licencia de negocio del estado y permisos de la ciudad o el condado, según tu actividad' },
           { text: 'Preparamos y te orientamos con el Modified Business Tax (el impuesto de nómina de Nevada) y el sales tax (impuesto de ventas)' },
-          { text: 'Commerce Tax: aplica según el tamaño del negocio. Te explicamos si te toca' },
-          { text: 'Si tu negocio también opera en otros estados, te orientamos sobre lo que pide cada uno' },
+          { text: 'Commerce Tax: solo lo declaran los negocios con más de 4 millones de dólares de ingresos al año en Nevada. No lo preparamos' },
+          { text: 'Si tu negocio también opera en otros estados: preparamos esas declaraciones, menos las de California, Oregon, Nueva York y Maryland' },
           { text: 'Si tu negocio es nuevo y aún no tiene licencia, la creación de licencia es un trámite aparte' },
         ],
       },
@@ -143,8 +143,8 @@ const es: ServicePageContent = {
     items: [
       { q: '¿La asesoría de impuestos de negocio es asesoría legal?', a: 'No. Es orientación de impuestos: te explicamos qué obligaciones tiene tu negocio y cómo organizarte. No somos abogados, así que no damos asesoría legal ni decidimos por ti temas como el tipo de entidad.' },
       { q: '¿La asesoría tiene costo?', a: 'No. La orientación y el seguimiento durante el año no tienen costo. Si necesitas que preparemos tu declaración u otro trámite, te decimos el precio antes de empezar.' },
-      { q: '¿Quién me atiende?', a: 'Te atiende David Takamura, manager de la oficina, en español o en inglés.' },
-      { q: '¿Atienden negocios que aún no abren o que operan en otros estados?', a: 'Sí. Si estás por abrir, te explicamos qué impuestos vienen. Si tu negocio opera en otros estados, te orientamos sobre lo que pide cada uno.' },
+      { q: '¿Quién me atiende?', a: 'Te atiende David Takamura, Owner de la oficina, en español o en inglés.' },
+      { q: '¿Atienden negocios que aún no abren o que operan en otros estados?', a: 'Sí. Si estás por abrir, te explicamos qué impuestos vienen. Si tu negocio opera en otros estados, preparamos esas declaraciones, menos las de California, Oregon, Nueva York y Maryland.' },
       { q: '¿Qué conviene más: Sole Proprietor, LLC o S-Corp?', a: 'Depende de tu negocio, y es una decisión legal y de impuestos. Te explicamos en general cómo tributa cada una y qué cambia en tu declaración, y para decidir te recomendamos hablar con un abogado o con un CPA.' },
       { q: 'Nevada no tiene impuesto estatal sobre la renta. ¿Entonces mi negocio no paga impuestos?', a: 'Sí tiene obligaciones. Nevada no cobra impuesto estatal sobre la renta, pero tu negocio igual declara al IRS a nivel federal y puede tener licencia, permisos y otros impuestos o cuotas del estado y de la ciudad. Te explicamos cuáles suelen aplicar y dónde confirmarlos.' },
       { q: '¿Cuándo conviene venir?', a: 'Entre más temprano, mejor: al abrir tu negocio, a mitad de año o antes de que termine el año. Así llevas tus registros desde el inicio y no los reconstruyes a última hora. También puedes venir cuando ya tengas dudas o una fecha encima.' },
@@ -166,7 +166,7 @@ const en: ServicePageContent = {
     image: { src: heroImg, alt: 'Food truck owner taking notes in a notebook next to a calendar, receipts and her laptop after closing time' },
     imagePosition: 'object-[50%_68%]',
     paragraphs: [
-      'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you and follow up during the year, free of charge, in English or Spanish, so you understand what applies to you and keep it organized. You are seen by David Takamura, the office manager.',
+      'When you own a business, taxes are more than one return a year. There are dates, forms and records to keep all year long, and it is easy not to know where to start. We guide you and follow up during the year, free of charge, in English or Spanish, so you understand what applies to you and keep it organized. You are seen by David Takamura, the owner of the office.',
       'It works whether you are a sole proprietor, already have an LLC or an S-Corp, are about to open a business and want to know which taxes are coming, or your business also operates in other states. It is tax guidance to help you understand your obligations, not legal advice.',
     ],
   },
@@ -221,8 +221,8 @@ const en: ServicePageContent = {
         items: [
           { text: 'State business license and city or county permits, depending on your activity' },
           { text: 'We prepare and guide you on the Modified Business Tax (Nevada\'s payroll tax) and sales tax' },
-          { text: 'Commerce Tax: it applies depending on the size of the business. We explain whether it applies to you' },
-          { text: 'If your business also operates in other states, we guide you on what each one requires' },
+          { text: 'Commerce Tax: only businesses with more than $4 million a year in Nevada revenue file it. We do not prepare it' },
+          { text: 'If your business also operates in other states: we prepare those returns, except for California, Oregon, New York and Maryland' },
           { text: 'If your business is new and has no license yet, creating the license is a separate process' },
         ],
       },
@@ -289,8 +289,8 @@ const en: ServicePageContent = {
     items: [
       { q: 'Is business tax advice the same as legal advice?', a: 'No. It is tax guidance: we explain what obligations your business has and how to organize. We are not attorneys, so we do not give legal advice or decide for you matters such as the type of entity.' },
       { q: 'Is there a charge for the advice?', a: 'No. The guidance and follow-up during the year are free. If you need us to prepare your return or another filing, we tell you the price before we start.' },
-      { q: 'Who will I meet with?', a: 'You are seen by David Takamura, the office manager, in English or Spanish.' },
-      { q: 'Do you help businesses that have not opened yet or that operate in other states?', a: 'Yes. If you are about to open, we explain which taxes are coming. If your business operates in other states, we guide you on what each one requires.' },
+      { q: 'Who will I meet with?', a: 'You are seen by David Takamura, the owner of the office, in English or Spanish.' },
+      { q: 'Do you help businesses that have not opened yet or that operate in other states?', a: 'Yes. If you are about to open, we explain which taxes are coming. If your business operates in other states, we prepare those returns, except for California, Oregon, New York and Maryland.' },
       { q: 'Which is better: Sole Proprietor, LLC or S-Corp?', a: 'It depends on your business, and it is a legal and tax decision. We explain in general how each one is taxed and what changes on your return, and to decide we recommend speaking with an attorney or a CPA.' },
       { q: 'Nevada has no state income tax. Does that mean my business pays no taxes?', a: 'It still has obligations. Nevada has no state income tax, but your business still files with the IRS at the federal level and may have a license, permits and other state and city taxes or fees. We explain which ones usually apply and where to confirm them.' },
       { q: 'When is the best time to come in?', a: 'The earlier the better: when you open your business, midyear or before the year ends. That way you keep your records from the start and do not rebuild them at the last minute. You can also come when you already have questions or a date coming up.' },
