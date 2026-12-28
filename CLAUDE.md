@@ -68,7 +68,7 @@ Al crear una página EN: crear el archivo + poner `enBuilt: true` en su entrada.
 
 ```
 src/
-├── assets/images/team/       # Nosotros: datamultiservices-asesor-{1..5}.webp (720×960) + datamultiservices-equipo-las-vegas.webp (1024×728). Se generan con scripts/build-team-photos.mjs desde ../datams/team
+├── assets/images/team/       # Nosotros: datamultiservices-asesor-{1,2,3,5,6}.webp (720×960) + datamultiservices-equipo-las-vegas.webp (1024×728). Se generan con scripts/build-team-photos.mjs desde ../datams/team
 ├── assets/images/banners/    # Slides hero: slide 1 = datamultiservices-taxes-nevada-1{m,t,d}.webp; slide 2 = datamultiservices-ayuda-irs-nevada-2{m,t,d}.webp; slide 3 = datamultiservices-notary-public-las-vegas-3{m,t,d}.webp; slide 4 = datamultiservices-ayuda-itin-ein-las-vegas-4{m,t,d}.webp
 ├── components/
 │   ├── Hero.astro            # Slider 4 slides (taxes · IRS · Notary Public · ITIN-EIN), GSAP, responsive images via astro:assets
@@ -95,7 +95,7 @@ src/
 │                              # VisitCard, FeatureGrid, PhotoCards, IncludesNav, icons.ts (íconos y paths compartidos)
 ├── config/
 │   ├── site.ts               # SITE_URL (única var de prod), SITE_NAME, OG_IMAGE, GSC, BUSINESS, helpers JSON-LD, canonicalURL
-│   ├── team.ts               # Equipo de Nosotros: TEAM con nombre y cargo reales (David Takamura · Manager · Notary Public, Karol Bello · Realtor · Notary Public, Toshiro Takamura y Anarella Montero · Tax Preparer, Sara Luna · Notary Public; 2026-12-14) y foto grupal. Sin JSON-LD Person hasta confirmar la grilla y el retrato de la 6ª persona (preguntas 28 y 124)
+│   ├── team.ts               # Equipo de Nosotros: TEAM con nombre y cargo reales (David Takamura · Owner, Karol Bello · Manager & Realtor, Giaccomo Takamura · Tax Preparer, Sulymar Ramírez y Sara Luna · Tax Preparer · Notary Public; 2026-12-28, Anarella Montero ya no aparece) y foto grupal. Sin JSON-LD Person hasta confirmar la grilla (pregunta 124)
 │   ├── contact.ts            # Formulario: 9 asuntos (sin "consulta legal"; "Servicios DMV"), teléfono +1/+52 con formato y validación, validateContact() — lo comparten el navegador y la función de Cloudflare
 │   ├── legal.ts              # Textos ES/EN de /politica-de-privacidad (NRS 603A) y /aviso-legal (NRS 240A.150, 482.160, AFSP). Los renderiza components/LegalPage.astro
 │   └── routes.ts             # registro ES↔EN + getAlternates() para hreflang/sitemap/switch de idioma
