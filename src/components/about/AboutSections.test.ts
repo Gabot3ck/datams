@@ -39,8 +39,8 @@ describe('TeamGrid', () => {
     const es = await render(TeamGrid, 'es');
     expect(es).toMatch(/<h2[^>]*id="team-heading"/);
     expect(count(es, /<h3[\s>]/g)).toBe(5);
-    // Orden confirmado por el cliente (pregunta 28).
-    const order = ['David Takamura', 'Karol Bello', 'Toshiro Takamura', 'Anarella Montero', 'Sara Luna'].map((n) =>
+    // Orden de team.ts (Sulymar Ramírez ocupa el lugar de Anarella Montero, 2026-12-28).
+    const order = ['David Takamura', 'Karol Bello', 'Giaccomo Takamura', 'Sulymar Ramírez', 'Sara Luna'].map((n) =>
       es.indexOf(n),
     );
     expect(order.every((i) => i > -1)).toBe(true);
@@ -48,7 +48,7 @@ describe('TeamGrid', () => {
     const en = await render(TeamGrid, 'en');
     expect(en).toContain('Karol Bello');
     expect(en).toContain('Sara Luna');
-    // Subtítulo para todo el equipo (no solo preparadores): hay Manager, Realtor y Notary Public.
+    // Subtítulo para todo el equipo (no solo preparadores): hay Owner, Manager & Realtor y Notary Public.
     expect(es).toContain('Un equipo que te atiende en español y te explica cada paso.');
     expect(en).toContain('A team that serves you in Spanish and English and walks you through every step.');
   });
@@ -67,7 +67,7 @@ describe('TeamGrid', () => {
     const html = await render(TeamGrid, 'es');
     // El h3 va primero en el DOM (lectores de pantalla); el cargo sube visualmente con order-first.
     expect(html).toMatch(/<\/h3>\s*<p[^>]*order-first[^>]*>Tax Preparer<\/p>/);
-    expect(html).toMatch(/Sara Luna<\/h3>\s*<p[^>]*order-first[^>]*>Notary Public<\/p>/);
+    expect(html).toMatch(/Sara Luna<\/h3>\s*<p[^>]*order-first[^>]*>Tax Preparer · Notary Public<\/p>/);
     expect(html).not.toMatch(/<a[\s>]/);
   });
 

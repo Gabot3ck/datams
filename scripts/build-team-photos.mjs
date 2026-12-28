@@ -16,7 +16,8 @@ mkdirSync(out, { recursive: true });
 const n = (f) => join(src, 'nosotros', `WhatsApp Image 2026-06-22 at ${f}.jpeg`);
 
 // `retouched`: versión retocada con IA (oficina desenfocada, sin placa; docs/team-photos/PROMPTS.md).
-// El cliente la nombra por la posición en la página (asesor_N), no por el id del retrato.
+// Las asesor_N van por la posición en la página, no por el id del retrato; desde el retrato 6, por nombre.
+// El retrato 4 (Anarella Montero) salió de la página el 2026-12-28.
 // Si existe, reemplaza a la original y el parche de la placa ya no hace falta.
 // `crop` (fracciones de la retocada) iguala el tamaño de la cara en la grilla:
 // top/height = franja vertical, cx = centro horizontal. Sin crop: alto completo, centrado.
@@ -32,8 +33,8 @@ const PORTRAITS = [
     retouched: 'asesor_2_retocado.png',
     crop: { top: 0.04, height: 0.8, cx: 0.47 },
   },
-  { id: 4, file: n('1.20.30 PM (1)'), retouched: 'asesor_4_retocado.png', crop: { top: 0.07, height: 0.9, cx: 0.48 } },
   { id: 5, file: n('1.20.30 PM (4)'), retouched: 'asesor_5_retocado.png' },
+  { id: 6, file: join(src, 'nosotros', 'Sulymar_ramirez.jpeg'), retouched: 'sulymar_ramirez_retocado.png', crop: { top: 0.09, height: 0.86, cx: 0.5 } },
 ];
 
 async function patched(file, rect) {
