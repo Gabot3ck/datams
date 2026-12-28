@@ -236,9 +236,9 @@ export function buildServiceJsonLd(opts: {
 }
 
 /**
- * Oculto temporalmente (pedido del 2026-12-24, vuelve el 2026-12-26): página Nosotros
+ * Interruptor para mostrar u ocultar juntos (ocultos del 2026-12-24 al 2026-12-28): página Nosotros
  * (/nosotros y /en/about) y bloque de la oficina del Home (video y fotos).
- * Para volver a mostrarlos: poner `true` y borrar el bloque "TEMPORAL" de public/_redirects
+ * Para ocultarlos: poner `false` y agregar en public/_redirects los 302 de esas URLs a la home
  * (site.visibility.test.ts falla si falta uno de los dos pasos).
  */
-export const SHOW_TEAM_AND_OFFICE: boolean = false;
+export const SHOW_TEAM_AND_OFFICE: boolean = true;
