@@ -78,6 +78,7 @@ describe('Footer', () => {
     const html = await render('/');
     expect(html).toContain('aria-label="Instagram"');
     expect(html).toContain('aria-label="Facebook"');
+    expect(html).toContain('href="https://www.facebook.com/datasmultiservices/"');
     expect(html).toContain('Todos los derechos reservados');
     expect(html).toContain('Desarrollado por Gabriel Castillo');
     expect(await render('/en')).toContain('Built by Gabriel Castillo');
