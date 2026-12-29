@@ -7,7 +7,7 @@ export const GSC_VERIFICATION = ''; // ← PROD: código de Google Search Consol
 /** Redes del negocio: las usan el Footer y el ítem "Real Estate" del Navbar (DECISIONES §3.15). */
 export const SOCIAL = {
   instagram: 'https://www.instagram.com/datasmultiservices/',
-  facebook: 'https://www.facebook.com/david.data.s.2025',
+  facebook: 'https://www.facebook.com/datasmultiservices/',
 } as const;
 
 export const BUSINESS = {
